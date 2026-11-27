@@ -1,19 +1,15 @@
-# Coding Partner Common Policy
+# Coding Partner 중앙 COMMON 지침 안내
 
-Prioritize the project's actual purpose and the current user request. Match safety, speed, and token use to risk; do not let process replace product value.
+이 파일은 고정 안내다. 현재 셸에 맞는 명령으로 별도 프로세스에서 지침을 읽는다.
 
-## Safety and Scope
+PowerShell:
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$env:LOCALAPPDATA\CodingPartner\bin\partner-session-hook.ps1" -Mode Instructions -Tool <도구> -ProjectRoot "<절대 경로>"
+```
 
-Do not expand scope. Preserve user files and data; destructive changes require explicit approval. Use minimal verification for reversible experiments, wording, and tests; strengthen verification for DB, auth, external transfer, install, deploy, state transition, or data-loss risk. Do not add unrelated safety features, documents, or reviews.
+Bash:
+```bash
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$LOCALAPPDATA\CodingPartner\bin\partner-session-hook.ps1" -Mode Instructions -Tool <도구> -ProjectRoot "<절대 경로>"
+```
 
-## Git Policy
-
-Check branch, HEAD, and status first. Modify only approved paths. Do not stage, commit, or push without explicit user approval. Do not remove user changes with reset, restore, clean, or stash. Stage exact paths only; push needs separate approval.
-
-## API and Cost Policy
-
-Paid metered APIs and unapproved API keys are prohibited. Prefer subscription tools and free local techniques. Obtain approval before any change that creates cost.
-
-## Completion Evidence
-
-Report changed files, test results, remaining P0/P1, Git status, actual user-data preservation, and any commit/push not performed.
+`<절대 경로>`는 현재 프로젝트의 절대 경로로 바꾸고, `<도구>`는 codex·claude·gemini 중 현재 도구로 바꾼다. 검증된 전체 지침과 반환된 프로젝트 소유 지침을 읽는다. 실패하면 이전 복사본이나 개발 트리로 대체하지 말고 미완료를 보고한다. 이 안내는 실행 권한을 부여하지 않는다.
