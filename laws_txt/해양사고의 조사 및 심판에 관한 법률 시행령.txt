@@ -263,6 +263,7 @@
       "별표시행일자문자열": "20260701:별표1",
       "공포번호": "36423",
       "전화번호": "044-200-6221, 6222",
+      "법령명_영어": "ENFORCEMENT DECREE OF THE ACT ON THE INVESTIGATION OF AND INQUIRY INTO MARINE ACCIDENTS",
       "언어": "한글",
       "제개정구분": "타법개정",
       "법령ID": "005551",
