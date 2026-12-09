@@ -1,4 +1,4 @@
-name: Verify current law sources
+name: Capture verified law source responses
 on:
   workflow_dispatch:
 
@@ -9,12 +9,18 @@ jobs:
   compare:
     if: github.ref == 'refs/heads/codex/law-live-audit'
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Compare 35 sources against official current versions
+      - name: Verify and capture two current official responses
         env:
           LAW_API_KEY: ${{ secrets.LAW_API_KEY }}
-        run: python scripts/verify_live_law_sources.py
+        run: python scripts/verify_live_law_sources.py --capture "$RUNNER_TEMP/law-source-responses"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verified-law-source-responses
+          path: ${{ runner.temp }}/law-source-responses/*.json
+          retention-days: 1
+          if-no-files-found: error

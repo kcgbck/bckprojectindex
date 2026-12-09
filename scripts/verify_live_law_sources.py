@@ -24,7 +24,7 @@ class RejectRedirect(urllib.request.HTTPRedirectHandler):
         return None
 
 
-def fetch(target, parameter, value):
+def fetch(target, parameter, value, *, raw_response=False):
     query = urllib.parse.urlencode({"OC": os.environ["LAW_API_KEY"], "type": "JSON",
                                    "target": target, parameter: value})
     url = "https://www.law.go.kr/DRF/lawService.do?" + query
@@ -34,7 +34,8 @@ def fetch(target, parameter, value):
         try:
             with opener.open(url, timeout=12) as response:
                 body = response.read()
-            return json.loads(body)
+            parsed = json.loads(body)
+            return (parsed, body) if raw_response else parsed
         except urllib.error.HTTPError as exc:
             reason = "HTTP " + str(exc.code)
             if exc.code not in (429, 500, 502, 503, 504):
@@ -125,5 +126,39 @@ def main():
     return 0 if passed == 35 else 1
 
 
+def capture(output_dir):
+    expected_versions = {"97304": "2100000279760", "84556": "2100000288280"}
+    baseline = json.loads(Path("laws_data.json").read_bytes())["data"]
+    rule_names = {}
+    for row in baseline:
+        if "AdmRulService" in row["raw_data"]:
+            stable, _, _, name, _ = fields(row["raw_data"], "admrul")
+            rule_names[SUCCESSOR.get(stable, stable)] = name
+
+    payloads = {}
+    secret = os.environ["LAW_API_KEY"]
+    for stable, serial in expected_versions.items():
+        data, body = fetch("admrul", "LID", stable, raw_response=True)
+        result = fields(data, "admrul")
+        if not is_current(result, stable, rule_names[stable]) or result[1] != serial:
+            raise AuditError("인증 원문의 현행 상태·제목·일련번호 재확인 필요")
+        if any(value.encode() in body for value in (secret, urllib.parse.quote_plus(secret))):
+            raise AuditError("인증 값이 포함된 응답 반출 차단")
+        payloads[serial] = body
+
+    directory = Path(output_dir)
+    directory.mkdir(exist_ok=False)
+    for serial, payload in payloads.items():
+        (directory / (serial + ".json")).write_bytes(payload)
+
+
 if __name__ == "__main__":
-    raise SystemExit(main())
+    import sys
+
+    if len(sys.argv) == 3 and sys.argv[1] == "--capture":
+        try:
+            capture(sys.argv[2])
+        except (AuditError, KeyError, TypeError, AttributeError, OSError, ValueError):
+            raise SystemExit("현행 원문 2건 검증 실패") from None
+    else:
+        raise SystemExit(main())
