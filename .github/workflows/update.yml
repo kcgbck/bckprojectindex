@@ -1,193 +1,209 @@
-name: Verify V2 stage 2 without production publication
-
-run-name: V2 validation / ${{ inputs.phase }} / ${{ inputs.audit_id }}
+name: Verify V2 attachment release links
+run-name: V2 attachment links / 5ee5748
 
 on:
   workflow_dispatch:
-    inputs:
-      phase:
-        description: Validation path for the audit branch
-        type: choice
-        default: live-v2
-        options:
-          - stage2
-          - live-v2
-      audit_id:
-        description: Optional verification identifier
-        type: string
-        required: false
 
 permissions:
   contents: read
 
-concurrency:
-  group: verify-law-v2-stage2
-  cancel-in-progress: false
-
 jobs:
-  update-data:
-    if: github.ref == 'refs/heads/codex/law-live-audit' && inputs.phase == 'stage2'
+  verify-attachments:
+    if: github.ref == 'refs/heads/codex/law-attachment-actions-check'
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 10
     steps:
-      - name: 내 저장소 코드 가져오기
+      - name: Check out the isolated verification ref
         uses: actions/checkout@v4
         with:
+          fetch-depth: 2
           persist-credentials: false
-          fetch-depth: 0
-
-      - name: Node.js 환경 세팅
-        uses: actions/setup-node@v4
-        with:
-          node-version: '20'
-
-      - name: Verify source and publication regressions
+      - name: Confirm the validation commit and workflow-only change
         run: |
-          node --test test_law_source.cjs
-          node test_batch_publication.cjs
-
-      - name: Redirect publication to an isolated runner repository
-        env:
-          GIT_ALLOW_PROTOCOL: file
+          test "$(git rev-parse HEAD^)" = 5ee5748e5e980afb8f7ddaefb779306bbe898303
+          test "$(git diff --name-only HEAD^ HEAD)" = .github/workflows/update.yml
+      - name: Generate V2 attachments and validate all 87 links
         run: |
-          preview="$RUNNER_TEMP/law-preview.git"
-          git init --bare --initial-branch=main "$preview"
-          git remote set-url origin "$preview"
-          git remote set-url --push origin "$preview"
-          [ "$(git remote get-url --push origin)" = "$preview" ]
-          git push origin HEAD:refs/heads/main
+          python3 -B - "$RUNNER_TEMP/law-attachment-audit/results" <<'PY'
+          from concurrent.futures import ThreadPoolExecutor
+          from contextlib import closing
+          from hashlib import sha256
+          from html.parser import HTMLParser
+          import io
+          import json
+          import os
+          from pathlib import Path
+          import sqlite3
+          import sys
+          from urllib.parse import urlsplit, urlunsplit
+          from urllib.request import urlopen
+          from zipfile import ZipFile
 
-      - name: 법령 데이터 갱신 스크립트 실행 및 검증
-        id: run_update
-        env:
-          LAW_API_KEY: ${{ secrets.LAW_API_KEY }}
-        run: |
-          source_dir="$GITHUB_WORKSPACE"
-          batch_dir="$RUNNER_TEMP/law-batch"
-          mkdir "$batch_dir"
-          cd "$batch_dir"
-          node "$source_dir/update_laws.js"
-          node "$source_dir/validate_batch_publication.cjs" "$batch_dir"
-          node "$source_dir/validate_laws.js" "$batch_dir"
+          import collect_law_attachments as collector
+          import law_release_package as release
+          from law_table_sources import SCHEMA as TABLE_CACHE_SCHEMA
 
-      - name: 만들어진 파일들을 GitHub에 저장(Commit)
-        id: publish
-        if: success() && steps.run_update.outcome == 'success'
-        env:
-          GIT_ALLOW_PROTOCOL: file
-        run: |
-          batch_dir="$RUNNER_TEMP/law-batch"
-          cp "$batch_dir/laws_data.json" laws_data.json
-          cp -R "$batch_dir/laws_txt/." laws_txt/
-          node validate_batch_publication.cjs
+          OFFICIAL_LINKS = (
+              ("130345763", "https://www.law.go.kr/LSW/flDownload.do?flSeq=130345763", "GIF", "113a44325b9b9418a55f5afd396a0b2489fa5ec4aab9130a34dae3f4fb90042c"),
+              ("130355863", "https://www.law.go.kr/LSW/flDownload.do?flSeq=130355863", "GIF", "6b31c1123ee9c6dabd0a2ed6f3e613263372e8cec8c0846ce605f2b1e44799c9"),
+              ("130356695", "https://www.law.go.kr/LSW/flDownload.do?flSeq=130356695", "GIF", "a173eba0af470d1f76d1a504ffd1985940b3a30f7589d8491775f1bab354d9c4"),
+              ("136148627", "https://www.law.go.kr/flDownload.do?flSeq=136148627", "HWPX", "4129ba3ac4f264ab95d77710a509538b968ab1040431ae70b4dbecd80116b31f"),
+              ("138645459", "https://www.law.go.kr/flDownload.do?flSeq=138645459", "PDF", "87779fbbe34944e58b7af147bc0c21a4fb8a36809ab60955f674fc3fbf4ed2af"),
+              ("154496641", "https://www.law.go.kr/LSW/flDownload.do?flSeq=154496641", "GIF", "2ff9e4c6a4976682bf21c4e8a4377aeaa1fc9159c6ae0aa121ff17662aff80cb"),
+              ("156100159", "https://www.law.go.kr/LSW/flDownload.do?flSeq=156100159", "GIF", "8be6d6185078e6e9a840fa28773b44b15df6d412332c0448f7f00b0fd50c92df"),
+              ("156100693", "https://www.law.go.kr/LSW/flDownload.do?flSeq=156100693", "GIF", "443c79b59c74dadb50c8359f8fe13d9a8d782633bad809d1ba7b01f2ba8792d3"),
+              ("15748352", "https://www.law.go.kr/LSW/flDownload.do?flSeq=15748352", "GIF", "0131f8888cfaaa42eeb47f1effc6455a371dcd7bc0d6fb4a3457cf7e749b2567"),
+              ("164987929", "https://www.law.go.kr/LSW/flDownload.do?flSeq=164987929", "GIF", "8247e63c59b6c8cb8cba4ff834b69e44d1f5080bbf6cfda70af839ee8afc5f7d"),
+              ("164987933", "https://www.law.go.kr/LSW/flDownload.do?flSeq=164987933", "GIF", "20e8c09f4a8af44070692bd76f5dd9c6142d16b6b10ec5e67ef6d24fe05fbe34"),
+          )
 
-          git add -- laws_data.json laws_txt/
-          if git diff --cached --quiet; then
-            echo "변경 없음 - commit 생략"
-          else
-            diff_status=$?
-            if [ "$diff_status" -ne 1 ]; then exit "$diff_status"; fi
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -m "법령 데이터 자동 업데이트"
-            git push origin HEAD:refs/heads/main
-          fi
 
-          published_sha=$(git rev-parse HEAD)
-          remote_ref=$(git ls-remote --exit-code origin refs/heads/main)
-          if [ "$published_sha" != "$(printf '%s' "$remote_ref" | cut -f1)" ]; then
-            echo "::error::원격 main에서 발행 SHA를 확인할 수 없습니다."
-            exit 1
-          fi
-          echo "sha=$published_sha" >> "$GITHUB_OUTPUT"
-          echo "Runner 내부 검증 발행 SHA: $published_sha" >> "$GITHUB_STEP_SUMMARY"
+          def official_url(value):
+              source = urlsplit(value)
+              assert source.netloc in ("", "law.go.kr", "www.law.go.kr"), value
+              url = urlunsplit(("https", "www.law.go.kr", source.path, source.query, source.fragment))
+              collector.official_sequence(url)
+              return url
 
-      - name: NotebookLM용 통합 법령집 생성
-        if: success() && steps.publish.outcome == 'success'
-        env:
-          PUBLISHED_SHA: ${{ steps.publish.outputs.sha }}
-        run: |
-          git checkout --detach "$PUBLISHED_SHA"
-          node build_consolidated_txt.js
-          node - <<'NODE'
-          const assert = require('node:assert/strict');
-          const fs = require('node:fs');
-          const path = require('node:path');
-          const { metadata, data } = require('./laws_data.json');
-          assert.equal(metadata.fetchedCount, 167);
-          assert.equal(metadata.retainedPreviousCount, 0);
-          assert.equal(data.length, 167);
-          const directory = 'laws_consolidated';
-          const bundles = fs.readdirSync(directory).filter(name => name.endsWith('.txt'));
-          assert.equal(bundles.length, 10);
-          const bundled = bundles.flatMap(name => Array.from(
-              fs.readFileSync(path.join(directory, name), 'utf8').matchAll(/^【법령명】 (.+) \(No\. \d+\)$/gm),
-              match => match[1]
-          ));
-          assert.deepEqual(bundled.sort(), data.map(row => row.title).sort());
-          const result = '167/167 law sources verified; 10 NotebookLM bundles include all 167 titles.';
-          console.log(result);
-          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, result + '\n');
-          NODE
 
-      - name: 실패 진단 파일 보관
-        if: failure()
+          class Images(HTMLParser):
+              def __init__(self, html):
+                  super().__init__()
+                  self.images = []
+                  self.feed(html)
+                  self.close()
+
+              def handle_starttag(self, tag, attributes):
+                  if tag == "img":
+                      self.images.append(dict(attributes))
+
+
+          def inventory_for(laws):
+              references, images = [], []
+              fields = {"별표서식파일링크", "별표서식PDF파일링크", "별표서식이미지파일링크", "첨부파일링크"}
+              sections = {"조문": "본문", "조문내용": "본문", "부칙": "부칙", "개정문": "개정문", "제개정이유": "제개정이유"}
+
+              def walk(node, path):
+                  if isinstance(node, dict):
+                      for field, value in node.items():
+                          pointer = path + (field,)
+                          if field in fields:
+                              values = value if isinstance(value, list) else [value]
+                              for index, link in enumerate(values):
+                                  if link and link.strip():
+                                      place = pointer + ((str(index),) if isinstance(value, list) else ())
+                                      references.append((*owner, "/" + "/".join(place), field,
+                                                         node.get("별표구분"), node.get("별표키"), None, link, official_url(link)))
+                          else:
+                              walk(value, pointer)
+                  elif isinstance(node, list):
+                      for index, value in enumerate(node):
+                          walk(value, path + (str(index),))
+                  elif isinstance(node, str) and "<img" in node.lower() and len(path) > 1 and path[1] in sections:
+                      section = sections[path[1]]
+                      for index, attrs in enumerate(Images(node).images):
+                          if attrs.get("src"):
+                              url = official_url(attrs["src"])
+                          elif (image_id := attrs.get("id", "")).isascii() and image_id.isdecimal():
+                              # Stage 3 verified the official viewer paths for ID-only images in this batch.
+                              prefix = "" if owner[0].startswith("admrul:") and section != "본문" else "/LSW"
+                              url = official_url(f"{prefix}/flDownload.do?flSeq={image_id}")
+                          else:
+                              raise ValueError(f"Unresolved inline image: {owner[0]} {path}")
+                          images.append((*owner, "/" + "/".join(path), index, section, attrs.get("id"), attrs.get("src"),
+                                         url, None, None))
+
+              for law in laws:
+                  owner = (law["source_key"], law["source_version"], law["title"])
+                  walk(law["raw_data"], ())
+              return {"baseline_references": references, "worktree_reference_added": [],
+                      "worktree_reference_removed": [], "worktree_inline_images": images}
+
+
+          def read_public(url):
+              with urlopen(url, timeout=30) as response:
+                  assert response.status == 200
+                  return response.read()
+
+
+          def main(output):
+              laws = release.read_json(Path("laws_data.json"))["data"]
+              assert len(laws) == 167
+              inventory = inventory_for(laws)
+              assert len(inventory["baseline_references"]) == 8741, len(inventory["baseline_references"])
+              assert len(inventory["worktree_inline_images"]) == 273, len(inventory["worktree_inline_images"])
+
+              output.mkdir(parents=True)
+              # Exercise the production index generator with empty local-only attachment
+              # caches. The audit verifies links and does not upload cached originals.
+              for subpath, schema in (("law-v2-stage6/official.sqlite3", TABLE_CACHE_SCHEMA),
+                                      ("law-v2-stage4-pilot/pilot.sqlite3", collector.SCHEMA)):
+                  cache = output.parent / "cache" / subpath
+                  cache.parent.mkdir(parents=True, exist_ok=True)
+                  with closing(sqlite3.connect(cache)) as db:
+                      db.executescript(schema)
+              attachments = release.package_attachments(output, inventory, [], output.parent / "cache", 128 << 20, {})
+              assert len(attachments) == 9014, len(attachments)
+              payload = release.encoded(attachments)
+              assert sha256(payload).hexdigest() == "43694eb80a3d0093860b8cbae86fe0d48658706886731997a6eac1ed8a576086"
+              (output / "attachments.json").write_bytes(payload)
+              indexed = json.loads((output / "attachments.json").read_bytes())
+
+              catalog = release.read_json(Path("config/law_attachment_releases.json"))
+              assets = catalog["assets"]
+              archive_bytes = read_public(assets["zip_url"])
+              checksum = read_public(assets["sha256_url"]).decode("ascii").split()
+              name = Path(urlsplit(assets["zip_url"]).path).name
+              assert checksum == [assets["zip_sha256"], name]
+              assert sha256(archive_bytes).hexdigest() == assets["zip_sha256"]
+              links = {seq: row["release"] for seq, row in indexed.items() if "release" in row}
+              with ZipFile(io.BytesIO(archive_bytes)) as archive:
+                  expected = {r["attachment_id"]: r for r in json.loads(archive.read("sources.json"))}
+                  assert len(links) == 76 and links.keys() == expected.keys()
+                  assert archive.testzip() is None
+                  for seq, link in links.items():
+                      record = expected[seq]
+                      raw = archive.read(record["zip_member"])
+                      assert indexed[seq]["url"] == record["official_url"]
+                      assert link == assets | {"member": record["zip_member"], "member_sha256": record["sha256"],
+                                               "member_bytes": record["bytes"]}
+                      assert sha256(raw).hexdigest() == record["sha256"] and len(raw) == record["bytes"]
+
+              def check(row):
+                  seq, link, fmt, digest = row
+                  assert indexed[seq]["url"] == link and "release" not in indexed[seq]
+                  assert indexed[seq]["status"] == "REFERENCE_ONLY"
+                  result = collector.download(link, collector.FILE_LIMIT)
+                  assert result.status == "RECEIVED", (seq, result.status, result.detail)
+                  assert collector.detect_format(result.payload) == fmt
+                  assert sha256(result.payload).hexdigest() == digest
+                  return {"attachment_id": seq, "official_url": link, "http_status": 200,
+                          "bytes": len(result.payload), "format": fmt, "sha256": digest}
+
+              with ThreadPoolExecutor(max_workers=4) as executor:
+                  checked = list(executor.map(check, OFFICIAL_LINKS))
+              assert len(checked) == 11
+              report = {"source_commit": "5ee5748e5e980afb8f7ddaefb779306bbe898303",
+                        "laws": len(laws), "attachments": len(indexed), "release_links": len(links),
+                        "official_only": len(checked), "official_checks": checked,
+                        "release_zip_sha256": assets["zip_sha256"], "attachments_sha256": sha256(payload).hexdigest()}
+              (output / "report.json").write_bytes(release.encoded(report))
+              print("V2_ATTACHMENT_RESULT " + json.dumps({k: v for k, v in report.items() if k != "official_checks"}))
+              if summary := os.environ.get("GITHUB_STEP_SUMMARY"):
+                  with Path(summary).open("a", encoding="utf-8") as log:
+                      log.write("## V2 attachment links\n\n")
+                      log.write(f"- {len(indexed)} attachments from {len(laws)} laws\n")
+                      log.write(f"- {len(links)} release ZIP/SHA-256 links verified against downloaded archive members\n")
+                      log.write(f"- {len(checked)} unchanged official links returned HTTP 200 and matched their original hashes\n")
+
+
+          if __name__ == "__main__":
+              main(Path(sys.argv[1]).resolve())
+          PY
+      - name: Upload the attachment index and verification report
         uses: actions/upload-artifact@v4
         with:
-          name: law-fetch-diagnostics-${{ github.run_id }}
-          path: |
-            ${{ runner.temp }}/law-batch/laws_fetch_diagnostics.json
-            ${{ runner.temp }}/law-batch/laws_fetch_failures.json
-          if-no-files-found: warn
-          retention-days: 30
-
-  verify-live-v2:
-    if: github.ref == 'refs/heads/codex/law-live-audit' && inputs.phase == 'live-v2'
-    runs-on: ubuntu-latest
-    timeout-minutes: 45
-    steps:
-      - name: Check out the validation commit
-        uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: '20'
-
-      - name: Run validation regressions
-        run: |
-          node --test test_law_source.cjs test_notebooklm_line_endings.cjs
-          node test_batch_publication.cjs
-          python3 -B -m unittest -v test_collect_law_attachments test_law_version_events
-
-      - name: Collect 167 sources using the existing law API credential
-        env:
-          LAW_API_KEY: ${{ secrets.LAW_API_KEY }}
-        run: |
-          test -n "$LAW_API_KEY"
-          batch="$RUNNER_TEMP/law-live-v2"
-          mkdir "$batch"
-          cd "$batch"
-          start=$SECONDS
-          node "$GITHUB_WORKSPACE/update_laws.js"
-          echo "Live collection elapsed seconds: $((SECONDS - start))"
-          node "$GITHUB_WORKSPACE/validate_batch_publication.cjs" "$batch"
-          node "$GITHUB_WORKSPACE/validate_laws.js" "$batch"
-
-      - name: Verify source packages and all 10 NotebookLM bundles
-        run: |
-          python3 -B law_live_validation.py \
-            --batch "$RUNNER_TEMP/law-live-v2" \
-            --package "$RUNNER_TEMP/law-live-v2-package" \
-            --ref "$GITHUB_SHA" \
-            --report "$RUNNER_TEMP/law-live-v2-report.json"
-          (cd "$RUNNER_TEMP/law-live-v2-package" && sha256sum --check SHA256SUMS.txt)
-          python3 -c 'import json, pathlib, sys; print("V2_LIVE_RESULT " + json.dumps(json.loads(pathlib.Path(sys.argv[1]).read_bytes()), ensure_ascii=False, separators=(",", ":")))' "$RUNNER_TEMP/law-live-v2-report.json"
-          cat "$RUNNER_TEMP/law-live-v2-report.json" >> "$GITHUB_STEP_SUMMARY"
-
-      - name: Record validation failure
-        if: failure()
-        run: |
-          printf '%s\n' 'Live V2 validation failed. No production publication was attempted.' >> "$GITHUB_STEP_SUMMARY"
+          name: law-v2-attachment-link-verification
+          path: ${{ runner.temp }}/law-attachment-audit/results/
+          if-no-files-found: error
+          retention-days: 1
