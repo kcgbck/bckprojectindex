@@ -193,6 +193,19 @@ def file_refs(inventory, catalog):
     return refs, evidence
 
 
+def release_link(releases, seq, item):
+    record = releases["files"].get(seq)
+    if record is None or record["official_url"] != item["url"]:
+        return None
+    owner = (record["source_key"], record["source_version"], record["source_pointer"])
+    if not any((row["source_key"], row["source_version"], row["pointer"]) == owner for row in item["owners"]):
+        return None
+    if "sha256" in item and (item["sha256"], item["bytes"]) != (record["sha256"], record["bytes"]):
+        return None
+    return releases["assets"] | {"member": record["zip_member"], "member_sha256": record["sha256"],
+                                 "member_bytes": record["bytes"]}
+
+
 def package_attachments(output, inventory, catalog, cache_dir, max_bytes, packages):
     refs, table_evidence = file_refs(inventory, catalog)
     status = {}
@@ -245,6 +258,11 @@ def package_attachments(output, inventory, catalog, cache_dir, max_bytes, packag
                         archive.add(member, raw)
                         meta.update(package=name, member=member)
                 packages[name] = archive.record()
+    releases = read_json(ROOT / "config/law_attachment_releases.json")
+    for seq, item in status.items():
+        link = release_link(releases, seq, item)
+        if link is not None:
+            item["release"] = link
     return status
 
 
@@ -312,6 +330,7 @@ def build(batch, evidence_root, output, base_commit, baseline, shard_bytes):
     manifest = {
         "schema_version": SCHEMA, "scope": "LOCAL_VALIDATION", "base_commit": base_commit,
         "batch_sha256": stamp, "as_of_kst": versions["as_of_kst"], "packages": packages,
+        "attachment_release_links": sum("release" in item for item in attachments.values()),
         "notebooklm": {"files": notebook_info, "baseline_file_count": len(previous),
                        "baseline_unchanged_files": sum(notebook_info[f]["sha256"] == v["sha256"]
                                                        for f, v in previous.items())},
@@ -402,6 +421,10 @@ def verify_semantics(folder, manifest):
         refs, table_evidence = file_refs(inventory, catalog)
         attachments = json.loads(evidence.read("attachments.json"))
         require(attachments.keys() == refs.keys(), "첨부 조사와 부속 패키지 키 불일치")
+        # Earlier snapshots have no release links and remain verifiable.
+        releases = (read_json(ROOT / "config/law_attachment_releases.json")
+                    if "attachment_release_links" in manifest else None)
+        release_count = 0
         actual_originals = set()
         current_versions = {(r["source_key"], r["source_version"]) for r in batch}
         for seq, item in attachments.items():
@@ -418,6 +441,11 @@ def verify_semantics(folder, manifest):
             else:
                 require(item["status"] == "REFERENCE_ONLY" and "package" not in item and "sha256" not in item,
                         f"미수신 URL의 원본 발행 표시: {seq}")
+            link = release_link(releases, seq, item) if releases is not None else None
+            require("release" not in item if link is None else item.get("release") == link,
+                    f"검증 릴리스 첨부 링크 불일치: {seq}")
+            release_count += link is not None
+        require(release_count == manifest.get("attachment_release_links", 0), "검증 릴리스 첨부 집계 불일치")
         declared_originals = {(pack, name) for pack, info in manifest["packages"].items()
                               if pack not in paths for name in info["members"]}
         require(actual_originals == declared_originals, "출처가 없는 첨부 ZIP 자료")

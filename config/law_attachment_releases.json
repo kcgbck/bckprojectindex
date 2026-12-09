@@ -1,0 +1,693 @@
+{
+  "assets": {
+    "zip_url": "https://github.com/kcgbck/bckprojectindex/releases/download/law-priority-attachments-20261210-verify/laws-priority-attachments-20261210.zip",
+    "sha256_url": "https://github.com/kcgbck/bckprojectindex/releases/download/law-priority-attachments-20261210-verify/laws-priority-attachments-20261210.zip.sha256",
+    "zip_sha256": "8c168fe29a8b0d8c62d497a4c3b85c6e5608a806c40c21265a64a4ccfdab6dd2"
+  },
+  "files": {
+    "18629393": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=18629393",
+      "source_key": "law:009708",
+      "source_version": "0097082026111036826",
+      "source_pointer": "/법령/부칙/부칙단위/51/부칙내용/0/51",
+      "zip_member": "attachments/18629393.gif",
+      "sha256": "4424a4e3c9c2ff9f445ab57d10cda9d942707f13420c8de0d0bff5e76b694229",
+      "bytes": 10476
+    },
+    "18629395": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=18629395",
+      "source_key": "law:009708",
+      "source_version": "0097082026111036826",
+      "source_pointer": "/법령/부칙/부칙단위/51/부칙내용/0/50",
+      "zip_member": "attachments/18629395.gif",
+      "sha256": "285245861e7775c6f45aeacfe437c9f894980abbc75cc561b01e8ba0751c6e25",
+      "bytes": 13815
+    },
+    "18656422": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=18656422",
+      "source_key": "law:007528",
+      "source_version": "0075282026111100139",
+      "source_pointer": "/법령/부칙/부칙단위/2/부칙내용/0/13",
+      "zip_member": "attachments/18656422.gif",
+      "sha256": "216b8ddf53195e5d5082a2b5f37b8cfe79a1ac732ce66de83ad001559ce220f2",
+      "bytes": 43385
+    },
+    "18656437": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=18656437",
+      "source_key": "law:007528",
+      "source_version": "0075282026111100139",
+      "source_pointer": "/법령/부칙/부칙단위/2/부칙내용/0/12",
+      "zip_member": "attachments/18656437.gif",
+      "sha256": "d093dd7028fb1159c704b201b4e47d055a2bfcd4521b677cdcdd22204f7c567c",
+      "bytes": 49371
+    },
+    "18661864": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=18661864",
+      "source_key": "law:006241",
+      "source_version": "0062412026111100139",
+      "source_pointer": "/법령/부칙/부칙단위/5/부칙내용/0/8",
+      "zip_member": "attachments/18661864.gif",
+      "sha256": "52f861ac233354b7e47d4334e2a989dfdff617d6b9737de34f6d7ba27f9628da",
+      "bytes": 10457
+    },
+    "18661867": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=18661867",
+      "source_key": "law:006241",
+      "source_version": "0062412026111100139",
+      "source_pointer": "/법령/부칙/부칙단위/5/부칙내용/0/9",
+      "zip_member": "attachments/18661867.gif",
+      "sha256": "e9e698d415827db24f2ddab3a7a9e3447e0c32127c5f4d54ef0de15d0cfc00b3",
+      "bytes": 11318
+    },
+    "18661871": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=18661871",
+      "source_key": "law:006241",
+      "source_version": "0062412026111100139",
+      "source_pointer": "/법령/부칙/부칙단위/5/부칙내용/0/10",
+      "zip_member": "attachments/18661871.gif",
+      "sha256": "8d4f2bfeda41308e75e1418bfbb343059a5c2542eb7cfea2d02bde18e1a645fd",
+      "bytes": 10578
+    },
+    "18661881": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=18661881",
+      "source_key": "law:006241",
+      "source_version": "0062412026111100139",
+      "source_pointer": "/법령/부칙/부칙단위/5/부칙내용/0/11",
+      "zip_member": "attachments/18661881.gif",
+      "sha256": "c585635ab3476a0bb6065dbaf64f6dd417990cf657ff7f7ceb26dd63a318efd6",
+      "bytes": 11076
+    },
+    "18661896": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=18661896",
+      "source_key": "law:006241",
+      "source_version": "0062412026111100139",
+      "source_pointer": "/법령/부칙/부칙단위/5/부칙내용/0/12",
+      "zip_member": "attachments/18661896.gif",
+      "sha256": "81761490417e804b8493b6f65423641e12f8b15e6716410a9768dd1a5c571b1c",
+      "bytes": 6862
+    },
+    "23019731": {
+      "official_url": "https://www.law.go.kr/flDownload.do?flSeq=23019731",
+      "source_key": "law:007363",
+      "source_version": "0073632025090100450",
+      "source_pointer": "/법령/조문/조문단위/392/항/0/호/7/목/2/목내용/0/1",
+      "zip_member": "attachments/23019731.gif",
+      "sha256": "099c803f321c37ef1d78fd90754ebc3f52231879b0c9ed59cd6613699928162f",
+      "bytes": 5201
+    },
+    "23019844": {
+      "official_url": "https://www.law.go.kr/flDownload.do?flSeq=23019844",
+      "source_key": "law:007363",
+      "source_version": "0073632025090100450",
+      "source_pointer": "/법령/조문/조문단위/571/조문내용",
+      "zip_member": "attachments/23019844.gif",
+      "sha256": "0aae213b36099a20ef287a98db13282111e42f13c6caee0dce1e2e6f786bcc61",
+      "bytes": 5402
+    },
+    "28245057": {
+      "official_url": "https://www.law.go.kr/flDownload.do?flSeq=28245057",
+      "source_key": "law:007456",
+      "source_version": "0074562026082500813",
+      "source_pointer": "/법령/조문/조문단위/15/항/0/호/2/호내용",
+      "zip_member": "attachments/28245057.gif",
+      "sha256": "31ebf31a9826bab531ef45d0f87a2edc7accfbf73b44dc3d8d1eac44c4a0e373",
+      "bytes": 2509
+    },
+    "28245996": {
+      "official_url": "https://www.law.go.kr/flDownload.do?flSeq=28245996",
+      "source_key": "law:007456",
+      "source_version": "0074562026082500813",
+      "source_pointer": "/법령/조문/조문단위/20/항/1/항내용",
+      "zip_member": "attachments/28245996.gif",
+      "sha256": "070e65545878896c2f865b6104f3f84699d6a56ab4b9da5db22cb2609e9465e7",
+      "bytes": 10478
+    },
+    "30588890": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=30588890",
+      "source_key": "law:009708",
+      "source_version": "0097082026111036826",
+      "source_pointer": "/법령/부칙/부칙단위/65/부칙내용/0/32",
+      "zip_member": "attachments/30588890.gif",
+      "sha256": "d418670f9fbaa88f5567a282e3444045698b4dbf9f287417350251a5f323874f",
+      "bytes": 5341
+    },
+    "30601508": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=30601508",
+      "source_key": "law:012948",
+      "source_version": "0129482026111100139",
+      "source_pointer": "/법령/부칙/부칙단위/0/부칙내용/0/113",
+      "zip_member": "attachments/30601508.gif",
+      "sha256": "c9f1930b3425eb55e256409f8eacb5c74422a4ce607985baddc8bb9d2e2bd638",
+      "bytes": 47826
+    },
+    "30601510": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=30601510",
+      "source_key": "law:012948",
+      "source_version": "0129482026111100139",
+      "source_pointer": "/법령/부칙/부칙단위/0/부칙내용/0/114",
+      "zip_member": "attachments/30601510.gif",
+      "sha256": "5c9b5d9e1ec3982fa25a007c93ac2e3b178ca6fe58a8e1c305dd68cd82e3b2a1",
+      "bytes": 43712
+    },
+    "30601517": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=30601517",
+      "source_key": "law:012948",
+      "source_version": "0129482026111100139",
+      "source_pointer": "/법령/부칙/부칙단위/0/부칙내용/0/36",
+      "zip_member": "attachments/30601517.gif",
+      "sha256": "9fa8dded5cf90d342752e849fcbb6927c034754b22990c68ed76bde7f181c7fe",
+      "bytes": 17070
+    },
+    "30601518": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=30601518",
+      "source_key": "law:012948",
+      "source_version": "0129482026111100139",
+      "source_pointer": "/법령/부칙/부칙단위/0/부칙내용/0/36",
+      "zip_member": "attachments/30601518.gif",
+      "sha256": "4cd076ab9760ef065368d4d0e5c5090cea3d9271aab8821c3fab0c8290244609",
+      "bytes": 3645
+    },
+    "30821303": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=30821303",
+      "source_key": "law:007528",
+      "source_version": "0075282026111100139",
+      "source_pointer": "/법령/부칙/부칙단위/6/부칙내용/0/12",
+      "zip_member": "attachments/30821303.bmp",
+      "sha256": "83391b44db0a2edbfe94bfe6b2f56ee6efde27ee0eab84751a7d0ab9d2bb002c",
+      "bytes": 413006
+    },
+    "30821304": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=30821304",
+      "source_key": "law:007528",
+      "source_version": "0075282026111100139",
+      "source_pointer": "/법령/부칙/부칙단위/6/부칙내용/0/12",
+      "zip_member": "attachments/30821304.bmp",
+      "sha256": "b995cca057be1f77ed0ed5ee8db3fd824169dd06a6a732f42b5277647d2eddd1",
+      "bytes": 432334
+    },
+    "32707170": {
+      "official_url": "https://www.law.go.kr/flDownload.do?flSeq=32707170",
+      "source_key": "law:007363",
+      "source_version": "0073632025090100450",
+      "source_pointer": "/법령/조문/조문단위/666/항/2/호/1/호내용",
+      "zip_member": "attachments/32707170.gif",
+      "sha256": "e2fa92478adf0dabd9f85824b2d4d861723d971d78d17e3870a702ce1dd5bedd",
+      "bytes": 2821
+    },
+    "45094747": {
+      "official_url": "https://www.law.go.kr/flDownload.do?flSeq=45094747",
+      "source_key": "law:013575",
+      "source_version": "0135752025123021282",
+      "source_pointer": "/법령/조문/조문단위/18/항/0/항내용",
+      "zip_member": "attachments/45094747.bmp",
+      "sha256": "e982fc1df749d9472a1143f226c493e753affbfe3b66a07d897377e16f566eda",
+      "bytes": 106
+    },
+    "68058013": {
+      "official_url": "https://www.law.go.kr/flDownload.do?flSeq=68058013",
+      "source_key": "law:011449",
+      "source_version": "0114492026031036174",
+      "source_pointer": "/법령/조문/조문단위/98/항/3/항내용",
+      "zip_member": "attachments/68058013.bmp",
+      "sha256": "7251cb5a07f105dfbac4651e69b55f97206e43bdf531b473fa443719753d40c4",
+      "bytes": 3582
+    },
+    "68090903": {
+      "official_url": "https://www.law.go.kr/flDownload.do?flSeq=68090903",
+      "source_key": "law:013803",
+      "source_version": "0138032026033000791",
+      "source_pointer": "/법령/조문/조문단위/53/조문내용",
+      "zip_member": "attachments/68090903.gif",
+      "sha256": "fb6db70cfe8b9fb0479f67fd74ae2868259c8f6ae5ae10fdb780e4bc452aa5da",
+      "bytes": 3275
+    },
+    "70951801": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=70951801",
+      "source_key": "law:005528",
+      "source_version": "0055282026062336439",
+      "source_pointer": "/법령/부칙/부칙단위/0/부칙내용/0/79",
+      "zip_member": "attachments/70951801.gif",
+      "sha256": "8e8e7e22a43c3df55580407be8cf0038ed7db075f184de3a66795812a9b2c5a7",
+      "bytes": 2737
+    },
+    "76684883": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=76684883",
+      "source_key": "law:009708",
+      "source_version": "0097082026111036826",
+      "source_pointer": "/법령/부칙/부칙단위/86/부칙내용/0/6",
+      "zip_member": "attachments/76684883.gif",
+      "sha256": "2daa4c672c3378bc3d3109d58a751b988fdd0200f4bb4560e3e842e93627f393",
+      "bytes": 2027
+    },
+    "84566315": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=84566315",
+      "source_key": "law:010636",
+      "source_version": "0106362026100600829",
+      "source_pointer": "/법령/부칙/부칙단위/35/부칙내용/0/32",
+      "zip_member": "attachments/84566315.gif",
+      "sha256": "7b05a7b3eb7d78b96c4a6456574d6c82ef75bd63bcc0f8ac236ff351351555d8",
+      "bytes": 1395
+    },
+    "84566743": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=84566743",
+      "source_key": "law:010636",
+      "source_version": "0106362026100600829",
+      "source_pointer": "/법령/부칙/부칙단위/35/부칙내용/0/34",
+      "zip_member": "attachments/84566743.gif",
+      "sha256": "426b3faa1a08c916ecf450c046eddccacd3186e9d638e4fd7bc866e08d9ed8c7",
+      "bytes": 1430
+    },
+    "84570093": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=84570093",
+      "source_key": "law:010636",
+      "source_version": "0106362026100600829",
+      "source_pointer": "/법령/부칙/부칙단위/35/부칙내용/0/29",
+      "zip_member": "attachments/84570093.gif",
+      "sha256": "5f4c1b23d249112f68b5a7b4ca0975e1f264a13a9f793dfb6423ccf3fa457716",
+      "bytes": 20907
+    },
+    "84570097": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=84570097",
+      "source_key": "law:010636",
+      "source_version": "0106362026100600829",
+      "source_pointer": "/법령/부칙/부칙단위/35/부칙내용/0/29",
+      "zip_member": "attachments/84570097.gif",
+      "sha256": "f1c6c42f5206752a17a5d29da1808579406647db0dc8bf68d265f384e6a4641c",
+      "bytes": 4823
+    },
+    "123688823": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=123688823",
+      "source_key": "law:004019",
+      "source_version": "0040192026102036781",
+      "source_pointer": "/법령/부칙/부칙단위/0/부칙내용/0/126",
+      "zip_member": "attachments/123688823.gif",
+      "sha256": "005dff806a738e3558a83b4e1959d171470234c409257ef03b51f6e80fc63ed7",
+      "bytes": 4937
+    },
+    "130342445": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130342445",
+      "source_key": "admrul:39584",
+      "source_version": "2100000225688",
+      "source_pointer": "/AdmRulService/조문내용/8",
+      "zip_member": "attachments/130342445.gif",
+      "sha256": "e4f77372baf980a293eed776d4edd11a45776170414902f36c5677537fd1fdff",
+      "bytes": 3838
+    },
+    "130343091": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130343091",
+      "source_key": "admrul:39584",
+      "source_version": "2100000225688",
+      "source_pointer": "/AdmRulService/조문내용/10",
+      "zip_member": "attachments/130343091.gif",
+      "sha256": "f49ca8359729d2b2c042932e24968b75e14d9c8b1186b1636e7727de52cc357c",
+      "bytes": 6085
+    },
+    "130345079": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130345079",
+      "source_key": "admrul:39584",
+      "source_version": "2100000225688",
+      "source_pointer": "/AdmRulService/조문내용/10",
+      "zip_member": "attachments/130345079.gif",
+      "sha256": "59107606d7a8b16d91f1d153c928d90a2e9e3f315bfd3ca7454b814b7d09d94c",
+      "bytes": 8420
+    },
+    "130345743": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130345743",
+      "source_key": "admrul:39584",
+      "source_version": "2100000225688",
+      "source_pointer": "/AdmRulService/조문내용/14",
+      "zip_member": "attachments/130345743.gif",
+      "sha256": "393de0a2a273e52981e25030acdd3911f36f7aa57959c141d60b8e4da6f28d2b",
+      "bytes": 4497
+    },
+    "130345753": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130345753",
+      "source_key": "admrul:39584",
+      "source_version": "2100000225688",
+      "source_pointer": "/AdmRulService/조문내용/11",
+      "zip_member": "attachments/130345753.gif",
+      "sha256": "30a4c6ec478ad0f7d3948e6c8af02ee5fcad73fd9a1eb3ffb9a625fb9d65515a",
+      "bytes": 8887
+    },
+    "130352609": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130352609",
+      "source_key": "admrul:39584",
+      "source_version": "2100000225688",
+      "source_pointer": "/AdmRulService/조문내용/14",
+      "zip_member": "attachments/130352609.gif",
+      "sha256": "e40e5c575e332323556bdcbcc7d800b760760aa976ae8b9d843e4780b6d0f755",
+      "bytes": 17129
+    },
+    "130352615": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130352615",
+      "source_key": "admrul:39584",
+      "source_version": "2100000225688",
+      "source_pointer": "/AdmRulService/조문내용/22",
+      "zip_member": "attachments/130352615.gif",
+      "sha256": "46d6ac701adfb34b7581533773e4811f68ab02e7387dd009e537670fd105e411",
+      "bytes": 4401
+    },
+    "130355581": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130355581",
+      "source_key": "admrul:39584",
+      "source_version": "2100000225688",
+      "source_pointer": "/AdmRulService/조문내용/10",
+      "zip_member": "attachments/130355581.gif",
+      "sha256": "d4df529ce0bd533a09e4423f66737a7871eb4379fa28a33e804dcf2b10c16a07",
+      "bytes": 14043
+    },
+    "130355861": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130355861",
+      "source_key": "admrul:39584",
+      "source_version": "2100000225688",
+      "source_pointer": "/AdmRulService/조문내용/10",
+      "zip_member": "attachments/130355861.gif",
+      "sha256": "da76364232a9e7d2108cc309e53a6805e2a87d0e16d48a1aea9247578d7e0fed",
+      "bytes": 9373
+    },
+    "130356165": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130356165",
+      "source_key": "admrul:39584",
+      "source_version": "2100000225688",
+      "source_pointer": "/AdmRulService/조문내용/14",
+      "zip_member": "attachments/130356165.gif",
+      "sha256": "71620e20c82036662d078029b32f1a13d3e8ab31e2b8d51ce9f616d81b6d5761",
+      "bytes": 8666
+    },
+    "130356427": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130356427",
+      "source_key": "admrul:39584",
+      "source_version": "2100000225688",
+      "source_pointer": "/AdmRulService/조문내용/23",
+      "zip_member": "attachments/130356427.gif",
+      "sha256": "97d94fb7c058633400ea1758eba1b8b64b830f8e4e6c3a0acfdc2e540731d9de",
+      "bytes": 20303
+    },
+    "130356693": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130356693",
+      "source_key": "admrul:39584",
+      "source_version": "2100000225688",
+      "source_pointer": "/AdmRulService/조문내용/26",
+      "zip_member": "attachments/130356693.gif",
+      "sha256": "0be73330bb20f48552eec44d75feb188e31341a742a5c0c51033cbf82261ade3",
+      "bytes": 10611
+    },
+    "130357659": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130357659",
+      "source_key": "admrul:39584",
+      "source_version": "2100000225688",
+      "source_pointer": "/AdmRulService/조문내용/29",
+      "zip_member": "attachments/130357659.gif",
+      "sha256": "8ff3af0f9188d5b1dad309698d241c76c9e889f0ebab665f908a22b8b47d4c3c",
+      "bytes": 6264
+    },
+    "130357667": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130357667",
+      "source_key": "admrul:39584",
+      "source_version": "2100000225688",
+      "source_pointer": "/AdmRulService/조문내용/29",
+      "zip_member": "attachments/130357667.gif",
+      "sha256": "236cdd7b8bda45f31bfd389e1813494c875f5da1730fabd08fdc819c2f9aed7f",
+      "bytes": 4019
+    },
+    "130359077": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130359077",
+      "source_key": "admrul:39584",
+      "source_version": "2100000225688",
+      "source_pointer": "/AdmRulService/조문내용/37",
+      "zip_member": "attachments/130359077.gif",
+      "sha256": "865858e6dab280763874c7d497f7549cecd59e2f5d093b60a8302a3df5e2e7e6",
+      "bytes": 3920
+    },
+    "130359167": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130359167",
+      "source_key": "admrul:39584",
+      "source_version": "2100000225688",
+      "source_pointer": "/AdmRulService/조문내용/37",
+      "zip_member": "attachments/130359167.gif",
+      "sha256": "7df9a24a2976db98517e93fdf77e0e2897e49f60ff5f82ff92b3ad809d366598",
+      "bytes": 20868
+    },
+    "130359563": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130359563",
+      "source_key": "admrul:39584",
+      "source_version": "2100000225688",
+      "source_pointer": "/AdmRulService/조문내용/40",
+      "zip_member": "attachments/130359563.gif",
+      "sha256": "4afaa87528dbba3bece4951f60fed966ecbf8df67933444f13e58114c9a37463",
+      "bytes": 8460
+    },
+    "130360139": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130360139",
+      "source_key": "admrul:39584",
+      "source_version": "2100000225688",
+      "source_pointer": "/AdmRulService/조문내용/75",
+      "zip_member": "attachments/130360139.gif",
+      "sha256": "0129221698e31f40215cb2058d37ad0dfbe02c14f74001cd5791ae28d9615d8d",
+      "bytes": 6712
+    },
+    "130360141": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130360141",
+      "source_key": "admrul:39584",
+      "source_version": "2100000225688",
+      "source_pointer": "/AdmRulService/조문내용/76",
+      "zip_member": "attachments/130360141.gif",
+      "sha256": "6303d5a435667676c05944d2a2d5af59380da9fab37761b5669d312ff6a5a89f",
+      "bytes": 17575
+    },
+    "130864567": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130864567",
+      "source_key": "admrul:39584",
+      "source_version": "2100000225688",
+      "source_pointer": "/AdmRulService/조문내용/37",
+      "zip_member": "attachments/130864567.gif",
+      "sha256": "22438dc0d01c86e7658fb20d0b65913ed9d995294b7cef7862ea6b413a8e2d46",
+      "bytes": 8642
+    },
+    "130864583": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130864583",
+      "source_key": "admrul:39584",
+      "source_version": "2100000225688",
+      "source_pointer": "/AdmRulService/조문내용/37",
+      "zip_member": "attachments/130864583.gif",
+      "sha256": "32993756da6e702b00d5bfbeb411d5ef606a3c3beade88e4e92f937a233e079a",
+      "bytes": 15639
+    },
+    "130864697": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130864697",
+      "source_key": "admrul:39584",
+      "source_version": "2100000225688",
+      "source_pointer": "/AdmRulService/조문내용/88",
+      "zip_member": "attachments/130864697.gif",
+      "sha256": "2e5de5d112bda9ff21f4f4bfe64a9397117b69c3ac7055196c4bbf2a4392ba74",
+      "bytes": 30939
+    },
+    "130864761": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130864761",
+      "source_key": "admrul:39584",
+      "source_version": "2100000225688",
+      "source_pointer": "/AdmRulService/조문내용/88",
+      "zip_member": "attachments/130864761.gif",
+      "sha256": "6a9a996d71c3f1550c263cc229fff6bb0c2be0e3c77372d1f5c8b7e0597c0d0e",
+      "bytes": 4626
+    },
+    "130864773": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130864773",
+      "source_key": "admrul:39584",
+      "source_version": "2100000225688",
+      "source_pointer": "/AdmRulService/조문내용/88",
+      "zip_member": "attachments/130864773.gif",
+      "sha256": "f5bbecae657014bc7db0079a3fd8153911ed240458a5ca7ee88d781f9e85d109",
+      "bytes": 15596
+    },
+    "134650453": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=134650453",
+      "source_key": "admrul:87086",
+      "source_version": "2100000231428",
+      "source_pointer": "/AdmRulService/조문내용",
+      "zip_member": "attachments/134650453.gif",
+      "sha256": "62ebe4f9242912a033a418f38db37dc1d7831fe926d87bf1f2338a8bd5248b38",
+      "bytes": 21555
+    },
+    "136246095": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=136246095",
+      "source_key": "admrul:2106008",
+      "source_version": "2100000234070",
+      "source_pointer": "/AdmRulService/조문내용",
+      "zip_member": "attachments/136246095.gif",
+      "sha256": "94ed208bc65dd764cf42734747ffffb1f589323ee1343ab2687588d7888ea050",
+      "bytes": 39096
+    },
+    "136246111": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=136246111",
+      "source_key": "admrul:2106008",
+      "source_version": "2100000234070",
+      "source_pointer": "/AdmRulService/조문내용",
+      "zip_member": "attachments/136246111.gif",
+      "sha256": "4a41937262d2d7abddf1fa7ad174d267b2be43ed17f8aa7d6403e8873b8dafb1",
+      "bytes": 35849
+    },
+    "136738739": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=136738739",
+      "source_key": "law:014593",
+      "source_version": "0145932025052035531",
+      "source_pointer": "/법령/부칙/부칙단위/0/부칙내용/0/24",
+      "zip_member": "attachments/136738739.gif",
+      "sha256": "b33f484ff2c62d6077658fa24d0cd94edd72da9fe73a0a3939ba9d94f13061b7",
+      "bytes": 14218
+    },
+    "138562375": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=138562375",
+      "source_key": "admrul:88292",
+      "source_version": "2100000237324",
+      "source_pointer": "/AdmRulService/조문내용",
+      "zip_member": "attachments/138562375.gif",
+      "sha256": "b12103e55acc15e55ed8e608c1c8b0bd9f5d9fd98d1402a39c231b3d890fa2a9",
+      "bytes": 79445
+    },
+    "138562377": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=138562377",
+      "source_key": "admrul:88292",
+      "source_version": "2100000237324",
+      "source_pointer": "/AdmRulService/조문내용",
+      "zip_member": "attachments/138562377.gif",
+      "sha256": "026dad2f129489ff1f1017b0b7415a0f02d85bb08e19074435327912a6b4648c",
+      "bytes": 83752
+    },
+    "139214609": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=139214609",
+      "source_key": "law:009708",
+      "source_version": "0097082026111036826",
+      "source_pointer": "/법령/부칙/부칙단위/105/부칙내용/0/6",
+      "zip_member": "attachments/139214609.gif",
+      "sha256": "1274d7bbe12c9bcbcbf432119a54669e26050587dfffe8f348b32302f33173b2",
+      "bytes": 5476
+    },
+    "140084107": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=140084107",
+      "source_key": "law:009708",
+      "source_version": "0097082026111036826",
+      "source_pointer": "/법령/부칙/부칙단위/106/부칙내용/0/8",
+      "zip_member": "attachments/140084107.gif",
+      "sha256": "c138bfba4256119f5fa4c66eac84a8c3e7a7be4e485e75ffb199be01c15bcb1a",
+      "bytes": 10055
+    },
+    "140084185": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=140084185",
+      "source_key": "law:009708",
+      "source_version": "0097082026111036826",
+      "source_pointer": "/법령/부칙/부칙단위/106/부칙내용/0/6",
+      "zip_member": "attachments/140084185.gif",
+      "sha256": "523352119d706e2220fb1f360e028af417c6086049e647ef4f925204ae78d8b4",
+      "bytes": 2095
+    },
+    "142346365": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=142346365",
+      "source_key": "admrul:78364",
+      "source_version": "2100000244118",
+      "source_pointer": "/AdmRulService/조문내용",
+      "zip_member": "attachments/142346365.gif",
+      "sha256": "181450b1b62c70f42f58a0d5dd5f47ec2d7b23d06503b51221e425b90cfa2882",
+      "bytes": 40253
+    },
+    "144806079": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=144806079",
+      "source_key": "admrul:63495",
+      "source_version": "2100000248176",
+      "source_pointer": "/AdmRulService/조문내용",
+      "zip_member": "attachments/144806079.gif",
+      "sha256": "84008766ae18bb5e95ce04c8edc62dd81bbb294d575eb30f9d5edc1a05332c84",
+      "bytes": 21383
+    },
+    "145830861": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145830861",
+      "source_key": "admrul:25641",
+      "source_version": "2100000249826",
+      "source_pointer": "/AdmRulService/조문내용/2",
+      "zip_member": "attachments/145830861.gif",
+      "sha256": "e5db917c88eeac48cdb704ddb03fdce36a1d61d9bd9fc5d15f6e40264c991fc6",
+      "bytes": 15831
+    },
+    "153594589": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=153594589",
+      "source_key": "admrul:93246",
+      "source_version": "2100000260854",
+      "source_pointer": "/AdmRulService/조문내용",
+      "zip_member": "attachments/153594589.gif",
+      "sha256": "93a3a699f29465a89aef8fe00b893ed44563e30b56801b9b5c9508e8f41ec411",
+      "bytes": 7769
+    },
+    "153784317": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=153784317",
+      "source_key": "admrul:81977",
+      "source_version": "2100000260990",
+      "source_pointer": "/AdmRulService/조문내용",
+      "zip_member": "attachments/153784317.gif",
+      "sha256": "97a068b9828ed24bad6fe510d270a1b0186194e9e4bf9f5f030bbfc55fc27983",
+      "bytes": 36287
+    },
+    "154496625": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=154496625",
+      "source_key": "admrul:64933",
+      "source_version": "2100000261840",
+      "source_pointer": "/AdmRulService/조문내용",
+      "zip_member": "attachments/154496625.gif",
+      "sha256": "af3610e5f6096a71877151aeae2beb820481b591ed616fe199950c365d3e4fa9",
+      "bytes": 46833
+    },
+    "154496627": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=154496627",
+      "source_key": "admrul:64933",
+      "source_version": "2100000261840",
+      "source_pointer": "/AdmRulService/조문내용",
+      "zip_member": "attachments/154496627.gif",
+      "sha256": "65301a252f399a3bb5fa423035f88cd7711ae4911b9b7666d84cfc24a28d4890",
+      "bytes": 24203
+    },
+    "154701799": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=154701799",
+      "source_key": "admrul:76631",
+      "source_version": "2100000262082",
+      "source_pointer": "/AdmRulService/조문내용",
+      "zip_member": "attachments/154701799.gif",
+      "sha256": "f5aa53feaa4bf5d7878157282f1922a48a0da2a4f2f53342467186b74ac4282e",
+      "bytes": 56465
+    },
+    "154701801": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=154701801",
+      "source_key": "admrul:76631",
+      "source_version": "2100000262082",
+      "source_pointer": "/AdmRulService/조문내용",
+      "zip_member": "attachments/154701801.gif",
+      "sha256": "b5e9c2de4a9bc29f3dbb1a1d85a98c0f911b0a4a51f61f8287c94ca070e76311",
+      "bytes": 43727
+    },
+    "155510865": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155510865",
+      "source_key": "admrul:72385",
+      "source_version": "2100000262888",
+      "source_pointer": "/AdmRulService/조문내용",
+      "zip_member": "attachments/155510865.gif",
+      "sha256": "7c1d252a3ac80fcba79280df3207f4e00ee599d1270973a5bffe7a81541bfbed",
+      "bytes": 40068
+    },
+    "155510867": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=155510867",
+      "source_key": "admrul:72385",
+      "source_version": "2100000262888",
+      "source_pointer": "/AdmRulService/조문내용",
+      "zip_member": "attachments/155510867.gif",
+      "sha256": "409e302e2490780a16eb655a4cb1aa21cc545d8006e12a0a08e0143d90b92ca8",
+      "bytes": 6324
+    },
+    "167427875": {
+      "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167427875",
+      "source_key": "admrul:58452",
+      "source_version": "2100000282952",
+      "source_pointer": "/AdmRulService/조문내용",
+      "zip_member": "attachments/167427875.gif",
+      "sha256": "a1c723d804fd05b5e2870a88ca9e2aa90517b7691a9119cd5a3471ab72443e47",
+      "bytes": 42767
+    }
+  }
+}
