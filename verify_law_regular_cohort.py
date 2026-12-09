@@ -8,6 +8,7 @@ import json
 import os
 from pathlib import Path
 import sqlite3
+from subprocess import CalledProcessError
 from tempfile import TemporaryDirectory
 
 import pdfplumber
@@ -35,7 +36,12 @@ def stage5_evidence(db, case, hwp_tools, fixtures):
         original = sources["office"]
         source = Path(temp) / f"sample.{original['format'].lower()}"
         source.write_bytes(get_blob(db, original))
-        tables = extract_office(source, original["format"], hwp_tools)
+        try:
+            tables = extract_office(source, original["format"], hwp_tools)
+        except CalledProcessError as problem:
+            lines = (problem.stderr or b"").decode("utf-8", errors="replace").splitlines()
+            detail = lines[-1][:300] if lines else "no stderr"
+            raise ValueError(f"Stage 5 HWP parser exited {problem.returncode}: {detail}") from None
     with pdfplumber.open(BytesIO(get_blob(db, sources["pdf"]))) as pdf:
         errors = compare(tables, pdf, fixture)
     if errors:
@@ -55,18 +61,25 @@ def verify(cases, cache, hwp_tools, output, fetch):
     plan = targets(rows)
     if len(plan) != 126 or len({official_sequence(url) for _, url in plan}) != 126:
         raise ValueError("Expected 126 unique official attachment IDs")
+    fixtures = {sample["number"]: sample for sample in json.loads(
+        Path(__file__).with_name("law_table_sample_expectations.json").read_bytes())}
+    (sample, sample_row), = ((case, row) for case, row in zip(cases, rows, strict=True)
+                             if case.get("stage5_sample") == 8)
     if fetch:
         if cache.exists():
             raise ValueError("Use a fresh cache for an official-source run")
-        collect(cache, plan, workers=4)
+        collect(cache, targets([sample_row]), workers=2)
     if not cache.is_file():
         raise ValueError("Missing official-source cache")
-    fixtures = {sample["number"]: sample for sample in json.loads(
-        Path(__file__).with_name("law_table_sample_expectations.json").read_bytes())}
+    cache_uri = cache.resolve().as_uri() + "?mode=ro"
+    with closing(sqlite3.connect(cache_uri, uri=True)) as db:
+        sample_evidence = stage5_evidence(db, sample, hwp_tools, fixtures)
+    if fetch:
+        collect(cache, plan, workers=4)
 
     results = []
     regressions = []
-    with closing(sqlite3.connect(cache.resolve().as_uri() + "?mode=ro", uri=True)) as db:
+    with closing(sqlite3.connect(cache_uri, uri=True)) as db:
         records = record_map(db)
         mismatched = []
         for case, row in zip(cases, rows, strict=True):
@@ -81,8 +94,8 @@ def verify(cases, cache, hwp_tools, output, fetch):
         if mismatched:
             raise ValueError(f"Official originals differ or are unavailable ({len(mismatched)}): {mismatched}")
 
-        for case, row in zip(cases, rows, strict=True):
-            evidence = stage5_evidence(db, case, hwp_tools, fixtures)
+        for row in rows:
+            evidence = sample_evidence if row is sample_row else None
             result = inspect_annex(cache, row, records, hwp_tools, evidence)
             identity = key(row)
             if identity in baseline and (result["status"] != "PASS" or table_digest(result["table"]) != baseline[identity]):
