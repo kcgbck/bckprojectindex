@@ -206,6 +206,40 @@ def release_link(releases, seq, item):
                                  "member_bytes": record["bytes"]}
 
 
+def annex_attachment_key(owner):
+    annex, _, _ = owner["pointer"].rpartition("/별표서식")
+    if annex and owner["annex_key"] is not None:
+        return (*appendices_key(owner), annex)
+    return None
+
+
+def pdf_alternatives(attachments):
+    pdfs = {}
+    for seq, item in attachments.items():
+        if item["kind"] == "pdf":
+            for owner in item["owners"]:
+                key = annex_attachment_key(owner)
+                if key is not None:
+                    pdfs.setdefault(key, set()).add(seq)
+
+    alternatives = {}
+    for seq, item in attachments.items():
+        if item["kind"] != "image" or item["status"] != "REFERENCE_ONLY":
+            continue
+        # Every owner must identify the same unambiguous PDF from the same annex node.
+        matches = {tuple(sorted(pdfs.get(annex_attachment_key(owner), ()))) for owner in item["owners"]}
+        if len(matches) != 1:
+            continue
+        candidates, = matches
+        if len(candidates) != 1:
+            continue
+        target, = candidates
+        pdf = attachments[target]
+        if pdf["status"] == "COLLECTED" and pdf.get("format") == "PDF":
+            alternatives[seq] = {"attachment_id": target, "url": pdf["url"]}
+    return alternatives
+
+
 def package_attachments(output, inventory, catalog, cache_dir, max_bytes, packages):
     refs, table_evidence = file_refs(inventory, catalog)
     status = {}
@@ -263,6 +297,8 @@ def package_attachments(output, inventory, catalog, cache_dir, max_bytes, packag
         link = release_link(releases, seq, item)
         if link is not None:
             item["release"] = link
+    for seq, alternative in pdf_alternatives(status).items():
+        status[seq]["alternative_pdf"] = alternative
     return status
 
 
@@ -331,6 +367,7 @@ def build(batch, evidence_root, output, base_commit, baseline, shard_bytes):
         "schema_version": SCHEMA, "scope": "LOCAL_VALIDATION", "base_commit": base_commit,
         "batch_sha256": stamp, "as_of_kst": versions["as_of_kst"], "packages": packages,
         "attachment_release_links": sum("release" in item for item in attachments.values()),
+        "attachment_pdf_alternatives": sum("alternative_pdf" in item for item in attachments.values()),
         "notebooklm": {"files": notebook_info, "baseline_file_count": len(previous),
                        "baseline_unchanged_files": sum(notebook_info[f]["sha256"] == v["sha256"]
                                                        for f, v in previous.items())},
@@ -424,6 +461,7 @@ def verify_semantics(folder, manifest):
         # Earlier snapshots have no release links and remain verifiable.
         releases = (read_json(ROOT / "config/law_attachment_releases.json")
                     if "attachment_release_links" in manifest else None)
+        alternatives = pdf_alternatives(attachments) if "attachment_pdf_alternatives" in manifest else {}
         release_count = 0
         actual_originals = set()
         current_versions = {(r["source_key"], r["source_version"]) for r in batch}
@@ -445,7 +483,11 @@ def verify_semantics(folder, manifest):
             require("release" not in item if link is None else item.get("release") == link,
                     f"검증 릴리스 첨부 링크 불일치: {seq}")
             release_count += link is not None
+            alternative = alternatives.get(seq)
+            require("alternative_pdf" not in item if alternative is None else item.get("alternative_pdf") == alternative,
+                    f"첨부 대체 PDF 링크 불일치: {seq}")
         require(release_count == manifest.get("attachment_release_links", 0), "검증 릴리스 첨부 집계 불일치")
+        require(len(alternatives) == manifest.get("attachment_pdf_alternatives", 0), "첨부 대체 PDF 집계 불일치")
         declared_originals = {(pack, name) for pack, info in manifest["packages"].items()
                               if pack not in paths for name in info["members"]}
         require(actual_originals == declared_originals, "출처가 없는 첨부 ZIP 자료")
