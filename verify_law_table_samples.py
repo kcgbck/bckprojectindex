@@ -24,7 +24,10 @@ def compact(text):
 
 
 def office_tables(payload, mode):
-    root = ET.fromstring(payload)
+    return parse_office_tables(ET.fromstring(payload), mode)
+
+
+def parse_office_tables(root, mode):
     tables = []
     for table in root.findall(".//TableControl" if mode == "HWP" else ".//{*}tbl"):
         cells = {}
@@ -48,20 +51,26 @@ def office_tables(payload, mode):
     return tables
 
 
-def extract_office(path, mode, hwp_tools):
+def read_hwpx(archive, name):
+    entry = archive.getinfo(name)
+    if entry.file_size > 8 * 1024 * 1024:
+        raise ValueError("HWPX XML exceeds parser limit")
+    return archive.read(entry)
+
+
+def office_xml(path, mode, hwp_tools):
     if mode == "HWP":
         env = {**os.environ, "PYTHONPATH": str(hwp_tools)}
-        output = subprocess.run(
+        return subprocess.run(
             [sys.executable, "-B", "-c", "from hwp5.hwp5proc import main; main()", "xml", str(path)],
             env=env, check=True, capture_output=True, timeout=20,
         ).stdout
-    else:
-        with ZipFile(path) as archive:
-            section = archive.getinfo("Contents/section0.xml")
-            if section.file_size > 8 * 1024 * 1024:
-                raise ValueError("HWPX section exceeds pilot limit")
-            output = archive.read(section)
-    return office_tables(output, mode)
+    with ZipFile(path) as archive:
+        return read_hwpx(archive, "Contents/section0.xml")
+
+
+def extract_office(path, mode, hwp_tools):
+    return office_tables(office_xml(path, mode, hwp_tools), mode)
 
 
 def inspect_source(pdf_ref, extractor):

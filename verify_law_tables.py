@@ -12,17 +12,20 @@ import re
 import sqlite3
 from tempfile import TemporaryDirectory
 import time
+from xml.etree import ElementTree as ET
 from zipfile import ZipFile, BadZipFile
 
 import pdfplumber
+from pdfplumber.utils.text import WordExtractor
 import pymupdf
 
 from collect_law_attachments import official_sequence
 from law_table_sources import load_annexes, targets
-from verify_law_table_samples import compact, extract_office, inspect_source
+from verify_law_table_samples import compact, inspect_source, office_xml, parse_office_tables, read_hwpx
 
 NUMBERS = re.compile(r"[+\-−]?\d+(?:[.,]\d+)*")
 NOTE_MARK = re.compile(r"※|[†‡*]|주\s*\d+")
+NOTE_PARAGRAPH = re.compile(r"^\s*\*\s+\S")
 STAGE5_CHECKS = ("SOURCE_ID", "ATTACHMENT_SHA256", "OFFICE_PDF_CELL", "NUMBER_UNIT", "SPAN", "FOOTNOTE")
 
 
@@ -30,8 +33,76 @@ def key(row):
     return tuple(row[f] for f in ("source_key", "source_version", "kind", "annex_key"))
 
 
+def comparison_text(text):
+    # Official PDFs sometimes encode the Korean middle dot between syllables as a medial jamo.
+    return re.sub(r"(?<=[가-힣])ᆞ(?=[가-힣])", "·", compact(text))
+
+
 def exact_text(office, pdf):
-    return compact(office) == compact(pdf) and NUMBERS.findall(office or "") == NUMBERS.findall(pdf or "")
+    return (comparison_text(office) == comparison_text(pdf)
+            and NUMBERS.findall(office or "") == NUMBERS.findall(pdf or ""))
+
+
+def hwpx_bullets(header):
+    symbols = {b.attrib["id"]: b.get("char") for b in header.findall(".//{*}bullet")
+               if b.get("useImage") == "0" and b.get("char")}
+    return {prop.attrib["id"]: symbols[heading.get("idRef")] for prop in header.findall(".//{*}paraPr")
+            if (heading := prop.find("{*}heading")) is not None and heading.get("type") == "BULLET"
+            and heading.get("level") == "0" and heading.get("idRef") in symbols}
+
+
+def hwpx_paragraph(paragraph, bullets):
+    texts = paragraph.findall(".//{*}t")
+    text = " ".join("".join(t.itertext()) for t in texts)
+    bullet = bullets.get(paragraph.get("paraPrIDRef"))
+    return f"{bullet} {text.lstrip()}" if bullet and text.strip() else text
+
+
+def extract_office_document(path, mode, hwp_tools):
+    root = ET.fromstring(office_xml(path, mode, hwp_tools))
+    tables = parse_office_tables(root, mode)
+    if len(tables) != 1:
+        return tables, "", ""
+    if mode == "HWP":
+        body = root.find("BodyText")
+        table = body.find(".//TableControl")
+        text_tag = "Text"
+    else:
+        body = root
+        table = root.find(".//{*}tbl")
+        text_tag = "{*}t"
+        with ZipFile(path) as archive:
+            bullets = hwpx_bullets(ET.fromstring(read_hwpx(archive, "Contents/header.xml")))
+        for cell in table.findall("./{*}tr/{*}tc"):
+            address = cell.find("{*}cellAddr")
+            pos = int(address.attrib["rowAddr"]), int(address.attrib["colAddr"])
+            paragraphs = cell.findall("./{*}subList/{*}p")
+            if any(p.get("paraPrIDRef") in bullets for p in paragraphs) or "*" in tables[0][pos]["text"]:
+                if [t for p in paragraphs for t in p.findall(".//{*}t")] != cell.findall(".//{*}t"):
+                    raise ValueError("HWPX 셀의 문단 구조를 확인하지 못함")
+                tables[0][pos]["text"] = "\n".join(hwpx_paragraph(p, bullets) for p in paragraphs)
+
+    # A floating HWP table can precede the glyphs of its anchor line in the XML.
+    # Offer that line as page heading evidence only when the table is positioned below it.
+    anchor_text = set()
+    if (mode == "HWP" and table.get("inline") == "0" and table.get("flow") == "block"
+            and table.get("vrelto") == "paragraph" and table.get("valign") == "top"
+            and int(table.get("y", "0")) > 0):
+        anchor = next((line for line in body.iter("LineSeg") if table in line), None)
+        if anchor is not None:
+            anchor_text = {node for node in list(anchor)[list(anchor).index(table) + 1:] if node.tag == text_tag}
+
+    # Skip the table subtree and retain the source order of text on either side.
+    partition = [[], []]
+    side = 0
+    inside = set(table.iter())
+    text_nodes = set(body.findall(f".//{text_tag}"))
+    for node in body.iter():
+        if node is table:
+            side = 1
+        if node in text_nodes and node not in inside:
+            partition[0 if node in anchor_text else side].append("".join(node.itertext()))
+    return tables, *(" ".join(part) for part in partition)
 
 
 def source_record(record, url, kind):
@@ -131,6 +202,80 @@ def find_office_grid(office, rows, cols):
     return options
 
 
+def band_text(page, bbox):
+    left, top, right, bottom = bbox
+    chars = [char for char in page.chars
+             if top <= (char["top"] + char["bottom"]) / 2 < bottom
+             and left <= (char["x0"] + char["x1"]) / 2 < right]
+    letters = WordExtractor().extract_wordmap(chars).to_textmap().tuples
+    positions = [i for i, (letter, _) in enumerate(letters) if not letter.isspace()]
+    return letters, positions
+
+
+def match_unruled_rows(page, measured, office, rows, cols):
+    """Prove office row boundaries with PDF glyphs inside each ruled column and band."""
+    if any(cell["span"] != [1, 1] for cell in measured.values()):
+        return None
+    interior = [r for (r, _), cell in office.items() if cell["span"] != [1, cols]]
+    if not interior:
+        return None
+    height = max(interior) - min(interior) + 1
+    if height <= rows:
+        return None
+    options = find_office_grid(office, height, cols)
+    if len(options) != 1 or any(c["span"] != [1, 1] for c in options[0][0].values()):
+        return None
+
+    grid = options[0][0]
+    result = {}
+    start = 0
+    for band in range(rows):
+        cells = [measured[band, c] for c in range(cols)]
+        columns = [band_text(page, cell["bbox"]) for cell in cells]
+        cursors = [0] * cols
+        bounds = []
+        proven = {}
+        for row in range(start, height):
+            anchors = []
+            for col, (letters, positions) in enumerate(columns):
+                text = grid[row, col]["text"]
+                length = len(comparison_text(text))
+                begin, end = cursors[col], cursors[col] + length
+                if not length:
+                    proven[row, col] = ""
+                    continue
+                if end > len(positions):
+                    return None
+                segment = letters[positions[begin]:positions[end - 1] + 1]
+                pdf_text = "".join(letter for letter, _ in segment)
+                if not exact_text(text, pdf_text):
+                    return None
+                proven[row, col] = pdf_text
+                anchors.extend(char for letter, char in segment if char is not None and not letter.isspace())
+                cursors[col] = end
+            if not anchors:
+                return None
+            bounds.append((min(c["top"] for c in anchors), max(c["bottom"] for c in anchors)))
+            if all(cursor == len(positions) for cursor, (_, positions) in zip(cursors, columns, strict=True)):
+                break
+        else:
+            return None
+
+        if any(upper[1] >= lower[0] for upper, lower in zip(bounds, bounds[1:])):
+            return None
+        for col, cell in enumerate(cells):
+            left, top, right, bottom = cell["bbox"]
+            edges = [top, *((a[1] + b[0]) / 2 for a, b in zip(bounds, bounds[1:])), bottom]
+            if edges != sorted(set(edges)):
+                return None
+            for row, (y0, y1) in enumerate(zip(edges, edges[1:]), start):
+                result[row, col] = {"text": proven[row, col], "span": [1, 1], "page": page.page_number,
+                                    "bbox": [left, round(y0, 3), right, round(y1, 3)],
+                                    "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS" if len(bounds) > 1 else "PDF_RULED_CELL"}
+        start += len(bounds)
+    return (result, height, options[0]) if start == height else None
+
+
 def strip_title(text):
     return compact(re.sub(r"<[^<>]*(?:개정|신설|제정)[^<>]*>", "", text or "")).strip("■□◆◇")
 
@@ -148,11 +293,25 @@ def context_proven(row, pdf_head, pdf_tail, office_head, office_tail, outside):
             and (known_title or same_head))
 
 
+def unresolved_note(office, pdf):
+    if not NOTE_MARK.search(office):
+        return False
+    paragraphs = office.splitlines()
+    for i, paragraph in enumerate(paragraphs):
+        if i and NOTE_PARAGRAPH.match(paragraph):
+            paragraph = paragraph.lstrip()[1:]
+        if NOTE_MARK.search(paragraph):
+            return True
+    return sum(bool(NOTE_PARAGRAPH.match(p)) for p in paragraphs) != sum(
+        bool(NOTE_PARAGRAPH.match(line)) for line in pdf.splitlines())
+
+
 def normalize_cells(office, pdf, office_offset):
     return [
         {"row": r, "col": c, "row_span": cell["span"][0], "col_span": cell["span"][1],
          "text_raw": cell["text"], "source_location": {"page": pdf[r, c].get("page", 1), "bbox": pdf[r, c]["bbox"],
-                                                       "office_row": r + office_offset, "office_col": c}}
+                                                       "office_row": r + office_offset, "office_col": c}
+          | ({"layout": pdf[r, c]["layout"]} if "layout" in pdf[r, c] else {})}
         for (r, c), cell in sorted(office.items())
     ]
 
@@ -175,7 +334,7 @@ def same_header(first, another, cols):
                for col in range(cols) for a, b in [(first.get((0, col)), another.get((0, col)))])
 
 
-def compare_document(row, pdf, tables):
+def compare_document(row, pdf, tables, document_before="", document_after=""):
     multipage = len(pdf.pages) > 1
     detected = [page.find_tables() for page in pdf.pages]
     total_detected = sum(map(len, detected))
@@ -211,6 +370,13 @@ def compare_document(row, pdf, tables):
     table_type = "MULTIPAGE" if multipage else (
         "MERGED" if any(c["span"] != [1, 1] for c in measured.values()) else "REGULAR")
     options = find_office_grid(tables[0], rows, cols)
+    inferred = False
+    if not options and not multipage:
+        recovered = match_unruled_rows(pdf.pages[0], measured, tables[0], rows, cols)
+        if recovered:
+            measured, rows, option = recovered
+            options = [option]
+            inferred = True
     if not options:
         return outcome("REVIEW", table_type, "PAGE_CONTINUITY_UNPROVEN" if multipage else "GRID_ALIGNMENT_UNPROVEN")
     aligned = [opt for opt in options if {k: x["span"] for k, x in opt[0].items()}
@@ -225,14 +391,20 @@ def compare_document(row, pdf, tables):
         return outcome("FAIL" if not matched else "REVIEW", table_type, "NUMBER_MISMATCH" if not matched and numbers
                        else "CELL_TEXT_MISMATCH" if not matched else "AMBIGUOUS_GRID_ALIGNMENT")
     office, before, after, offset = matched[0]
-    if any(NOTE_MARK.search(cell["text"]) for cell in office.values()):
+    if any(unresolved_note(cell["text"], measured[pos]["text"]) for pos, cell in office.items()):
         return outcome("REVIEW", table_type, "NOTE_REFERENCE_UNPROVEN")
     if any(pos not in office or not office[pos]["text"].strip() or office[pos]["span"] != [1, 1]
            for pos in ((0, c) for c in range(cols))):
         return outcome("REVIEW", "MULTILEVEL_HEADER", "COLUMN_HEADERS_UNPROVEN")
 
     heading, tail, outside = contexts[0]
-    if not context_proven(row, heading, tail, before, after, outside) or any(
+    legacy_context = not inferred and context_proven(row, heading, tail, before, after, outside)
+    same_context = (not multipage and not compact(outside)
+                    and exact_text(f"{document_before} {before}", heading)
+                    and exact_text(f"{after} {document_after}", tail))
+    if not legacy_context and not same_context:
+        return outcome("REVIEW", table_type, "OUTSIDE_CONTEXT_UNPROVEN")
+    if any(
         not context_proven(row, head, end, "", "", sides) and
         (not exact_text(head, heading) or compact(end) or compact(sides))
         for head, end, sides in contexts[1:]
@@ -242,8 +414,20 @@ def compare_document(row, pdf, tables):
     inline = compact(json.dumps(row["inline"], ensure_ascii=False)) if row["inline"] else ""
     text_cells = [compact(cell["text"]) for cell in office.values() if compact(cell["text"])]
     cells = normalize_cells(office, measured, offset)
-    return outcome("PASS", table_type, "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
-                   table={"rows": rows, "cols": cols, "cells": cells, "context": heading, "footnotes": [],
+    notes = []
+    trailing_context = {}
+    if tail.strip():
+        bottom = max(c["bbox"][3] for c in measured.values())
+        trailing = {"text_raw": tail, "source_location": {"page": 1, "after_y": bottom}}
+        if compact(tail).startswith(("비고", "※")):
+            notes.append(trailing | {"scope": "table"})
+            table_type = "REGULAR_WITH_NOTES" if table_type == "REGULAR" else table_type
+        else:
+            trailing_context["after_table"] = trailing
+    reason = "INDEPENDENT_CELL_AND_TEXT_ROW_MATCH" if inferred else "INDEPENDENT_CELL_AND_LAYOUT_MATCH"
+    return outcome("PASS", table_type, reason,
+                   table={"rows": rows, "cols": cols, "cells": cells, "context": heading, "footnotes": notes,
+                          **trailing_context,
                           "repeated_headers": repeated_headers,
                           "checks": list(STAGE5_CHECKS), "inline_cell_matches": sum(x in inline for x in text_cells),
                           "inline_cells_checked": len(text_cells) if inline else 0})
@@ -318,7 +502,8 @@ def inspect_annex(db_path, row, records, hwp_tools, evidence):
     with TemporaryDirectory(dir=db_path.parent) as temp:
         file = Path(temp) / (collected_office["sha"] + "." + collected_office["format"].lower())
         file.write_bytes(office_raw)
-        tables, fallback = inspect_source(collected_pdf, lambda: extract_office(file, collected_office["format"], hwp_tools))
+        document, fallback = inspect_source(
+            collected_pdf, lambda: extract_office_document(file, collected_office["format"], hwp_tools))
     if fallback:
         return base | outcome("REVIEW", "OFFICE_UNREADABLE", "OFFICE_PARSER_FAILURE")
     if len(row["files"].get("pdf", [])) != 1 or len(row["files"].get("office", [])) != 1:
@@ -326,7 +511,7 @@ def inspect_annex(db_path, row, records, hwp_tools, evidence):
 
     def compare():
         with pdfplumber.open(BytesIO(pdf_raw)) as pdf:
-            return compare_document(row, pdf, tables)
+            return compare_document(row, pdf, *document)
     result, fallback = inspect_source(collected_pdf, compare)
     if fallback:
         return base | outcome("REVIEW", "PDF_UNREADABLE", "PDF_LAYOUT_FAILURE")
@@ -357,7 +542,8 @@ def wait_for_validation(args, annexes, stage5):
     dest = args.cache.parent / "decisions"
     dest.mkdir(exist_ok=True)
     evidence_tag = sha256(
-        Path(__file__).read_bytes() + (args.stage5.read_bytes() if args.stage5 else b"")
+        Path(__file__).read_bytes() + Path(__file__).with_name("verify_law_table_samples.py").read_bytes()
+        + (args.stage5.read_bytes() if args.stage5 else b"")
     ).hexdigest()
     with ProcessPoolExecutor(max_workers=args.workers) as pool:
         while True:
@@ -492,6 +678,9 @@ def render_output(output, results, stats):
             title = item["name"]
             context = escape(table["context"] or "")
             notes = "".join(f'<p class="notes">{escape(n["text_raw"])}</p>' for n in table["footnotes"])
+            after = table.get("after_table")
+            if after:
+                notes += f'<p class="context">{escape(after["text_raw"])}</p>'
             outline = (f'<p class="muted">{escape(item["law"])}</p><h1>{escape(title)}</h1><nav>'
                        + " ".join((link("../../index.html", "전체 별표"), link("table.json", "JSON"),
                                    link("table.html", "표"), link("cards.html", "모바일 행 카드"),

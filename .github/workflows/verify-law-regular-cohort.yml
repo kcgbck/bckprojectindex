@@ -1,0 +1,41 @@
+name: Verify the 63 regular law annexes
+
+on:
+  push:
+    branches: [codex/law-live-audit]
+    paths:
+      - .github/workflows/verify-law-regular-cohort.yml
+      - law_regular_cohort.json
+      - law_table_sample_expectations.json
+      - law_table_sources.py
+      - collect_law_attachments.py
+      - verify_law_regular_cohort.py
+      - verify_law_tables.py
+      - verify_law_table_samples.py
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/codex/law-live-audit'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install the pinned table parsers
+        run: |
+          python -m pip install pdfplumber==0.11.10 pdfminer.six==20260107 \
+            PyMuPDF==1.28.2 pypdfium2==5.13.0 Pillow==12.2.0
+          python -m pip install --target "$RUNNER_TEMP/hwp-tools" pyhwp==0.1b15 olefile==0.47
+      - name: Verify against pinned official originals
+        run: |
+          python -B verify_law_regular_cohort.py --fetch \
+            --cache "$RUNNER_TEMP/law-regular-cohort.sqlite3" \
+            --hwp-tools "$RUNNER_TEMP/hwp-tools" \
+            --output "$RUNNER_TEMP/law-regular-cohort"
