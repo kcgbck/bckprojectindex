@@ -1,5 +1,5 @@
 name: Verify V2 priority attachment routes
-run-name: V2 attachment routes / d1d9c29
+run-name: V2 attachment records and live samples / d1d9c29
 
 on:
   workflow_dispatch:
@@ -11,19 +11,20 @@ jobs:
   verify-attachment-routes:
     if: github.ref == 'refs/heads/codex/law-priority3-pdf-actions-check'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 8
     steps:
       - name: Check out the isolated validation commit
         uses: actions/checkout@v4
         with:
-          fetch-depth: 2
+          fetch-depth: 3
           persist-credentials: false
       - name: Confirm the source commit and isolated workflow scope
         run: |
-          test "$(git rev-parse HEAD^)" = d1d9c29ac79903f5c67fce95e683235f8fb7e9f1
-          expected=$(printf '%s\n' .github/workflows/update.yml scripts/priority3-action-pins.json scripts/verify_v2_attachment_routes.py)
+          test "$(git rev-parse HEAD^)" = b3b97af5b99013f0c9fc1b1348861cba27ca23f1
+          test "$(git rev-parse HEAD^^)" = d1d9c29ac79903f5c67fce95e683235f8fb7e9f1
+          expected=$(printf '%s\n' .github/workflows/update.yml scripts/verify_v2_attachment_routes.py)
           test "$(git diff --name-only HEAD^ HEAD)" = "$expected"
-      - name: Generate and verify the 4,226 priority attachment routes
+      - name: Compare all 4,226 routes and verify representative links live
         run: python3 -B scripts/verify_v2_attachment_routes.py "$RUNNER_TEMP/law-priority3-audit/results"
       - name: Upload the verification index and report
         uses: actions/upload-artifact@v4
