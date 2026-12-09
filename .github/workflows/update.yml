@@ -1,193 +1,34 @@
-name: Verify V2 stage 2 without production publication
-
-run-name: V2 validation / ${{ inputs.phase }} / ${{ inputs.audit_id }}
+name: Verify V2 priority attachment routes
+run-name: V2 attachment routes / d1d9c29
 
 on:
   workflow_dispatch:
-    inputs:
-      phase:
-        description: Validation path for the audit branch
-        type: choice
-        default: live-v2
-        options:
-          - stage2
-          - live-v2
-      audit_id:
-        description: Optional verification identifier
-        type: string
-        required: false
 
 permissions:
   contents: read
 
-concurrency:
-  group: verify-law-v2-stage2
-  cancel-in-progress: false
-
 jobs:
-  update-data:
-    if: github.ref == 'refs/heads/codex/law-live-audit' && inputs.phase == 'stage2'
+  verify-attachment-routes:
+    if: github.ref == 'refs/heads/codex/law-priority3-pdf-actions-check'
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 20
     steps:
-      - name: 내 저장소 코드 가져오기
+      - name: Check out the isolated validation commit
         uses: actions/checkout@v4
         with:
+          fetch-depth: 2
           persist-credentials: false
-          fetch-depth: 0
-
-      - name: Node.js 환경 세팅
-        uses: actions/setup-node@v4
-        with:
-          node-version: '20'
-
-      - name: Verify source and publication regressions
+      - name: Confirm the source commit and isolated workflow scope
         run: |
-          node --test test_law_source.cjs
-          node test_batch_publication.cjs
-
-      - name: Redirect publication to an isolated runner repository
-        env:
-          GIT_ALLOW_PROTOCOL: file
-        run: |
-          preview="$RUNNER_TEMP/law-preview.git"
-          git init --bare --initial-branch=main "$preview"
-          git remote set-url origin "$preview"
-          git remote set-url --push origin "$preview"
-          [ "$(git remote get-url --push origin)" = "$preview" ]
-          git push origin HEAD:refs/heads/main
-
-      - name: 법령 데이터 갱신 스크립트 실행 및 검증
-        id: run_update
-        env:
-          LAW_API_KEY: ${{ secrets.LAW_API_KEY }}
-        run: |
-          source_dir="$GITHUB_WORKSPACE"
-          batch_dir="$RUNNER_TEMP/law-batch"
-          mkdir "$batch_dir"
-          cd "$batch_dir"
-          node "$source_dir/update_laws.js"
-          node "$source_dir/validate_batch_publication.cjs" "$batch_dir"
-          node "$source_dir/validate_laws.js" "$batch_dir"
-
-      - name: 만들어진 파일들을 GitHub에 저장(Commit)
-        id: publish
-        if: success() && steps.run_update.outcome == 'success'
-        env:
-          GIT_ALLOW_PROTOCOL: file
-        run: |
-          batch_dir="$RUNNER_TEMP/law-batch"
-          cp "$batch_dir/laws_data.json" laws_data.json
-          cp -R "$batch_dir/laws_txt/." laws_txt/
-          node validate_batch_publication.cjs
-
-          git add -- laws_data.json laws_txt/
-          if git diff --cached --quiet; then
-            echo "변경 없음 - commit 생략"
-          else
-            diff_status=$?
-            if [ "$diff_status" -ne 1 ]; then exit "$diff_status"; fi
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -m "법령 데이터 자동 업데이트"
-            git push origin HEAD:refs/heads/main
-          fi
-
-          published_sha=$(git rev-parse HEAD)
-          remote_ref=$(git ls-remote --exit-code origin refs/heads/main)
-          if [ "$published_sha" != "$(printf '%s' "$remote_ref" | cut -f1)" ]; then
-            echo "::error::원격 main에서 발행 SHA를 확인할 수 없습니다."
-            exit 1
-          fi
-          echo "sha=$published_sha" >> "$GITHUB_OUTPUT"
-          echo "Runner 내부 검증 발행 SHA: $published_sha" >> "$GITHUB_STEP_SUMMARY"
-
-      - name: NotebookLM용 통합 법령집 생성
-        if: success() && steps.publish.outcome == 'success'
-        env:
-          PUBLISHED_SHA: ${{ steps.publish.outputs.sha }}
-        run: |
-          git checkout --detach "$PUBLISHED_SHA"
-          node build_consolidated_txt.js
-          node - <<'NODE'
-          const assert = require('node:assert/strict');
-          const fs = require('node:fs');
-          const path = require('node:path');
-          const { metadata, data } = require('./laws_data.json');
-          assert.equal(metadata.fetchedCount, 167);
-          assert.equal(metadata.retainedPreviousCount, 0);
-          assert.equal(data.length, 167);
-          const directory = 'laws_consolidated';
-          const bundles = fs.readdirSync(directory).filter(name => name.endsWith('.txt'));
-          assert.equal(bundles.length, 10);
-          const bundled = bundles.flatMap(name => Array.from(
-              fs.readFileSync(path.join(directory, name), 'utf8').matchAll(/^【법령명】 (.+) \(No\. \d+\)$/gm),
-              match => match[1]
-          ));
-          assert.deepEqual(bundled.sort(), data.map(row => row.title).sort());
-          const result = '167/167 law sources verified; 10 NotebookLM bundles include all 167 titles.';
-          console.log(result);
-          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, result + '\n');
-          NODE
-
-      - name: 실패 진단 파일 보관
-        if: failure()
+          test "$(git rev-parse HEAD^)" = d1d9c29ac79903f5c67fce95e683235f8fb7e9f1
+          expected=$(printf '%s\n' .github/workflows/update.yml scripts/priority3-action-pins.json scripts/verify_v2_attachment_routes.py)
+          test "$(git diff --name-only HEAD^ HEAD)" = "$expected"
+      - name: Generate and verify the 4,226 priority attachment routes
+        run: python3 -B scripts/verify_v2_attachment_routes.py "$RUNNER_TEMP/law-priority3-audit/results"
+      - name: Upload the verification index and report
         uses: actions/upload-artifact@v4
         with:
-          name: law-fetch-diagnostics-${{ github.run_id }}
-          path: |
-            ${{ runner.temp }}/law-batch/laws_fetch_diagnostics.json
-            ${{ runner.temp }}/law-batch/laws_fetch_failures.json
-          if-no-files-found: warn
-          retention-days: 30
-
-  verify-live-v2:
-    if: github.ref == 'refs/heads/codex/law-live-audit' && inputs.phase == 'live-v2'
-    runs-on: ubuntu-latest
-    timeout-minutes: 45
-    steps:
-      - name: Check out the validation commit
-        uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: '20'
-
-      - name: Run validation regressions
-        run: |
-          node --test test_law_source.cjs test_notebooklm_line_endings.cjs
-          node test_batch_publication.cjs
-          python3 -B -m unittest -v test_collect_law_attachments test_law_version_events
-
-      - name: Collect 167 sources using the existing law API credential
-        env:
-          LAW_API_KEY: ${{ secrets.LAW_API_KEY }}
-        run: |
-          test -n "$LAW_API_KEY"
-          batch="$RUNNER_TEMP/law-live-v2"
-          mkdir "$batch"
-          cd "$batch"
-          start=$SECONDS
-          node "$GITHUB_WORKSPACE/update_laws.js"
-          echo "Live collection elapsed seconds: $((SECONDS - start))"
-          node "$GITHUB_WORKSPACE/validate_batch_publication.cjs" "$batch"
-          node "$GITHUB_WORKSPACE/validate_laws.js" "$batch"
-
-      - name: Verify source packages and all 10 NotebookLM bundles
-        run: |
-          python3 -B law_live_validation.py \
-            --batch "$RUNNER_TEMP/law-live-v2" \
-            --package "$RUNNER_TEMP/law-live-v2-package" \
-            --ref "$GITHUB_SHA" \
-            --report "$RUNNER_TEMP/law-live-v2-report.json"
-          (cd "$RUNNER_TEMP/law-live-v2-package" && sha256sum --check SHA256SUMS.txt)
-          python3 -c 'import json, pathlib, sys; print("V2_LIVE_RESULT " + json.dumps(json.loads(pathlib.Path(sys.argv[1]).read_bytes()), ensure_ascii=False, separators=(",", ":")))' "$RUNNER_TEMP/law-live-v2-report.json"
-          cat "$RUNNER_TEMP/law-live-v2-report.json" >> "$GITHUB_STEP_SUMMARY"
-
-      - name: Record validation failure
-        if: failure()
-        run: |
-          printf '%s\n' 'Live V2 validation failed. No production publication was attempted.' >> "$GITHUB_STEP_SUMMARY"
+          name: law-v2-priority-attachment-routes
+          path: ${{ runner.temp }}/law-priority3-audit/results/
+          if-no-files-found: error
+          retention-days: 1
