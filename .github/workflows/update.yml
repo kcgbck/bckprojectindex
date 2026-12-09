@@ -20,6 +20,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           persist-credentials: false
+          fetch-depth: 0
 
       - name: Node.js 환경 세팅
         uses: actions/setup-node@v4
@@ -36,7 +37,7 @@ jobs:
           GIT_ALLOW_PROTOCOL: file
         run: |
           preview="$RUNNER_TEMP/law-preview.git"
-          git init --bare "$preview"
+          git init --bare --initial-branch=main "$preview"
           git remote set-url origin "$preview"
           git remote set-url --push origin "$preview"
           [ "$(git remote get-url --push origin)" = "$preview" ]
