@@ -1,0 +1,40 @@
+name: Verify V2 release on a validation branch
+on:
+  workflow_dispatch:
+    inputs:
+      source_run_id:
+        description: Run ID that produced the validation package artifact
+        required: true
+        type: string
+      artifact:
+        description: Artifact containing manifest, checksums and ZIP files
+        required: true
+        type: string
+      base_commit:
+        description: Expected operating baseline commit SHA
+        required: true
+        type: string
+      batch_sha256:
+        description: Expected validated source batch SHA-256
+        required: true
+        type: string
+
+      manifest_sha256:
+        description: Expected package manifest SHA-256 from the preceding run
+        required: true
+        type: string
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  verify:
+    if: github.ref != 'refs/heads/main'
+    uses: ./.github/workflows/verify-v2-release.yml
+    with:
+      source_run_id: ${{ inputs.source_run_id }}
+      artifact: ${{ inputs.artifact }}
+      base_commit: ${{ inputs.base_commit }}
+      batch_sha256: ${{ inputs.batch_sha256 }}
+      manifest_sha256: ${{ inputs.manifest_sha256 }}

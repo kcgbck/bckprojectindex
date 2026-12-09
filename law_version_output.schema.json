@@ -1,0 +1,289 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "V2 legal source change output",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "normalization_version"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "2.0"
+    },
+    "normalization_version": {
+      "const": "1"
+    }
+  },
+  "oneOf": [
+    {
+      "required": [
+        "comparisons"
+      ],
+      "properties": {
+        "comparisons": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/comparison"
+          }
+        }
+      }
+    },
+    {
+      "required": [
+        "snapshot_sha256",
+        "as_of_kst",
+        "captured_at",
+        "sources"
+      ],
+      "properties": {
+        "snapshot_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "as_of_kst": {
+          "type": "string",
+          "format": "date"
+        },
+        "captured_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "legacy_id",
+              "versions",
+              "node_count",
+              "appendix_count"
+            ],
+            "properties": {
+              "legacy_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "versions": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "$ref": "#/$defs/manifestVersion"
+                }
+              },
+              "node_count": {
+                "$ref": "#/$defs/counts"
+              },
+              "appendix_count": {
+                "$ref": "#/$defs/counts"
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "versionPointer": {
+      "type": "object",
+      "required": [
+        "source_key",
+        "version",
+        "effective_date",
+        "normalized_source_sha256"
+      ],
+      "properties": {
+        "source_key": {
+          "type": "string",
+          "pattern": "^(law|admrul|ordin):[0-9]+$"
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^[0-9]+$"
+        },
+        "effective_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "normalized_source_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "event": {
+      "type": "object",
+      "required": [
+        "change_type",
+        "legacy_id",
+        "source_key",
+        "law_name",
+        "official_url",
+        "location",
+        "before_version",
+        "after_version",
+        "before",
+        "after"
+      ],
+      "properties": {
+        "change_type": {
+          "type": "string",
+          "pattern": "^[A-Z_]+$"
+        },
+        "legacy_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_key": {
+          "type": "string",
+          "pattern": "^(law|admrul|ordin):[0-9]+$"
+        },
+        "law_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "official_url": {
+          "type": "string",
+          "pattern": "^https://www\\.law\\.go\\.kr/"
+        },
+        "location": {
+          "type": "object"
+        },
+        "before_version": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/versionPointer"
+            }
+          ]
+        },
+        "after_version": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/versionPointer"
+            }
+          ]
+        }
+      }
+    },
+    "comparison": {
+      "type": "object",
+      "required": [
+        "purpose",
+        "before_captured_at",
+        "after_captured_at",
+        "before_sha256",
+        "after_sha256",
+        "sources_compared",
+        "totals",
+        "events"
+      ],
+      "properties": {
+        "purpose": {
+          "enum": [
+            "OPERATING_BATCH_COMPARISON",
+            "WORKTREE_SOURCE_CORRECTION"
+          ]
+        },
+        "before_captured_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "after_captured_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "before_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "after_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "sources_compared": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "totals": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "events": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/event"
+          }
+        }
+      }
+    },
+    "manifestVersion": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/versionPointer"
+        },
+        {
+          "type": "object",
+          "required": [
+            "legacy_id",
+            "title",
+            "status",
+            "evidence",
+            "official_url",
+            "repeal"
+          ],
+          "properties": {
+            "legacy_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "status": {
+              "type": "string",
+              "enum": [
+                "CURRENT",
+                "UPCOMING",
+                "HISTORICAL",
+                "REPEALED",
+                "UNVERIFIED"
+              ]
+            },
+            "evidence": {
+              "enum": [
+                "CURRENT_SNAPSHOT",
+                "CONFIRMED_NOTICE",
+                "HISTORICAL_RECORD"
+              ]
+            },
+            "official_url": {
+              "type": "string",
+              "pattern": "^https://www\\.law\\.go\\.kr/"
+            },
+            "repeal": {
+              "type": "boolean"
+            },
+            "archive_file_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            }
+          }
+        }
+      ]
+    },
+    "counts": {
+      "type": "integer",
+      "minimum": 0
+    }
+  }
+}

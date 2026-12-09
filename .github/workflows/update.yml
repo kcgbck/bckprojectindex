@@ -1,7 +1,21 @@
 name: Verify V2 stage 2 without production publication
 
+run-name: V2 validation / ${{ inputs.phase }} / ${{ inputs.audit_id }}
+
 on:
   workflow_dispatch:
+    inputs:
+      phase:
+        description: Validation path for the audit branch
+        type: choice
+        default: live-v2
+        options:
+          - stage2
+          - live-v2
+      audit_id:
+        description: Optional verification identifier
+        type: string
+        required: false
 
 permissions:
   contents: read
@@ -12,7 +26,7 @@ concurrency:
 
 jobs:
   update-data:
-    if: github.ref == 'refs/heads/codex/law-live-audit'
+    if: github.ref == 'refs/heads/codex/law-live-audit' && inputs.phase == 'stage2'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -126,3 +140,54 @@ jobs:
             ${{ runner.temp }}/law-batch/laws_fetch_failures.json
           if-no-files-found: warn
           retention-days: 30
+
+  verify-live-v2:
+    if: github.ref == 'refs/heads/codex/law-live-audit' && inputs.phase == 'live-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Check out the validation commit
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run validation regressions
+        run: |
+          node --test test_law_source.cjs test_notebooklm_line_endings.cjs
+          node test_batch_publication.cjs
+          python3 -B -m unittest -v test_collect_law_attachments test_law_version_events
+
+      - name: Collect 167 sources using the existing law API credential
+        env:
+          LAW_API_KEY: ${{ secrets.LAW_API_KEY }}
+        run: |
+          test -n "$LAW_API_KEY"
+          batch="$RUNNER_TEMP/law-live-v2"
+          mkdir "$batch"
+          cd "$batch"
+          start=$SECONDS
+          node "$GITHUB_WORKSPACE/update_laws.js"
+          echo "Live collection elapsed seconds: $((SECONDS - start))"
+          node "$GITHUB_WORKSPACE/validate_batch_publication.cjs" "$batch"
+          node "$GITHUB_WORKSPACE/validate_laws.js" "$batch"
+
+      - name: Verify source packages and all 10 NotebookLM bundles
+        run: |
+          python3 -B law_live_validation.py \
+            --batch "$RUNNER_TEMP/law-live-v2" \
+            --package "$RUNNER_TEMP/law-live-v2-package" \
+            --ref "$GITHUB_SHA" \
+            --report "$RUNNER_TEMP/law-live-v2-report.json"
+          (cd "$RUNNER_TEMP/law-live-v2-package" && sha256sum --check SHA256SUMS.txt)
+          python3 -c 'import json, pathlib, sys; print("V2_LIVE_RESULT " + json.dumps(json.loads(pathlib.Path(sys.argv[1]).read_bytes()), ensure_ascii=False, separators=(",", ":")))' "$RUNNER_TEMP/law-live-v2-report.json"
+          cat "$RUNNER_TEMP/law-live-v2-report.json" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Record validation failure
+        if: failure()
+        run: |
+          printf '%s\n' 'Live V2 validation failed. No production publication was attempted.' >> "$GITHUB_STEP_SUMMARY"

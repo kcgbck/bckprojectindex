@@ -7,6 +7,11 @@ const outDir = path.join(__dirname, 'laws_consolidated');
 // 최대 크기 6.4 MB (6.5 MB 미만 보장)
 const MAX_PART_SIZE_BYTES = 6.4 * 1024 * 1024;
 
+// JSON 본문을 운영 통합본의 CRLF로 고정해 새 수집이나 OS에 따라 분할 경계가 바뀌지 않게 한다.
+function readNotebookBody(filePath) {
+  return fs.readFileSync(filePath, 'utf8').trim().replace(/\r\n|\r|\n/g, '\r\n');
+}
+
 if (!fs.existsSync(lawsTxtDir)) {
   console.error('[FAIL] laws_txt 디렉터리가 존재하지 않습니다.');
   process.exit(1);
@@ -59,7 +64,7 @@ for (const item of LAW_LIST) {
   const filePath = path.join(lawsTxtDir, `${item.name}.txt`);
   if (!fs.existsSync(filePath)) continue;
 
-  const content = fs.readFileSync(filePath, 'utf8').trim();
+  const content = readNotebookBody(filePath);
   if (!content) continue;
 
   const cat = classifyLawType(item.name);
@@ -86,7 +91,7 @@ for (const file of allTxtFiles) {
   if (lawListNames.has(name)) continue;
 
   const filePath = path.join(lawsTxtDir, file);
-  const content = fs.readFileSync(filePath, 'utf8').trim();
+  const content = readNotebookBody(filePath);
   if (!content) continue;
 
   const cat = classifyLawType(name);
