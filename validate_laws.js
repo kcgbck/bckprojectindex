@@ -1,27 +1,9 @@
 const fs = require('fs');
 const path = require('path');
 
-// 1. update_laws.js에서 LAW_LIST 로드
-const updateScriptPath = path.join(__dirname, 'update_laws.js');
-if (!fs.existsSync(updateScriptPath)) {
-  console.error('[FAIL] update_laws.js 파일을 찾을 수 없습니다.');
-  process.exit(1);
-}
-
-const updateScript = fs.readFileSync(updateScriptPath, 'utf8');
-const match = updateScript.match(/const LAW_LIST = (\[[\s\S]*?\n\]);/);
-if (!match) {
-  console.error('[FAIL] update_laws.js에서 LAW_LIST를 파싱할 수 없습니다.');
-  process.exit(1);
-}
-
-let LAW_LIST;
-try {
-  LAW_LIST = eval(match[1]);
-} catch (e) {
-  console.error('[FAIL] LAW_LIST 평가 실패:', e.message);
-  process.exit(1);
-}
+const { isDeepStrictEqual } = require('node:util');
+const { registry: LAW_LIST, sourceFields } = require('./law_source.cjs');
+const dataDir = process.argv[2] ? path.resolve(process.argv[2]) : __dirname;
 
 console.log(`=== [법령 데이터 무결성 검증 시작] (총 ${LAW_LIST.length}개 대상) ===\n`);
 
@@ -29,39 +11,6 @@ console.log(`=== [법령 데이터 무결성 검증 시작] (총 ${LAW_LIST.leng
 function normalizeTitle(title) {
   if (!title) return '';
   return title.replace(/\s+/g, '').replace(/[\(\)\[\]\{\}\·\ㆍ]/g, '').trim();
-}
-
-function extractLawTitle(data) {
-  if (!data) return '';
-  const raw = data.raw_data || data.raw || data;
-  if (raw.Law && raw.Law.기본정보 && raw.Law.기본정보.법령명_한글) {
-    return raw.Law.기본정보.법령명_한글;
-  }
-  if (raw['법령'] && raw['법령'].기본정보 && raw['법령'].기본정보.법령명_한글) {
-    return raw['법령'].기본정보.법령명_한글;
-  }
-  if (raw.AdmRulService && raw.AdmRulService.행정규칙기본정보 && raw.AdmRulService.행정규칙기본정보.행정규칙명) {
-    return raw.AdmRulService.행정규칙기본정보.행정규칙명;
-  }
-  if (raw.OrdinService && raw.OrdinService.자치법규기본정보 && raw.OrdinService.자치법규기본정보.자치법규명) {
-    return raw.OrdinService.자치법규기본정보.자치법규명;
-  }
-  if (raw.OrdinService && raw.OrdinService.기본정보 && raw.OrdinService.기본정보.자치법규명) {
-    return raw.OrdinService.기본정보.자치법규명;
-  }
-  if (raw.ordin && raw.ordin.기본정보 && raw.ordin.기본정보.자치법규명) {
-    return raw.ordin.기본정보.자치법규명;
-  }
-  if (raw.ordin && raw.ordin.자치법규기본정보 && raw.ordin.자치법규기본정보.자치법규명) {
-    return raw.ordin.자치법규기본정보.자치법규명;
-  }
-  if (raw['자치법규'] && raw['자치법규'].기본정보 && raw['자치법규'].기본정보.자치법규명) {
-    return raw['자치법규'].기본정보.자치법규명;
-  }
-  if (data.title) {
-    return data.title;
-  }
-  return '';
 }
 
 function classifyLawType(name) {
@@ -99,21 +48,29 @@ for (const item of LAW_LIST) {
 }
 
 // 2. laws_data.json 로드 및 인덱싱
-const jsonPath = path.join(__dirname, 'laws_data.json');
+const jsonPath = path.join(dataDir, 'laws_data.json');
 const jsonMap = new Map();
+const legacyMap = new Map();
+let batchTime;
 
 if (fs.existsSync(jsonPath)) {
   try {
     const rawJson = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+    batchTime = rawJson.metadata?.latestVersion;
     const entries = Array.isArray(rawJson.data) 
       ? rawJson.data 
       : (rawJson.data ? Object.values(rawJson.data) : Object.values(rawJson));
 
     for (const entry of entries) {
       if (entry && entry.title) {
+        if (jsonMap.has(normalizeTitle(entry.title)) || legacyMap.has(entry.id)) {
+          throw new Error('중복된 법령명 또는 기존 조회 키: ' + entry.title);
+        }
+        legacyMap.set(entry.id, entry);
         jsonMap.set(normalizeTitle(entry.title), entry);
       }
     }
+    if (entries.length !== LAW_LIST.length) throw new Error('등록 목록과 배치 건수 불일치');
     console.log(`[OK] laws_data.json 로드 성공 (등록 법령 수: ${jsonMap.size})`);
   } catch (e) {
     console.error(`[FAIL] laws_data.json 파싱 실패: ${e.message}`);
@@ -125,7 +82,7 @@ if (fs.existsSync(jsonPath)) {
 }
 
 // 3. laws_txt 폴더 검증
-const txtDir = path.join(__dirname, 'laws_txt');
+const txtDir = path.join(dataDir, 'laws_txt');
 if (!fs.existsSync(txtDir)) {
   console.error('[FAIL] laws_txt 폴더가 존재하지 않습니다.');
   hasError = true;
@@ -141,14 +98,21 @@ for (const item of LAW_LIST) {
     stats.jsonMissing++;
     hasError = true;
   } else {
-    const actualTitle = extractLawTitle(lawEntry);
-    const normActual = normalizeTitle(actualTitle);
-    if (!normActual.includes(normExpected) && !normExpected.includes(normActual)) {
-      console.error(`  ❌ [JSON 불일치] '${item.name}' -> 실제 반환 법령명: '${actualTitle}'`);
+    try {
+      const fields = sourceFields(item, lawEntry.raw_data, batchTime);
+      if (fields.source_key.startsWith('admrul:') &&
+          lawEntry.raw_data.AdmRulService.행정규칙기본정보.현행여부 !== 'Y') {
+        throw new Error('현행으로 확인되지 않은 행정규칙');
+      }
+      if (legacyMap.get(item.legacy_id) !== lawEntry || lawEntry.title !== item.name ||
+          Object.entries(fields).some(([field, value]) => lawEntry[field] !== value)) {
+        throw new Error('기존 조회 키 또는 원천 ID·버전·시행일 불일치');
+      }
+      stats.jsonMatched++;
+    } catch (error) {
+      console.error('  ❌ [JSON 불일치]', item.name, error.message);
       stats.jsonMismatch++;
       hasError = true;
-    } else {
-      stats.jsonMatched++;
     }
   }
 
@@ -165,15 +129,14 @@ for (const item of LAW_LIST) {
       stats.txtMismatch++;
       hasError = true;
     } else {
-      const content = fs.readFileSync(txtPath, 'utf8');
-      const firstLine = content.split('\n')[0] || '';
-      const normFirstLine = normalizeTitle(firstLine);
-      if (!normFirstLine.includes(normExpected) && !normExpected.includes(normFirstLine)) {
-        console.error(`  ❌ [TXT 제목 불일치] '${item.name}.txt' 1행 제목: '${firstLine.trim()}'`);
+      try {
+        const raw = JSON.parse(fs.readFileSync(txtPath, 'utf8'));
+        if (!isDeepStrictEqual(raw, lawEntry?.raw_data)) throw new Error('통합 원문과 TXT 내용 불일치');
+        stats.txtMatched++;
+      } catch (error) {
+        console.error('  ❌ [TXT 불일치]', item.name, error.message);
         stats.txtMismatch++;
         hasError = true;
-      } else {
-        stats.txtMatched++;
       }
     }
   }

@@ -23,18 +23,7 @@ if (!fs.existsSync(outDir)) {
   }
 }
 
-// update_laws.js에서 LAW_LIST 로드
-const updateScriptPath = path.join(__dirname, 'update_laws.js');
-const updateScript = fs.readFileSync(updateScriptPath, 'utf8');
-const match = updateScript.match(/const LAW_LIST = (\[[\s\S]*?\n\]);/);
-let LAW_LIST = [];
-if (match) {
-  try {
-    LAW_LIST = eval(match[1]);
-  } catch (e) {
-    console.warn('[WARN] LAW_LIST 평가 실패:', e.message);
-  }
-}
+const LAW_LIST = require('./config/law_registry.json');
 
 function classifyLawType(name) {
   const norm = name.trim();

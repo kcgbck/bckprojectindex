@@ -4,6 +4,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const os = require('node:os');
 const { spawnSync } = require('node:child_process');
+const assert = require('node:assert/strict');
 const { validateBatch, deepEqual, sanitizeLawName } = require('./validate_batch_publication.cjs');
 
 function runTestHarness() {
@@ -412,30 +413,17 @@ function runTestHarness() {
             }
             const yamlText = fs.readFileSync(workflowPath, 'utf8');
 
-            // 1. run_update 스텝에서 update_laws.js 실행 후 동일 스텝 내에서 validate_batch_publication.cjs 실행
-            if (!yamlText.includes('node update_laws.js') || !yamlText.includes('node validate_batch_publication.cjs')) {
-                throw new Error('run_update 스텝에 update_laws.js와 validate_batch_publication.cjs 실행이 포함되지 않았습니다.');
-            }
-
-            // 2. Commit 스텝 조건이 if: success() && steps.run_update.outcome == 'success'
-            if (!yamlText.includes("if: success() && steps.run_update.outcome == 'success'")) {
-                throw new Error("Commit 스텝의 조건이 if: success() && steps.run_update.outcome == 'success' 가 아닙니다.");
-            }
-
-            // 3. git add 대상 보존
-            if (!yamlText.includes('git add laws_data.json laws_txt/ laws_fetch_failures.json')) {
-                throw new Error('git add 명령에 laws_fetch_failures.json 삭제 추적이 포함되지 않았습니다.');
-            }
-
-            // 4. 실패 진단 artifact 업로드는 if: failure() 보존
-            if (!yamlText.includes('if: failure()')) {
-                throw new Error('실패 진단 파일 보관 스텝(if: failure())이 보존되지 않았습니다.');
-            }
-
-            // 5. 이슈 생성은 if: always() 보존
-            if (!yamlText.includes('if: always()')) {
-                throw new Error('이슈 생성 스텝(if: always())이 보존되지 않았습니다.');
-            }
+            assert.match(yamlText, /id: run_update[\s\S]*?node "\$source_dir\/update_laws\.js"[\s\S]*?node "\$source_dir\/validate_batch_publication\.cjs"[\s\S]*?node "\$source_dir\/validate_laws\.js"/);
+            assert.match(yamlText, /id: publish\s+if: success\(\) && steps\.run_update\.outcome == 'success'/);
+            assert.match(yamlText, /git add -- laws_data\.json laws_txt\//);
+            assert.match(yamlText, /NotebookLM용 통합 법령집 생성\s+if: success\(\) && steps\.publish\.outcome == 'success'/);
+            assert.match(yamlText, /PUBLISHED_SHA: \$\{\{ steps\.publish\.outputs\.sha \}\}/);
+            assert.match(yamlText, /if: failure\(\)/);
+            assert.doesNotMatch(yamlText, /rclone|RCLONE_CONFIG|GDRIVE_DIR|if: always\(\)/i);
+            const localBatch = fs.readFileSync(path.join(__dirname, 'run.bat'), 'utf8');
+            assert.match(localBatch, /node validate_batch_publication\.cjs \|\| exit \/b 1/);
+            assert.match(localBatch, /node validate_laws\.js/);
+            assert.doesNotMatch(localBatch, /\bgit\b|update_laws\.js|last_run\.txt/i);
         });
 
         test('11. 미등록 TXT가 집계본 밖에서 공개되지 않음', () => {
@@ -456,16 +444,51 @@ function runTestHarness() {
         });
 
         test('14. 실제 commit 단계 shell의 무변경·commit·push 오류 전파 (모의 git)', () => {
-            const assert=require('node:assert/strict');
             const text=fs.readFileSync(path.join(__dirname,'.github/workflows/update.yml'),'utf8').replace(/\r\n/g,'\n');
-            const step=text.split('      - name: 만들어진 파일들을 GitHub에 저장(Commit)')[1].split('\n      #')[0];
-            const command=step.split('        run: |\n')[1].split('\n').map(l=>l.startsWith('          ')?l.slice(10):l).join('\n');
-            const mock='git() { case "$1" in config|add) return 0;; diff) return "$DIFF_RC";; commit) echo MOCK_COMMIT; return "$COMMIT_RC";; push) echo MOCK_PUSH; return "$PUSH_RC";; *) return 97;; esac; }\nset -e\n';
-            const shell=path.join(tempRoot,'publication-mock.sh');fs.writeFileSync(shell,mock+command);
-            const bash=process.platform==='win32'?'C:/Program Files/Git/bin/bash.exe':'bash';
-            for(const c of [{diff:0,commit:0,push:0,exit:0,c:false,p:false},{diff:1,commit:0,push:0,exit:0,c:true,p:true},{diff:1,commit:9,push:0,exit:9,c:true,p:false},{diff:2,commit:0,push:0,exit:2,c:false,p:false},{diff:1,commit:0,push:7,exit:7,c:true,p:true}]){
-                const r=spawnSync(bash,[shell.replace(/\\/g,'/')],{encoding:'utf8',env:{...process.env,DIFF_RC:String(c.diff),COMMIT_RC:String(c.commit),PUSH_RC:String(c.push)}});
-                assert.equal(r.status,c.exit,r.stderr);assert.equal(r.stdout.includes('MOCK_COMMIT'),c.c);assert.equal(r.stdout.includes('MOCK_PUSH'),c.p);
+            const step = text.match(/^ {6}- name: 만들어진 파일들을 GitHub에 저장\(Commit\)\n((?:^ {8}.*\n|^\n)+)/m);
+            assert.ok(step);
+            const command = step[1].split('        run: |\n')[1].split('\n')
+                .map(line => line.slice(10)).join('\n');
+            const mock = [
+                'git() { case "$1" in config|add) return 0;; diff) return "$DIFF_RC";; commit) echo MOCK_COMMIT; return "$COMMIT_RC";; push) echo MOCK_PUSH; return "$PUSH_RC";; rev-parse) echo published;; ls-remote) printf "%s\\trefs/heads/main\\n" "$REMOTE_SHA";; *) return 97;; esac; }',
+                'cp() { return 0; }',
+                'node() { return "$VALIDATE_RC"; }',
+                'set -e',
+                '',
+            ].join('\n');
+            const shell = path.join(tempRoot, 'publication-mock.sh');
+            const output = path.join(tempRoot, 'publication-output');
+            fs.writeFileSync(shell, mock + command);
+            const bash = process.platform === 'win32' ? 'C:/Program Files/Git/bin/bash.exe' : 'bash';
+            const cases = [
+                { diff: 0, published: true },
+                { diff: 1, committed: true, pushed: true, published: true },
+                { diff: 1, commitError: 9, committed: true, exit: 9 },
+                { diff: 2, exit: 2 },
+                { diff: 1, pushError: 7, committed: true, pushed: true, exit: 7 },
+                { diff: 0, remoteSha: 'other', exit: 1 },
+                { validateError: 12, exit: 12 },
+            ];
+            for (const scenario of cases) {
+                fs.writeFileSync(output, '');
+                const result = spawnSync(bash, [shell.replace(/\\/g, '/')], {
+                    encoding: 'utf8',
+                    env: {
+                        ...process.env,
+                        RUNNER_TEMP: tempRoot,
+                        GITHUB_OUTPUT: output.replace(/\\/g, '/'),
+                        GITHUB_STEP_SUMMARY: output.replace(/\\/g, '/'),
+                        DIFF_RC: String(scenario.diff ?? 0),
+                        COMMIT_RC: String(scenario.commitError ?? 0),
+                        PUSH_RC: String(scenario.pushError ?? 0),
+                        VALIDATE_RC: String(scenario.validateError ?? 0),
+                        REMOTE_SHA: scenario.remoteSha ?? 'published',
+                    },
+                });
+                assert.equal(result.status, scenario.exit ?? 0, result.stderr);
+                assert.equal(result.stdout.includes('MOCK_COMMIT'), Boolean(scenario.committed));
+                assert.equal(result.stdout.includes('MOCK_PUSH'), Boolean(scenario.pushed));
+                assert.equal(fs.readFileSync(output, 'utf8').includes('sha=published'), Boolean(scenario.published));
             }
         });
 

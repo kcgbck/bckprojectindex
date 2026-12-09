@@ -2,6 +2,9 @@ import fs from 'node:fs';
 import dns from 'node:dns/promises';
 import https from 'node:https';
 import os from 'node:os';
+import source from './law_source.cjs';
+
+const { registry: LAW_LIST, fetchCurrentSource } = source;
 
 const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
@@ -185,24 +188,6 @@ function explanationForCategory(category, status = null) {
         NETWORK_OR_UNKNOWN: 'HTTP 응답을 받지 못했으나 세부 네트워크 오류 코드가 충분하지 않습니다. error.cause와 TLS 진단 결과를 확인해야 합니다.',
     };
     return map[category] ?? '분류되지 않은 오류입니다.';
-}
-
-function extractLawTitle(data) {
-    if (data?.Law?.기본정보?.법령명_한글) return data.Law.기본정보.법령명_한글;
-    if (data?.법령?.기본정보?.법령명_한글) return data.법령.기본정보.법령명_한글;
-    if (data?.AdmRulService?.행정규칙기본정보?.행정규칙명) return data.AdmRulService.행정규칙기본정보.행정규칙명;
-    if (data?.EngLaw?.기본정보?.법령명_한글) return data.EngLaw.기본정보.법령명_한글;
-    if (data?.OrdinService?.자치법규기본정보?.자치법규명) return data.OrdinService.자치법규기본정보.자치법규명;
-    if (data?.OrdinService?.기본정보?.자치법규명) return data.OrdinService.기본정보.자치법규명;
-    if (data?.ordin?.기본정보?.자치법규명) return data.ordin.기본정보.자치법규명;
-    if (data?.ordin?.자치법규기본정보?.자치법규명) return data.ordin.자치법규기본정보.자치법규명;
-    if (data?.자치법규?.기본정보?.자치법규명) return data.자치법규.기본정보.자치법규명;
-    if (data?.자치법규?.자치법규기본정보?.자치법규명) return data.자치법규.자치법규기본정보.자치법규명;
-    return null;
-}
-
-function normalizeTitle(s) {
-    return (s || '').replace(/[\(\)\[\]\{\}\·\ㆍ\s]/g, '').trim();
 }
 
 function classifyLawType(title, rawData) {
@@ -610,15 +595,7 @@ async function main() {
 
         for (const item of chunk) {
             try {
-                const { data } = await fetchJsonWithRetry(item);
-
-                // 법령명 일치 여부 자동 교차 검증 (오타/오매핑 덮어쓰기 방지)
-                const actualTitle = extractLawTitle(data);
-                if (actualTitle && normalizeTitle(actualTitle) !== normalizeTitle(item.name)) {
-                    throw new Error(`법령명 불일치 오류: 설정명="${item.name}", 실제 응답 법령명="${actualTitle}" (API URL ID 오타 확인 필요)`);
-                }
-
-                const basicInfo = data.Law?.기본정보 || data.EngLaw?.기본정보 || data.AdmRulService?.행정규칙기본정보 || data.OrdinService?.자치법규기본정보 || data.OrdinService?.기본정보 || data.ordin?.기본정보 || data.ordin?.자치법규기본정보 || data.자치법규?.기본정보 || data;
+                const { data, fields } = await fetchCurrentSource(item, fetchJsonWithRetry, startedAt);
                 const lawCategory = classifyLawType(item.name, data);
 
                 // 1. 개별 txt 파일로 저장 (개별 저장 유지)
@@ -627,11 +604,10 @@ async function main() {
 
                 // 2. 통합 방식: laws_data.json 저장을 위해 updatedLaws 배열에 추가
                 updatedLaws.push({
-                    id: basicInfo?.법령ID || basicInfo?.행정규칙일련번호 || basicInfo?.자치법규일련번호 || basicInfo?.자치법규ID || basicInfo?.mst || basicInfo?.engLawId || `law_${item.no}`,
+                    ...fields,
                     title: item.name,
                     category: lawCategory,
                     raw_data: data,
-                    lastUpdated: basicInfo?.시행일자 || basicInfo?.발령일자 || basicInfo?.공포일자 || basicInfo?.enfDt || new Date().toISOString().split('T')[0],
                 });
 
                 console.log(`[성공] [${lawCategory}] ${item.name} -> 개별 txt 및 통합 객체 생성`);
@@ -773,176 +749,6 @@ async function main() {
     }
 }
 
-
-const LAW_LIST = [
-    { no: 1,  name: "낚시 관리 및 육성법",                                      api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=011350&type=JSON" },
-    { no: 2,  name: "낚시 관리 및 육성법 시행규칙",                              api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=011698&type=JSON" },
-    { no: 3,  name: "낚시 관리 및 육성법 시행령",                                api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=011692&type=JSON" },
-    { no: 4,  name: "선박안전 조업규칙",                                          api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=007458&type=JSON" },
-    { no: 5,  name: "선박안전법",                                                 api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=001742&type=JSON" },
-    { no: 6,  name: "선박안전법 시행규칙",                                        api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=007456&type=JSON" },
-    { no: 7,  name: "선박안전법 시행령",                                          api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=003907&type=JSON" },
-    { no: 8,  name: "선박의 입항 및 출항 등에 관한 법률",                        api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=012248&type=JSON" },
-    { no: 9,  name: "선박의 입항 및 출항 등에 관한 법률 시행규칙",               api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=012344&type=JSON" },
-    { no: 10, name: "선박의 입항 및 출항 등에 관한 법률 시행령",                 api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=012339&type=JSON" },
-    { no: 11, name: "선박직원법",                                                 api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=001739&type=JSON" },
-    { no: 12, name: "선박직원법 시행규칙",                                        api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=007464&type=JSON" },
-    { no: 13, name: "선박직원법 시행령",                                          api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=003916&type=JSON" },
-    { no: 14, name: "선원법",                                                     api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=001740&type=JSON" },
-    { no: 15, name: "선원법 시행규칙",                                            api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=007473&type=JSON" },
-    { no: 16, name: "선원법 시행령",                                              api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=003922&type=JSON" },
-    { no: 17, name: "수산업법",                                                   api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=001486&type=JSON" },
-    { no: 18, name: "수산업법 시행규칙",                                          api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=014396&type=JSON" },
-    { no: 19, name: "수산업법 시행령",                                            api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=004019&type=JSON" },
-    { no: 20, name: "수산자원관리법",                                             api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=010965&type=JSON" },
-    { no: 21, name: "수산자원관리법 시행규칙",                                    api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=011207&type=JSON" },
-    { no: 22, name: "수산자원관리법 시행령",                                      api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=011189&type=JSON" },
-    { no: 23, name: "수상레저안전법",                                             api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=001988&type=JSON" },
-    { no: 24, name: "수상레저안전법 시행규칙",                                    api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=007562&type=JSON" },
-    { no: 25, name: "수상레저안전법 시행령",                                      api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=004026&type=JSON" },
-    { no: 26, name: "수중레저활동의 안전 및 활성화 등에 관한 법률",              api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=012568&type=JSON" },
-    { no: 27, name: "수중레저활동의 안전 및 활성화 등에 관한 법률 시행규칙",     api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=012884&type=JSON" },
-    { no: 28, name: "수중레저활동의 안전 및 활성화 등에 관한 법률 시행령",       api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=012870&type=JSON" },
-    { no: 29, name: "어선법",                                                     api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=001483&type=JSON" },
-    { no: 30, name: "어선법 시행규칙",                                            api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=007684&type=JSON" },
-    { no: 31, name: "어선법 시행령",                                              api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=004157&type=JSON" },
-    { no: 32, name: "어선안전조업 및 어선원의 안전ㆍ보건 증진 등에 관한 법률",   api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=013575&type=JSON" },
-    { no: 33, name: "어선안전조업 및 어선원의 안전ㆍ보건 증진 등에 관한 법률 시행규칙", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=013852&type=JSON" },
-    { no: 34, name: "어선안전조업 및 어선원의 안전ㆍ보건 증진 등에 관한 법률 시행령",   api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=013840&type=JSON" },
-    { no: 35, name: "어촌·어항법",                                                api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=009943&type=JSON" },
-    { no: 36, name: "어촌·어항법 시행규칙",                                       api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=010070&type=JSON" },
-    { no: 37, name: "어촌·어항법 시행령",                                         api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=010083&type=JSON" },
-    { no: 38, name: "해사안전기본법",                                             api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=000058&type=JSON" },
-    { no: 39, name: "해사안전기본법 시행규칙",                                    api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=008667&type=JSON" },
-    { no: 40, name: "해사안전기본법 시행령",                                      api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=005570&type=JSON" },
-    { no: 41, name: "해양경비법",                                                 api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=011562&type=JSON" },
-    { no: 42, name: "해양경비법 시행규칙",                                        api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=011677&type=JSON" },
-    { no: 43, name: "해양경비법 시행령",                                          api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=011674&type=JSON" },
-    { no: 44, name: "해양환경관리법",                                             api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=010379&type=JSON" },
-    { no: 45, name: "해양환경관리법 시행규칙",                                    api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=010636&type=JSON" },
-    { no: 46, name: "해양환경관리법 시행령",                                      api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=010632&type=JSON" },
-    { no: 47, name: "수상에서의 수색ㆍ구조 등에 관한 법률",                      api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=977&type=JSON" },
-    { no: 48, name: "수상에서의 수색ㆍ구조 등에 관한 법률 시행령",               api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=3997&type=JSON" },
-    { no: 49, name: "수상에서의 수색ㆍ구조 등에 관한 법률 시행규칙",             api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=7528&type=JSON" },
-    { no: 50, name: "수상레저기구의 등록 및 검사에 관한 법률",                   api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=14294&type=JSON" },
-    { no: 51, name: "수상레저기구의 등록 및 검사에 관한 법률 시행령",            api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=14451&type=JSON" },
-    { no: 52, name: "수상레저기구의 등록 및 검사에 관한 법률 시행규칙",          api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=14470&type=JSON" },
-    { no: 53, name: "내수면 수상레저활동 안전관리 지원 규칙",                    api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000225134&type=JSON" },
-    { no: 54, name: "동력수상레저기구 안전검사 기준",                             api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000225688&type=JSON" },
-    { no: 55, name: "수상레저기구의 종류에 관한 고시",                            api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000249996&type=JSON" },
-    { no: 56, name: "수상레저안전업무 처리규칙",                                  api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000249826&type=JSON" },
-    { no: 57, name: "전기추진 동력수상레저기구 설비기준",                         api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000237242&type=JSON" },
-    { no: 58, name: "해양사고의 조사 및 심판에 관한 법률의 적용대상이 아닌 수상레저기구", api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000262268&type=JSON" },
-    { no: 59, name: "수중레저 안전관리규정",                                      api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000261918&type=JSON" },
-    { no: 60, name: "수중형 체험활동 안전관리요원 자격 인정단체 지정에 관한 지침", api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000275576&type=JSON" },
-    { no: 61, name: "불법 외국선박 나포 포상금 지급에 관한 규정",                api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000246764&type=JSON" },
-    { no: 62, name: "불법조업 외국어선 사법처리 절차 등에 관한 규칙",            api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000181898&type=JSON" },
-    { no: 63, name: "선박패스(V-Pass) 장치 등의 설치기준 및 운영 등에 관한 고시", api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000264514&type=JSON" },
-    { no: 64, name: "수상레저사업장 종사 래프팅가이드 자격관리 규칙",            api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000272918&type=JSON" },
-    { no: 65, name: "수색구조수당 지급 규칙",                                     api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000188479&type=JSON" },
-    { no: 66, name: "어선 출입항신고 관리 규칙",                                  api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000192325&type=JSON" },
-    { no: 67, name: "연안사고 안전관리규정",                                      api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000251878&type=JSON" },
-    { no: 68, name: "연안안전지킴이 운영규칙",                                    api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000275534&type=JSON" },
-    { no: 69, name: "연안체험활동 안전교육 운영에 관한 규칙",                    api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000215085&type=JSON" },
-    { no: 70, name: "공유수면 관리 및 매립에 관한 법률",                         api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=011186&type=JSON" },
-    { no: 71, name: "공유수면 관리 및 매립에 관한 법률 시행령",                  api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=011293&type=JSON" },
-    { no: 72, name: "공유수면 관리 및 매립에 관한 법률 시행규칙",                api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=011295&type=JSON" },
-    { no: 73, name: "마리나항만의 조성 및 관리 등에 관한 법률",                  api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=011016&type=JSON" },
-    { no: 74, name: "마리나항만의 조성 및 관리 등에 관한 법률 시행령",           api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=011115&type=JSON" },
-    { no: 75, name: "마리나항만의 조성 및 관리 등에 관한 법률 시행규칙",         api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=011114&type=JSON" },
-    { no: 76, name: "항만법",                                                     api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=001737&type=JSON" },
-    { no: 77, name: "항만법 시행령",                                              api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=005528&type=JSON" },
-    { no: 78, name: "항만법 시행규칙",                                            api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=008651&type=JSON" },
-    { no: 79, name: "자연유산의 보존 및 활용에 관한 법률",                       api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=014410&type=JSON" },
-    { no: 80, name: "자연유산의 보존 및 활용에 관한 법률 시행령",                api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=014653&type=JSON" },
-    { no: 81, name: "자연유산의 보존 및 활용에 관한 법률 시행규칙",              api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=014669&type=JSON" },
-    { no: 82, name: "경범죄 처벌법",                                              api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=1674&type=JSON" },
-    { no: 83, name: "경범죄 처벌법 시행령",                                       api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=2144&type=JSON" },
-    { no: 84, name: "경범죄 처벌법 시행규칙",                                     api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=6220&type=JSON" },
-    { no: 85, name: "해상교통안전법",                                             api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=014483&type=JSON" },
-    { no: 86, name: "해상교통안전법 시행령",                                      api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=014593&type=JSON" },
-    { no: 87, name: "해상교통안전법 시행규칙",                                    api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=014619&type=JSON" },
-    { no: 88,  name: "유선 및 도선 사업법",                                      api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=1015&type=JSON" },
-    { no: 89,  name: "유선 및 도선 사업법 시행령",                                api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=4379&type=JSON" },
-    { no: 90,  name: "유선 및 도선 사업법 시행규칙",                              api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=7831&type=JSON" },
-    { no: 91,  name: "수산관계법령 위반행위에 대한 행정처분의 기준과 절차에 관한 규칙",       api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=7545&type=JSON" },
-    { no: 92,  name: "해수욕장의 이용 및 관리에 관한 법률",                                api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=12065&type=JSON" },
-    { no: 93,  name: "해수욕장의 이용 및 관리에 관한 법률 시행령",                          api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=12180&type=JSON" },
-    { no: 94,  name: "해수욕장의 이용 및 관리에 관한 법률 시행규칙",                        api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=12185&type=JSON" },
-    { no: 95,  name: "산업안전보건기준에 관한 규칙", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=007363&type=JSON" },
-    { no: 96,  name: "산업안전보건법", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=001766&type=JSON" },
-    { no: 97,  name: "산업안전보건법 시행령", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=003786&type=JSON" },
-    { no: 98,  name: "산업안전보건법 시행규칙", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=007364&type=JSON" },
-    { no: 99,  name: "출입국관리법", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=001707&type=JSON" },
-    { no: 100, name: "출입국관리법 시행령", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=005256&type=JSON" },
-    { no: 101, name: "출입국관리법 시행규칙", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=008494&type=JSON" },
-    { no: 102, name: "경찰관 직무집행법", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=000985&type=JSON" },
-    { no: 103, name: "경찰관 직무집행법 시행령", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=002199&type=JSON" },
-    { no: 104, name: "해양사고의 조사 및 심판에 관한 법률", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=000047&type=JSON" },
-    { no: 105, name: "해양사고의 조사 및 심판에 관한 법률 시행령", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=005551&type=JSON" },
-    { no: 106, name: "해양사고의 조사 및 심판에 관한 법률 시행규칙", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=008663&type=JSON" },
-    { no: 107, name: "연안사고 예방에 관한 법률", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=012049&type=JSON" },
-    { no: 108, name: "연안사고 예방에 관한 법률 시행령", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=012134&type=JSON" },
-    { no: 109, name: "연안사고 예방에 관한 법률 시행규칙", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=012137&type=JSON" },
-    { no: 110, name: "동해해양경찰서 테트라포드 출입통제구역 지정 고시", api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000263736&type=JSON" },
-    { no: 111, name: "(보령해양경찰서) 직언도 갯벌 인근 해역 출입통제구역 지정 공고", api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000273404&type=JSON" },
-    { no: 112, name: "(인천해양경찰서) 하나개해수욕장 갯벌 일부 출입통제 구역 고시", api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000248022&type=JSON" },
-    { no: 113, name: "(강릉해양경찰서) 수상레저활동 금지구역 지정 고시", api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000260854&type=JSON" },
-    { no: 114, name: "(군산해양경찰서) 수상레저활동 금지구역 지정 고시", api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000282952&type=JSON" },
-    { no: 115, name: "(동해해양경찰서) 수상레저활동 금지구역 지정 고시", api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000261840&type=JSON" },
-    { no: 116, name: "(목포해양경찰서) 수상레저활동 금지구역 지정 고시", api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000262082&type=JSON" },
-    { no: 117, name: "(보령해양경찰서) 수상레저활동 금지구역 지정 고시", api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000244118&type=JSON" },
-    { no: 118, name: "(부산해양경찰서) 수상레저활동 금지구역 지정 고시", api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000248176&type=JSON" },
-    { no: 119, name: "(부안해양경찰서) 수상레저활동 금지구역 지정 고시", api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000237508&type=JSON" },
-    { no: 120, name: "(사천해양경찰서) 수상레저활동 금지구역 지정 고시", api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000260990&type=JSON" },
-    { no: 121, name: "서귀포해양경찰서 수상레저활동 금지구역 지정 고시", api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000231428&type=JSON" },
-    { no: 122, name: "(속초해양경찰서) 수상레저활동 금지구역 지정 고시", api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000262888&type=JSON" },
-    { no: 123, name: "(여수해양경찰서) 수상레저활동 금지구역 지정 고시", api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000234070&type=JSON" },
-    { no: 124, name: "(완도해양경찰서) 수상레저활동 금지구역 지정 고시", api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000246304&type=JSON" },
-    { no: 125, name: "(울산해양경찰서) 수상레저활동금지구역 지정 고시", api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000219500&type=JSON" },
-    { no: 126, name: "(인천해양경찰서) 수상레저활동 금지구역 지정 고시", api: "https://www.law.go.kr/DRF/lawService.do?target=admrul&ID=2100000237324&type=JSON" },
-    { no: 127, name: "강원특별자치도 비어업인의 수산자원 포획·채취 관리 기준에 관한 조례", api: "https://www.law.go.kr/DRF/lawService.do?target=ordin&MST=1959885&type=JSON" },
-    { no: 128, name: "해양생태계의 보전 및 관리에 관한 법률", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=010298&type=JSON" },
-    { no: 129, name: "해양생태계의 보전 및 관리에 관한 법률 시행령", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=010419&type=JSON" },
-    { no: 130, name: "해양생태계의 보전 및 관리에 관한 법률 시행규칙", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=010423&type=JSON" },
-    { no: 131, name: "선박법", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=000068&type=JSON" },
-    { no: 132, name: "선박법 시행령", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=003904&type=JSON" },
-    { no: 133, name: "선박법 시행규칙", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=007449&type=JSON" },
-    { no: 134, name: "경찰공무원 등의 개인정보 처리에 관한 규정", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=014782&type=JSON" },
-    { no: 135, name: "경찰공무원법", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=001643&type=JSON" },
-    { no: 136, name: "경찰공무원 보건안전 및 복지 기본법", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=011558&type=JSON" },
-    { no: 137, name: "경찰공무원 보건안전 및 복지 기본법 시행령", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=011681&type=JSON" },
-    { no: 138, name: "경찰공무원 지급품에 관한 규칙", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=009173&type=JSON" },
-    { no: 139, name: "경찰착용기록장치 운영 등에 관한 규정", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=014703&type=JSON" },
-    { no: 140, name: "밀항단속법", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=001147&type=JSON" },
-    { no: 141, name: "선박교통관제에 관한 법률", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=013617&type=JSON" },
-    { no: 142, name: "선박교통관제에 관한 법률 시행령", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=013767&type=JSON" },
-    { no: 143, name: "선박교통관제에 관한 법률 시행규칙", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=013772&type=JSON" },
-    { no: 144, name: "자동차 등 특정동산 저당법", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=010946&type=JSON" },
-    { no: 145, name: "자동차 등 특정동산 저당법 시행령", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=011047&type=JSON" },
-    { no: 146, name: "재난 및 안전관리 기본법", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=009640&type=JSON" },
-    { no: 147, name: "재난 및 안전관리 기본법 시행령", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=009708&type=JSON" },
-    { no: 148, name: "재난 및 안전관리 기본법 시행규칙", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=009717&type=JSON" },
-    { no: 149, name: "해양경찰법", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=013566&type=JSON" },
-    { no: 150, name: "해양경찰법 제11조제5항 단서에 따른 긴급하고 중요한 사건의 범위 등에 관한 규정", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=014014&type=JSON" },
-    { no: 151, name: "해양경찰 분야 과학기술진흥에 관한 규정", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=013674&type=JSON" },
-    { no: 152, name: "해양경찰수사규칙", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=013977&type=JSON" },
-    { no: 153, name: "해양경찰위원회 규정", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=013673&type=JSON" },
-    { no: 154, name: "해양경찰장비 도입 및 관리에 관한 법률", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=014064&type=JSON" },
-    { no: 155, name: "해양경찰장비 도입 및 관리에 관한 법률 시행령", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=014265&type=JSON" },
-    { no: 156, name: "해양경찰장비 도입 및 관리에 관한 법률 시행규칙", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=014269&type=JSON" },
-    { no: 157, name: "해양경찰청과 그 소속기관 직제", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=012916&type=JSON" },
-    { no: 158, name: "해양경찰청과 그 소속기관 직제 시행규칙", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=012948&type=JSON" },
-    { no: 159, name: "해양경찰청 소속 경찰공무원 교육훈련규정", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=014123&type=JSON" },
-    { no: 160, name: "해양경찰청 소속 경찰공무원 복제에 관한 규칙", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=008669&type=JSON" },
-    { no: 161, name: "해양경찰청 소속 경찰공무원 임용에 관한 규정", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=011449&type=JSON" },
-    { no: 162, name: "해양경찰청 소속 경찰공무원 임용에 관한 규정 시행규칙", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=013803&type=JSON" },
-    { no: 163, name: "해양경찰청 소속 경찰공무원 특수지근무수당 지급규칙", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=006241&type=JSON" },
-    { no: 164, name: "해양에서 발생한 재난의 긴급구조활동 평가 및 긴급구조교육에 관한 규칙", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=014941&type=JSON" },
-    { no: 165, name: "해양재난구조대의 설치 및 운영에 관한 법률", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=014570&type=JSON" },
-    { no: 166, name: "해양재난구조대의 설치 및 운영에 관한 법률 시행령", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=014783&type=JSON" },
-    { no: 167, name: "해양재난구조대의 설치 및 운영에 관한 법률 시행규칙", api: "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=014805&type=JSON" },
-];
 
 main().catch((error) => {
     const details = errorToObject(error);
