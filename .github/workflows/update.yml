@@ -12,8 +12,37 @@ on:
         options:
           - stage2
           - live-v2
+          - publish-v2
       audit_id:
         description: Optional verification identifier
+        type: string
+        required: false
+      publication_source_run:
+        description: Run ID with the prepared public V2 artifact
+        type: string
+        required: false
+      publication_seed_sha:
+        description: SHA-256 of the public validation seed when no source run is supplied
+        type: string
+        required: false
+      publication_artifact:
+        description: Name of the prepared public V2 artifact
+        type: string
+        required: false
+      publication_base:
+        description: Trusted package base commit
+        type: string
+        required: false
+      publication_batch:
+        description: Trusted source batch SHA-256
+        type: string
+        required: false
+      publication_manifest:
+        description: Trusted public manifest SHA-256 from the prepare command
+        type: string
+        required: false
+      publication_previous:
+        description: Current publication branch commit, or empty on its first use
         type: string
         required: false
 
@@ -191,3 +220,90 @@ jobs:
         if: failure()
         run: |
           printf '%s\n' 'Live V2 validation failed. No production publication was attempted.' >> "$GITHUB_STEP_SUMMARY"
+
+  prepare-publication-artifact:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/codex/law-v2-publication' && inputs.phase == 'publish-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - name: Check out the publication input and verifier
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Require an exact artifact selection
+        if: inputs.publication_source_run != ''
+        env:
+          SOURCE_RUN: ${{ inputs.publication_source_run }}
+          ARTIFACT: ${{ inputs.publication_artifact }}
+        run: |
+          [[ "$SOURCE_RUN" =~ ^[1-9][0-9]*$ && -n "$ARTIFACT" ]]
+      - name: Download the prepared public package
+        if: inputs.publication_source_run != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: ${{ inputs.publication_artifact }}
+          run-id: ${{ inputs.publication_source_run }}
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/law-v2-public
+      - name: Unpack the pinned validation seed
+        if: inputs.publication_source_run == ''
+        env:
+          EXPECTED_SEED: ${{ inputs.publication_seed_sha }}
+        run: |
+          [[ "$EXPECTED_SEED" =~ ^[0-9a-f]{64}$ ]]
+          seed=verification/law-v2-public-seed.tar.gz
+          printf '%s  %s\n' "$EXPECTED_SEED" "$seed" | sha256sum --check --strict
+          mkdir "$RUNNER_TEMP/law-v2-public"
+          tar --extract --gzip --file "$seed" --directory "$RUNNER_TEMP/law-v2-public" \
+            --no-same-owner --no-same-permissions
+      - name: Verify the public files before artifact upload
+        env:
+          EXPECTED_BASE: ${{ inputs.publication_base }}
+          EXPECTED_BATCH: ${{ inputs.publication_batch }}
+          EXPECTED_MANIFEST: ${{ inputs.publication_manifest }}
+        run: |
+          python3 -B law_publication.py verify \
+            --package "$RUNNER_TEMP/law-v2-public" \
+            --expected-base "$EXPECTED_BASE" \
+            --expected-batch "$EXPECTED_BATCH" \
+            --expected-manifest "$EXPECTED_MANIFEST" >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload the verified public artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: law-v2-public-${{ github.run_id }}
+          path: ${{ runner.temp }}/law-v2-public/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 1
+
+  publish-v2:
+    needs: prepare-publication-artifact
+    if: github.ref == 'refs/heads/codex/law-v2-publication' && inputs.phase == 'publish-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    steps:
+      - name: Check out the publication code
+        uses: actions/checkout@v4
+      - name: Download this run's verified public artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: law-v2-public-${{ github.run_id }}
+          path: ${{ runner.temp }}/law-v2-candidate
+      - name: Publish the verified snapshot and pointer together
+        env:
+          EXPECTED_CURRENT: ${{ inputs.publication_previous }}
+          EXPECTED_BASE: ${{ inputs.publication_base }}
+          EXPECTED_BATCH: ${{ inputs.publication_batch }}
+          EXPECTED_MANIFEST: ${{ inputs.publication_manifest }}
+        run: |
+          python3 -B law_publication.py publish \
+            --package "$RUNNER_TEMP/law-v2-candidate" \
+            --expected-current "$EXPECTED_CURRENT" \
+            --expected-base "$EXPECTED_BASE" \
+            --expected-batch "$EXPECTED_BATCH" \
+            --expected-manifest "$EXPECTED_MANIFEST" >> "$GITHUB_STEP_SUMMARY"
