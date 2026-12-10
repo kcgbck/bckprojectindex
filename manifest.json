@@ -1,6 +1,13 @@
 {
+  "ancillary_provenance": {
+    "batch_sha256": "6a5380bbb9b54378b572a0db927b97538ac8f23fb362eaea50c19683515be77d",
+    "commit": "2389558e40786b64750961c8bbcfd1a830c2ce11",
+    "snapshot_id": "c4f85db2b572fb3b8097dfc4a6a8ec11808a6a2b0ce34027cc95cdd5d0236087"
+  },
   "base_commit": "a13c72269987309474b556c9b3870568519c5a9f",
-  "batch_sha256": "6a5380bbb9b54378b572a0db927b97538ac8f23fb362eaea50c19683515be77d",
+  "batch_sha256": "bb4c0576ab889def36bb5a5d94ae326f4afee56129a3d79b512c075b1366338a",
+  "captured_at": "2026-12-10T03:40:58.093000+00:00",
+  "collection_commit": "0964e89504a313794c8f27d34e92a07a6cfef780",
   "coverage": {
     "annexes": 2374,
     "attachment_kind_counts": {
@@ -37,8 +44,8 @@
       "sha256": "71f0ec34eeb9813d5854ea0aef1ffd813ea2d2c48df3dd2d5bf5f8f3ca0e5c92"
     },
     "change-events.json": {
-      "bytes": 94475,
-      "sha256": "618a6381e0696cece2887753c4d612f06132610cb94ed3a41fcbcfdfe9c9d47c"
+      "bytes": 3714,
+      "sha256": "4b12c0f13bdeeee2a1c4eab3942031741fa5f82cc12d5482119952677561dd6f"
     },
     "index.html": {
       "bytes": 695060,
@@ -73,8 +80,8 @@
       "sha256": "23d09594560f64a76abb9e103afb59aff21b9013bfcc0a14c41cf959c60709aa"
     },
     "laws_consolidated/03_시행규칙_통합본_04.txt": {
-      "bytes": 6208263,
-      "sha256": "568bcb29d47c5786662556fbfea9f0ca9e862a354f261968bbf3a37a23f5a85e"
+      "bytes": 6208261,
+      "sha256": "4224133cbe966d1fb6300f5196477fcfe82f756da2a5398a06081903268a974f"
     },
     "laws_consolidated/04_행정규칙_고시_훈령_통합본.txt": {
       "bytes": 182248,
@@ -85,8 +92,8 @@
       "sha256": "c9984f273ce8530566b8a273725125edf3aed7846dcaf66e04e7086e183469af"
     },
     "laws_data.json": {
-      "bytes": 48965830,
-      "sha256": "6a5380bbb9b54378b572a0db927b97538ac8f23fb362eaea50c19683515be77d"
+      "bytes": 48406751,
+      "sha256": "bb4c0576ab889def36bb5a5d94ae326f4afee56129a3d79b512c075b1366338a"
     },
     "laws_history/admrul/71484/2100000261918.json": {
       "bytes": 30580,
@@ -97,672 +104,672 @@
       "sha256": "de7f8151c8d4a25bb578da34f6d43becb2e2d8769ce355840b931f0d3aa91a22"
     },
     "laws_txt/(강릉해양경찰서) 수상레저활동 금지구역 지정 고시.txt": {
-      "bytes": 11918,
-      "sha256": "297356a84deba8159207d19168ee9a721b2742286d9634fe996c3d64c340840d"
+      "bytes": 11759,
+      "sha256": "826f855f096dcdb433b8ff210dc5b72bcba140c387f129f223c9aa192de30a6f"
     },
     "laws_txt/(군산해양경찰서) 수상레저활동 금지구역 지정 고시.txt": {
-      "bytes": 6737,
-      "sha256": "d69fc7bcc142c1bb67a46274d1e4c9ec064c134036300af8aafa3bc3f0b29679"
+      "bytes": 6618,
+      "sha256": "8c5676a50472feab51089413465f7b5d8269d52d73ad60d94d590e91d946e79a"
     },
     "laws_txt/(동해해양경찰서) 수상레저활동 금지구역 지정 고시.txt": {
-      "bytes": 4508,
-      "sha256": "e19524f621f2dba95f24ee703d9c21d8fd070aefaacc026f4c316ee9d765caed"
+      "bytes": 4436,
+      "sha256": "7649512447fd950cde47661383cc1ade15733d72955ae6e20328aff82e4a7d16"
     },
     "laws_txt/(목포해양경찰서) 수상레저활동 금지구역 지정 고시.txt": {
-      "bytes": 6729,
-      "sha256": "5f8bb819855bca673a1b37ef0ca5b840b35229a348aa67137a53f534aaef636b"
+      "bytes": 6580,
+      "sha256": "1e7698263758acf878df4f5396ec21c699e44051c9acfa4823a81c8b1bb54450"
     },
     "laws_txt/(보령해양경찰서) 수상레저활동 금지구역 지정 고시.txt": {
-      "bytes": 7290,
-      "sha256": "59529d98825fca696d2d0aa26d3bd48f376a7e19bef3289ebee9c9807c6ffb00"
+      "bytes": 7179,
+      "sha256": "40dee626e98104048aa62fbf7570427f56d851ca1edf13b150d634ed46bed564"
     },
     "laws_txt/(보령해양경찰서) 직언도 갯벌 인근 해역 출입통제구역 지정 공고.txt": {
-      "bytes": 2069,
-      "sha256": "0c42917438e017cfd81f38fadc82a204d10119f174d487a3adef46ef258bfca1"
+      "bytes": 2023,
+      "sha256": "878baee1caacb7fa8be3874090fabc8a3abb4c098f96edae63e8b6c98ac9a266"
     },
     "laws_txt/(부산해양경찰서) 수상레저활동 금지구역 지정 고시.txt": {
-      "bytes": 6166,
-      "sha256": "837c754ae22436b742a0092b445b9a501fb3bb67b89804ae74c8a2adbbb5aaf3"
+      "bytes": 6060,
+      "sha256": "3cdf210b34e47a25d66835641e4efb389856cc3a9143fd0c95d6efeca6ecafaa"
     },
     "laws_txt/(부안해양경찰서) 수상레저활동 금지구역 지정 고시.txt": {
-      "bytes": 2553,
-      "sha256": "0ad3e994e804bf7120d4328acedc05c6ee722d96dcce3e829730771bb8c1c478"
+      "bytes": 2495,
+      "sha256": "a5ce6ab7442aaf8ccc3f12c4ae49b89def051598a643494486ac40489952d3cc"
     },
     "laws_txt/(사천해양경찰서) 수상레저활동 금지구역 지정 고시.txt": {
-      "bytes": 4025,
-      "sha256": "804f788229cc7f23e52e404e2fec38a774709941abb1b488aa226e04dddf5dbd"
+      "bytes": 3940,
+      "sha256": "be99c961175868b7f92215196a85c33a07643224538d4a9c76aae8fc38591214"
     },
     "laws_txt/(속초해양경찰서) 수상레저활동 금지구역 지정 고시.txt": {
-      "bytes": 6356,
-      "sha256": "239c6127dc61aac11da8b19c635920a03fb47f5ef3b2b9b316211dfdbaabee26"
+      "bytes": 6240,
+      "sha256": "ae4339c3c879fceab9f1737b2faa3d0cbc7bd1c3b9a3ea1bb845974b43e725f4"
     },
     "laws_txt/(여수해양경찰서) 수상레저활동 금지구역 지정 고시.txt": {
-      "bytes": 6735,
-      "sha256": "be883649d1d7e0e195dacf8fdf1463f955ee6d45f40398cb31d35ff0e1ed9bba"
+      "bytes": 6603,
+      "sha256": "407b8107aa7e0acfec67a550ad7e7a69672f498859a32ae7c3583f477456da2b"
     },
     "laws_txt/(완도해양경찰서) 수상레저활동 금지구역 지정 고시.txt": {
-      "bytes": 2391,
-      "sha256": "55581b98a9c22aeacd7ad8f7a58dde8021e66406929e4a87329d4f1a5778c44b"
+      "bytes": 2339,
+      "sha256": "93081bceb799f5e804668e8d5f6d3dc03a38af7a657d718a797bcf62d22a1d3e"
     },
     "laws_txt/(울산해양경찰서) 수상레저활동금지구역 지정 고시.txt": {
-      "bytes": 5077,
-      "sha256": "70faa7f0d3a2607dd4ee280c6c7805e5f03a18016a5e10733a8b94f0c0c31c55"
+      "bytes": 4988,
+      "sha256": "2236be21539a9c7f68aa481ea99116bb7df01dc04c559e9c519cb5529a7cb5e1"
     },
     "laws_txt/(인천해양경찰서) 수상레저활동 금지구역 지정 고시.txt": {
-      "bytes": 6554,
-      "sha256": "b36412b94cfee57af119f78fbcc57c499b6f0f8ca7729b4776549d33843c48a5"
+      "bytes": 6438,
+      "sha256": "c9e43f6721d1355ea3aeaf065c4c7fe3193ef38df5d822810e926a62e77bcb6a"
     },
     "laws_txt/(인천해양경찰서) 하나개해수욕장 갯벌 일부 출입통제 구역 고시.txt": {
-      "bytes": 2333,
-      "sha256": "f97fffacf9fe31bbe3d6e36bd56c103c2e8a00e6be2123a5e14b641ef66fd0e0"
+      "bytes": 2284,
+      "sha256": "325a8606644ff8c92ae9abd10fb37b6708a1ff81627d30720473ba648e973fd4"
     },
     "laws_txt/강원특별자치도 비어업인의 수산자원 포획·채취 관리 기준에 관한 조례.txt": {
-      "bytes": 4490,
-      "sha256": "971f95ee35dc3d861eace4a11dad2e94041eb8305d720807afb801b172947dfb"
+      "bytes": 4437,
+      "sha256": "6f12e11e5fa0c150babd3e0fdd4f1dde60a4b73fca035dabdd51340f7b3c9a6d"
     },
     "laws_txt/경범죄 처벌법 시행규칙.txt": {
-      "bytes": 164262,
-      "sha256": "b81b81c34f05dbadb35d779e286140ff68259ddbcadff6e722ce7a50d0d66a8a"
+      "bytes": 162749,
+      "sha256": "dd7e6b1724bc5012a3c6817bdca0561c213a61ac06a7c0562482e4edebc38c0c"
     },
     "laws_txt/경범죄 처벌법 시행령.txt": {
-      "bytes": 56653,
-      "sha256": "d254c83cb203d7256963c435c9bc9eefab7540f3a906f00874feab20606c57fa"
+      "bytes": 55955,
+      "sha256": "3dc3f111d2ed00e08fbf3e57bc885c8d9e10a04b246ee4507957a82d8cd3721a"
     },
     "laws_txt/경범죄 처벌법.txt": {
-      "bytes": 41387,
-      "sha256": "456ecb894988b3761cc603a53d667acb77fce74d90c77dc49b69a65429f74e1f"
+      "bytes": 40720,
+      "sha256": "0766ff63cb5625a6d3efb1412c01ebbffc02799de3c88b0a51ae9b120c669e0e"
     },
     "laws_txt/경찰공무원 등의 개인정보 처리에 관한 규정.txt": {
-      "bytes": 8231,
-      "sha256": "3df75d92e9918440834a5a38acc14c7cb581e88b0f4b75a88d59da9cad2edf48"
+      "bytes": 8069,
+      "sha256": "b832ccafbef06fba672a52d4fc5e06fe3b138bd3eb0fb6b34375960913982fc0"
     },
     "laws_txt/경찰공무원 보건안전 및 복지 기본법 시행령.txt": {
-      "bytes": 56223,
-      "sha256": "20c2df524e8a08b127dac2dfb0bd90de245e09c990540695121ffa1ca35d4305"
+      "bytes": 55362,
+      "sha256": "235afb7fc5dd0f70493ce9773ff67da28f3370f85951d6a9f985e5731ee70feb"
     },
     "laws_txt/경찰공무원 보건안전 및 복지 기본법.txt": {
-      "bytes": 41221,
-      "sha256": "b69fe5fc4ddaa80d257d1433b16aa57f5d66d10bc4fe0f31ba18faf58f18234a"
+      "bytes": 40485,
+      "sha256": "2bc1fa3de896a4fa0acec450b92a4c1ee0380c26b3488225b6cd9d932623ec65"
     },
     "laws_txt/경찰공무원 지급품에 관한 규칙.txt": {
-      "bytes": 126542,
-      "sha256": "f127c6df8faddb63970b217616f7f5d35eaa5bd49371986b76c2fedf8da676f4"
+      "bytes": 125724,
+      "sha256": "0e8af59b8ea9fb81df9e1ab25ffeb3b2ad9edd8d48fabfbbf9439ca056c6bbd5"
     },
     "laws_txt/경찰공무원법.txt": {
-      "bytes": 79156,
-      "sha256": "bb2a42e59e8a1e9a16a64d2dadd37a866bd9a46ed210d27bf31c19611d219cf7"
+      "bytes": 77845,
+      "sha256": "136b97624d7ed81062554e5ca3e20fcbfe03175793f47a966190cf44f0459340"
     },
     "laws_txt/경찰관 직무집행법 시행령.txt": {
-      "bytes": 140133,
-      "sha256": "c4f11cb22fdedfd6a1117d8e0c25192e6e7449428b2358b79303c3360b850797"
+      "bytes": 138329,
+      "sha256": "a9afd51c59547fdb0991b4edc28a6357b756482ec6ff31b72b6b784c7bea7de4"
     },
     "laws_txt/경찰관 직무집행법.txt": {
-      "bytes": 75753,
-      "sha256": "4150384a9ca96da5a3d68c1784e46ef09894db63b29a2c00b3dcb7b0ee5fc26c"
+      "bytes": 74434,
+      "sha256": "4ee364e708e52264bdefe3b2a8b786bf327bc3cd5aada4ae80aa9f868a9790d6"
     },
     "laws_txt/경찰착용기록장치 운영 등에 관한 규정.txt": {
-      "bytes": 18448,
-      "sha256": "7237243892c8c0050675bf3fe1d38223e995e9a5cf115d4866bcca38cd0dd053"
+      "bytes": 18096,
+      "sha256": "3cde22efe4a22ca9684ba3ccdd6102a61bd3ac3b6357d3aebd1502ce21558f71"
     },
     "laws_txt/공유수면 관리 및 매립에 관한 법률 시행규칙.txt": {
-      "bytes": 690730,
-      "sha256": "0e3b02be8e71e1e3005a53a343c378f038957540703f8bcea27a5ed82049a2d2"
+      "bytes": 684704,
+      "sha256": "d389d0f8dd3552ec4cf34a39c8ebc046dff8dfc761665c1fe10afb07d4246865"
     },
     "laws_txt/공유수면 관리 및 매립에 관한 법률 시행령.txt": {
-      "bytes": 265371,
-      "sha256": "9aaea1dcdcf1bcddf968bb9cc661ef79c8741417f84be1658ba7e91749cb6d10"
+      "bytes": 261213,
+      "sha256": "f0a5b20183c2d167ce26b526c85a229b645c977e11c5d6b074f45a6b096ef3cd"
     },
     "laws_txt/공유수면 관리 및 매립에 관한 법률.txt": {
-      "bytes": 304828,
-      "sha256": "3d76d49d5c6e1f990eeab48b517d003f933036ff29420406b2ddb5eb02e02d60"
+      "bytes": 300880,
+      "sha256": "38d4c3e5f8cee96139448367b28b9a8fc027d3f70c85655cd566598bef796670"
     },
     "laws_txt/낚시 관리 및 육성법 시행규칙.txt": {
-      "bytes": 363010,
-      "sha256": "5983adf5ffb8fe19b1d4702d9d92ce97d09e28d82892a1431dedaa7a3341a88d"
+      "bytes": 359003,
+      "sha256": "7336684e479f3f43506e5f39048f8e7a74fd18a214a43336de2a229e42a7bbac"
     },
     "laws_txt/낚시 관리 및 육성법 시행령.txt": {
-      "bytes": 146272,
-      "sha256": "04ad5b4aaba2725cde01f3f47ccfeb53fedaaed6117d09f2358aee97ca395129"
+      "bytes": 144238,
+      "sha256": "38b40f348c164ff061611d562ca38abfe98d7867bc1ab830e6a6968894c3edb8"
     },
     "laws_txt/낚시 관리 및 육성법.txt": {
-      "bytes": 158165,
-      "sha256": "659ddd6da675e7533d5cf235f7e3692b4e8d4dabe44fab9a2124eb06029d3f65"
+      "bytes": 155419,
+      "sha256": "f632e19bdb6750e832b511f6c20c0b58fe4ec940c208bb4e3d5097c0dc6096d5"
     },
     "laws_txt/내수면 수상레저활동 안전관리 지원 규칙.txt": {
-      "bytes": 16683,
-      "sha256": "59779d10f9878f745b5925c54f02cc99485865a6717eab0477e35f0937813e56"
+      "bytes": 16530,
+      "sha256": "a5554a079807999d7330ec3b450435af1d39b4c5b9776fe33e16a5e189885ba9"
     },
     "laws_txt/동력수상레저기구 안전검사 기준.txt": {
-      "bytes": 350837,
-      "sha256": "3de2f3a56127a238fef811c1e12b2291ba79ec849b5b59b2f0f51eb0ee7f6068"
+      "bytes": 348550,
+      "sha256": "525d0f873250c56d3c812b03ca345e5438f3c7fe68ab058151fe7a92bd0035d8"
     },
     "laws_txt/동해해양경찰서 테트라포드 출입통제구역 지정 고시.txt": {
-      "bytes": 5164,
-      "sha256": "374eb065fc0a6669ae13444ff95c793c638e5f429af08fa5b93eaa224e2ac239"
+      "bytes": 5092,
+      "sha256": "e08421340dc21c4e7e52f46bd740705df6be9f6e1804e610194773db4988688f"
     },
     "laws_txt/마리나항만의 조성 및 관리 등에 관한 법률 시행규칙.txt": {
-      "bytes": 553807,
-      "sha256": "61e28e1c8c3c0fc7773c01449ca0d30e4b9e0fa4dce7145e21140e99d9b35478"
+      "bytes": 547858,
+      "sha256": "2a8279d5f637b609d22f39aff86172d28e4deca602bed68ef63e15c0da697d5c"
     },
     "laws_txt/마리나항만의 조성 및 관리 등에 관한 법률 시행령.txt": {
-      "bytes": 207368,
-      "sha256": "411ab07e847fa288d0f9daac3e2f714be8cf5ad302e3cd6bde1f4157e15c7b00"
+      "bytes": 203920,
+      "sha256": "2a9e47408d6f9b429d5e0ceeb4406462c50f72516edc5ebd4689f11c593c3daa"
     },
     "laws_txt/마리나항만의 조성 및 관리 등에 관한 법률.txt": {
-      "bytes": 167515,
-      "sha256": "a462cba5b81844cf48f157674d192aeac4daa210b7715f6943e05bec7efd86ec"
+      "bytes": 164678,
+      "sha256": "baeb7a91f8869db3dd075a37aa3887a65259f57a36df94649887cf62bd625f64"
     },
     "laws_txt/밀항단속법.txt": {
-      "bytes": 16633,
-      "sha256": "5a4204720246f5ba83b57a353af5f6d444b5960356cbe207c8a83053bc30b554"
+      "bytes": 16244,
+      "sha256": "c192692e6ea4e52e259a0d56a62fbfdb3b78606f1be800ee1366e270941373d3"
     },
     "laws_txt/불법 외국선박 나포 포상금 지급에 관한 규정.txt": {
-      "bytes": 33858,
-      "sha256": "c23159ab10e6d09a75d6641d5e5fb4086a8265306c0e2204dda1668420cd4ee3"
+      "bytes": 33543,
+      "sha256": "e706d4096a078fa5a9198a2dd5df3dd8b623b0d0546c994c8d56a58549eac3f9"
     },
     "laws_txt/불법조업 외국어선 사법처리 절차 등에 관한 규칙.txt": {
-      "bytes": 60924,
-      "sha256": "2de441120e2366a187345326780975229986c2a85d4faa7d33c2192a9ccbd05c"
+      "bytes": 60348,
+      "sha256": "12e16720e84ba10ff979114b817eaf7f6233563330664aef1241b619a622a376"
     },
     "laws_txt/산업안전보건기준에 관한 규칙.txt": {
-      "bytes": 1340792,
-      "sha256": "16a21a9f3299baf66599bf2dc3dd81415d25c8cb80bc9d43e00455c78c8927ed"
+      "bytes": 1317921,
+      "sha256": "7445e441574f3740d06ba85b064cc30b8d4c71ab423457865bf38bb288947426"
     },
     "laws_txt/산업안전보건법 시행규칙.txt": {
-      "bytes": 2728718,
-      "sha256": "51b235c2e012af27af6c89173beb12480b9d54002adb813a60e9deb0dd8ff3e7"
+      "bytes": 2702167,
+      "sha256": "95d0163ee5fb445762600a8ae478773982e3806aae4a1222fb422947936b04a7"
     },
     "laws_txt/산업안전보건법 시행령.txt": {
-      "bytes": 920051,
-      "sha256": "88117642544b0f19828f09c7834394409d5f8cadfcc87000ad1d28465642eb64"
+      "bytes": 909073,
+      "sha256": "ce89bc442c3ee90c71c34dc6b5b02aafeb13ccb0dff665c715bb36f2567391fb"
     },
     "laws_txt/산업안전보건법.txt": {
-      "bytes": 451981,
-      "sha256": "80a61b5a045bd16dc750ff760b3385c773afc615785a8a195f7332d253bc5f07"
+      "bytes": 444595,
+      "sha256": "c808fcea0fb64636922acb05d3a2560a2430a121ea21c6ee82fbb34ca6ede49e"
     },
     "laws_txt/서귀포해양경찰서 수상레저활동 금지구역 지정 고시.txt": {
-      "bytes": 6384,
-      "sha256": "d607bd0f8abcd43c779f4b6ffd77f4a51e77655e247cdf257058d84a3e575043"
+      "bytes": 6261,
+      "sha256": "cf0c93dd784668fc5eb73810ce774cb4f5cc55a16857c650e44b38e30a40c357"
     },
     "laws_txt/선박교통관제에 관한 법률 시행규칙.txt": {
-      "bytes": 68298,
-      "sha256": "395fc0fca22c637655bc305210086b780725a8b39cf894c046e11bf7ed88dc47"
+      "bytes": 67373,
+      "sha256": "4796b3e6241ff9cce4ecc6304fd2fb33ec84fae02ecc658c64e129174586ff69"
     },
     "laws_txt/선박교통관제에 관한 법률 시행령.txt": {
-      "bytes": 53008,
-      "sha256": "c9a6bf5665708216ff142f9e9e4f74ab1d84614fbd25eeeb1a32ab20c7746ee2"
+      "bytes": 52077,
+      "sha256": "2fe2ed26ebc71cad34d94247051447437b53123ac14069f4385540f55fa82e19"
     },
     "laws_txt/선박교통관제에 관한 법률.txt": {
-      "bytes": 58168,
-      "sha256": "ba1e48498339a6be69eb3a6dc7bc6ccc57d04d1e93bd503e4b3bf17e55bd1a71"
+      "bytes": 57152,
+      "sha256": "fb3fa153a38d5faeb792550a14912e1c517ece23ac0136decba7d6d6c83f0c25"
     },
     "laws_txt/선박법 시행규칙.txt": {
-      "bytes": 366436,
-      "sha256": "2194116b9179ab9c0ba4104564d4a438de32403e0a3ddaa49834de012a112411"
+      "bytes": 362161,
+      "sha256": "c83d9a5b3c0fbb5337d54c22d4cf37e24f5e2b7507c1c0d5833eb7a4073c58ef"
     },
     "laws_txt/선박법 시행령.txt": {
-      "bytes": 55159,
-      "sha256": "e378d33d12542e268c81116eabb23842d3a9ff7c46d36c7bc241b50ae2ac38dd"
+      "bytes": 54327,
+      "sha256": "7d1d8eca33154da229bb1af303dbac5637b9baa9b0950043620df7649e5abf77"
     },
     "laws_txt/선박법.txt": {
-      "bytes": 77466,
-      "sha256": "0a361d162db49b4015f6ccc9debf79d2a153b5e195710b6871fc7a1ca5ecd2fa"
+      "bytes": 76111,
+      "sha256": "340c72f16c638d978dd6fbd677ef05ec1118e2b8cd683603cfa8d1b110c4ce0b"
     },
     "laws_txt/선박안전 조업규칙.txt": {
-      "bytes": 70000,
-      "sha256": "68908d00808d3906d130658203256fd932c4128c5bc36b9407835ff4116a4dac"
+      "bytes": 68955,
+      "sha256": "0b4d4389ee57abf87d8c1cb3606fb9802abe9427f2d322cff8a83c1a6debd2e4"
     },
     "laws_txt/선박안전법 시행규칙.txt": {
-      "bytes": 3157218,
-      "sha256": "af329e885f5d3a7346d9cdef26e3cdea7be66c1ff94e56f3ad26d9dcf0879d0f"
+      "bytes": 3128855,
+      "sha256": "b8d4132fe54f8c5bafed56b8e9bcdf670ba48dd1f2ec1cb4426e3120b14b062a"
     },
     "laws_txt/선박안전법 시행령.txt": {
-      "bytes": 103695,
-      "sha256": "ed24935c650ceca45578cc322cb28f12b3c2483d3cacc0fb12f95ad97ce6c391"
+      "bytes": 102203,
+      "sha256": "74e588a74cb29dd1465ec2854a537888d639830dffbb20da1190a64f5754e3a1"
     },
     "laws_txt/선박안전법.txt": {
-      "bytes": 283093,
-      "sha256": "d1ce3a1da9f5f5f592f9674ac4ab3433b7c004777a64568ed24ea0ad893323e6"
+      "bytes": 278966,
+      "sha256": "879a9f7a50b8f008baa1ed8300d0a38092aae0af6503cc404439fc088fae0a21"
     },
     "laws_txt/선박의 입항 및 출항 등에 관한 법률 시행규칙.txt": {
-      "bytes": 446023,
-      "sha256": "7b236c6dc95c1dab5457ac9431004ff93fa7d6e14d8ec9f16f9e2343261da7a9"
+      "bytes": 441507,
+      "sha256": "18b8ea99de522491d3d9175b3cf69a350d63ea219e17565980f089e2b090542d"
     },
     "laws_txt/선박의 입항 및 출항 등에 관한 법률 시행령.txt": {
-      "bytes": 109452,
-      "sha256": "923709b9234e9642487be49f5dd7fe1149159cc3332d6ee24319a0784d4b41f9"
+      "bytes": 107675,
+      "sha256": "42bf9ee0715fd23147df8721fe2b8d327e4a2a87e13221a0bacc8ef77c662281"
     },
     "laws_txt/선박의 입항 및 출항 등에 관한 법률.txt": {
-      "bytes": 156795,
-      "sha256": "b3f22375261cd67cbc575123eb1bf8b0806b2a66de678105ecd1f4bd0a858b43"
+      "bytes": 153990,
+      "sha256": "4183ccbb7980410cf8cdc9b4ebd80f83a4570be47fc0c6dd9fdadf0b0c6588d2"
     },
     "laws_txt/선박직원법 시행규칙.txt": {
-      "bytes": 504196,
-      "sha256": "a86f6a338287f30208acceda6ba70953244554aa962e460150d98f889ed3bea8"
+      "bytes": 499179,
+      "sha256": "9758a5226884c226fac88bd052ebb9377b2bb4b58876b84cd8b3ac3c08c3ce43"
     },
     "laws_txt/선박직원법 시행령.txt": {
-      "bytes": 462058,
-      "sha256": "4dbe9a497e0972e29c6b9b8551ae90f29b8a2f1ec1e009b4d785cad1ac611b6d"
+      "bytes": 457106,
+      "sha256": "b75999a40a05f4c42d459bb749757d3918a249a6b6da46a3bf1ee542932979c1"
     },
     "laws_txt/선박직원법.txt": {
-      "bytes": 119102,
-      "sha256": "e753166e7da51f3593e3aa517a8237185ee630d4ab385c264106b70f0e508fe8"
+      "bytes": 117070,
+      "sha256": "6fb0d29307f34fc43dd0aacb07de26db2e448d9091e2dbc61b7145d767258fb8"
     },
     "laws_txt/선박패스(V-Pass) 장치 등의 설치기준 및 운영 등에 관한 고시.txt": {
-      "bytes": 54680,
-      "sha256": "8ef72e10cd08539788ddaa8b3873944b7564e7a43286844ac5d28ef7725b0fd3"
+      "bytes": 54240,
+      "sha256": "777419083a9953ebb41c258119481e37590a44fc2e6578cdc0f57483ec42a818"
     },
     "laws_txt/선원법 시행규칙.txt": {
-      "bytes": 1371156,
-      "sha256": "936586598c82b5e65d47ddb92dac4f2d133525297fd1934d14a012e0238ac41c"
+      "bytes": 1356647,
+      "sha256": "8258787cdc9db66bdc3a2a34f667e0daca0492df4c5d0b2f9a2d3b7ad47ca7c7"
     },
     "laws_txt/선원법 시행령.txt": {
-      "bytes": 251597,
-      "sha256": "1db27e1a665935811acbd8060198ea4e6fcf0a71f0ca87ae6c4d04153ea655e2"
+      "bytes": 247387,
+      "sha256": "fe2ec3e5fd86e390719530c28f26718034664f4ab72f3d208da124fb85e4f339"
     },
     "laws_txt/선원법.txt": {
-      "bytes": 393455,
-      "sha256": "11db14f0de02bc85c99a2c7d628c763c18d479c11efc07f78060160366ec48f3"
+      "bytes": 386616,
+      "sha256": "f8e5c551888d246071c62533831788561e5d7bb756fd682730489973053464d2"
     },
     "laws_txt/수산관계법령 위반행위에 대한 행정처분의 기준과 절차에 관한 규칙.txt": {
-      "bytes": 247693,
-      "sha256": "8c395eed179a8b838760e55207f94c5ff5f4e24c82d07579fc3a6b4b2c2a852f"
+      "bytes": 245408,
+      "sha256": "c360767acbe6dd71d826e84179da0d215481081d36013eb6884db2a05dbaa9f7"
     },
     "laws_txt/수산업법 시행규칙.txt": {
-      "bytes": 1366748,
-      "sha256": "099fa6cc80ef00102af6b12a80d4b9cd1e37b51faf2e0af9c68c2485f9f2c1a9"
+      "bytes": 1352685,
+      "sha256": "c7a3213e1dad0351f6b81663ae835e3ffd794e882decd63d3491ac13f2ab43e7"
     },
     "laws_txt/수산업법 시행령.txt": {
-      "bytes": 741681,
-      "sha256": "64b902476762b105c597d8e3ba23f2e87b8259a0898dcd65ba564182bd30c11c"
+      "bytes": 733328,
+      "sha256": "5ba28dad74f7414fb7e09bd92644444af2caf721698644cb21b3b3a28bc79de9"
     },
     "laws_txt/수산업법.txt": {
-      "bytes": 275215,
-      "sha256": "998323abf9749aa5b05d121523476677b7324325bb9a4801b24462662161f0de"
+      "bytes": 270849,
+      "sha256": "ad7d327f0f2e6dac211f5dbb2a1b3d9e576d6c89b016ce4645efe79fadf89f09"
     },
     "laws_txt/수산자원관리법 시행규칙.txt": {
-      "bytes": 526302,
-      "sha256": "6ac9ce6054e5d7df9317e4f51e898cb63fc4caf4355afa13a4a72ded494d760f"
+      "bytes": 520383,
+      "sha256": "5e1c27bb5ea7362ba6bb4fc8ca123d5f5f56c3efd689811c8d8850bb37a3fc5d"
     },
     "laws_txt/수산자원관리법 시행령.txt": {
-      "bytes": 360603,
-      "sha256": "1121b718ac4a3bc05b7a38ad45cd71ec677254fba12fc856d0ea817865358987"
+      "bytes": 355525,
+      "sha256": "4ee52957edd35dbef31544323e120705adecac9167c91a86bf681269c409ee20"
     },
     "laws_txt/수산자원관리법.txt": {
-      "bytes": 207410,
-      "sha256": "3d03af350e3eae19b9b1993159f993cd2e350d603175273233a9a461c751fe2d"
+      "bytes": 203918,
+      "sha256": "872aef1b7b32f168d12a1c70572d6bb3eb37f615dfa634787f85b2dc9db73ef3"
     },
     "laws_txt/수상레저기구의 등록 및 검사에 관한 법률 시행규칙.txt": {
-      "bytes": 348280,
-      "sha256": "7b06a40d624952a977fc65750a5d037461ac1e07a24705cec6b304433308f968"
+      "bytes": 344821,
+      "sha256": "52736778095c5d76b9ed32cefd85019a2427fb61c81887973ded727def87521a"
     },
     "laws_txt/수상레저기구의 등록 및 검사에 관한 법률 시행령.txt": {
-      "bytes": 90178,
-      "sha256": "d5fa87c9227387c02d9232bb434ff345ed7fd30387e9a3c1a00c1a59de621bb0"
+      "bytes": 88895,
+      "sha256": "75e5930e7a2add4b613775a3f2426515a6f410fbe21949b8f61f7380729816db"
     },
     "laws_txt/수상레저기구의 등록 및 검사에 관한 법률.txt": {
-      "bytes": 71570,
-      "sha256": "a74859a39aae9b5f6304e505eec805f87295ed45b3f70ee6d2e3b440cedc2c6a"
+      "bytes": 70381,
+      "sha256": "acaab9ea5ca13db11f336fa80b822798839dfd08992e03ca642621b5e544d50e"
     },
     "laws_txt/수상레저기구의 종류에 관한 고시.txt": {
-      "bytes": 5535,
-      "sha256": "9715d1186cbc1cc72d6c0c1dc356d2f1435877f4194186f49cf9eb2d62d0b54e"
+      "bytes": 5449,
+      "sha256": "9cab84215df18b416fcb236f7f9774520cb621245aa43736ba5d8f520135a289"
     },
     "laws_txt/수상레저사업장 종사 래프팅가이드 자격관리 규칙.txt": {
-      "bytes": 130606,
-      "sha256": "ff4633670bb71f10a8781c13fc7a26968e52ba76d571b6238d517f81dd4d9ad3"
+      "bytes": 129653,
+      "sha256": "e1b3d7dc77616172fdb194f2dd70cfeafc73f8184b812421d59da309115d18b4"
     },
     "laws_txt/수상레저안전법 시행규칙.txt": {
-      "bytes": 612803,
-      "sha256": "020f4f8af0b7671c110721892bf499b1c73797f8b4f15ca782253bcb79afe38d"
+      "bytes": 606853,
+      "sha256": "b31fff3212f930e1fc24b4ff345521d6e9e942871d872aae123a70835a3c4a5b"
     },
     "laws_txt/수상레저안전법 시행령.txt": {
-      "bytes": 205605,
-      "sha256": "d311529fff27d5fda8ea98db5a63503bc989ba131e0ad5be035aa21c7864737b"
+      "bytes": 202723,
+      "sha256": "bb2fb6485a78167057d869c1ac7f75421f9e480cb68ad6b2243c2467ad73b02c"
     },
     "laws_txt/수상레저안전법.txt": {
-      "bytes": 134929,
-      "sha256": "6f08cc9803c2b545a25eaf1873ba2a006448e65708a71058bd425139a45f6f52"
+      "bytes": 132543,
+      "sha256": "24bd99ab864db1dc67bb858b4ed1b30582afe53669b8b9427544f4f68c422077"
     },
     "laws_txt/수상레저안전업무 처리규칙.txt": {
-      "bytes": 37789,
-      "sha256": "c72c42935e092f252386b6c3cd8c49415e4cfba6909dc464d50803c1e947d791"
+      "bytes": 37407,
+      "sha256": "12d3668ec27caa4f796ea2ef9464968dbb99480efaf816b2acbf88085ac57952"
     },
     "laws_txt/수상에서의 수색ㆍ구조 등에 관한 법률 시행규칙.txt": {
-      "bytes": 443183,
-      "sha256": "eac050f4e9fffaedf0856b3494b5c1fb88482b7e321efea4498f59aeeab437d0"
+      "bytes": 438568,
+      "sha256": "e807c799bf749d33255ee8fdd0bd11ed9074d892b40be62f374fe1a7ccea71d3"
     },
     "laws_txt/수상에서의 수색ㆍ구조 등에 관한 법률 시행령.txt": {
-      "bytes": 165899,
-      "sha256": "5b9c12c8e0766f2a2690475472f5afc27793ed43705df7e3e058ebd197539f99"
+      "bytes": 163252,
+      "sha256": "de1de7061844eeb951094e2affbc8590fb48e7421f8d5bac426aea0d0c3eb803"
     },
     "laws_txt/수상에서의 수색ㆍ구조 등에 관한 법률.txt": {
-      "bytes": 134500,
-      "sha256": "dea9a24de22980a17e3740f8fa5595f629f3b6b75ee60d17eab1bfaa3ec36a5c"
+      "bytes": 132191,
+      "sha256": "8e66cb71888fe78fb6598926ab35bbf5d43307c90d49089c76d38d2a9d799a64"
     },
     "laws_txt/수색구조수당 지급 규칙.txt": {
-      "bytes": 7735,
-      "sha256": "bd970a21c49a42206640705af1d158b870467f79f904c583c0fe2269eddac419"
+      "bytes": 7648,
+      "sha256": "a99a89e0fe35dc8bd17eb5f3dd00bb071573c00e339e56ba0f2677e432cc9b08"
     },
     "laws_txt/수중레저 안전관리규정.txt": {
-      "bytes": 27307,
-      "sha256": "ce6b1886af0f36437db6ac912ea673113c730e36eef9b86651cedcafce42c880"
+      "bytes": 27049,
+      "sha256": "17b6812217dbe3917faf214f161ebeccf0f148df82ce7904190e4118565dcba8"
     },
     "laws_txt/수중레저활동의 안전 및 활성화 등에 관한 법률 시행규칙.txt": {
-      "bytes": 93863,
-      "sha256": "70d8f13d281d7c88c72ba2fc02743b9f2b4baee328b0d69ac9f27688ef869c5c"
+      "bytes": 92706,
+      "sha256": "f7ed4b90c3590c264d4c26274844a81997c104258414707bd5c3273ee7a1db97"
     },
     "laws_txt/수중레저활동의 안전 및 활성화 등에 관한 법률 시행령.txt": {
-      "bytes": 48633,
-      "sha256": "4af443a6f617a13e243d0c74dccb880408feefe6a9914e1633feabcdef42f6ac"
+      "bytes": 47782,
+      "sha256": "96adbcfaea1705492f4d28a9d2fc0896ea55b3c81b0eed1091c8e3a8007ac42b"
     },
     "laws_txt/수중레저활동의 안전 및 활성화 등에 관한 법률.txt": {
-      "bytes": 71524,
-      "sha256": "120eb3cafab4b5023c7b92d8024b63631460be69b17fb5dfdd2912c1360c28f3"
+      "bytes": 70184,
+      "sha256": "da3eb6ae9701a465de48563a9cf14840dbed4d600de8e1da1d4e8527a1a7ac5c"
     },
     "laws_txt/수중형 체험활동 안전관리요원 자격 인정단체 지정에 관한 지침.txt": {
-      "bytes": 23250,
-      "sha256": "dcde4fb8a095fbb6fa3ee5411bca446fedb267a022bd51091a65cfb3d5eeceb3"
+      "bytes": 23006,
+      "sha256": "4df3a54e0325f64e8de0d5f1a384dddda9d59dab059f8393d778b70c0c095735"
     },
     "laws_txt/어선 출입항신고 관리 규칙.txt": {
-      "bytes": 44558,
-      "sha256": "e8ed09bacbd3aa7a09809bb4fa52e1126dbf3221dab0be752f82c5f04d923411"
+      "bytes": 44143,
+      "sha256": "a2b4bcdc8e5830883ee3e46e41ec2e5df89492cc09c8e6afee624d1288db2e54"
     },
     "laws_txt/어선법 시행규칙.txt": {
-      "bytes": 1574413,
-      "sha256": "ab3fc79e42c83445678e6cb3cbe29007bbf163e56f91d18eae77e28d2d197f5f"
+      "bytes": 1558741,
+      "sha256": "ede5e4baef72acb3d200a47ca32df6284fbbe36a986cd45050b231304aad9cf7"
     },
     "laws_txt/어선법 시행령.txt": {
-      "bytes": 98425,
-      "sha256": "a2d688a3fbe11a3578762e8dcc4b8d9466d03ba91d9f261243f193e2573ac4be"
+      "bytes": 96937,
+      "sha256": "54dc3ebd321e1dbfe87131700197e6b1b0a5ab5e1d98936972a02fede652b068"
     },
     "laws_txt/어선법.txt": {
-      "bytes": 193091,
-      "sha256": "7f539e9bff432632005fd60c1c3f766895da5e8e39399f6475c00a408211cbc6"
+      "bytes": 189909,
+      "sha256": "0769905109190ced75386429c0edd4d6d24d68af14053704664d307e7b477128"
     },
     "laws_txt/어선안전조업 및 어선원의 안전ㆍ보건 증진 등에 관한 법률 시행규칙.txt": {
-      "bytes": 261546,
-      "sha256": "d05491897e0de31639659cd37fd1bd4a3c6b2094d9d95eda4955b5a03402c5e8"
+      "bytes": 258564,
+      "sha256": "f94b430bd2f066550e8f3d80a32beafb5821358b7b05a511736453a931fc389f"
     },
     "laws_txt/어선안전조업 및 어선원의 안전ㆍ보건 증진 등에 관한 법률 시행령.txt": {
-      "bytes": 119062,
-      "sha256": "7903a2ca89d21ed7f8b64ab330fcc8b007d9d3741a0b80cc213350b1aa38fe84"
+      "bytes": 117483,
+      "sha256": "ab23fc6e20f1ecad09e624c4dff4d35da93f5fae8dcdbff2459dc4503cb6d97f"
     },
     "laws_txt/어선안전조업 및 어선원의 안전ㆍ보건 증진 등에 관한 법률.txt": {
-      "bytes": 110797,
-      "sha256": "3059ba33a23f147f757982ab3e1afdf3fa200863da3e4db571dd654c1bf8c8d1"
+      "bytes": 108728,
+      "sha256": "7efec7e917be44dae54aa1350310b75c1e55a950dcad9d12be91af0af4f63b36"
     },
     "laws_txt/어촌·어항법 시행규칙.txt": {
-      "bytes": 332452,
-      "sha256": "8e7c1195b5404007c8c7f1b958e7e7dede4b2fe43260b32957d3001382b4ab98"
+      "bytes": 328778,
+      "sha256": "f362abe4824ee8f23d46444d965541a340aad5f6fce5e1b45290a3eb3badf9a8"
     },
     "laws_txt/어촌·어항법 시행령.txt": {
-      "bytes": 175133,
-      "sha256": "07f7baf0e6842ae466c768cd0f011b74a3656cde6a41dd05f64e17722d0565ce"
+      "bytes": 171856,
+      "sha256": "a7c24783d9247fcb47d55c35fb98553909ace51f0b26f18c7e5b6c62de0bc827"
     },
     "laws_txt/어촌·어항법.txt": {
-      "bytes": 230033,
-      "sha256": "846ae1cba41223ef24f547afbb05e222b9e32241cc21b4e34490b68adc17aa71"
+      "bytes": 226259,
+      "sha256": "c172d569e4208f9246c1ca39b406f85dadaaff24242db5a6bbf19c6591bdd635"
     },
     "laws_txt/연안사고 안전관리규정.txt": {
-      "bytes": 96058,
-      "sha256": "59575895e766f41ab814e2b5b584d51d4327c348db0ad5bc60e80507ab6837a0"
+      "bytes": 95187,
+      "sha256": "5ff8de9afc04063744cab8ec17be6f2a7e382641cee5585140f88688debc5709"
     },
     "laws_txt/연안사고 예방에 관한 법률 시행규칙.txt": {
-      "bytes": 162674,
-      "sha256": "27a2ace813ec002e68b7cba801cdabdf84d9c2be7e7b587c5cbb791457fed37c"
+      "bytes": 160780,
+      "sha256": "e766b57b784496cfae8a186e201c163d210f86989cb58005d9c2d2b66ec0eb16"
     },
     "laws_txt/연안사고 예방에 관한 법률 시행령.txt": {
-      "bytes": 73866,
-      "sha256": "362bfa92b447df8bafc48f5f5c46b18dc1bd21bf886032c06d5b3069a17a2b62"
+      "bytes": 72678,
+      "sha256": "c1a3cd11d658df8b7a6cea6c34812fef86a3bd8be2e00e13d4e63a42fccac22b"
     },
     "laws_txt/연안사고 예방에 관한 법률.txt": {
-      "bytes": 64612,
-      "sha256": "7e63ed0f5b7ebcc6f142a4061baefb73112c3717082557fc024a599446026bbb"
+      "bytes": 63428,
+      "sha256": "8c9850b09ae66d9b2a775875e03245c20c67a3272d700d96c50c13dd24b33385"
     },
     "laws_txt/연안안전지킴이 운영규칙.txt": {
-      "bytes": 79569,
-      "sha256": "ffcabff6ba3e1a9d21d376d2cc9f399fda64d6d2903446fe95a78e0afdaa95ae"
+      "bytes": 79041,
+      "sha256": "20d80a01bcbc373f6fbf0cefc244908b8b0bfd04526af386100b78982458e013"
     },
     "laws_txt/연안체험활동 안전교육 운영에 관한 규칙.txt": {
-      "bytes": 34904,
-      "sha256": "4706d8fa64c83b3d31b5c818ee1d41bfbb226d7a7b0d95b9a09f4f31222e5afa"
+      "bytes": 34564,
+      "sha256": "5ba6c4677cc15b1bd2d2f484b23ff6a28c0d232a7d30b3bcc04caf20be7c03ec"
     },
     "laws_txt/유선 및 도선 사업법 시행규칙.txt": {
-      "bytes": 338291,
-      "sha256": "5227e80999a18396d8cc8e02ed2b9ab04883071941f88676515baaadb3a91146"
+      "bytes": 334508,
+      "sha256": "1426b2fed5d4759b0005e8447e5462ba4ebb627a3fd8e3b1ffdf6bfbefd2bcd0"
     },
     "laws_txt/유선 및 도선 사업법 시행령.txt": {
-      "bytes": 138242,
-      "sha256": "a6e666ac3d190da6c88e60b852460116ca660fc24160e3bd08ed29c324604f80"
+      "bytes": 135957,
+      "sha256": "9743312e16ab6839273e30f521d29ce5402a8c6b3008d53eefa2a673bbe6fa0d"
     },
     "laws_txt/유선 및 도선 사업법.txt": {
-      "bytes": 151840,
-      "sha256": "30b621cdbe3aee866bdec8a464ef7a8b6289e11af36c326ce18a6f5b2ccfe093"
+      "bytes": 149251,
+      "sha256": "cbe02112bc76ccd2d86a32ae6d38802cd4b828d4f3dd44ab84a406a2b06427a5"
     },
     "laws_txt/자동차 등 특정동산 저당법 시행령.txt": {
-      "bytes": 117884,
-      "sha256": "e3a50c805f03fb888eec160576a043387a2906fc8874daa261d4027e26e9b4ae"
+      "bytes": 116584,
+      "sha256": "1fa26f623e73c966f241f51493f5d70344698fe02e5a7fe79a3327cd8d6c25cd"
     },
     "laws_txt/자동차 등 특정동산 저당법.txt": {
-      "bytes": 29717,
-      "sha256": "adaa12262eb850e648c9bedef38089660f604f59d32f23fe0b8573c7bcc1c23a"
+      "bytes": 29193,
+      "sha256": "b56c8ffcefce97d69597620e6bca9d6f1d1cdcb401a99fef58c986362603acff"
     },
     "laws_txt/자연유산의 보존 및 활용에 관한 법률 시행규칙.txt": {
-      "bytes": 730963,
-      "sha256": "85c36284aba0bb3eefb06d8198b94f80e13504caba06ac2fd6b243a720235c9c"
+      "bytes": 723991,
+      "sha256": "d119c9f5cbad0a1b96f0b662f3e9459c346f42467f7696b659d07f2d0dc27829"
     },
     "laws_txt/자연유산의 보존 및 활용에 관한 법률 시행령.txt": {
-      "bytes": 131486,
-      "sha256": "4cd8789dd789758d9f655065f544512c6ba016c40d1ce06edd7e2c2a1dd511e4"
+      "bytes": 129348,
+      "sha256": "dfe64958a848f2d239c2053186f1a85ae03c620e4d2f31c07cb84b08e4a963ae"
     },
     "laws_txt/자연유산의 보존 및 활용에 관한 법률.txt": {
-      "bytes": 201413,
-      "sha256": "346669aef06bb726036095fbc0d28062eeb5c0cbc1908f441f9493f83b64cd30"
+      "bytes": 198369,
+      "sha256": "1f517c3dac33316ff66704884e5aa8c70965beccbf0c5e972a86013ff8338945"
     },
     "laws_txt/재난 및 안전관리 기본법 시행규칙.txt": {
-      "bytes": 370161,
-      "sha256": "1b272911796454547e599dac34b65b9e816b833be53c4df5d783176f2a4e11e0"
+      "bytes": 365677,
+      "sha256": "589e16dd8ecf3a925920331b200815115cf1475bb67c53607f7e8e85a3d904e2"
     },
     "laws_txt/재난 및 안전관리 기본법 시행령.txt": {
-      "bytes": 822174,
-      "sha256": "1a49fb93f8d28dd9ebd1949d15fe32a3bbd5ba489c0194ae804b0246b58d1485"
+      "bytes": 809263,
+      "sha256": "48c0b7691d4a239289839130ed94678b632951c1ca56def60c618f1ebf682a74"
     },
     "laws_txt/재난 및 안전관리 기본법.txt": {
-      "bytes": 462684,
-      "sha256": "79311e0cdeef8452dae2e61fe2ee07bbdead339ba65c8cd8e8079c435ba0ec95"
+      "bytes": 455648,
+      "sha256": "22b5ebd4cc4f65ab2e1d0f3c3740def15aba24c6320da431712b158be103ab10"
     },
     "laws_txt/전기추진 동력수상레저기구 설비기준.txt": {
-      "bytes": 17823,
-      "sha256": "e0718611f3a0961765c2928d4ea3d76bb8f0af2663c199e7e7558d0baa4587e6"
+      "bytes": 17748,
+      "sha256": "73b3b0d305b734f9bd9c6d45bf4f413e43cb0ba50e9a8f50949471c3b2c67b1c"
     },
     "laws_txt/출입국관리법 시행규칙.txt": {
-      "bytes": 3443572,
-      "sha256": "ee2079844da23eb00560c3cba4b7c47f5bfab5b86840f735abf23b1d6647c1b5"
+      "bytes": 3411221,
+      "sha256": "d06c26e53ecbc4fa298dd93b9a05cc0c45c19b5f7c0120c52f97ad35b6051608"
     },
     "laws_txt/출입국관리법 시행령.txt": {
-      "bytes": 551406,
-      "sha256": "04cde741c7a6c313c8e2c53ae871b679794521664929d2d98173286b43fb9f59"
+      "bytes": 542839,
+      "sha256": "124cc6b8db642c0491509e8248fba87fe8dce237fe8421cd1ad6a4b6c5239da6"
     },
     "laws_txt/출입국관리법.txt": {
-      "bytes": 449848,
-      "sha256": "e3adc47f097dc593f85204570765a510f65233d039ed0fc27be23a7f1d1fe7b8"
+      "bytes": 441986,
+      "sha256": "15030b8c0194f73e2649a1f8e2737441909a6b89fde78cd723ab8c8fdb93e2cc"
     },
     "laws_txt/항만법 시행규칙.txt": {
-      "bytes": 443896,
-      "sha256": "d7ed4fa85858dcb5be14680e9480f9aa9184b7282e323317641b1c26b9d84fef"
+      "bytes": 439321,
+      "sha256": "1a6d66cc4a9d70ff43ff1c68de7df57724f02914644aaa40fca0bb9e474e856a"
     },
     "laws_txt/항만법 시행령.txt": {
-      "bytes": 411385,
-      "sha256": "52a14e9a6347d2678ae3bc2280012bd8bcad8a6c751923386c388c61c76a0712"
+      "bytes": 405249,
+      "sha256": "f1fbf2899f559f37abb446cbabf5fb4269ac729c15772cf64b5ecc0e752c6d25"
     },
     "laws_txt/항만법.txt": {
-      "bytes": 314282,
-      "sha256": "10b498deac1c476e4db226b81a6a118dfaf5a381a7e99cd070609767ff1ae4b9"
+      "bytes": 309399,
+      "sha256": "9a14486943c2b6c3734eb272372d5baa7b881fbf3cac875e4c7dd7e98bd17500"
     },
     "laws_txt/해사안전기본법 시행규칙.txt": {
-      "bytes": 56294,
-      "sha256": "e61202082183707179cfcc8f610ee9bfaf2952699626db79fba36bc6803577a3"
+      "bytes": 55478,
+      "sha256": "0b16cd87cd4b3c7f99e3f5cac9b1e8126934a9f4b95761003dc614ae7021ee14"
     },
     "laws_txt/해사안전기본법 시행령.txt": {
-      "bytes": 50614,
-      "sha256": "99f30eb2c2b1f93a2e8c35d63db4dc4016aeb4ad9ffc960afef2fc5f7ac20511"
+      "bytes": 49875,
+      "sha256": "4deb646d18e7a1840b9244dd24ad35027c6d41afd07a92208c8b00a9f24d1095"
     },
     "laws_txt/해사안전기본법.txt": {
-      "bytes": 62398,
-      "sha256": "c9d7cedf3c45906ecb127e1b3181261d6ae573e3c81f6ed8ae4b86f6f2bf2db2"
+      "bytes": 61357,
+      "sha256": "f0388b5fd0bc513329bac43552e314afcd4f8b74d1926b939f757d044bd7f31c"
     },
     "laws_txt/해상교통안전법 시행규칙.txt": {
-      "bytes": 790147,
-      "sha256": "e377da38e9175fd92e1db8f8e326de37bdf5b5ff51a8b678d80917a3910f392d"
+      "bytes": 782051,
+      "sha256": "ea0a29b8abdebcbe99d3eaa40a4bf6b3b28695c932727a2ebff09d6162523f27"
     },
     "laws_txt/해상교통안전법 시행령.txt": {
-      "bytes": 195511,
-      "sha256": "67d5c7feb3535915e1e0d0649df26a2aa316e8cdee547572c72ae70b071dc5a9"
+      "bytes": 193005,
+      "sha256": "5e8d27cbcffe083aaccad96e8ccc563fe19d826ba47ec750f4f9e44b854a0806"
     },
     "laws_txt/해상교통안전법.txt": {
-      "bytes": 314458,
-      "sha256": "add7cf9256f43b32fe735951ac1a74bc3e22404b343f791962eec4a6446b174a"
+      "bytes": 309210,
+      "sha256": "34674b84ed099240c93fe1b08244a306a559fcfb6234fea2a2c7d8f4cfeafb20"
     },
     "laws_txt/해수욕장의 이용 및 관리에 관한 법률 시행규칙.txt": {
-      "bytes": 62842,
-      "sha256": "d8b96b4daa83f2586d1ba885ac6b2bb1a68cbdc5925175d7c1ed3154d2527554"
+      "bytes": 61830,
+      "sha256": "2898e85d6835aca75b56cba5fc7bed42e109cd0bf7d2a4fc79cb3de97ee565be"
     },
     "laws_txt/해수욕장의 이용 및 관리에 관한 법률 시행령.txt": {
-      "bytes": 106607,
-      "sha256": "0f94103934015a1436d71a09f55b1d83779d2bfe8f39ace74b6e8131181d2ed1"
+      "bytes": 105029,
+      "sha256": "cd58af5701af9b802c3c4432cc10412b6f0fa635890861c73c5152a01badd997"
     },
     "laws_txt/해수욕장의 이용 및 관리에 관한 법률.txt": {
-      "bytes": 103058,
-      "sha256": "6d7850044ad2a5fec628c4335cf14603b3c924beebb4179b7cd9a97030c425f3"
+      "bytes": 101147,
+      "sha256": "be8128beaaebe0580964c6ca4232c3ae6386cf0124c88f3e46f30698187ee9c0"
     },
     "laws_txt/해양경비법 시행규칙.txt": {
-      "bytes": 22720,
-      "sha256": "5c650040ed6c8c48062d121bb932737c8c9fdda09dc073517040829284586d28"
+      "bytes": 22293,
+      "sha256": "d8b7425bf1df15ea86ecf329633bcd36ecbb569ca1291ecf4533526132fee0e6"
     },
     "laws_txt/해양경비법 시행령.txt": {
-      "bytes": 32663,
-      "sha256": "32560e1b501b29d408e7f7daf31a1984a59aa3a478a264c697111e8e25fcc541"
+      "bytes": 32011,
+      "sha256": "e7e5d75b58d61c1e4af019b1e0e894da4f69fb1bed39eb2e62dcae2c48cbd0ef"
     },
     "laws_txt/해양경비법.txt": {
-      "bytes": 70232,
-      "sha256": "55698ac88fb32ebdbbec0d791dc85e95db029af777ab9c4c0b85326a0a77e2ae"
+      "bytes": 68997,
+      "sha256": "c3404492854e8621268c9b752f6a9d4039dadcb4adb3c168e3b0c4262371e5a3"
     },
     "laws_txt/해양경찰 분야 과학기술진흥에 관한 규정.txt": {
-      "bytes": 15846,
-      "sha256": "38a3953b015a618d6f2b106d72ffbdd6713eba144683cc1e00e4f049d3d97790"
+      "bytes": 15543,
+      "sha256": "6b00917d9f5c4b12179b8c558420842c34f9ddb7ccb274906906266a010933f2"
     },
     "laws_txt/해양경찰법 제11조제5항 단서에 따른 긴급하고 중요한 사건의 범위 등에 관한 규정.txt": {
-      "bytes": 10365,
-      "sha256": "1570260a77339edff7da0d95fba89e6a18d4b0c9047743c10548fe2345a69864"
+      "bytes": 10174,
+      "sha256": "65414fd7c66ab5517a1bd6cddf297371cdd41e8ca7b6f0b817866a67416b698a"
     },
     "laws_txt/해양경찰법.txt": {
-      "bytes": 48632,
-      "sha256": "a1d8663234f70fd175c82cea86797ddebf09e70c4b00f3f4b4c396036282db0a"
+      "bytes": 47741,
+      "sha256": "2b82a928f2185a9223f9640324b2cd019bca1fdc6d4bcbb3da12dfefa17e46d6"
     },
     "laws_txt/해양경찰수사규칙.txt": {
-      "bytes": 1299462,
-      "sha256": "9b8849d5d4b9f239c5767bb37926e797cb5fe4e9a1d9e72ac78e23d509c278ff"
+      "bytes": 1284545,
+      "sha256": "7922a16146b93a7fe24239d9176038db65b06051506d14740013c19e35a34e85"
     },
     "laws_txt/해양경찰위원회 규정.txt": {
-      "bytes": 11255,
-      "sha256": "a5682e5f027581e59806eb1ed78e7a71baa827c270a6559314660c059e8b211e"
+      "bytes": 10998,
+      "sha256": "056202b9f832cbe34a7c5eddf1d1eb0b01caf4c981bec391010580eea417c792"
     },
     "laws_txt/해양경찰장비 도입 및 관리에 관한 법률 시행규칙.txt": {
-      "bytes": 66746,
-      "sha256": "5c29ca72909f99e90ae31bfbeb3e0ee02c00515294b841b43263c708a9309ce7"
+      "bytes": 65931,
+      "sha256": "cdb0ae67b0b26bcccaf101a95bcdaf4076d056d44b0ae21072e9165b7f9e3a38"
     },
     "laws_txt/해양경찰장비 도입 및 관리에 관한 법률 시행령.txt": {
-      "bytes": 64837,
-      "sha256": "07f409edf89124b3e63b7960e4e3b299a63e5aebf6a2241642f3b11cd91aa554"
+      "bytes": 63870,
+      "sha256": "09424b0c5e3435ac68e374214211c14da670a08a520f37d9e3664123acc455d6"
     },
     "laws_txt/해양경찰장비 도입 및 관리에 관한 법률.txt": {
-      "bytes": 46237,
-      "sha256": "2d9b639524130ef48de69525edd6dd26ebb7d917fd9c387696ef1704ad99f0d7"
+      "bytes": 45374,
+      "sha256": "55770bf86d6c428fd1d50047538709f75b2d5e04a1a5210fa5441b3aeb752139"
     },
     "laws_txt/해양경찰청 소속 경찰공무원 교육훈련규정.txt": {
-      "bytes": 52494,
-      "sha256": "0f30678f860f05bb7e2db8a51b4b1882ea0c9e60d94a39c2a5054b9789b9a5f4"
+      "bytes": 51585,
+      "sha256": "d03f0c2812f640e234899b8ab9878429eca2e5549d4d4cd89adee6f284beeeca"
     },
     "laws_txt/해양경찰청 소속 경찰공무원 복제에 관한 규칙.txt": {
-      "bytes": 163599,
-      "sha256": "881e83e6b46add35dd4ad4bd8b5659f854a4c9c161de7db4744d77abb99ca505"
+      "bytes": 161678,
+      "sha256": "cf9bc68ecd89933010733ba85179d47c3335c33bdc6875aed5351cd64b6d3d91"
     },
     "laws_txt/해양경찰청 소속 경찰공무원 임용에 관한 규정 시행규칙.txt": {
-      "bytes": 546159,
-      "sha256": "a985ca3883fb3fad7c0ec26347696370b9876bb32da4b9a5ab5b3663200cb388"
+      "bytes": 539991,
+      "sha256": "e53be9e32b467c6664c017d2f2534611fa25dc8e951e3931e36b65bc4b8a02d9"
     },
     "laws_txt/해양경찰청 소속 경찰공무원 임용에 관한 규정.txt": {
-      "bytes": 323318,
-      "sha256": "d300307b614ad7b1ada6b8f3ee6f28f763689a045d6af68502c03807be365f22"
+      "bytes": 318262,
+      "sha256": "7a9ce40b6f55bbe160c52d3f679ffedc760020c42718b86d4a4b106a7e6ad410"
     },
     "laws_txt/해양경찰청 소속 경찰공무원 특수지근무수당 지급규칙.txt": {
-      "bytes": 39275,
-      "sha256": "d8a1fd752a1b7525b597d0c7537eac0388da3be81913bdb70b2d98cdd7aa5658"
+      "bytes": 38814,
+      "sha256": "b254a4b4b01e7e500307ad2641d7bd35e175589adb8fbd7b946849bd8ded30ae"
     },
     "laws_txt/해양경찰청과 그 소속기관 직제 시행규칙.txt": {
-      "bytes": 337995,
-      "sha256": "26ea504071a8ccf5ceb2964484ae1adee5085b74a005c27f624422030f2626b5"
+      "bytes": 332813,
+      "sha256": "5fb5db29b9bc7c845b961060ab5b02b33a956a083aa0d0657fc17251961a27bd"
     },
     "laws_txt/해양경찰청과 그 소속기관 직제.txt": {
-      "bytes": 135014,
-      "sha256": "e4141e9d8b771b2955a0bae7da77e69443105f2bbbcb30e408e32d930517dc44"
+      "bytes": 132582,
+      "sha256": "71a502276c572f895cb23a87214e819fbf0d9ba68bbaa45279fe4b450801961a"
     },
     "laws_txt/해양사고의 조사 및 심판에 관한 법률 시행규칙.txt": {
-      "bytes": 216915,
-      "sha256": "05832d16bead2b52ed43b03b2c1c3a6fbddbc69cf7a7fad98e5877bd6810cab6"
+      "bytes": 214629,
+      "sha256": "91ed5f3e64e6e48aabdbd03b9a2902c455a3da4c48146c1ceed54cb46e007fe3"
     },
     "laws_txt/해양사고의 조사 및 심판에 관한 법률 시행령.txt": {
-      "bytes": 174431,
-      "sha256": "9b7adc1b864d2990b9bad6ef01052cf79fd50696b914b4d616c67ef6f97fb86f"
+      "bytes": 171311,
+      "sha256": "b276431c5b4a2cb7e4e20a1c75ab58f85f274ac13d379f2fde0b3b6c5eab45eb"
     },
     "laws_txt/해양사고의 조사 및 심판에 관한 법률.txt": {
-      "bytes": 201778,
-      "sha256": "2b0c2b507ec72e037c1e27deb782925c5b185ed521f1198292bcbf55be3da2bd"
+      "bytes": 197958,
+      "sha256": "6fdef63723cbd00aea633d5b76df1d6d85f876d89c9776ef187bf49497940a13"
     },
     "laws_txt/해양사고의 조사 및 심판에 관한 법률의 적용대상이 아닌 수상레저기구.txt": {
-      "bytes": 4521,
-      "sha256": "90b591dde53e7c3ac76d58331055a9e2df20aa72f0d8cb121e3f726843489e63"
+      "bytes": 4439,
+      "sha256": "38298b25a7514adcf682bc925a1b8b4b3f20264d81ad10b22a2262326f97609f"
     },
     "laws_txt/해양생태계의 보전 및 관리에 관한 법률 시행규칙.txt": {
-      "bytes": 499346,
-      "sha256": "bdf046cd97bb2fabc73575e0cf1deaea43164a6b925931ea70758e8e0402765a"
+      "bytes": 493835,
+      "sha256": "773d3c7c1f694e83b3006f04f846530f1d3b5e10edfb98dac8aa389759ecc6d1"
     },
     "laws_txt/해양생태계의 보전 및 관리에 관한 법률 시행령.txt": {
-      "bytes": 163678,
-      "sha256": "8e1d1b08e2e07ecb110652ef7654ef48375a804d4f47699a49a3720e0bfc5f3a"
+      "bytes": 160945,
+      "sha256": "9ab2c660a6447cea17b28d5c2673469c6cdde226863df709d7229d8f4433a184"
     },
     "laws_txt/해양생태계의 보전 및 관리에 관한 법률.txt": {
-      "bytes": 238157,
-      "sha256": "c8b029aa937da723cce4d456fd65301c14b9d9bbe550bfc210cbc05199da9b05"
+      "bytes": 234491,
+      "sha256": "5d74a14dac9518fb41fe5c1646f3572b687a6b80a8d411ffe3def2df203280a5"
     },
     "laws_txt/해양에서 발생한 재난의 긴급구조활동 평가 및 긴급구조교육에 관한 규칙.txt": {
-      "bytes": 19588,
-      "sha256": "42a6e0134d700f067a4b7aac8d320893da7e821e1dee5b2d9660e01e5ce2b0cc"
+      "bytes": 19242,
+      "sha256": "ce803ce9942baccd9ec5e96d6e9007bc9bc7f8e1b1fd868bfee0817291503499"
     },
     "laws_txt/해양재난구조대의 설치 및 운영에 관한 법률 시행규칙.txt": {
-      "bytes": 126960,
-      "sha256": "4590a4db997dc153f7e7ad78e45930139667bccb4e0aa546f977648ee95512ea"
+      "bytes": 125368,
+      "sha256": "33b66da8a5cadc6c7168f3302d3a490401921e5d9a9746d8f1099d909589c618"
     },
     "laws_txt/해양재난구조대의 설치 및 운영에 관한 법률 시행령.txt": {
-      "bytes": 12283,
-      "sha256": "5c9194e34da3fc966c1720e334c53abe5b59400b7811eae8f833f2d2d31d06e5"
+      "bytes": 12077,
+      "sha256": "52cdf0d627d778747e92481036521252773a085c3d97f4bd3436e185e0d861a1"
     },
     "laws_txt/해양재난구조대의 설치 및 운영에 관한 법률.txt": {
-      "bytes": 36743,
-      "sha256": "421dd7ba7a1036eee59e9d343b1f0f12184986fe4615ef27ccd46f42f00a4a11"
+      "bytes": 36115,
+      "sha256": "ff47e875449868b3db6846c547b06c6d319066e1bdd2479a0e54e5d401626d3b"
     },
     "laws_txt/해양환경관리법 시행규칙.txt": {
-      "bytes": 957208,
-      "sha256": "de3d69ca0527233f598713a551b713e813b72df10b1b6d5774a6fce03ce33522"
+      "bytes": 945505,
+      "sha256": "7184fb0879d730be95e5428bdf5e87092078b54fb3ac8de683813982dcdd78e9"
     },
     "laws_txt/해양환경관리법 시행령.txt": {
-      "bytes": 435374,
-      "sha256": "971ef10d06d18f8b1c23393998acbfb2c4d78673a7f5c03511e6bef9c054057c"
+      "bytes": 428661,
+      "sha256": "a396fdbf65f369882d66148599868be62f77b82cf1848512377f5ca542caac11"
     },
     "laws_txt/해양환경관리법.txt": {
-      "bytes": 447424,
-      "sha256": "a1aadc37fdae7191b540e416a84035fa7a9b055dbbf1a091dc3a7be876082442"
+      "bytes": 440528,
+      "sha256": "7638871a2efdf405924eb8a0e18052f42698ade4cdc280a0374f03aab2b697cc"
     },
     "styles.css": {
       "bytes": 1467,
@@ -1746,14 +1753,15 @@
     },
     "version-manifest.json": {
       "bytes": 148645,
-      "sha256": "a945e4efe04cd3451c2916cafb5fa4ebaa1048f1256fe10d9b0e72f379e93091"
+      "sha256": "466d06c482b20189afb963952d327108ce5772f4023845a5f1b8dd96a1b7f779"
     },
     "versions.json": {
       "bytes": 58,
       "sha256": "7d1259adfb8307e107f29676e08934d6e5c001900a37e70b264f7adde65c9a2f"
     }
   },
+  "previous_publication_commit": "2389558e40786b64750961c8bbcfd1a830c2ce11",
   "schema_version": 1,
-  "snapshot_id": "c4f85db2b572fb3b8097dfc4a6a8ec11808a6a2b0ce34027cc95cdd5d0236087",
-  "source_manifest_sha256": "ab183405405f78118d5eaf534334ea6a7746f831a8497b77cbb5973f9ee879e9"
+  "snapshot_id": "65e73070e76cabdc6243247cef9732a588bef3ee4abf6bbfcaf188359807ca44",
+  "source_manifest_sha256": "f4b671332f29be71da6ce02b91bbd1c17c06c5ded7c880f6536beadab0c5cfd4"
 }
