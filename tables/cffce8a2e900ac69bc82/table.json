@@ -1,0 +1,328 @@
+{
+  "schema_version": "2.0",
+  "source_key": "admrul:25504",
+  "source_version": "2100000246764",
+  "effective_date": "2024-09-01",
+  "kind": "별표",
+  "annex_key": "000100",
+  "name": "포상금 지급기준(제4조제1항 관련)",
+  "law": "불법 외국선박 나포 포상금 지급에 관한 규정",
+  "pointer": "/AdmRulService/별표/별표단위/0",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=144049407",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "7b12a76fcf8eeb8cede89f7b2f36e562ceed5736928f109a47dc22052af46e1e",
+      "size": 72718
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=144049403",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWPX",
+      "sha": "7be5c78ddaea32a1800c05c27c3cf56f1e1c9d8b3e84a91961430ba7351e7aea",
+      "size": 11613
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=144049407",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "7b12a76fcf8eeb8cede89f7b2f36e562ceed5736928f109a47dc22052af46e1e",
+    "size": 72718
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "MERGED",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/cffce8a2e900ac69bc82/table.json",
+    "html": "tables/cffce8a2e900ac69bc82/table.html",
+    "cards": "tables/cffce8a2e900ac69bc82/cards.html"
+  },
+  "table": {
+    "rows": 4,
+    "cols": 4,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "위 반 유 형",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            131.856,
+            255.942,
+            184.79
+          ],
+          "office_row": 0,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "상 한",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            255.942,
+            131.856,
+            313.272,
+            184.79
+          ],
+          "office_row": 0,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "기 본",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            313.272,
+            131.856,
+            370.721,
+            184.79
+          ],
+          "office_row": 0,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 0,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "가산금",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            370.721,
+            131.856,
+            536.711,
+            184.79
+          ],
+          "office_row": 0,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "가.중대위반 불법조업\n * 영해 어로, 무허가 조업, 특정금지구역 조업, 공무집행 방해",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            184.79,
+            255.942,
+            276.777
+          ],
+          "office_row": 1,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "160만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            255.942,
+            184.79,
+            313.272,
+            276.777
+          ],
+          "office_row": 1,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "100만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            313.272,
+            184.79,
+            370.721,
+            276.777
+          ],
+          "office_row": 1,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 1,
+        "col": 3,
+        "row_span": 3,
+        "col_span": 1,
+        "text_raw": "1.조업한계선 이북 해역 또는 추적권을 행사하여 나포한 경우, 30만원 2.총톤수 100톤 이상 선박 나포한 경우, 15만원 3.기상특보 발효 및 야간,  저시정 등 열악 환경에서  나포한 경우, 15만원 4. 집단 조업 (20척 이상) , 등선 방해물 설치, 선명 은폐, 조타실 폐쇄 선박, 고속보트 등 지능화된 불법  선박 나포한 경우, 15만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            370.721,
+            184.79,
+            536.711,
+            557.51
+          ],
+          "office_row": 1,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "나. 어획물 전적, 정선명령 불응,   어업활동 정지명령 위반,  조업수역·기간·어구·어법,  업 종별  국제총톤수 초과,국제  총톤수 불일치, AIS 미설치  미작동 등의 제한조건 위반",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            276.777,
+            255.942,
+            432.846
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "100만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            255.942,
+            276.777,
+            313.272,
+            432.846
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "70만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            313.272,
+            276.777,
+            370.721,
+            432.846
+          ],
+          "office_row": 2,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "다.그 밖에 제한 조건 위반 ",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            432.846,
+            255.942,
+            557.51
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "80만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            255.942,
+            432.846,
+            313.272,
+            557.51
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "50만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            313.272,
+            432.846,
+            370.721,
+            557.51
+          ],
+          "office_row": 3,
+          "office_col": 2
+        }
+      }
+    ],
+    "context": "■ 불법 외국선박 나포 포상금 지급에 관한 규정 [별표 1]\n포상금 지급기준(제4조제1항 관련)",
+    "footnotes": [],
+    "after_table": {
+      "text_raw": "1) 1개의 경비세력에 지급되는 포상금액은 기본금과 가산금을 합산하고, 그 금액은\n상한액을 초과할 수 없다.\n2) 다수의 경비세력이 나포에 참여하는 경우 : 포상금액의 최대 70%(2개: 50%, 3개\n이상: 70%)까지 추가 가산하여 공로에 따라 분배한다. 이 경우에도, 1개의 경비세\n력에 지급되는 포상금액은 상한액을 초과할 수 없다.",
+      "source_location": {
+        "page": 1,
+        "after_y": 557.51
+      }
+    },
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 11,
+    "inline_cells_checked": 14
+  }
+}

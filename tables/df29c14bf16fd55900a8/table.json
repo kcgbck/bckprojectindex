@@ -1,0 +1,290 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:014593",
+  "source_version": "0145932025052035531",
+  "effective_date": "2025-05-20",
+  "kind": "별표",
+  "annex_key": "000800E",
+  "name": "선박안전관리사 등급별 자격시험의 방식(제24조제1항 관련)",
+  "law": "해상교통안전법 시행령",
+  "pointer": "/법령/별표/별표단위/7",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=151749077",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "59fba2b9a96e9ffb99334776e81ab581fe976c1f357ec0b5b1ebc6045951c5e6",
+      "size": 36303
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=151749075",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "b5bb9d4bf8c061faaab3b60474cb9b2a18cc07f31296e1e2b8ea8b37eddbce7e",
+      "size": 38400
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=151749079",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=151749077",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "59fba2b9a96e9ffb99334776e81ab581fe976c1f357ec0b5b1ebc6045951c5e6",
+    "size": 36303
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/df29c14bf16fd55900a8/table.json",
+    "html": "tables/df29c14bf16fd55900a8/table.html",
+    "cards": "tables/df29c14bf16fd55900a8/cards.html"
+  },
+  "table": {
+    "rows": 4,
+    "cols": 3,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "선박안전관리사 등급",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            110.879,
+            209.168,
+            137.01
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "필기시험 방식",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            209.168,
+            110.879,
+            360.406,
+            137.01
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "면접시험 방식",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            360.406,
+            110.879,
+            511.645,
+            137.01
+          ],
+          "office_row": 3,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1급",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            137.01,
+            209.168,
+            163.142
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "객관식 및 주관식",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            209.168,
+            137.01,
+            360.406,
+            163.142
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "구술형",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            360.406,
+            137.01,
+            511.645,
+            163.142
+          ],
+          "office_row": 4,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2급",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            163.142,
+            209.168,
+            189.273
+          ],
+          "office_row": 5,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "객관식",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            209.168,
+            163.142,
+            360.406,
+            189.273
+          ],
+          "office_row": 5,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "구술형",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            360.406,
+            163.142,
+            511.645,
+            189.273
+          ],
+          "office_row": 5,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3급",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            189.273,
+            209.168,
+            215.404
+          ],
+          "office_row": 6,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "객관식",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            209.168,
+            189.273,
+            360.406,
+            215.404
+          ],
+          "office_row": 6,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "-",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            360.406,
+            189.273,
+            511.645,
+            215.404
+          ],
+          "office_row": 6,
+          "office_col": 2
+        }
+      }
+    ],
+    "context": "■ 해상교통안전법 시행령 [별표 8]\n선박안전관리사 등급별 자격시험의 방식(제24조제1항 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 12,
+    "inline_cells_checked": 12
+  }
+}

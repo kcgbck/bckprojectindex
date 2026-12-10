@@ -1,0 +1,182 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:014265",
+  "source_version": "0142652026050636311",
+  "effective_date": "2026-05-06",
+  "kind": "별표",
+  "annex_key": "000500E",
+  "name": "감독관의 자격기준(제12조 관련)",
+  "law": "해양경찰장비 도입 및 관리에 관한 법률 시행령",
+  "pointer": "/법령/별표/별표단위/4",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163875387",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "76f4d1befa4031ca123150c6db79778b7d9aa1c843bae99d8dc99364a7696e91",
+      "size": 78286
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163875385",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "71f1fb6def58c5d3ccb49ae38146145392055cf3c8ceed9d578f0da356280719",
+      "size": 45056
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163875389",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163875387",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "76f4d1befa4031ca123150c6db79778b7d9aa1c843bae99d8dc99364a7696e91",
+    "size": 78286
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/62e975d542b5be47911d/table.json",
+    "html": "tables/62e975d542b5be47911d/table.html",
+    "cards": "tables/62e975d542b5be47911d/cards.html"
+  },
+  "table": {
+    "rows": 3,
+    "cols": 2,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "분야",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            102.368,
+            164.671,
+            127.9
+          ],
+          "office_row": 1,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "자격기준",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            164.671,
+            102.368,
+            510.445,
+            127.9
+          ],
+          "office_row": 1,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1. 함정 ",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            127.9,
+            164.671,
+            367.038
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "다음 각 목의 어느 하나에 해당하는 해양경찰청 소속 공무원   가. 조선 설계ㆍ건조ㆍ수리ㆍ검사 관련 분야에서 3년 이상 업무 를 수행한 경력이 있는 사람  나.  「 해양경찰청 소속 경찰공무원 임용에 관한 규정 」  제16조 제3항제1호에 따라 특수기술부문 중 조선기술부문의 경력경쟁 채용시험으로 채용된 사람  다.  「 고등교육법 」  제2조의 학교에서 조선 관련 분야의 석사  이상 학위를 취득한 사람  라.  「 고등교육법 」  제2조의 학교에서 조선 관련 분야의 학사  학위를 취득한 후 조선  관련 분야에서 1년 이상 업무를 수행 한 경력이 있는 사람",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            164.671,
+            127.9,
+            510.445,
+            367.038
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2. 항공기 ",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            367.038,
+            164.671,
+            544.085
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "다음 각 목의 어느 하나에 해당하는 해양경찰청 소속 공무원  가. 항공기 제작ㆍ구매ㆍ수리ㆍ검사 관련 분야에서 7 년 이상  업무를 수행한 경력이 있는 사람  나. 항공기 제작사에서 전문교육을 이수한 사람으로서 항공기  제작ㆍ수리 관련 분야에서 5 년 이상 업무를 수행한 경력이  있는 사람  다. 항공기 제작사에서 전문교육을 이수한 사람으로서 항공기  공정 검사 분야에서 2 년 이상 업무를 수행한 경력이 있는 사람",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            164.671,
+            367.038,
+            510.445,
+            544.085
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      }
+    ],
+    "context": "■ 해양경찰장비 도입 및 관리에 관한 법률 시행령 [별표 5]\n감독관의 자격기준(제12조 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 4,
+    "inline_cells_checked": 6
+  }
+}

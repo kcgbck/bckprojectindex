@@ -1,0 +1,290 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:007473",
+  "source_version": "0074732026071300807",
+  "effective_date": "2026-07-13",
+  "kind": "별표",
+  "annex_key": "000100E",
+  "name": "선장이 통보하여야 할 사항(제6조제2항관련)",
+  "law": "선원법 시행규칙",
+  "pointer": "/법령/별표/별표단위/0",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166913877",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "0c9f682c08f3e6cf6ebe1a717832664d6ed1327b6b02285627df148dc0245692",
+      "size": 48924
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166913875",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "6d726e7716625fe91da137861c344ccc68105f4eabf7eafdda962f607bec1df6",
+      "size": 56832
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166913879",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166913877",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "0c9f682c08f3e6cf6ebe1a717832664d6ed1327b6b02285627df148dc0245692",
+    "size": 48924
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/241ccb915f3d270dc975/table.json",
+    "html": "tables/241ccb915f3d270dc975/table.html",
+    "cards": "tables/241ccb915f3d270dc975/cards.html"
+  },
+  "table": {
+    "rows": 6,
+    "cols": 2,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "이상한 기상의 종류",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            143.483,
+            297.08,
+            169.614
+          ],
+          "office_row": 1,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "통보하여야 할 사항",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.08,
+            143.483,
+            521.959,
+            169.614
+          ],
+          "office_row": 1,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 1. 열대성 폭풍우 또는 기타 풍속이  매초 24.5미터 이상의 바람을 동반 한 폭풍우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            169.614,
+            297.08,
+            321.488
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 가. 일시 및 위치  나. 3시간동안의 기압변화의 상황  다. 풍향(진방위에 의한다) · 풍력 및 풍 속  라. 파도의 진행방향(진방위에 의한 다) · 주기 · 파장 기타 해면의 상태  마. 선박의 침로(진방위에 의한다) 및  속력",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.08,
+            169.614,
+            521.959,
+            321.488
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 2. 배의 상부구조물에 얼음을 얼게 하 는 강풍",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            321.488,
+            297.08,
+            396.646
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 가. 일시 및 위치  나.  기온  다. 표면 물온도  라. 풍향 · 풍력 및 풍속",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.08,
+            321.488,
+            521.959,
+            396.646
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 3. 표류물 또는 통상 표류해역 외에  있는 유빙 또는 빙산",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            396.646,
+            297.08,
+            452.625
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 가. 일시 및 위치  나.  형상 · 표류방 향(진방위에 의한다)  및 표류속도",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.08,
+            396.646,
+            521.959,
+            452.625
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 4. 침몰물",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            452.625,
+            297.08,
+            489.544
+          ],
+          "office_row": 5,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 가. 일시 및 위치  나. 형상 및 깊이",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.08,
+            452.625,
+            521.959,
+            489.544
+          ],
+          "office_row": 5,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 5,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 5. 기타 선박의 항행에 위험을 줄 염 려가 있는 이상한 기상",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            489.544,
+            297.08,
+            526.344
+          ],
+          "office_row": 6,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 가. 일시 및 위치  나.  개 요",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.08,
+            489.544,
+            521.959,
+            526.344
+          ],
+          "office_row": 6,
+          "office_col": 1
+        }
+      }
+    ],
+    "context": "■ 선원법 시행규칙 [별표 1] <개정 2021. 6. 30.>\n선장이 통보하여야 할 사항(제6조제2항관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 3,
+    "inline_cells_checked": 12
+  }
+}

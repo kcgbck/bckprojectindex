@@ -1,0 +1,290 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:007456",
+  "source_version": "0074562026082500813",
+  "effective_date": "2026-08-25",
+  "kind": "별표",
+  "annex_key": "000500E",
+  "name": "연해구역의 범위(제15조제3항 관련)",
+  "law": "선박안전법 시행규칙",
+  "pointer": "/법령/별표/별표단위/4",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168568827",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "3f751e66bbfe1f7b019d4c3d19e99b3fde7688fc3210551be1264ae39aece342",
+      "size": 77618
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168568825",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "2f79fb302891130200d2f7d102f129608886e170c2e8bca0911a242c9ce4f156",
+      "size": 40960
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168568829",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168568827",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "3f751e66bbfe1f7b019d4c3d19e99b3fde7688fc3210551be1264ae39aece342",
+    "size": 77618
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/162c1f710ce09dc4e881/table.json",
+    "html": "tables/162c1f710ce09dc4e881/table.html",
+    "cards": "tables/162c1f710ce09dc4e881/cards.html"
+  },
+  "table": {
+    "rows": 6,
+    "cols": 2,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "구분",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            96.614,
+            121.015,
+            120.708
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "범위",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            121.015,
+            96.614,
+            507.807,
+            120.708
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            120.708,
+            121.015,
+            159.665
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 평안북도 용천군 압록강구부터 마안도를 지나 황해도 장연군 장산 곶에 이르는 선 안",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            121.015,
+            120.708,
+            507.807,
+            159.665
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            159.665,
+            121.015,
+            263.592
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 황해도 옹진군 등산곶으로부터 충청남도 서산군 서격렬비도 및 전 라남도 신안군 홍도, 소흑산도를 지나 북위 33도30.2분 동경 125도 49.9분을 잇는 선과 북위 33도30.2분 동경 127도19.9분, 북위 33도 30.2분 동경 129도4.9분을 연결하는 선 및 북위 34도35.2분 동경 130 도34.9분과 북위 35도14.1분 동경 129도44.4분을 연결하는 선 안",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            121.015,
+            159.665,
+            507.807,
+            263.592
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            263.592,
+            121.015,
+            345.942
+          ],
+          "office_row": 5,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 강원도  강릉시 사천진리 사천진단 으로부터 북위 37도51.2분 동경  130도54.9분, 북위 37도31분 동경 132도7.9분, 북위 37도0.2분 동경  132도19.9분, 북위 36도14.2분 동경 129도59.9분의 각 점을 연결하는  선 안",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            121.015,
+            263.592,
+            507.807,
+            345.942
+          ],
+          "office_row": 5,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "4",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            345.942,
+            121.015,
+            384.779
+          ],
+          "office_row": 6,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 강원도 고성군 수원단으로부터 함경북도 성진군 유진단에 이르는  선 안",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            121.015,
+            345.942,
+            507.807,
+            384.779
+          ],
+          "office_row": 6,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 5,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "5",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            384.779,
+            121.015,
+            445.553
+          ],
+          "office_row": 7,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 북위 33도30.2분 동경 129도4.9분으로부터 일본국 규슈ㆍ시코쿠ㆍ혼 슈 ㆍ홋카이도의 각 해안으로부터 20마일 이내의 선을 연결하고 북 위 34도35.2분 동경 130도34.9분에 이르는 선 안",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            121.015,
+            384.779,
+            507.807,
+            445.553
+          ],
+          "office_row": 7,
+          "office_col": 1
+        }
+      }
+    ],
+    "context": "■ 선박안전법 시행규칙 [별표 5] <개정 2018. 11. 20.>\n연해구역의 범위(제15조제3항 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 7,
+    "inline_cells_checked": 12
+  }
+}

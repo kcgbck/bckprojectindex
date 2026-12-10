@@ -1,0 +1,254 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:012916",
+  "source_version": "0129162026082836631",
+  "effective_date": "2026-08-28",
+  "kind": "별표",
+  "annex_key": "000100E",
+  "name": "중앙해양특수구조단 및 해양특수구조대의 위치(제23조제2항 관련)",
+  "law": "해양경찰청과 그 소속기관 직제",
+  "pointer": "/법령/별표/별표단위/0",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168557281",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "64d12dd13e7459337b956377a751a720efe8920e91c2d98512005475234d57b5",
+      "size": 44039
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168557279",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "162f1ebd5a3d5215aafb5ca2a4ecf5da28c6f95286e4f9d4c696f73dfdfd3131",
+      "size": 24576
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168557283",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168557281",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "64d12dd13e7459337b956377a751a720efe8920e91c2d98512005475234d57b5",
+    "size": 44039
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/48b17c94c2c5c7dcb19a/table.json",
+    "html": "tables/48b17c94c2c5c7dcb19a/table.html",
+    "cards": "tables/48b17c94c2c5c7dcb19a/cards.html"
+  },
+  "table": {
+    "rows": 5,
+    "cols": 2,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "명  칭",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.201,
+            134.852,
+            269.135,
+            170.094
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "위  치",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            269.135,
+            134.852,
+            521.719,
+            170.094
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "중앙해양특수구조단",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.201,
+            170.094,
+            269.135,
+            205.216
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "부산광역시 영도구",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            269.135,
+            170.094,
+            521.719,
+            205.216
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "서해해양특수구조대",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.201,
+            205.216,
+            269.135,
+            240.337
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "전남광주통합특별시 목포시",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            269.135,
+            205.216,
+            521.719,
+            240.337
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "동해해양특수구조대",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.201,
+            240.337,
+            269.135,
+            275.579
+          ],
+          "office_row": 5,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "강원특별자치도 동해시",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            269.135,
+            240.337,
+            521.719,
+            275.579
+          ],
+          "office_row": 5,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "제주해양특수구조대",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.201,
+            275.579,
+            269.135,
+            310.7
+          ],
+          "office_row": 6,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "제주특별자치도 서귀포시",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            269.135,
+            275.579,
+            521.719,
+            310.7
+          ],
+          "office_row": 6,
+          "office_col": 1
+        }
+      }
+    ],
+    "context": "■ 해양경찰청과 그 소속기관 직제 [별표 1] <개정 2026. 6. 23.>\n중앙해양특수구조단 및 해양특수구조대의 위치(제23조제2항 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 10,
+    "inline_cells_checked": 10
+  }
+}

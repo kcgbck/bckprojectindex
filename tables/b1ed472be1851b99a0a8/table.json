@@ -1,0 +1,290 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:012916",
+  "source_version": "0129162026082836631",
+  "effective_date": "2026-08-28",
+  "kind": "별표",
+  "annex_key": "000200E",
+  "name": "지방해양경찰청의 명칭 및 위치(제25조 관련)",
+  "law": "해양경찰청과 그 소속기관 직제",
+  "pointer": "/법령/별표/별표단위/1",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168557287",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "412f2be6255b2d21daa51356b613f796483838e5831e0d5c06687235d19ec279",
+      "size": 43703
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168557285",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "66b674e435b87b50a30951c410391bec246043b7b41bfc0e4fb1e55766eef760",
+      "size": 27136
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168557289",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168557287",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "412f2be6255b2d21daa51356b613f796483838e5831e0d5c06687235d19ec279",
+    "size": 43703
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/b1ed472be1851b99a0a8/table.json",
+    "html": "tables/b1ed472be1851b99a0a8/table.html",
+    "cards": "tables/b1ed472be1851b99a0a8/cards.html"
+  },
+  "table": {
+    "rows": 6,
+    "cols": 2,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "명  칭",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            129.458,
+            289.284,
+            172.491
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "위  치",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            289.284,
+            129.458,
+            509.126,
+            172.491
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "중부지방해양경찰청",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            172.491,
+            289.284,
+            215.644
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "인천광역시 연수구",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            289.284,
+            172.491,
+            509.126,
+            215.644
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "서해지방해양경찰청",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            215.644,
+            289.284,
+            258.677
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "전남광주통합특별시  목포시",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            289.284,
+            215.644,
+            509.126,
+            258.677
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "남해지방해양경찰청",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            258.677,
+            289.284,
+            301.71
+          ],
+          "office_row": 5,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "부산광역시 동구",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            289.284,
+            258.677,
+            509.126,
+            301.71
+          ],
+          "office_row": 5,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "동해지방해양경찰청",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            301.71,
+            289.284,
+            344.863
+          ],
+          "office_row": 6,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "강원특별자치도 동해시",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            289.284,
+            301.71,
+            509.126,
+            344.863
+          ],
+          "office_row": 6,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 5,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "제주지방해양경찰청",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            344.863,
+            289.284,
+            387.896
+          ],
+          "office_row": 7,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "제주특별자치도",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            289.284,
+            344.863,
+            509.126,
+            387.896
+          ],
+          "office_row": 7,
+          "office_col": 1
+        }
+      }
+    ],
+    "context": "■ 해양경찰청과 그 소속기관 직제 [별표 2] <개정 2026. 6. 23.>\n지방해양경찰청의 명칭 및 위치(제25조 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 12,
+    "inline_cells_checked": 12
+  }
+}

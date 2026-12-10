@@ -1,0 +1,578 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:007364",
+  "source_version": "0073642026120800490",
+  "effective_date": "2026-12-08",
+  "kind": "별표",
+  "annex_key": "002300E",
+  "name": "특수건강진단의 시기 및 주기(제202조제1항 관련)",
+  "law": "산업안전보건법 시행규칙",
+  "pointer": "/법령/별표/별표단위/23",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344711",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "70983b89418fed89ff0d7d0ef5c32c82549e26714eef37f5d01efd7d529239ed",
+      "size": 69397
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344709",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "ae4e9ab9bb1a6b161256965b8a7dd8aa7573f5077c345e103b048736ee557923",
+      "size": 15360
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344713",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344711",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "70983b89418fed89ff0d7d0ef5c32c82549e26714eef37f5d01efd7d529239ed",
+    "size": 69397
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/ef2bd9205a9623c93a28/table.json",
+    "html": "tables/ef2bd9205a9623c93a28/table.html",
+    "cards": "tables/ef2bd9205a9623c93a28/cards.html"
+  },
+  "table": {
+    "rows": 7,
+    "cols": 4,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "구분",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            134.733,
+            101.825,
+            195.626
+          ],
+          "office_row": 1,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "대상 유해인자",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            101.825,
+            134.733,
+            316.99,
+            195.626
+          ],
+          "office_row": 1,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "시기 (배치 후 첫 번째 특수  건강진단)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            316.99,
+            134.733,
+            471.227,
+            195.626
+          ],
+          "office_row": 1,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 0,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "주기",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            471.227,
+            134.733,
+            536.711,
+            195.626
+          ],
+          "office_row": 1,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            195.626,
+            101.825,
+            234.823
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "N,N- 디메틸아세트아미드 디메틸포름아미드",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            101.825,
+            195.626,
+            316.99,
+            234.823
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1개월 이내",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            316.99,
+            195.626,
+            471.227,
+            234.823
+          ],
+          "office_row": 2,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 1,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "6개월",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            471.227,
+            195.626,
+            536.711,
+            234.823
+          ],
+          "office_row": 2,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            234.823,
+            101.825,
+            252.444
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "벤젠",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            101.825,
+            234.823,
+            316.99,
+            252.444
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2개월 이내",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            316.99,
+            234.823,
+            471.227,
+            252.444
+          ],
+          "office_row": 3,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "6개월",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            471.227,
+            234.823,
+            536.711,
+            252.444
+          ],
+          "office_row": 3,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            252.444,
+            101.825,
+            334.794
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1,1,2,2-테트라클로로에탄 사염화탄소 아크릴로니트릴 염화비닐",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            101.825,
+            252.444,
+            316.99,
+            334.794
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3개월 이내",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            316.99,
+            252.444,
+            471.227,
+            334.794
+          ],
+          "office_row": 4,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "6개월",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            471.227,
+            252.444,
+            536.711,
+            334.794
+          ],
+          "office_row": 4,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "4",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            334.794,
+            101.825,
+            352.414
+          ],
+          "office_row": 5,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "석면, 면 분진",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            101.825,
+            334.794,
+            316.99,
+            352.414
+          ],
+          "office_row": 5,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "12개월 이내",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            316.99,
+            334.794,
+            471.227,
+            352.414
+          ],
+          "office_row": 5,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 4,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "12개월",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            471.227,
+            334.794,
+            536.711,
+            352.414
+          ],
+          "office_row": 5,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 5,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "5",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            352.414,
+            101.825,
+            413.188
+          ],
+          "office_row": 6,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "광물성 분진 목재 분진 소음 및 충격소음",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            101.825,
+            352.414,
+            316.99,
+            413.188
+          ],
+          "office_row": 6,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 5,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "12개월 이내",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            316.99,
+            352.414,
+            471.227,
+            413.188
+          ],
+          "office_row": 6,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 5,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "24개월",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            471.227,
+            352.414,
+            536.711,
+            413.188
+          ],
+          "office_row": 6,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 6,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "6",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            413.188,
+            101.825,
+            474.081
+          ],
+          "office_row": 7,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "제1호부터 제5호까지의 대상 유해인 자를 제외한 별표22의 모든 대상 유 해인자",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            101.825,
+            413.188,
+            316.99,
+            474.081
+          ],
+          "office_row": 7,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 6,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "6개월 이내",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            316.99,
+            413.188,
+            471.227,
+            474.081
+          ],
+          "office_row": 7,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 6,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "12개월",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            471.227,
+            413.188,
+            536.711,
+            474.081
+          ],
+          "office_row": 7,
+          "office_col": 3
+        }
+      }
+    ],
+    "context": "■ 산업안전보건법 시행규칙 [별표 23]\n특수건강진단의 시기 및 주기(제202조제1항 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 23,
+    "inline_cells_checked": 28
+  }
+}

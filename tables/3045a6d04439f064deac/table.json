@@ -1,0 +1,473 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:007456",
+  "source_version": "0074562026082500813",
+  "effective_date": "2026-08-25",
+  "kind": "별표",
+  "annex_key": "003600E",
+  "name": "위험물검사등대행기관의 대행취소 및 업무정지 처분의 기준(제89조제1항 관련)",
+  "law": "선박안전법 시행규칙",
+  "pointer": "/법령/별표/별표단위/41",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569149",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "7b7e2860381d9a5dcc8bbdd0a1eafd2a4e7b56776c6c53e2f6c12515f17a3626",
+      "size": 42622
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569147",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "265d6202d414356041a3e617389af9653f25c1f3d8a8f0810aacf1c8356a4e9a",
+      "size": 12800
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569151",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569149",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "7b7e2860381d9a5dcc8bbdd0a1eafd2a4e7b56776c6c53e2f6c12515f17a3626",
+    "size": 42622
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_TEXT_ROW_MATCH",
+  "outputs": {
+    "json": "tables/3045a6d04439f064deac/table.json",
+    "html": "tables/3045a6d04439f064deac/table.html",
+    "cards": "tables/3045a6d04439f064deac/cards.html"
+  },
+  "table": {
+    "rows": 7,
+    "cols": 3,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "위반행위",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            138.808,
+            310.153,
+            164.94
+          ],
+          "office_row": 2,
+          "office_col": 0,
+          "layout": "PDF_RULED_CELL"
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "해당 법조문",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            310.153,
+            138.808,
+            432.128,
+            164.94
+          ],
+          "office_row": 2,
+          "office_col": 1,
+          "layout": "PDF_RULED_CELL"
+        }
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "처분내용",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            432.128,
+            138.808,
+            522.919,
+            164.94
+          ],
+          "office_row": 2,
+          "office_col": 2,
+          "layout": "PDF_RULED_CELL"
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1. 거짓 그 밖의 부정한 방법으로 대행지 정을 받은 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            164.94,
+            310.153,
+            202.171
+          ],
+          "office_row": 3,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "영 제14조제1항제1 호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            310.153,
+            164.94,
+            432.128,
+            202.171
+          ],
+          "office_row": 3,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "대행취소",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            432.128,
+            164.94,
+            522.919,
+            202.171
+          ],
+          "office_row": 3,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2. 거짓 그 밖의 부정한 방법으로 검사  또는 승인을 한 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            202.171,
+            310.153,
+            240.649
+          ],
+          "office_row": 4,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "영 제14조제1항제2 호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            310.153,
+            202.171,
+            432.128,
+            240.649
+          ],
+          "office_row": 4,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "대행취소 ",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            432.128,
+            202.171,
+            522.919,
+            240.649
+          ],
+          "office_row": 4,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3. 대행지정을 받은 자가 그 사업을 폐업 한 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            240.649,
+            310.153,
+            276.969
+          ],
+          "office_row": 5,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "영 제14조제1항제3 호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            310.153,
+            240.649,
+            432.128,
+            276.969
+          ],
+          "office_row": 5,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "대행취소 ",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            432.128,
+            240.649,
+            522.919,
+            276.969
+          ],
+          "office_row": 5,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "4. 법 제65조제1항에 따라 해양수산부장 관이 고시한  지정기준에 미달하게 된  경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            276.969,
+            310.153,
+            327.914
+          ],
+          "office_row": 6,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "영 제14조제1항제4 호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            310.153,
+            276.969,
+            432.128,
+            327.914
+          ],
+          "office_row": 6,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "업무정지  6개월",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            432.128,
+            276.969,
+            522.919,
+            327.914
+          ],
+          "office_row": 6,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 5,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "5. 정당한 사유 없이 계속하여 1년 이상  검사 및 승인업무를 하지 아니한 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            327.914,
+            310.153,
+            367.95
+          ],
+          "office_row": 7,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "영 제14조제1항제5 호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            310.153,
+            327.914,
+            432.128,
+            367.95
+          ],
+          "office_row": 7,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 5,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "업무정지  3개월",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            432.128,
+            327.914,
+            522.919,
+            367.95
+          ],
+          "office_row": 7,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 6,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "6. 법 제75조제1항에 따른 보고 · 자료제 출명령을 따르지 아니한 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            367.95,
+            310.153,
+            409.232
+          ],
+          "office_row": 8,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "영 제14조제1항제6 호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            310.153,
+            367.95,
+            432.128,
+            409.232
+          ],
+          "office_row": 8,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 6,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "업무정지  2개월",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            432.128,
+            367.95,
+            522.919,
+            409.232
+          ],
+          "office_row": 8,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      }
+    ],
+    "context": "■ 선박안전법 시행규칙 [별표 36] <개정 2013.3.24>\n위험물검사등대행기관의 대행취소 및 업무정지 처분의 기준\n(제89조제1항 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 6,
+    "inline_cells_checked": 21
+  }
+}

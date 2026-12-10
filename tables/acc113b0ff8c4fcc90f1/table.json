@@ -1,0 +1,182 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:012344",
+  "source_version": "0123442026111300835",
+  "effective_date": "2026-11-13",
+  "kind": "별표",
+  "annex_key": "000100E",
+  "name": "무역항별 예선보유기준(제10조제5항 관련)",
+  "law": "선박의 입항 및 출항 등에 관한 법률 시행규칙",
+  "pointer": "/법령/별표/별표단위/0",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171416519",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "416e5c1fc69aa4ecbb383ee1ddf0a3013c47f0c3da31092d6c77fbddbc5e67d6",
+      "size": 75417
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171416517",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "44843680200bbb8f904a798b010042a57f43fb7bf65604c656ed0fa24173529c",
+      "size": 12288
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171416521",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171416519",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "416e5c1fc69aa4ecbb383ee1ddf0a3013c47f0c3da31092d6c77fbddbc5e67d6",
+    "size": 75417
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/acc113b0ff8c4fcc90f1/table.json",
+    "html": "tables/acc113b0ff8c4fcc90f1/table.html",
+    "cards": "tables/acc113b0ff8c4fcc90f1/cards.html"
+  },
+  "table": {
+    "rows": 3,
+    "cols": 2,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "무역항",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            137.969,
+            393.268,
+            175.488
+          ],
+          "office_row": 1,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "예선보유기준",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            393.268,
+            137.969,
+            507.927,
+            175.488
+          ],
+          "office_row": 1,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1. 인천항(경인항을 포함한다) 2. 평택ㆍ당진항 3. 대산항(태안항을 포함한다) 4. 군산항(장항항을 포함한다) 5. 여수항(광양항을 포함한다) 6. 마산항(삼천포항, 통영항, 진해항, 고현항, 장승포항, 옥포 항 및 하동항을 포함한다) 7. 부산항 8. 울산항 9. 포항항 10. 보령항",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            175.488,
+            393.268,
+            414.507
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "예항력은 합계 기준  2천마력 이상, 척수 는 1척 이상일 것(1 천마력 이상 1척을  포함한다). 다만, 사 업구역을 경인항에  한정하는 경우 예항 력은 합계 기준 1천 마력 이상으로 한다.",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            393.268,
+            175.488,
+            507.927,
+            414.507
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1. 목포항(완도항을 포함한다) 2. 동해ㆍ묵호항 3. 제주항(서귀포항을 포함한다) 4. 속초항(삼척항, 옥계항 및 호산항을 포함한다)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            414.507,
+            393.268,
+            524.187
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "예항력은 합계 기준  1천마력 이상, 척수 는 1척 이상일 것(1 천마력 이상 1척을  포함한다)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            393.268,
+            414.507,
+            507.927,
+            524.187
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      }
+    ],
+    "context": "■ 선박의 입항 및 출항 등에 관한 법률 시행규칙 [별표 1] <개정 2017. 9. 21.>\n무역항별 예선보유기준(제10조제5항 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 2,
+    "inline_cells_checked": 6
+  }
+}

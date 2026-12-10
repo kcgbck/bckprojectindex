@@ -1,0 +1,254 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:003997",
+  "source_version": "0039972026082536625",
+  "effective_date": "2026-08-25",
+  "kind": "별표",
+  "annex_key": "000103E",
+  "name": "해양경찰청장에게 통보해야 하는 개인정보의 내용(제30조의9제2항 관련)",
+  "law": "수상에서의 수색ㆍ구조 등에 관한 법률 시행령",
+  "pointer": "/법령/별표/별표단위/2",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168555105",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "cdb1b6aedcd1872a98daaa5226af14b6e42c0b53094b262ce956f7e821c3ec7a",
+      "size": 45962
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168555103",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "b436d7ae67ecfaa677d98a2eb6172909156057b8ee66f3f188c7145b96783ec8",
+      "size": 54272
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168555107",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168555105",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "cdb1b6aedcd1872a98daaa5226af14b6e42c0b53094b262ce956f7e821c3ec7a",
+    "size": 45962
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/5a77139b312c90bb9fe8/table.json",
+    "html": "tables/5a77139b312c90bb9fe8/table.html",
+    "cards": "tables/5a77139b312c90bb9fe8/cards.html"
+  },
+  "table": {
+    "rows": 5,
+    "cols": 2,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "통보기관의 장",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            113.156,
+            230.996,
+            130.777
+          ],
+          "office_row": 1,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "개인정보의 내용",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            230.996,
+            113.156,
+            525.437,
+            130.777
+          ],
+          "office_row": 1,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1. 보건복지부장관 또는 시ㆍ도 지사 ",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            130.777,
+            230.996,
+            189.752
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "「 마약류 관리에 관한 법률 」  제40조에 따라 마약류 중독 자로 판명되거나 마약류 중독으로 치료보호기관에서 치 료보호 중인 사람에 대한 자료",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            230.996,
+            130.777,
+            525.437,
+            189.752
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2. 병무청장",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            189.752,
+            230.996,
+            227.151
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "「 병역법 」  제14조에 따라 정신질환으로 병역이 면제된 사람에  대한 자료",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            230.996,
+            189.752,
+            525.437,
+            227.151
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3.  해군참모총장, 공군참모총 장, 육군의 각 군사령관 및  국군의무사령관",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            227.151,
+            230.996,
+            286.127
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "군 재직 중  「 군인사법 」  제37조제1항제1호에 따라 전역 조 치된 사람 중  해양수산부령으로 정하는 정신질환으로 전 역 조치된 사람에 대한 자료",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            230.996,
+            227.151,
+            525.437,
+            286.127
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "4.  정신의료기관의 장 또는 시장 ㆍ군수ㆍ구청장",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            286.127,
+            230.996,
+            476.479
+          ],
+          "office_row": 5,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "가. 정신의료기관의 장의 경우에는  「 정신건강증진 및 정 신질환자 복지서비스 지원에 관한 법률 」  제43조에 따 라 보호의무자의 동의를 받아 입원ㆍ치료 중인 정신질 환자로서 입원 기간이 6개월 이상인 사람에 대한 자료 나. 시장ㆍ군수ㆍ구청장의 경우에는  「 정신건강증진 및 정 신질환자 복지서비스 지원에 관한 법률 」  제44조에 따 라 시장ㆍ군수ㆍ구청장에 의하여 입원ㆍ치료 중인 정 신질환자에 대한 자료",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            230.996,
+            286.127,
+            525.437,
+            476.479
+          ],
+          "office_row": 5,
+          "office_col": 1
+        }
+      }
+    ],
+    "context": "■ 수상에서의 수색ㆍ구조 등에 관한 법률 시행령 [별표 1의3] <개정 2025. 12. 16.>\n해양경찰청장에게 통보해야 하는 개인정보의 내용(제30조의9제2항 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 3,
+    "inline_cells_checked": 10
+  }
+}

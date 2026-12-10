@@ -1,0 +1,182 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:007364",
+  "source_version": "0073642026120800490",
+  "effective_date": "2026-12-08",
+  "kind": "별표",
+  "annex_key": "000200E",
+  "name": "안전보건관리규정을 작성해야 할 사업의 종류 및 상시근로자 수(제25조제1항 관련)",
+  "law": "산업안전보건법 시행규칙",
+  "pointer": "/법령/별표/별표단위/1",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344441",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "b6fe0b43ed9ef5c9aec3ee90bc9d989aab1ba2fb7310cb0bbbc127093a3d6ba8",
+      "size": 71662
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344439",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "0e7200cfb72317bd5c4c51a54f08c94515064509ff0099968193ec136a5767cb",
+      "size": 34816
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344443",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344441",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "b6fe0b43ed9ef5c9aec3ee90bc9d989aab1ba2fb7310cb0bbbc127093a3d6ba8",
+    "size": 71662
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/2a51ecd6d3032b0397e7/table.json",
+    "html": "tables/2a51ecd6d3032b0397e7/table.html",
+    "cards": "tables/2a51ecd6d3032b0397e7/cards.html"
+  },
+  "table": {
+    "rows": 3,
+    "cols": 2,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "사업의 종류",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            134.013,
+            386.432,
+            154.511
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "상시근로자 수",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            386.432,
+            134.013,
+            536.591,
+            154.511
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1. 농업 2. 어업 3. 소프트웨어 개발 및 공급업 4. 컴퓨터 프로그래밍, 시스템 통합 및 관리업 4의2. 영상ㆍ오디오물 제공 서비스업 5. 정보서비스업 6. 금융 및 보험업 7. 임대업; 부동산 제외 8. 전문, 과학 및 기술 서비스업(연구개발업은 제외한다) 9. 사업지원 서비스업 10. 사회복지 서비스업",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            154.511,
+            386.432,
+            366.799
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "300명 이상",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            386.432,
+            154.511,
+            536.591,
+            366.799
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "11.  제1호부터 제4호까지, 제4호의2 및 제5호부터 제10호까 지 의 사업을 제외한 사업",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            366.799,
+            386.432,
+            406.475
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "100명 이상",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            386.432,
+            366.799,
+            536.591,
+            406.475
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      }
+    ],
+    "context": "■ 산업안전보건법 시행규칙 [별표 2] <개정 2024. 6. 28.>\n안전보건관리규정을 작성해야 할 사업의 종류 및 상시근로자 수(제25조제1항 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 4,
+    "inline_cells_checked": 6
+  }
+}

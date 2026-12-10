@@ -1,0 +1,407 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:009708",
+  "source_version": "0097082026111036826",
+  "effective_date": "2026-11-12",
+  "kind": "별표",
+  "annex_key": "000100E",
+  "name": "안전기준의 분야 및 범위(제2조의2 관련)",
+  "law": "재난 및 안전관리 기본법 시행령",
+  "pointer": "/법령/별표/별표단위/0",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171187629",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "e25633493351f4c4de88a024b30856f09efee55a698c84c5495141e805c6acd7",
+      "size": 49098
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171187627",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "0e90764fd648e218ae3ef5cf9e5f2bbbfa3b7f389e9cb6556c115018d7e80293",
+      "size": 70144
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171187631",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171187629",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "e25633493351f4c4de88a024b30856f09efee55a698c84c5495141e805c6acd7",
+    "size": 49098
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR_WITH_NOTES",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/b6762919d3a8f94803f4/table.json",
+    "html": "tables/b6762919d3a8f94803f4/table.html",
+    "cards": "tables/b6762919d3a8f94803f4/cards.html"
+  },
+  "table": {
+    "rows": 9,
+    "cols": 2,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "안전기준의 분야",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            43.874,
+            141.325,
+            157.156,
+            170.334
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "안전기준의 범위",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            157.156,
+            141.325,
+            493.886,
+            170.334
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1. 건축 시설 분야",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            43.874,
+            170.334,
+            157.156,
+            237.7
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "다중이용업 소, 국가유산 시설, 유 해물질 제작 · 공급시설  등 관련 구조나 설비의 유지 · 관리 및 소방 관련 안전기 준",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            157.156,
+            170.334,
+            493.886,
+            237.7
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2. 생활 및 여가  분야",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            43.874,
+            237.7,
+            157.156,
+            285.767
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "생활이나 여가활동에서 사용하는 기구, 놀이시설 및 각종  외부활동과 관련된 안전기준",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            157.156,
+            237.7,
+            493.886,
+            285.767
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3. 환경 및 에너지  분야",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            43.874,
+            285.767,
+            157.156,
+            333.955
+          ],
+          "office_row": 5,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "대기환경 · 토양환경 · 수질환경 · 인체에 위험을 유발하는  유해성 물질과 시설, 발전시설 운영과 관련된 안전기준",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            157.156,
+            285.767,
+            493.886,
+            333.955
+          ],
+          "office_row": 5,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "4. 교통 및 교통시 설 분야",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            43.874,
+            333.955,
+            157.156,
+            382.142
+          ],
+          "office_row": 6,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "육상교통 · 해상교통 · 항공교통 등과 관련된 시설 및 안전  부대시설, 시설의 이용자 및 운영자 등과 관련된 안전기준",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            157.156,
+            333.955,
+            493.886,
+            382.142
+          ],
+          "office_row": 6,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 5,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "5. 산업 및 공사장  분야",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            43.874,
+            382.142,
+            157.156,
+            449.388
+          ],
+          "office_row": 7,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "각종 공사장 및 산업현장에서의 주변 시설물과 그 시설의  사용자 또는 관리자 등의 안전부주의 등과 관련된 안전기 준(공장시설을 포함한다)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            157.156,
+            382.142,
+            493.886,
+            449.388
+          ],
+          "office_row": 7,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 6,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "6. 정보통신 분야 (사이버 안전 분 야는 제외한다)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            43.874,
+            449.388,
+            157.156,
+            516.755
+          ],
+          "office_row": 8,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "정보통신매체 및 관련 시설과 정보보호에 관련된 안전기 준",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            157.156,
+            449.388,
+            493.886,
+            516.755
+          ],
+          "office_row": 8,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 7,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "7. 보건 · 식품 분 야",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            43.874,
+            516.755,
+            157.156,
+            564.942
+          ],
+          "office_row": 9,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 7,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "의료 · 감염, 보건복지, 축산 · 수산 · 식품 위생 관련 시설  및 물질 관련 안전기준",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            157.156,
+            516.755,
+            493.886,
+            564.942
+          ],
+          "office_row": 9,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 8,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "8. 그 밖의 분야",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            43.874,
+            564.942,
+            157.156,
+            632.188
+          ],
+          "office_row": 10,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 8,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "제1호부터 제7호까지에서 정한 사항 외에  제43조의11 에  따른 안전기준심의회에서 안전관리를 위하여 필요하다고  정한 사항과 관련된 안전기준",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            157.156,
+            564.942,
+            493.886,
+            632.188
+          ],
+          "office_row": 10,
+          "office_col": 1
+        }
+      }
+    ],
+    "context": "■ 재난 및 안전관리 기본법 시행령 [별표 1] <개정 2025. 7. 1.>\n안전기준의 분야 및 범위(제2조의2 관련)",
+    "footnotes": [
+      {
+        "text_raw": "비고: 위 표에서 규정한 안전기준의 분야, 범위 등에 관한 세부적인 사항은 행정\n안전부장관이 정한다.",
+        "source_location": {
+          "page": 1,
+          "after_y": 632.188
+        },
+        "scope": "table"
+      }
+    ],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 4,
+    "inline_cells_checked": 18
+  }
+}

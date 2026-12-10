@@ -1,0 +1,340 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:007562",
+  "source_version": "0075622026111100139",
+  "effective_date": "2026-11-11",
+  "kind": "별표",
+  "annex_key": "001002E",
+  "name": "보험등 계약 체결 사실 등의 통지 기간(제39조의2제1항 관련)",
+  "law": "수상레저안전법 시행규칙",
+  "pointer": "/법령/별표/별표단위/10",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335397",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "8a56e140a55f681f90cc790646d645066b952ac4243981407ce0e4c61cfe2d4e",
+      "size": 69838
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335395",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "6c6098bc860621d4f106283be72aa006c222d8ab6c0fa7c5d299b8016cebd730",
+      "size": 40448
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335399",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335397",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "8a56e140a55f681f90cc790646d645066b952ac4243981407ce0e4c61cfe2d4e",
+    "size": 69838
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_TEXT_ROW_MATCH",
+  "outputs": {
+    "json": "tables/0f4d1331d7ff28ead0ba/table.json",
+    "html": "tables/0f4d1331d7ff28ead0ba/table.html",
+    "cards": "tables/0f4d1331d7ff28ead0ba/cards.html"
+  },
+  "table": {
+    "rows": 7,
+    "cols": 2,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "구분",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            106.204,
+            297.92,
+            132.335
+          ],
+          "office_row": 2,
+          "office_col": 0,
+          "layout": "PDF_RULED_CELL"
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "통지 기간",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.92,
+            106.204,
+            537.911,
+            132.335
+          ],
+          "office_row": 2,
+          "office_col": 1,
+          "layout": "PDF_RULED_CELL"
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1. 법 제53조제1항제1호에 따른 보험등  계약의 체결 사실",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            132.335,
+            297.92,
+            213.127
+          ],
+          "office_row": 3,
+          "office_col": 0,
+          "layout": "PDF_RULED_CELL"
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "계약 체결 사실을 보험회사등이 관리ㆍ운 영하는 전산시스템에 입력한 날부터  2일  이내. 이 경우 계약의 효력발생일부터 30 일을 초과할 수 없다.",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.92,
+            132.335,
+            537.911,
+            213.127
+          ],
+          "office_row": 3,
+          "office_col": 1,
+          "layout": "PDF_RULED_CELL"
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2. 법 제53조제1항제2호에 따른 보험등  계약의 해지 사실",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            213.127,
+            297.92,
+            293.918
+          ],
+          "office_row": 4,
+          "office_col": 0,
+          "layout": "PDF_RULED_CELL"
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "계약 해지 사실을 보험회사등이 관리ㆍ운 영하는 전산시스템에 입력한 날부터  2일  이내. 이 경우 계약의 효력소멸일부터 30 일을 초과할 수 없다.",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.92,
+            213.127,
+            537.911,
+            293.918
+          ],
+          "office_row": 4,
+          "office_col": 1,
+          "layout": "PDF_RULED_CELL"
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3. 법 제53조제1항제3호에 따른 보험등  계약의 미체결 사실",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            293.918,
+            297.92,
+            337.012
+          ],
+          "office_row": 5,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.92,
+            293.918,
+            537.911,
+            337.012
+          ],
+          "office_row": 5,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "  가. 매월 1일부터 10일까지의 기간에  보험등 계약이 끝난 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            337.012,
+            297.92,
+            379.505
+          ],
+          "office_row": 6,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "같은 달 20일까지",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.92,
+            337.012,
+            537.911,
+            379.505
+          ],
+          "office_row": 6,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 5,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "  나. 매월 11일부터 20일까지의 기간에  보험등 계약이 끝난 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            379.505,
+            297.92,
+            421.939
+          ],
+          "office_row": 7,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "같은 달 말일까지",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.92,
+            379.505,
+            537.911,
+            421.939
+          ],
+          "office_row": 7,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 6,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "  다. 매월 21일부터 말일까지의 기간에  보험등 계약이 끝난 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            421.939,
+            297.92,
+            475.76
+          ],
+          "office_row": 8,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "다음 달 10일까지",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.92,
+            421.939,
+            537.911,
+            475.76
+          ],
+          "office_row": 8,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      }
+    ],
+    "context": "■ 수상레저안전법 시행규칙 [별표 10의2] <신설 2025. 6. 9.>\n보험등 계약 체결 사실 등의 통지 기간(제39조의2제1항 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 5,
+    "inline_cells_checked": 13
+  }
+}

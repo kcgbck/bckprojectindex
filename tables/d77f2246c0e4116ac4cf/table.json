@@ -1,0 +1,353 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:011295",
+  "source_version": "0112952026092900827",
+  "effective_date": "2026-09-29",
+  "kind": "별표",
+  "annex_key": "000300E",
+  "name": "매립면허 수수료의 산정기준(제25조제1항 관련)",
+  "law": "공유수면 관리 및 매립에 관한 법률 시행규칙",
+  "pointer": "/법령/별표/별표단위/2",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169649391",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "0dd16bf2797b590d1712809213aae2587215a849ec858e839ba4d4363c9ddd96",
+      "size": 113385
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169649389",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "edf804b7af14b38f8f0463314877e945e713923539bf16634c6ead1b2c6ee0f9",
+      "size": 16384
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169649393",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169649391",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "0dd16bf2797b590d1712809213aae2587215a849ec858e839ba4d4363c9ddd96",
+    "size": 113385
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR_WITH_NOTES",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/d77f2246c0e4116ac4cf/table.json",
+    "html": "tables/d77f2246c0e4116ac4cf/table.html",
+    "cards": "tables/d77f2246c0e4116ac4cf/cards.html"
+  },
+  "table": {
+    "rows": 5,
+    "cols": 3,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "등급",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            116.872,
+            138.765,
+            134.493
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "등급내용",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            138.765,
+            116.872,
+            401.064,
+            134.493
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "요율",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            401.064,
+            116.872,
+            507.927,
+            134.493
+          ],
+          "office_row": 2,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1등급",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            134.493,
+            138.765,
+            242.015
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1. 특별시 · 광역시의 도시계획구역 안에서 시행 하는 공유수면매립 2. 「 항만법 」  제3조제1항제1호에 따른 무역항 (이하 이 표에서 \"무역항\"이라 한다) 중 경 인항 · 부산항 · 인천항 및 울산항의 항만구역  안에서 시행하는 공유수면매립",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            138.765,
+            134.493,
+            401.064,
+            242.015
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "인접한 토지가격 의 1천분의 15",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            401.064,
+            134.493,
+            507.927,
+            242.015
+          ],
+          "office_row": 3,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2등급",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            242.015,
+            138.765,
+            349.657
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1. 특별시 · 광역시가 아닌 인구 50만 이상의 시 의 도시계획구역 안에서 시행하는 공유수면 매립 2. 경인항 · 부산항 · 인천항 및 울산항을 제외한  무역항의 항만구역 안에서 시행하는 공유수 면매립",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            138.765,
+            242.015,
+            401.064,
+            349.657
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "인접한 토지가격 의 1천분의 10",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            401.064,
+            242.015,
+            507.927,
+            349.657
+          ],
+          "office_row": 4,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3등급",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            349.657,
+            138.765,
+            421.219
+          ],
+          "office_row": 5,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1. 인구 50만 미만의 시의 도시계획구역 안에 서 시행하는 공유수면매립 2. 「 항만법 」  제3조제1항제2호에 따른 연안항 의 항만구역 안에서 시행하는 공유수면매립",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            138.765,
+            349.657,
+            401.064,
+            421.219
+          ],
+          "office_row": 5,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "인접한 토지가격 의 1천분의 5",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            401.064,
+            349.657,
+            507.927,
+            421.219
+          ],
+          "office_row": 5,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "4등급",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            421.219,
+            138.765,
+            456.82
+          ],
+          "office_row": 6,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "위의 각 등급에 해당되지 않는 공유수면매립",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            138.765,
+            421.219,
+            401.064,
+            456.82
+          ],
+          "office_row": 6,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "인접한 토지가격 의 1천분의 3",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            401.064,
+            421.219,
+            507.927,
+            456.82
+          ],
+          "office_row": 6,
+          "office_col": 2
+        }
+      }
+    ],
+    "context": "■ 공유수면 관리 및 매립에 관한 법률 시행규칙 [별표 3] <개정 2017. 9. 22.>\n매립면허 수수료의 산정기준(제25조제1항 관련)",
+    "footnotes": [
+      {
+        "text_raw": "비 고 : 1. \"인접한 토지가격\"이란 해당 매립예정지에 접한 토지가 있는 경우에\n는 그 토지의 가격을, 해당 매립예정지에 접한 토지가 없는 경우에는\n그 매립예정지의 연장선 안에서 가장 가까운 토지의 가격을 말한다.\n다만, 해당 매립예정지에 접하거나 그 연장선 안에서 가장 가까운 토\n지가 도로·하천·제방 등 공공용 토지인 경우에는 그 공공용 토지에 접\n한 토지의 가격을 말한다.\n2. 매립면허관청은 매립예정지의 인접한 토지가 여러 필지인 경우에는\n매립예정지에 인접한 토지의 가격을 산술평균한 가격을 기준으로 한\n다. 다만, 매립예정지의 인접한 토지의 지목이 서로 다른 경우에는 매\n립예정지와 접한 길이를 고려하여 가중평균한 가격을 기준으로 한다.\n3. 제1호 및 제2호에 따른 토지가격은 「부동산 가격공시에 관한 법\n률」 제10조에 따라 결정·공시된 개별공시지가를 말한다. 다만, 개별\n공시지가가 결정·공시되지 아니한 경우에는 인근 유사토지의 토지가\n격 등을 고려하여 해당 매립면허관청이 결정한다.\n4. 농업·축산업 또는 수산업을 주목적으로 공유수면을 매립하는 경우의\n요율은 위 표에도 불구하고 인접한 토지가격의 1천분의 1로 한다.\n5. 매립면적에 1제곱미터 미만의 끝수가 있으면 이를 계산하지 아니한다.",
+        "source_location": {
+          "page": 1,
+          "after_y": 456.82
+        },
+        "scope": "table"
+      }
+    ],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 8,
+    "inline_cells_checked": 15
+  }
+}

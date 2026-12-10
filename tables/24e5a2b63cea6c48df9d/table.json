@@ -1,0 +1,508 @@
+{
+  "schema_version": "2.0",
+  "source_key": "admrul:25504",
+  "source_version": "2100000246764",
+  "effective_date": "2024-09-01",
+  "kind": "별표",
+  "annex_key": "000200",
+  "name": "기동전단 참여 경비세력별 기여도 산정 기준(제4조제2항 관련)",
+  "law": "불법 외국선박 나포 포상금 지급에 관한 규정",
+  "pointer": "/AdmRulService/별표/별표단위/1",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=144049413",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "c43a6391bd7b3331e847989334b5bc6d8bf17e705e955aace26393afe50e9c5b",
+      "size": 68076
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=144049409",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWPX",
+      "sha": "4cd6540f931e82219222efc79600687623b83e257797f8ae60fe10a271fccc0a",
+      "size": 10780
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=144049413",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "c43a6391bd7b3331e847989334b5bc6d8bf17e705e955aace26393afe50e9c5b",
+    "size": 68076
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/24e5a2b63cea6c48df9d/table.json",
+    "html": "tables/24e5a2b63cea6c48df9d/table.html",
+    "cards": "tables/24e5a2b63cea6c48df9d/cards.html"
+  },
+  "table": {
+    "rows": 8,
+    "cols": 3,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "구 분",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.52,
+            125.503,
+            174.746,
+            159.977
+          ],
+          "office_row": 0,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "기여도",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            174.746,
+            125.503,
+            220.801,
+            159.977
+          ],
+          "office_row": 0,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "내 용",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            220.801,
+            125.503,
+            521.36,
+            159.977
+          ],
+          "office_row": 0,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "나 포",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.52,
+            159.977,
+            174.746,
+            232.066
+          ],
+          "office_row": 1,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "4/10",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            174.746,
+            159.977,
+            220.801,
+            232.066
+          ],
+          "office_row": 1,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "- 불법 외국선박에 등선하여 진압ㆍ나포한 세력",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            220.801,
+            159.977,
+            521.36,
+            232.066
+          ],
+          "office_row": 1,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "근접 지원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.52,
+            232.066,
+            174.746,
+            303.987
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2/10",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            174.746,
+            232.066,
+            220.801,
+            303.987
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "- 직접 등선하지 않고, 차단 기동, 근접 엄호 등을 수행한  경비 세력\n  * 근접 지원 세력 없을 시, 나포한 경비세력이 기여도 흡수",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            220.801,
+            232.066,
+            521.36,
+            303.987
+          ],
+          "office_row": 2,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "모함 근접 엄호 (현장 지휘)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.52,
+            303.987,
+            174.746,
+            376.029
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1/10",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            174.746,
+            303.987,
+            220.801,
+            376.029
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "- 모함이 나포 세력과 2해리 이내 근접 엄호 또는 합동 단속 시 현장 지휘 임무를 수행한 세력",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            220.801,
+            303.987,
+            521.36,
+            376.029
+          ],
+          "office_row": 3,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "지원 세력",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.52,
+            376.029,
+            174.746,
+            447.95
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1/10",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            174.746,
+            376.029,
+            220.801,
+            447.95
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "- 단속활동에 참여한 항공기, 특공대, 특수진압대 등 지 원 세력",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            220.801,
+            376.029,
+            521.36,
+            447.95
+          ],
+          "office_row": 4,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 5,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "압 송",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.52,
+            447.95,
+            174.746,
+            519.991
+          ],
+          "office_row": 5,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1/10",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            174.746,
+            447.95,
+            220.801,
+            519.991
+          ],
+          "office_row": 5,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 5,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "- 정밀조사를 위해 나포한 선박을 전용부두로 압송하는 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            220.801,
+            447.95,
+            521.36,
+            519.991
+          ],
+          "office_row": 5,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 6,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "조 사",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.52,
+            519.991,
+            174.746,
+            591.912
+          ],
+          "office_row": 6,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1/10",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            174.746,
+            519.991,
+            220.801,
+            591.912
+          ],
+          "office_row": 6,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 6,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "- 나포한 선박을 현장에서 조사한 함정\n  * 정밀 조사(외사계) 실시하는 경우,  기타 가중치로 기여도 산정",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            220.801,
+            519.991,
+            521.36,
+            591.912
+          ],
+          "office_row": 6,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 7,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "공헌도",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.52,
+            591.912,
+            174.746,
+            663.954
+          ],
+          "office_row": 7,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 7,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1/10  이내",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            174.746,
+            591.912,
+            220.801,
+            663.954
+          ],
+          "office_row": 7,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 7,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "- 기동전단장 또는 포상금 지급권자 재량으로 항목별로 추가 부여 가능",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            220.801,
+            591.912,
+            521.36,
+            663.954
+          ],
+          "office_row": 7,
+          "office_col": 2
+        }
+      }
+    ],
+    "context": "■ 불법 외국선박 나포 포상금 지급에 관한 규정 [별표 2]\n기동전단 참여 경비세력별 기여도 산정 기준(제4조제2항 관련)",
+    "footnotes": [],
+    "after_table": {
+      "text_raw": "1) 각 항목별 2개 이상 경비세력 기여 시 해당 기여도 균등 배분\n2) 1개 경비 세력 기여도 중복 적용 가능",
+      "source_location": {
+        "page": 1,
+        "after_y": 663.954
+      }
+    },
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 15,
+    "inline_cells_checked": 24
+  }
+}

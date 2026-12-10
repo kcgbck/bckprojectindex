@@ -1,0 +1,454 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:014396",
+  "source_version": "0143962026102000832",
+  "effective_date": "2026-10-22",
+  "kind": "별표",
+  "annex_key": "001200E",
+  "name": "어획물운반업의 등록이 취소된 자와 해당 어선에 대한 어획물운반업 등록의 제한기간(제66조제1항 관련)",
+  "law": "수산업법 시행규칙",
+  "pointer": "/법령/별표/별표단위/11",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171491569",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "90eaafc3f206381c3640ba027d67b49a25b9c0e011927c0da09c0de4ebd68a2e",
+      "size": 88361
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171491567",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "e0975c86596d1d27dfe560d3e9d1a806bc0601d56095e73f717ad2134ba92d1b",
+      "size": 42496
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171491571",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171491569",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "90eaafc3f206381c3640ba027d67b49a25b9c0e011927c0da09c0de4ebd68a2e",
+    "size": 88361
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_TEXT_ROW_MATCH",
+  "outputs": {
+    "json": "tables/abac868641f6943728f6/table.json",
+    "html": "tables/abac868641f6943728f6/table.html",
+    "cards": "tables/abac868641f6943728f6/cards.html"
+  },
+  "table": {
+    "rows": 10,
+    "cols": 2,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "등록취소의 사유",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            147.678,
+            426.131,
+            185.197
+          ],
+          "office_row": 2,
+          "office_col": 0,
+          "layout": "PDF_RULED_CELL"
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "등록  제한기간",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            426.131,
+            147.678,
+            508.527,
+            185.197
+          ],
+          "office_row": 2,
+          "office_col": 1,
+          "layout": "PDF_RULED_CELL"
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1. 거짓이나 그 밖의 부정한 방법으로 어획물운반업의 등록을 한  경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            185.197,
+            426.131,
+            230.334
+          ],
+          "office_row": 3,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1년",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            426.131,
+            185.197,
+            508.527,
+            230.334
+          ],
+          "office_row": 3,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2. 법, 영, 이 규칙 또는 다른 법령을 위반하여 포획ㆍ채취한 어획 물이나 그 제품을 운반한 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            230.334,
+            426.131,
+            275.699
+          ],
+          "office_row": 4,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1년",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            426.131,
+            230.334,
+            508.527,
+            275.699
+          ],
+          "office_row": 4,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3. 어획물운반업의 등록을 한 어선을 사용하여 수산동식물을 포획 ㆍ채취한 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            275.699,
+            426.131,
+            320.71
+          ],
+          "office_row": 5,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1년",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            426.131,
+            275.699,
+            508.527,
+            320.71
+          ],
+          "office_row": 5,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "4. 운반할 수 있는 어획물이나 그 제품이 아닌 어획물 등을 운반 한 경우 ",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            320.71,
+            426.131,
+            365.307
+          ],
+          "office_row": 6,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "6개월",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            426.131,
+            320.71,
+            508.527,
+            365.307
+          ],
+          "office_row": 6,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 5,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "5. 어획물운반업의 제한ㆍ정지처분이나 어선의 계류처분을 위반 하여 어획물이나 그 제품을 운반한 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            365.307,
+            426.131,
+            412.589
+          ],
+          "office_row": 7,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "6개월",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            426.131,
+            365.307,
+            508.527,
+            412.589
+          ],
+          "office_row": 7,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 6,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "6. 해상에서 어획물이나 그 제품을 매매한 경우 ",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            412.589,
+            426.131,
+            442.383
+          ],
+          "office_row": 8,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "6개월",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            426.131,
+            412.589,
+            508.527,
+            442.383
+          ],
+          "office_row": 8,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 7,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "7. 「 관세법 」 을 위반하여 금고 이상의 형을 선고받고 그 형이  확정된 사람에 대하여 관세청장이 영업정지나 등록취소를 요 청한 경우 ",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            442.383,
+            426.131,
+            509.455
+          ],
+          "office_row": 9,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 7,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "6개월",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            426.131,
+            442.383,
+            508.527,
+            509.455
+          ],
+          "office_row": 9,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 8,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "8.  외국의 어업에 관한 법령, 외국과의 어업에 관한 협정, 법이나  법에 따른 명령을 위반하여  포획ㆍ채취한 어획물이나 그 제품 을 운반한 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            509.455,
+            426.131,
+            577.541
+          ],
+          "office_row": 10,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 8,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "5개월",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            426.131,
+            509.455,
+            508.527,
+            577.541
+          ],
+          "office_row": 10,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 9,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "9. 그 밖에 수산에 관한 다른 법령을 위반한 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            577.541,
+            426.131,
+            611.691
+          ],
+          "office_row": 11,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 9,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "5개월",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            426.131,
+            577.541,
+            508.527,
+            611.691
+          ],
+          "office_row": 11,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      }
+    ],
+    "context": "■ 수산업법 시행규칙 [별표 12]\n어획물운반업의 등록이 취소된 자와 해당 어선에 대한 어획물운반업 등록의\n제한기간(제66조제1항 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 12,
+    "inline_cells_checked": 20
+  }
+}

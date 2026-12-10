@@ -1,0 +1,254 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:007363",
+  "source_version": "0073632025090100450",
+  "effective_date": "2026-03-02",
+  "kind": "별표",
+  "annex_key": "000800E",
+  "name": "안전거리(제271조 관련)",
+  "law": "산업안전보건기준에 관한 규칙",
+  "pointer": "/법령/별표/별표단위/7",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164209699",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "c47d6ff13f84cab8ab68676a1d6cd10bc25a6f3e5e72bf2b41e89f0a0eb7849c",
+      "size": 78315
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164209697",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "d1c6a7d07a56efc2e6a4f452d3b47c46448863d38a4666ef6a87aae1a5b85745",
+      "size": 40448
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164209701",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164209699",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "c47d6ff13f84cab8ab68676a1d6cd10bc25a6f3e5e72bf2b41e89f0a0eb7849c",
+    "size": 78315
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/c2a5b661f8973b7c2235/table.json",
+    "html": "tables/c2a5b661f8973b7c2235/table.html",
+    "cards": "tables/c2a5b661f8973b7c2235/cards.html"
+  },
+  "table": {
+    "rows": 5,
+    "cols": 2,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "구분",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.488,
+            98.292,
+            276.211,
+            127.301
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "안전거리",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            276.211,
+            98.292,
+            507.087,
+            127.301
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1. 단위공정시설 및 설비로부터 다른  단위공정시설 및 설비의 사이",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.488,
+            127.301,
+            276.211,
+            172.611
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "설비의 바깥 면으로부터 10미터 이상",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            276.211,
+            127.301,
+            507.087,
+            172.611
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2. 플레어스택으로부터 단위공정시설  및 설비, 위험물질 저장탱크 또는 위 험물질 하역설비의 사이",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.488,
+            172.611,
+            276.211,
+            256.28
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "플레어스택으로부터 반경 20미터 이상.  다만, 단위공정시설 등이 불연재로 시공 된 지붕 아래에 설치된 경우에는 그러하 지 아니하다.",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            276.211,
+            172.611,
+            507.087,
+            256.28
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3. 위험물질 저장탱크로부터 단위공정 시설 및 설비, 보일러 또는 가열로의  사이",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.488,
+            256.28,
+            276.211,
+            339.948
+          ],
+          "office_row": 5,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "저장탱크의 바깥 면으로부터 20미터 이 상. 다만, 저장탱크의 방호벽, 원격조종  소화설비 또는 살수설비를 설치한 경우에 는 그러하지 아니하다.",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            276.211,
+            256.28,
+            507.087,
+            339.948
+          ],
+          "office_row": 5,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "4. 사무실ㆍ연구실ㆍ실험실ㆍ정비실 또 는 식당으로부터 단위공정시설 및 설 비, 위험물질 저장탱크, 위험물질 하 역설비, 보일러 또는 가열로의 사이",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.488,
+            339.948,
+            276.211,
+            423.497
+          ],
+          "office_row": 6,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "사무실 등의 바깥 면으로부터 20미터 이 상. 다만, 난방용 보일러인 경우 또는 사 무실 등의 벽을 방호구조로 설치한 경우 에는 그러하지 아니하다.",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            276.211,
+            339.948,
+            507.087,
+            423.497
+          ],
+          "office_row": 6,
+          "office_col": 1
+        }
+      }
+    ],
+    "context": "■ 산업안전보건기준에 관한 규칙 [별표 8] <개정 2024. 6. 28.>\n안전거리(제271조 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 3,
+    "inline_cells_checked": 10
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:005528",
+  "source_version": "0055282026062336439",
+  "effective_date": "2026-07-01",
+  "kind": "별표",
+  "annex_key": "000200E",
+  "name": "국가관리무역항과 지방관리무역항의 구분(제3조제2항 관련)",
+  "law": "항만법 시행령",
+  "pointer": "/법령/별표/별표단위/1",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030177",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "23bf24fc826faa8a16c6ffe61863900c56305ad573c20a7d2917eb7d4f45b6be",
+      "size": 57761
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030175",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "cbbd41bdf347927b2361ae5627802732ed0dccdd69090dfce6f68e4b05551539",
+      "size": 27648
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030179",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030177",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "23bf24fc826faa8a16c6ffe61863900c56305ad573c20a7d2917eb7d4f45b6be",
+    "size": 57761
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/1d6991cfa57aeb775204/table.json",
+    "html": "tables/1d6991cfa57aeb775204/table.html",
+    "cards": "tables/1d6991cfa57aeb775204/cards.html"
+  },
+  "table": {
+    "rows": 3,
+    "cols": 2,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "구분",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            118.071,
+            170.668,
+            138.449
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "항만명",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            170.668,
+            118.071,
+            508.527,
+            138.449
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1. 국가관리무역항 (14개)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            138.449,
+            170.668,
+            183.759
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "경인항, 인천항, 평택ㆍ당진항, 대산항, 장항항, 군산항, 목포항,  여수항, 광양항, 마산항, 부산항, 울산항, 포항항, 동해ㆍ묵호항",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            170.668,
+            138.449,
+            508.527,
+            183.759
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2. 지방관리무역항 (17개)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            183.759,
+            170.668,
+            250.286
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "서울항, 태안항, 보령항, 완도항, 하동항, 삼천포항, 통영항, 장 승포항, 옥포항, 고현항, 진해항, 호산항, 삼척항, 옥계항, 속초 항, 제주항, 서귀포항",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            170.668,
+            183.759,
+            508.527,
+            250.286
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      }
+    ],
+    "context": "■ 항만법 시행령 [별표 2]\n국가관리무역항과 지방관리무역항의 구분(제3조제2항 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 2,
+    "inline_cells_checked": 6
+  }
+}

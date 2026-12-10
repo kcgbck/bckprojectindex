@@ -1,0 +1,1372 @@
+{
+  "schema_version": "2.0",
+  "source_key": "admrul:2090548",
+  "source_version": "2100000275576",
+  "effective_date": "2026-03-03",
+  "kind": "별표",
+  "annex_key": "000000",
+  "name": "수중형 체험활동 안전관리요원 자격 인정단체(제5조 관련)",
+  "law": "수중형 체험활동 안전관리요원 자격 인정단체 지정에 관한 지침",
+  "pointer": "/AdmRulService/별표/별표단위/0",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162191805",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "19c1e216b93716aa70a1fd775889322c0dd36159aa1e0687ced65d46112ddee5",
+      "size": 52188
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162191801",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWPX",
+      "sha": "842d5a0ddad4f7a14bf0f88281336cf7845aa54f0a57118d78b7fa7b56bfd55c",
+      "size": 11728
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162191805",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "19c1e216b93716aa70a1fd775889322c0dd36159aa1e0687ced65d46112ddee5",
+    "size": 52188
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/b425c5dc95764ff187a4/table.json",
+    "html": "tables/b425c5dc95764ff187a4/table.html",
+    "cards": "tables/b425c5dc95764ff187a4/cards.html"
+  },
+  "table": {
+    "rows": 18,
+    "cols": 4,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "연번",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.008,
+            118.67,
+            103.264,
+            147.439
+          ],
+          "office_row": 0,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "수중단체명",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            103.264,
+            118.67,
+            297.44,
+            147.439
+          ],
+          "office_row": 0,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "연번",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.44,
+            118.67,
+            341.696,
+            147.439
+          ],
+          "office_row": 0,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 0,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "수중단체명",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            341.696,
+            118.67,
+            535.752,
+            147.439
+          ],
+          "office_row": 0,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.008,
+            147.439,
+            103.264,
+            181.721
+          ],
+          "office_row": 1,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "ACUC KOREA",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            103.264,
+            147.439,
+            297.44,
+            181.721
+          ],
+          "office_row": 1,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "18",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.44,
+            147.439,
+            341.696,
+            181.721
+          ],
+          "office_row": 1,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 1,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "PSAI KOREA",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            341.696,
+            147.439,
+            535.752,
+            181.721
+          ],
+          "office_row": 1,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.008,
+            181.721,
+            103.264,
+            216.004
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "AFIA",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            103.264,
+            181.721,
+            297.44,
+            216.004
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "19",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.44,
+            181.721,
+            341.696,
+            216.004
+          ],
+          "office_row": 2,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "PDIC-SEI ASIA",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            341.696,
+            181.721,
+            535.752,
+            216.004
+          ],
+          "office_row": 2,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.008,
+            216.004,
+            103.264,
+            250.406
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "ANDI KOREA",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            103.264,
+            216.004,
+            297.44,
+            250.406
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "20",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.44,
+            216.004,
+            341.696,
+            250.406
+          ],
+          "office_row": 3,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "PSDC",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            341.696,
+            216.004,
+            535.752,
+            250.406
+          ],
+          "office_row": 3,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "4",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.008,
+            250.406,
+            103.264,
+            284.689
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "AIDA KOREA",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            103.264,
+            250.406,
+            297.44,
+            284.689
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "21",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.44,
+            250.406,
+            341.696,
+            284.689
+          ],
+          "office_row": 4,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 4,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "RAID/SDD",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            341.696,
+            250.406,
+            535.752,
+            284.689
+          ],
+          "office_row": 4,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 5,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "5",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.008,
+            284.689,
+            103.264,
+            318.971
+          ],
+          "office_row": 5,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "BSAC KOREA",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            103.264,
+            284.689,
+            297.44,
+            318.971
+          ],
+          "office_row": 5,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 5,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "22",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.44,
+            284.689,
+            341.696,
+            318.971
+          ],
+          "office_row": 5,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 5,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "SDI/TDI/ERDI/PFI",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            341.696,
+            284.689,
+            535.752,
+            318.971
+          ],
+          "office_row": 5,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 6,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "6",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.008,
+            318.971,
+            103.264,
+            353.373
+          ],
+          "office_row": 6,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "대한수중핀수영협회(CMAS KOREA)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            103.264,
+            318.971,
+            297.44,
+            353.373
+          ],
+          "office_row": 6,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 6,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "23",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.44,
+            318.971,
+            341.696,
+            353.373
+          ],
+          "office_row": 6,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 6,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "SSI KOREA",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            341.696,
+            318.971,
+            535.752,
+            353.373
+          ],
+          "office_row": 6,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 7,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "7",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.008,
+            353.373,
+            103.264,
+            387.656
+          ],
+          "office_row": 7,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 7,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "GUE",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            103.264,
+            353.373,
+            297.44,
+            387.656
+          ],
+          "office_row": 7,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 7,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "24",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.44,
+            353.373,
+            341.696,
+            387.656
+          ],
+          "office_row": 7,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 7,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "UTR KOREA",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            341.696,
+            353.373,
+            535.752,
+            387.656
+          ],
+          "office_row": 7,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 8,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "8",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.008,
+            387.656,
+            103.264,
+            421.938
+          ],
+          "office_row": 8,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 8,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "IANTD KOREA",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            103.264,
+            387.656,
+            297.44,
+            421.938
+          ],
+          "office_row": 8,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 8,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "25",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.44,
+            387.656,
+            341.696,
+            421.938
+          ],
+          "office_row": 8,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 8,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "UTD KOREA",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            341.696,
+            387.656,
+            535.752,
+            421.938
+          ],
+          "office_row": 8,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 9,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "9",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.008,
+            421.938,
+            103.264,
+            456.341
+          ],
+          "office_row": 9,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 9,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "IDEA ASIA",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            103.264,
+            421.938,
+            297.44,
+            456.341
+          ],
+          "office_row": 9,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 9,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "26",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.44,
+            421.938,
+            341.696,
+            456.341
+          ],
+          "office_row": 9,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 9,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "국제안전잠수협회(SNSI)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            341.696,
+            421.938,
+            535.752,
+            456.341
+          ],
+          "office_row": 9,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 10,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "10",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.008,
+            456.341,
+            103.264,
+            490.623
+          ],
+          "office_row": 10,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 10,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "IDIC",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            103.264,
+            456.341,
+            297.44,
+            490.623
+          ],
+          "office_row": 10,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 10,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "27",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.44,
+            456.341,
+            341.696,
+            490.623
+          ],
+          "office_row": 10,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 10,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "대한안전연합(KSU)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            341.696,
+            456.341,
+            535.752,
+            490.623
+          ],
+          "office_row": 10,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 11,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "11",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.008,
+            490.623,
+            103.264,
+            524.906
+          ],
+          "office_row": 11,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 11,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "ISEA",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            103.264,
+            490.623,
+            297.44,
+            524.906
+          ],
+          "office_row": 11,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 11,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "28",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.44,
+            490.623,
+            341.696,
+            524.906
+          ],
+          "office_row": 11,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 11,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "서울YMCA",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            341.696,
+            490.623,
+            535.752,
+            524.906
+          ],
+          "office_row": 11,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 12,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "12",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.008,
+            524.906,
+            103.264,
+            559.308
+          ],
+          "office_row": 12,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 12,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "NASDS KOREA",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            103.264,
+            524.906,
+            297.44,
+            559.308
+          ],
+          "office_row": 12,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 12,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "29",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.44,
+            524.906,
+            341.696,
+            559.308
+          ],
+          "office_row": 12,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 12,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "세계스킨스쿠버연맹(SI)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            341.696,
+            524.906,
+            535.752,
+            559.308
+          ],
+          "office_row": 12,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 13,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "13",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.008,
+            559.308,
+            103.264,
+            593.591
+          ],
+          "office_row": 13,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 13,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "NASE KOREA",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            103.264,
+            559.308,
+            297.44,
+            593.591
+          ],
+          "office_row": 13,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 13,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "30",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.44,
+            559.308,
+            341.696,
+            593.591
+          ],
+          "office_row": 13,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 13,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "잠수교육연구협회(ASDS)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            341.696,
+            559.308,
+            535.752,
+            593.591
+          ],
+          "office_row": 13,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 14,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "14",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.008,
+            593.591,
+            103.264,
+            627.873
+          ],
+          "office_row": 14,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 14,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "NAPD",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            103.264,
+            593.591,
+            297.44,
+            627.873
+          ],
+          "office_row": 14,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 14,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "31",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.44,
+            593.591,
+            341.696,
+            627.873
+          ],
+          "office_row": 14,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 14,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "한국레저안전협회",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            341.696,
+            593.591,
+            535.752,
+            627.873
+          ],
+          "office_row": 14,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 15,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "15",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.008,
+            627.873,
+            103.264,
+            662.276
+          ],
+          "office_row": 15,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 15,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "NAUI",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            103.264,
+            627.873,
+            297.44,
+            662.276
+          ],
+          "office_row": 15,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 15,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "32",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.44,
+            627.873,
+            341.696,
+            662.276
+          ],
+          "office_row": 15,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 15,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "한국잠수협회(KUDA)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            341.696,
+            627.873,
+            535.752,
+            662.276
+          ],
+          "office_row": 15,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 16,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "16",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.008,
+            662.276,
+            103.264,
+            696.558
+          ],
+          "office_row": 16,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 16,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "NDL KOREA",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            103.264,
+            662.276,
+            297.44,
+            696.558
+          ],
+          "office_row": 16,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 16,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "33",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.44,
+            662.276,
+            341.696,
+            696.558
+          ],
+          "office_row": 16,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 16,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "한국수중환경안전협회(GSA)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            341.696,
+            662.276,
+            535.752,
+            696.558
+          ],
+          "office_row": 16,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 17,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "17",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.008,
+            696.558,
+            103.264,
+            730.841
+          ],
+          "office_row": 17,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 17,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "PADI Asia Pacific",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            103.264,
+            696.558,
+            297.44,
+            730.841
+          ],
+          "office_row": 17,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 17,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "34",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            297.44,
+            696.558,
+            341.696,
+            730.841
+          ],
+          "office_row": 17,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 17,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "PTRD KOREA",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            341.696,
+            696.558,
+            535.752,
+            730.841
+          ],
+          "office_row": 17,
+          "office_col": 3
+        }
+      }
+    ],
+    "context": "■ 수중형 체험활동 안전관리요원 자격 인정단체 지정에 관한 지침 [별표]\n수중형 체험활동 안전관리요원 자격 인정단체(제5조 관련)",
+    "footnotes": [],
+    "after_table": {
+      "text_raw": "210mm×297mm[백상지(80g/㎡) 또는 중질지(80g/㎡)]",
+      "source_location": {
+        "page": 1,
+        "after_y": 730.841
+      }
+    },
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 72,
+    "inline_cells_checked": 72
+  }
+}

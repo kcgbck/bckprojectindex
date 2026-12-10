@@ -1,0 +1,452 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:007456",
+  "source_version": "0074562026082500813",
+  "effective_date": "2026-08-25",
+  "kind": "별표",
+  "annex_key": "002903E",
+  "name": "컨테이너 안전점검사업자 등록취소 및 사업정지 처분의 기준(제66조의2 관련)",
+  "law": "선박안전법 시행규칙",
+  "pointer": "/법령/별표/별표단위/34",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569077",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "1b36826b2bccc94cd072469cc0888e0dae66312c9f9779cd518e8159c87ea1b6",
+      "size": 83883
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569075",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "053f6e2c0394090c1e494828c231436c5327ec5546b9ef1a0a96829085c44f12",
+      "size": 45056
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569079",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569077",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "1b36826b2bccc94cd072469cc0888e0dae66312c9f9779cd518e8159c87ea1b6",
+    "size": 83883
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/5c6784eb60ded528bb85/table.json",
+    "html": "tables/5c6784eb60ded528bb85/table.html",
+    "cards": "tables/5c6784eb60ded528bb85/cards.html"
+  },
+  "table": {
+    "rows": 7,
+    "cols": 3,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "위반행위",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            275.818,
+            295.881,
+            293.439
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "근거 법조문",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            295.881,
+            275.818,
+            417.855,
+            293.439
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "행정처분 기준",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            417.855,
+            275.818,
+            508.646,
+            293.439
+          ],
+          "office_row": 2,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "가. 거짓이나 부정한 방법으로 등록한 경 우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            293.439,
+            295.881,
+            341.147
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "법 제24조의4제1항제 1호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            295.881,
+            293.439,
+            417.855,
+            341.147
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "사업등록 취소",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            417.855,
+            293.439,
+            508.646,
+            341.147
+          ],
+          "office_row": 3,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "나. 법 제24조의2제2항에 따른 등록의 기 준에 미달한 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            341.147,
+            295.881,
+            388.855
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "법 제24조의4제1항제 2호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            295.881,
+            341.147,
+            417.855,
+            388.855
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "사업정지 6개월",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            417.855,
+            341.147,
+            508.646,
+            388.855
+          ],
+          "office_row": 4,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "다. 법 제24조의2제3항에 따른 변경등록을  하지 않은 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            388.855,
+            295.881,
+            436.562
+          ],
+          "office_row": 5,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "법 제24조의4제1항제 3호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            295.881,
+            388.855,
+            417.855,
+            436.562
+          ],
+          "office_row": 5,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "사업정지 2개월",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            417.855,
+            388.855,
+            508.646,
+            436.562
+          ],
+          "office_row": 5,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "라. 법 제24조의2제4항에 따른 컨테이너  안전점검을 실시하지 않은 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            436.562,
+            295.881,
+            484.27
+          ],
+          "office_row": 6,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "법 제24조의4제1항제 4호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            295.881,
+            436.562,
+            417.855,
+            484.27
+          ],
+          "office_row": 6,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "사업정지 2개월",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            417.855,
+            436.562,
+            508.646,
+            484.27
+          ],
+          "office_row": 6,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 5,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "마. 정당한 사유 없이 2년 이상 안전점검 사업 수행 실적이 없는 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            484.27,
+            295.881,
+            531.978
+          ],
+          "office_row": 7,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "법 제24조의4제1항제 5호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            295.881,
+            484.27,
+            417.855,
+            531.978
+          ],
+          "office_row": 7,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 5,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "사업정지 6개월",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            417.855,
+            484.27,
+            508.646,
+            531.978
+          ],
+          "office_row": 7,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 6,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "바. 안전점검사업자가 사업의 정지명령을  위반하여 그 정지기간 중에 안전점검사 업을 계속한 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            531.978,
+            295.881,
+            601.142
+          ],
+          "office_row": 8,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "법 제24조의4제1항제 6호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            295.881,
+            531.978,
+            417.855,
+            601.142
+          ],
+          "office_row": 8,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 6,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "사업등록 취소",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            417.855,
+            531.978,
+            508.646,
+            601.142
+          ],
+          "office_row": 8,
+          "office_col": 2
+        }
+      }
+    ],
+    "context": "■ 선박안전법 시행규칙 [별표 29의3] <신설 2023. 7. 11.>\n컨테이너 안전점검사업자 등록취소 및 사업정지 처분의 기준(제66조의2 관련)\n1. 일반기준\n처분권자는 위반행위의 동기ㆍ내용 및 횟수 등을 고려하여 제2호의 개별기준\n에 따른 사업정지 기간의 2분의 1 범위에서 그 기간을 늘리거나 줄일 수 있다.\n다만, 늘리는 경우에도 그 사업정지 기간은 6개월을 초과할 수 없다.\n2. 개별기준",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 9,
+    "inline_cells_checked": 21
+  }
+}

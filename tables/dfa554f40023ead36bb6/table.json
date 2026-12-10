@@ -1,0 +1,357 @@
+{
+  "schema_version": "2.0",
+  "source_key": "admrul:25641",
+  "source_version": "2100000249826",
+  "effective_date": "2024-11-26",
+  "kind": "별표",
+  "annex_key": "000200",
+  "name": "안전검사원에 대한 교육내용(제2조제2항 관련)",
+  "law": "수상레저안전업무 처리규칙",
+  "pointer": "/AdmRulService/별표/별표단위/1",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145831061",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "ae43ff56ec64ab8b8f28df9991e22b66a8a4f548d99854b2ebfc377fb843be63",
+      "size": 47987
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145831057",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWPX",
+      "sha": "56634fe70eb8fbfc0db2fd35c71902c295858ec4b78230a203fee4fe5927c52d",
+      "size": 10871
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145831061",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "ae43ff56ec64ab8b8f28df9991e22b66a8a4f548d99854b2ebfc377fb843be63",
+    "size": 47987
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/dfa554f40023ead36bb6/table.json",
+    "html": "tables/dfa554f40023ead36bb6/table.html",
+    "cards": "tables/dfa554f40023ead36bb6/cards.html"
+  },
+  "table": {
+    "rows": 4,
+    "cols": 4,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "교육과목",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.488,
+            110.519,
+            137.206,
+            145.64
+          ],
+          "office_row": 0,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "교육내용",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            137.206,
+            110.519,
+            412.818,
+            145.64
+          ],
+          "office_row": 0,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "교육 시간",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            412.818,
+            110.519,
+            467.029,
+            145.64
+          ],
+          "office_row": 0,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 0,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "교육 방법",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            467.029,
+            110.519,
+            507.087,
+            145.64
+          ],
+          "office_row": 0,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1. 소양교육",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.488,
+            145.64,
+            137.206,
+            197.784
+          ],
+          "office_row": 1,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "가. 안전검사원으로서 갖추어야 할 기본지식 및 자세 나. 소통과 협업, 고객 서비스 등",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            137.206,
+            145.64,
+            412.818,
+            197.784
+          ],
+          "office_row": 1,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2시간",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            412.818,
+            145.64,
+            467.029,
+            197.784
+          ],
+          "office_row": 1,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 1,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "강의",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            467.029,
+            145.64,
+            507.087,
+            197.784
+          ],
+          "office_row": 1,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2. 수상레저    관련 법령",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.488,
+            197.784,
+            137.206,
+            263.592
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "가. 「수상레저안전법」 나. 「수상레저기구의 등록 및 검사에 관한 법률」 나. 수상레저기구 안전검사 기준 및 그 밖의 관련 법령",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            137.206,
+            197.784,
+            412.818,
+            263.592
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "4시간",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            412.818,
+            197.784,
+            467.029,
+            263.592
+          ],
+          "office_row": 2,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "강의",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            467.029,
+            197.784,
+            507.087,
+            263.592
+          ],
+          "office_row": 2,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3. 안전검사    실무",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.488,
+            263.592,
+            137.206,
+            352.175
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "가. 수상레저기구의 개발동향 및 안전검사 방법 나. 항목별(기관, 복원성, 도면, 총톤수 등) 검사방법 및 실무 다. 검사 후 행정관리 요령 등",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            137.206,
+            263.592,
+            412.818,
+            352.175
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "8시간",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            412.818,
+            263.592,
+            467.029,
+            352.175
+          ],
+          "office_row": 3,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "강의  또는  실습",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            467.029,
+            263.592,
+            507.087,
+            352.175
+          ],
+          "office_row": 3,
+          "office_col": 3
+        }
+      }
+    ],
+    "context": "■ 수상레저안전업무 처리규칙[별표 2]\n안전검사원에 대한 교육내용(제2조제2항 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 8,
+    "inline_cells_checked": 16
+  }
+}

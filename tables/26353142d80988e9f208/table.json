@@ -1,0 +1,254 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:010632",
+  "source_version": "0106322026063036478",
+  "effective_date": "2026-08-28",
+  "kind": "별표",
+  "annex_key": "001400E",
+  "name": "해양오염영향조사의 분야별 세부항목(제59조 관련)",
+  "law": "해양환경관리법 시행령",
+  "pointer": "/법령/별표/별표단위/15",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166116665",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "fb144fc123f35317b56ee156a0ca1b41705118d5bd530bb08bb65ac40c33820f",
+      "size": 52097
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166116663",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "b56c7c26a98ac0a409532910e45d8aed100087b500401fb854aecb4f2df5c397",
+      "size": 11264
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166116667",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166116665",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "fb144fc123f35317b56ee156a0ca1b41705118d5bd530bb08bb65ac40c33820f",
+    "size": 52097
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "MERGED",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/26353142d80988e9f208/table.json",
+    "html": "tables/26353142d80988e9f208/table.html",
+    "cards": "tables/26353142d80988e9f208/cards.html"
+  },
+  "table": {
+    "rows": 4,
+    "cols": 3,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "분야",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            86.473,
+            154.99,
+            187.579,
+            173.211
+          ],
+          "office_row": 1,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "조사항목",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            187.579,
+            154.99,
+            399.025,
+            173.211
+          ],
+          "office_row": 1,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "비고",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            399.025,
+            154.99,
+            505.888,
+            173.211
+          ],
+          "office_row": 1,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "자연환경",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            86.473,
+            173.211,
+            187.579,
+            270.424
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1. 기상 2. 해류 ․ 조류 3. 해저지질 4. 해양환경(수질 ․ 생물 ․ 퇴적물) 5. 해양생태계",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            187.579,
+            173.211,
+            399.025,
+            270.424
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "row_span": 3,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            399.025,
+            173.211,
+            505.888,
+            404.438
+          ],
+          "office_row": 2,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "생활환경",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            86.473,
+            270.424,
+            187.579,
+            329.28
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1. 연안 및 해역이용 2. 수산물의 안정성 3. 공공시설의 오염피해",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            187.579,
+            270.424,
+            399.025,
+            329.28
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "사회 ․ 경제환경",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            86.473,
+            329.28,
+            187.579,
+            404.438
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1. 인구 2. 주거 3. 산업 4. 어업현장",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            187.579,
+            329.28,
+            399.025,
+            404.438
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      }
+    ],
+    "context": "■ 해양환경관리법 시행령 [별표 14]\n해양오염영향조사의 분야별 세부항목(제59조 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 5,
+    "inline_cells_checked": 9
+  }
+}

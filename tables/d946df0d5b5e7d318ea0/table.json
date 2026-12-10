@@ -1,0 +1,339 @@
+{
+  "schema_version": "2.0",
+  "source_key": "admrul:25641",
+  "source_version": "2100000249826",
+  "effective_date": "2024-11-26",
+  "kind": "별표",
+  "annex_key": "000100",
+  "name": "시험업무 종사자에 대한 교육의 내용(제2조제1항 관련)",
+  "law": "수상레저안전업무 처리규칙",
+  "pointer": "/AdmRulService/별표/별표단위/0",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145831055",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "6b15f2d37c99ed8c3ca9ab329c58cb51fe3081679ec2343d150608860971f207",
+      "size": 48089
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145831051",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWPX",
+      "sha": "f8a919d4007381a670eb6fc13eb5a9211a27c686034aa27e33b6950efc7c8b1f",
+      "size": 11009
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=145831055",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "6b15f2d37c99ed8c3ca9ab329c58cb51fe3081679ec2343d150608860971f207",
+    "size": 48089
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/d946df0d5b5e7d318ea0/table.json",
+    "html": "tables/d946df0d5b5e7d318ea0/table.html",
+    "cards": "tables/d946df0d5b5e7d318ea0/cards.html"
+  },
+  "table": {
+    "rows": 5,
+    "cols": 3,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "교육과목",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            76.519,
+            121.907,
+            179.304,
+            157.688
+          ],
+          "office_row": 0,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "교육내용",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            179.304,
+            121.907,
+            432.607,
+            157.688
+          ],
+          "office_row": 0,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "교육방법",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            432.607,
+            121.907,
+            518.361,
+            157.688
+          ],
+          "office_row": 0,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1. 소    양",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            76.519,
+            157.688,
+            179.304,
+            277.496
+          ],
+          "office_row": 1,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "가. 시험업무 종사자의 마음가짐 나. 대민친절 및 공무집행 자세 다. 수상 및 해양에 관한 상식 라. 시험선 기초조종술 및 조종성능",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            179.304,
+            157.688,
+            432.607,
+            277.496
+          ],
+          "office_row": 1,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "강의 및 실습",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            432.607,
+            157.688,
+            518.361,
+            277.496
+          ],
+          "office_row": 1,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2. 관계 법령",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            76.519,
+            277.496,
+            179.304,
+            389.454
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "가. 「수상레저안전법」 나. 그 밖의 수상레저활동과 관련된 법령",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            179.304,
+            277.496,
+            432.607,
+            389.454
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "강의",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            432.607,
+            277.496,
+            518.361,
+            389.454
+          ],
+          "office_row": 2,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3. 시험집행   요    령",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            76.519,
+            389.454,
+            179.304,
+            510.162
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "가. 필기ㆍ실기시험의 절차 및 진행요령 나. 부정행위 발견 시 처리요령 다. 시험 집행 시 유의사항 라. 실기시험의 채점기준 및 채점요령",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            179.304,
+            389.454,
+            432.607,
+            510.162
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "강의 및 실습",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            432.607,
+            389.454,
+            518.361,
+            510.162
+          ],
+          "office_row": 3,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "4. 사고처리와   예방대책",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            76.519,
+            510.162,
+            179.304,
+            588.916
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "가. 안전사고 예방대책 나. 안전사고 발생 시 조치요령",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            179.304,
+            510.162,
+            432.607,
+            588.916
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "강의",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            432.607,
+            510.162,
+            518.361,
+            588.916
+          ],
+          "office_row": 4,
+          "office_col": 2
+        }
+      }
+    ],
+    "context": "■ 수상레저안전업무 처리규칙[별표 1]\n시험업무 종사자에 대한 교육의 내용(제2조제1항 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 9,
+    "inline_cells_checked": 15
+  }
+}

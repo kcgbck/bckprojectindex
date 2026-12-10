@@ -1,0 +1,182 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:012344",
+  "source_version": "0123442026111300835",
+  "effective_date": "2026-11-13",
+  "kind": "별표",
+  "annex_key": "000500E",
+  "name": "수수료(제34조제1항 관련)",
+  "law": "선박의 입항 및 출항 등에 관한 법률 시행규칙",
+  "pointer": "/법령/별표/별표단위/4",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171416595",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "2c01853ebac8f81aa7134da73b0becaf2649dfa572f160dc53c5f5a3e78da5e7",
+      "size": 37534
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171416593",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "57eb4e4c3a52d38e35d8021f6f7b9a00875926c254f69bd6bbe055d05b4f4795",
+      "size": 10240
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171416597",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171416595",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "2c01853ebac8f81aa7134da73b0becaf2649dfa572f160dc53c5f5a3e78da5e7",
+    "size": 37534
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/f44ababed5512ac362f9/table.json",
+    "html": "tables/f44ababed5512ac362f9/table.html",
+    "cards": "tables/f44ababed5512ac362f9/cards.html"
+  },
+  "table": {
+    "rows": 3,
+    "cols": 2,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "구분",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            131.376,
+            376.238,
+            163.261
+          ],
+          "office_row": 1,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "금액(건당)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            376.238,
+            131.376,
+            500.011,
+            163.261
+          ],
+          "office_row": 1,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1. 법 제24조제1항에 따른 예선업의 등록",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            163.261,
+            376.238,
+            195.027
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "5천원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            376.238,
+            163.261,
+            500.011,
+            195.027
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2. 법 제41조제1항에 따른 공사 등의 허가",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            195.027,
+            376.238,
+            226.792
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1천원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            376.238,
+            195.027,
+            500.011,
+            226.792
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      }
+    ],
+    "context": "■ 선박의 입항 및 출항 등에 관한 법률 시행규칙 [별표 5]\n수수료(제34조제1항 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 6,
+    "inline_cells_checked": 6
+  }
+}

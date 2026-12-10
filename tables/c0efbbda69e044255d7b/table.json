@@ -1,0 +1,182 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:012948",
+  "source_version": "0129482026111100139",
+  "effective_date": "2026-11-11",
+  "kind": "별표",
+  "annex_key": "000900E",
+  "name": "해양경찰청 소속기관에 두는 평가대상 정원(제38조 관련)",
+  "law": "해양경찰청과 그 소속기관 직제 시행규칙",
+  "pointer": "/법령/별표/별표단위/16",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339033",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "eab3c5202cdc7fddbc264b1359b1615fa1a14e322945c841a36384d7472fea93",
+      "size": 40883
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339031",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "310f3e1490d96a2e47f9513a2478fb13949d45c4f9bb7fd50bf5f309545a8490",
+      "size": 24064
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339035",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339033",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "eab3c5202cdc7fddbc264b1359b1615fa1a14e322945c841a36384d7472fea93",
+    "size": 40883
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/c0efbbda69e044255d7b/table.json",
+    "html": "tables/c0efbbda69e044255d7b/table.html",
+    "cards": "tables/c0efbbda69e044255d7b/cards.html"
+  },
+  "table": {
+    "rows": 2,
+    "cols": 3,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "업무",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            160.025,
+            222.36,
+            180.403
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "정원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            222.36,
+            160.025,
+            375.278,
+            180.403
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "평가기간",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            375.278,
+            160.025,
+            508.527,
+            180.403
+          ],
+          "office_row": 2,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "해양오염방제 업무(지방해양 경찰청)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            180.403,
+            222.36,
+            249.687
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "41명 (6급 15명, 7급 19명, 8급  2명, 9급 5명)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            222.36,
+            180.403,
+            375.278,
+            249.687
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2026년 12월 31일까지",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            375.278,
+            180.403,
+            508.527,
+            249.687
+          ],
+          "office_row": 3,
+          "office_col": 2
+        }
+      }
+    ],
+    "context": "■ 해양경찰청과 그 소속기관 직제 시행규칙 [별표 9] <개정 2025. 12. 31.>\n해양경찰청 소속기관에 두는 평가대상 정원(제38조 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 4,
+    "inline_cells_checked": 6
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:014653",
+  "source_version": "0146532026051236324",
+  "effective_date": "2026-05-17",
+  "kind": "별표",
+  "annex_key": "000300E",
+  "name": "보호물 또는 보호구역의 지정기준(제21조제1항 관련)",
+  "law": "자연유산의 보존 및 활용에 관한 법률 시행령",
+  "pointer": "/법령/별표/별표단위/2",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164036471",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "bed4c83d29f2550f3651b807cf78085f1c876801ca649202ebaf851b749dc944",
+      "size": 96819
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164036469",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "0719db2384ca894134aab0d9621e3e6b304c4dc780c05d6b42fbaedef24b7467",
+      "size": 43520
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164036473",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164036471",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "bed4c83d29f2550f3651b807cf78085f1c876801ca649202ebaf851b749dc944",
+    "size": 96819
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR_WITH_NOTES",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/af522de994641df0b5aa/table.json",
+    "html": "tables/af522de994641df0b5aa/table.html",
+    "cards": "tables/af522de994641df0b5aa/cards.html"
+  },
+  "table": {
+    "rows": 5,
+    "cols": 2,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "구분",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            118.79,
+            163.472,
+            143.963
+          ],
+          "office_row": 1,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "지정기준",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            163.472,
+            118.79,
+            505.768,
+            143.963
+          ],
+          "office_row": 1,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1. 보호물",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            143.963,
+            163.472,
+            204.736
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "가. 건물 또는 보호울타리, 방음벽 등의 시설물 및 그 밖에  천연기념물ㆍ명승의 보호를 위한 시설물 나. 천연기념물이 전시ㆍ보관되어 있는 건물이나 보호시설",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            163.472,
+            143.963,
+            505.768,
+            204.736
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2. 천연기념물의  보호구역",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            204.736,
+            163.472,
+            287.086
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "가. 동물, 지형ㆍ지질, 생물학적 생성물  또는 자연현상, 천연 보호구역은 그 보호에 필요하다고 인정되는 구역 나. 식물은 입목을 중심으로 반경 5미터 이상 100미터 이내 의 구역",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            163.472,
+            204.736,
+            505.768,
+            287.086
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3. 명승의 보호구 역",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            287.086,
+            163.472,
+            326.403
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "자연경관ㆍ역사문화경관 또는 복합경관의 보호에 필요하다 고 인정되는 구역",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            163.472,
+            287.086,
+            505.768,
+            326.403
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "4. 보호물이 있는  경우의 보호구역",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            326.403,
+            163.472,
+            451.906
+          ],
+          "office_row": 5,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "가. 보호물이 건물로 되어 있는 경우에는 각 추녀 끝 또는  이에 준하는 부분, 그 밖에 최대 돌출점에서 수직선으로  닿는 각 지점을 연결하는 선에서 바깥으로 5미터부터 50 미터까지의 구역 나. 보호물이 시설물로 되어 있는 경우에는 그 하부 경계에 서 2미터부터 20미터까지의 구역",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            163.472,
+            326.403,
+            505.768,
+            451.906
+          ],
+          "office_row": 5,
+          "office_col": 1
+        }
+      }
+    ],
+    "context": "■ 자연유산의 보존 및 활용에 관한 법률 시행령 [별표 3]\n보호물 또는 보호구역의 지정기준(제21조제1항 관련)",
+    "footnotes": [
+      {
+        "text_raw": "비고: 국가유산청장은 자연적 조건, 인위적 조건, 그 밖의 특수한 사정이 있어\n특히 필요하다고 인정하면 위 표에 따른 지정기준을 강화하거나 완화하\n여 적용할 수 있다.",
+        "source_location": {
+          "page": 1,
+          "after_y": 451.906
+        },
+        "scope": "table"
+      }
+    ],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 3,
+    "inline_cells_checked": 10
+  }
+}

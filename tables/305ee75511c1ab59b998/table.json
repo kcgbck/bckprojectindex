@@ -1,0 +1,344 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:013803",
+  "source_version": "0138032026033000791",
+  "effective_date": "2026-03-30",
+  "kind": "별표",
+  "annex_key": "000400E",
+  "name": "신체검사의 평가기준(제28조제1항 및 제80조제1항 관련)",
+  "law": "해양경찰청 소속 경찰공무원 임용에 관한 규정 시행규칙",
+  "pointer": "/법령/별표/별표단위/3",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162882537",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "570aded533eafd1dd52e8dca580687f929a2cac2a860108a80228c5310602159",
+      "size": 111828
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162882535",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "be72b988e2b67594168ca4ba20eb7ecf833cfd0dd695c090c87c77c3ae296b54",
+      "size": 52224
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162882619",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162882537",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "570aded533eafd1dd52e8dca580687f929a2cac2a860108a80228c5310602159",
+    "size": 111828
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "MERGED",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/305ee75511c1ab59b998/table.json",
+    "html": "tables/305ee75511c1ab59b998/table.html",
+    "cards": "tables/305ee75511c1ab59b998/cards.html"
+  },
+  "table": {
+    "rows": 8,
+    "cols": 2,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "구분",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.041,
+            131.137,
+            131.809,
+            165.659
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "내용 및 기준",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            131.809,
+            131.137,
+            523.518,
+            165.659
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "체격 및  질환",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.041,
+            165.659,
+            131.809,
+            240.936
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 국ㆍ공립병원 또는 종합병원에서 실시한 경찰공무원 채용시험 신체 검사 및 약물검사 결과 건강상태가 양호하고,  팔다리는 해양경찰 직 무수행에 필요한 장비 및 장구의 사용이 가능한 상태여야 하며 , 가 슴ㆍ배ㆍ입ㆍ구강ㆍ내장의 질환이 없어야 한다.",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            131.809,
+            165.659,
+            523.518,
+            240.936
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "시력",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.041,
+            240.936,
+            131.809,
+            277.137
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "시력(교정시력을 포함한다)은 양쪽 눈이 각각 0.8 이상이어야 한다.",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            131.809,
+            240.936,
+            523.518,
+            277.137
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "색신 (色神)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.041,
+            277.137,
+            131.809,
+            330.838
+          ],
+          "office_row": 5,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "정상 또는 색약(약도)이어야 한다. 다만, 항공ㆍ항해분야는 정상 색 신이어야 한다.",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            131.809,
+            277.137,
+            523.518,
+            330.838
+          ],
+          "office_row": 5,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "청력",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.041,
+            330.838,
+            131.809,
+            384.659
+          ],
+          "office_row": 6,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "청력이 정상 [ 좌우 각각 40데시벨( dB)  이하의 소리를 들을 수 있는  것을 말한다 ] 이어야 한다.",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            131.809,
+            330.838,
+            523.518,
+            384.659
+          ],
+          "office_row": 6,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 5,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "혈압",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.041,
+            384.659,
+            131.809,
+            496.017
+          ],
+          "office_row": 7,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "고혈압 [ 수축기 혈압이 145수은주밀리미터( ㎜ Hg) 를 초과하거나 확장 기 혈압이 90수은주밀리미터( ㎜ Hg) 를 초과하는 것을 말한다 ]  또는  저혈압 [ 수축기 혈압이 90수은주밀리미터( ㎜ Hg)  미만이거나 확장기  혈압이 60수은주밀리미터( ㎜ Hg)  미만인 것을 말한다 ] 이 아니어야 한 다.",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            131.809,
+            384.659,
+            523.518,
+            496.017
+          ],
+          "office_row": 7,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 6,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "문신",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.041,
+            496.017,
+            131.809,
+            549.719
+          ],
+          "office_row": 8,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "시술 동기, 의미 및 크기에 비추어 볼 때 경찰공무원의 명예를 훼손할  수 있다고 판단되는 문신에 해당하지 않아야 한다.",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            131.809,
+            496.017,
+            523.518,
+            549.719
+          ],
+          "office_row": 8,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 7,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 2,
+        "text_raw": " 비고   체격 및 질환 항목 중 다음 각 호의 사항은 해양경찰청장이 정한다.   1. 약물검사 결과 건강상태가 양호한지에 대한 구체적인 기준   2. 팔다리가 해양경찰 직무수행에 필요한 장비 및 장구의 사용이 가능한 상태인 지에 대한 구체적인 기준",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.041,
+            549.719,
+            523.518,
+            644.055
+          ],
+          "office_row": 9,
+          "office_col": 0
+        }
+      }
+    ],
+    "context": "■ 해양경찰청 소속 경찰공무원 임용에 관한 규정 시행규칙 [별표 4] <개정 2025. 2. 25.>\n신체검사의 평가기준(제28조제1항 및 제80조제1항 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 8,
+    "inline_cells_checked": 15
+  }
+}

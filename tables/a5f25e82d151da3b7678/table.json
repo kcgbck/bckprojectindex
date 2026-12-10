@@ -1,0 +1,225 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:012137",
+  "source_version": "0121372025101700765",
+  "effective_date": "2025-10-23",
+  "kind": "별표",
+  "annex_key": "000400E",
+  "name": "안전교육 위탁기관 지정기준(제6조의3제2항 관련)",
+  "law": "연안사고 예방에 관한 법률 시행규칙",
+  "pointer": "/법령/별표/별표단위/3",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156655643",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "1f39dc2fc3b5b1e1d41f444251e4025ec1d393d49e4fcb9386f0221cabbefc65",
+      "size": 65300
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156655641",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "086ee7f4e5459475ced49fec87e947e17ed899606449de99327b32838cead21d",
+      "size": 31744
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156655645",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156655643",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "1f39dc2fc3b5b1e1d41f444251e4025ec1d393d49e4fcb9386f0221cabbefc65",
+    "size": 65300
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/a5f25e82d151da3b7678/table.json",
+    "html": "tables/a5f25e82d151da3b7678/table.html",
+    "cards": "tables/a5f25e82d151da3b7678/cards.html"
+  },
+  "table": {
+    "rows": 4,
+    "cols": 2,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "구    분",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            57.569,
+            112.917,
+            165.871,
+            137.13
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "기    준",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            165.871,
+            112.917,
+            505.768,
+            137.13
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "교육장",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            57.569,
+            137.13,
+            165.871,
+            161.463
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 시청각 교육이 가능하고, 면적이 50제곱미터 이상일 것",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            165.871,
+            137.13,
+            505.768,
+            161.463
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "행정실",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            57.569,
+            161.463,
+            165.871,
+            185.797
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 면적이 10제곱미터 이상일 것",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            165.871,
+            161.463,
+            505.768,
+            185.797
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "화장실",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            57.569,
+            185.797,
+            165.871,
+            210.01
+          ],
+          "office_row": 5,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 남녀용을 구분하여 설치할 것",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            165.871,
+            185.797,
+            505.768,
+            210.01
+          ],
+          "office_row": 5,
+          "office_col": 1
+        }
+      }
+    ],
+    "context": "■ 연안사고 예방에 관한 법률 시행규칙 [별표 4] <개정 2023. 7. 6.>\n안전교육 위탁기관 지정기준(제6조의3제2항 관련)\n1. 시설ㆍ설비기준",
+    "footnotes": [],
+    "after_table": {
+      "text_raw": "2. 인력기준: 다음 각 목의 구분에 따른 자격을 갖춘 후, 해당 분야와 관련한\n강의 경력이 3년 이상인 사람이 2명 이상일 것\n가. 일반형ㆍ수상형 연안체험활동 안전교육: 「수상레저안전법 시행령」 제\n26조제1항 각 호에 따른 인명구조요원ㆍ래프팅가이드 자격\n나. 수중형 연안체험활동 안전교육: 해양수산부장관 또는 해양경찰청장이\n고시하는 수중 관련 단체에서 발급하는 강사ㆍ지도자 자격",
+      "source_location": {
+        "page": 1,
+        "after_y": 210.01
+      }
+    },
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 8,
+    "inline_cells_checked": 8
+  }
+}

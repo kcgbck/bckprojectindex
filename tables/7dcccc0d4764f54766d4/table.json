@@ -1,0 +1,146 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:003922",
+  "source_version": "0039222026031036173",
+  "effective_date": "2026-03-17",
+  "kind": "별표",
+  "annex_key": "000100E",
+  "name": "선원에 대한 양육책임 불이행 판단 시 고려사항(제31조의2제1항 관련)",
+  "law": "선원법 시행령",
+  "pointer": "/법령/별표/별표단위/0",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162135581",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "ed9b9c873c0e1cbac6322962a6213724e2b82bd78b647d9bee349447da90a2e1",
+      "size": 86361
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162135579",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "c487ea6fd5aeb656dd556f0d032843ff8ef9f7c8d7081339db3feee20edfa75b",
+      "size": 33792
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162135583",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162135581",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "ed9b9c873c0e1cbac6322962a6213724e2b82bd78b647d9bee349447da90a2e1",
+    "size": 86361
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/7dcccc0d4764f54766d4/table.json",
+    "html": "tables/7dcccc0d4764f54766d4/table.html",
+    "cards": "tables/7dcccc0d4764f54766d4/cards.html"
+  },
+  "table": {
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "대상자",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            133.174,
+            148.84,
+            165.059
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "판단 시 고려사항",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            148.84,
+            133.174,
+            522.799,
+            165.059
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "부모 등 해 당 선원에  대하여 양육 책임이 있었 던 사람",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            165.059,
+            148.84,
+            374.59
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1. 선원이 미성년이었던 기간(생후부터 19세가 되기 전까지의 기간 을 말한다. 이하 이 표에서 같다) 동안 주민등록표상 주소를 같이  하였거나, 주민등록표상 주소가 달랐던 경우에는 사실상 주거와  생계를 같이 하였던 것으로 인정되는 기간 2. 선원이 미성년이었던 기간 동안 양육비 등 생계의 기반이 되는  경제적인 지원을 한 기간 및 정도  3. 선원이 미성년이었던 기간 동안 선원에 대해 범죄행위, 학대 등  부당한 대우를 하여 양육책임이 있었던 사람으로서의 보호 의무 를 위반했는지 여부 및 위반 정도",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            148.84,
+            165.059,
+            522.799,
+            374.59
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      }
+    ],
+    "context": "■ 선원법 시행령 [별표 1] <신설 2024. 7. 23.>\n선원에 대한 양육책임 불이행 판단 시 고려사항(제31조의2제1항 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 2,
+    "inline_cells_checked": 4
+  }
+}

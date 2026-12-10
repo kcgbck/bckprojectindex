@@ -1,0 +1,621 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:007364",
+  "source_version": "0073642026120800490",
+  "effective_date": "2026-12-08",
+  "kind": "별표",
+  "annex_key": "000800E",
+  "name": "안전보건표지의 색도기준 및 용도(제38조제3항 관련)",
+  "law": "산업안전보건법 시행규칙",
+  "pointer": "/법령/별표/별표단위/7",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344561",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "edd11d3b5d3fbc98be185c9ba0669ef0e842284429f38f358e7a6870e5a14463",
+      "size": 85377
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344559",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "864de532eb5359c6400c383c8164c815c0292ae46d935076581b5c465e0a3770",
+      "size": 15872
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344563",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344561",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "edd11d3b5d3fbc98be185c9ba0669ef0e842284429f38f358e7a6870e5a14463",
+    "size": 85377
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "MERGED",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/20bcc1699298a63e28b2/table.json",
+    "html": "tables/20bcc1699298a63e28b2/table.html",
+    "cards": "tables/20bcc1699298a63e28b2/cards.html"
+  },
+  "table": {
+    "rows": 8,
+    "cols": 4,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "색채",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            128.499,
+            150.159,
+            155.47
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "색도기준",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            150.159,
+            128.499,
+            287.485,
+            155.47
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "용도",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            287.485,
+            128.499,
+            368.322,
+            155.47
+          ],
+          "office_row": 2,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 0,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "사용례",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            368.322,
+            128.499,
+            522.679,
+            155.47
+          ],
+          "office_row": 2,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 2,
+        "col_span": 1,
+        "text_raw": "빨간색",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            155.47,
+            150.159,
+            229.069
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 2,
+        "col_span": 1,
+        "text_raw": "7.5R 4/14",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            150.159,
+            155.47,
+            287.485,
+            229.069
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "금지",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            287.485,
+            155.47,
+            368.322,
+            192.27
+          ],
+          "office_row": 3,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 1,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "정지신호, 소화설비 및 그  장소, 유해행위의 금지",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            368.322,
+            155.47,
+            522.679,
+            192.27
+          ],
+          "office_row": 3,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "경고",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            287.485,
+            192.27,
+            368.322,
+            229.069
+          ],
+          "office_row": 4,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "화학물질 취급장소에서의  유해ㆍ위험 경고",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            368.322,
+            192.27,
+            522.679,
+            229.069
+          ],
+          "office_row": 4,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "노란색",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            229.069,
+            150.159,
+            304.227
+          ],
+          "office_row": 5,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "5Y 8.5/12",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            150.159,
+            229.069,
+            287.485,
+            304.227
+          ],
+          "office_row": 5,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "경고",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            287.485,
+            229.069,
+            368.322,
+            304.227
+          ],
+          "office_row": 5,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "화학물질 취급장소에서의  유해ㆍ위험경고 이외의 위 험경고, 주의표지 또는 기계 방호물",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            368.322,
+            229.069,
+            522.679,
+            304.227
+          ],
+          "office_row": 5,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "파란색",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            304.227,
+            150.159,
+            341.027
+          ],
+          "office_row": 6,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2.5PB 4/10",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            150.159,
+            304.227,
+            287.485,
+            341.027
+          ],
+          "office_row": 6,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "지시",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            287.485,
+            304.227,
+            368.322,
+            341.027
+          ],
+          "office_row": 6,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 4,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "특정 행위의 지시 및 사실의   고지",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            368.322,
+            304.227,
+            522.679,
+            341.027
+          ],
+          "office_row": 6,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 5,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "녹색",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            341.027,
+            150.159,
+            377.827
+          ],
+          "office_row": 7,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2.5G 4/10",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            150.159,
+            341.027,
+            287.485,
+            377.827
+          ],
+          "office_row": 7,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 5,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "안내",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            287.485,
+            341.027,
+            368.322,
+            377.827
+          ],
+          "office_row": 7,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 5,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "비상구 및 피난소, 사람 또 는 차량의 통행표지",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            368.322,
+            341.027,
+            522.679,
+            377.827
+          ],
+          "office_row": 7,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 6,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "흰색",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            377.827,
+            150.159,
+            414.746
+          ],
+          "office_row": 8,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "N9.5",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            150.159,
+            377.827,
+            287.485,
+            414.746
+          ],
+          "office_row": 8,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 6,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            287.485,
+            377.827,
+            368.322,
+            414.746
+          ],
+          "office_row": 8,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 6,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "파란색 또는 녹색에 대한  보조색",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            368.322,
+            377.827,
+            522.679,
+            414.746
+          ],
+          "office_row": 8,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 7,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "검은색",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            414.746,
+            150.159,
+            451.546
+          ],
+          "office_row": 9,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 7,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "N0.5",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            150.159,
+            414.746,
+            287.485,
+            451.546
+          ],
+          "office_row": 9,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 7,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            287.485,
+            414.746,
+            368.322,
+            451.546
+          ],
+          "office_row": 9,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 7,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "문자 및 빨간색 또는   노 란색에 대한 보조색",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            368.322,
+            414.746,
+            522.679,
+            451.546
+          ],
+          "office_row": 9,
+          "office_col": 3
+        }
+      }
+    ],
+    "context": "■ 산업안전보건법 시행규칙 [별표 8]\n안전보건표지의 색도기준 및 용도(제38조제3항 관련)",
+    "footnotes": [],
+    "after_table": {
+      "text_raw": "(참 고)\n1. 허용 오차 범위 H=± 2, V=± 0.3, C=± 1(H는 색상, V는 명도, C는 채도를 말한다)\n2. 위의 색도기준은 한국산업규격(KS)에 따른 색의 3속성에 의한 표시방법(KSA\n0062 기술표준원 고시 제2008-0759)에 따른다.",
+      "source_location": {
+        "page": 1,
+        "after_y": 451.546
+      }
+    },
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 21,
+    "inline_cells_checked": 28
+  }
+}

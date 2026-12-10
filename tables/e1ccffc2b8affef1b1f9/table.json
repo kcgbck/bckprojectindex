@@ -1,0 +1,353 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:010423",
+  "source_version": "0104232025122600774",
+  "effective_date": "2025-12-26",
+  "kind": "별표",
+  "annex_key": "000100E",
+  "name": "회유성해양동물(제2조 관련)",
+  "law": "해양생태계의 보전 및 관리에 관한 법률 시행규칙",
+  "pointer": "/법령/별표/별표단위/0",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159535391",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "8a9f3b16fe72be26711b9c17382126d362eb79e7b7da0eea5b5e71709c9c13f2",
+      "size": 46065
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159535389",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "7592faa9e28f06e9a157a5dbd1270c51f56856ee15cbc10be876d71bae78c431",
+      "size": 12288
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159535393",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159535391",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "8a9f3b16fe72be26711b9c17382126d362eb79e7b7da0eea5b5e71709c9c13f2",
+    "size": 46065
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR_WITH_NOTES",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/e1ccffc2b8affef1b1f9/table.json",
+    "html": "tables/e1ccffc2b8affef1b1f9/table.html",
+    "cards": "tables/e1ccffc2b8affef1b1f9/cards.html"
+  },
+  "table": {
+    "rows": 5,
+    "cols": 3,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "번호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.161,
+            118.91,
+            106.623,
+            138.329
+          ],
+          "office_row": 1,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "국명(보통명)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            106.623,
+            118.91,
+            281.968,
+            138.329
+          ],
+          "office_row": 1,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "학명",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            281.968,
+            118.91,
+            520.52,
+            138.329
+          ],
+          "office_row": 1,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.161,
+            138.329,
+            106.623,
+            166.258
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "참게",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            106.623,
+            138.329,
+            281.968,
+            166.258
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "Eriocheir sinensis",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            281.968,
+            138.329,
+            520.52,
+            166.258
+          ],
+          "office_row": 2,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.161,
+            166.258,
+            106.623,
+            194.188
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "동남참게",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            106.623,
+            166.258,
+            281.968,
+            194.188
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "Eriocheir japonicus",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            281.968,
+            166.258,
+            520.52,
+            194.188
+          ],
+          "office_row": 3,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.161,
+            194.188,
+            106.623,
+            222.237
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "뱀장어",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            106.623,
+            194.188,
+            281.968,
+            222.237
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "Anguilla japonica",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            281.968,
+            194.188,
+            520.52,
+            222.237
+          ],
+          "office_row": 4,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "4",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.161,
+            222.237,
+            106.623,
+            250.166
+          ],
+          "office_row": 5,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "연어",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            106.623,
+            222.237,
+            281.968,
+            250.166
+          ],
+          "office_row": 5,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "Oncorhynchus keta",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            281.968,
+            222.237,
+            520.52,
+            250.166
+          ],
+          "office_row": 5,
+          "office_col": 2
+        }
+      }
+    ],
+    "context": "■ 해양생태계의 보전 및 관리에 관한 법률 시행규칙 [별표 1]\n회유성해양동물(제2조 관련)",
+    "footnotes": [
+      {
+        "text_raw": "※ 회유성해양동물은 강과 바다를 왕래하면서 우리나라 해역(하구역을 포함한다)\n에서 산란·서식·먹이활동 등을 위하여 무리지어 이동하는 해양동물을 말한다",
+        "source_location": {
+          "page": 1,
+          "after_y": 250.166
+        },
+        "scope": "table"
+      }
+    ],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 15,
+    "inline_cells_checked": 15
+  }
+}

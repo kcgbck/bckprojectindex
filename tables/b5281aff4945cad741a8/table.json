@@ -1,0 +1,495 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:007473",
+  "source_version": "0074732026071300807",
+  "effective_date": "2026-07-13",
+  "kind": "별표",
+  "annex_key": "000600E",
+  "name": "인증검사 수수료(제58조의10 관련)",
+  "law": "선원법 시행규칙",
+  "pointer": "/법령/별표/별표단위/12",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166914887",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "f34df9af30511f7d8ba72b9ede45194c65e79f1dd9d1e1c2f72748fac301b2c0",
+      "size": 51687
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166914885",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "bc656f4bd55f53ab410ca8d206594ece55328246fea3489218dcdc445aacce2e",
+      "size": 61952
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166914889",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166914887",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "f34df9af30511f7d8ba72b9ede45194c65e79f1dd9d1e1c2f72748fac301b2c0",
+    "size": 51687
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "MERGED",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/b5281aff4945cad741a8/table.json",
+    "html": "tables/b5281aff4945cad741a8/table.html",
+    "cards": "tables/b5281aff4945cad741a8/cards.html"
+  },
+  "table": {
+    "rows": 8,
+    "cols": 4,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "구  분",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            43.896,
+            149.956,
+            145.242,
+            172.252
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "선박의 종류",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            145.242,
+            149.956,
+            269.615,
+            172.252
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "기본수수료",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            269.615,
+            149.956,
+            343.016,
+            172.252
+          ],
+          "office_row": 2,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 0,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "수수료",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            343.016,
+            149.956,
+            495.334,
+            172.252
+          ],
+          "office_row": 2,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "해사노동적합선언서  승인",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            43.896,
+            172.252,
+            145.242,
+            205.815
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 2,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            145.242,
+            172.252,
+            343.016,
+            205.815
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "67,360",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            343.016,
+            172.252,
+            495.334,
+            205.815
+          ],
+          "office_row": 3,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 2,
+        "col_span": 1,
+        "text_raw": "최초인증검사 갱신인증검사",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            43.896,
+            205.815,
+            145.242,
+            250.766
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "제1군에 속하는 선박",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            145.242,
+            205.815,
+            269.615,
+            227.151
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "67,360",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            269.615,
+            205.815,
+            343.016,
+            227.151
+          ],
+          "office_row": 4,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "row_span": 6,
+        "col_span": 1,
+        "text_raw": "기본수수료  ×  톤수계수",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            343.016,
+            205.815,
+            495.334,
+            334.434
+          ],
+          "office_row": 4,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "제2군에 속하는 선박",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            145.242,
+            227.151,
+            269.615,
+            250.766
+          ],
+          "office_row": 5,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "84,200",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            269.615,
+            227.151,
+            343.016,
+            250.766
+          ],
+          "office_row": 5,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 2,
+        "col_span": 1,
+        "text_raw": "중간인증검사",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            43.896,
+            250.766,
+            145.242,
+            293.319
+          ],
+          "office_row": 6,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "제1군에 속하는 선박",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            145.242,
+            250.766,
+            269.615,
+            271.982
+          ],
+          "office_row": 6,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "50,520",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            269.615,
+            250.766,
+            343.016,
+            271.982
+          ],
+          "office_row": 6,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "제2군에 속하는 선박",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            145.242,
+            271.982,
+            269.615,
+            293.319
+          ],
+          "office_row": 7,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 5,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "67,360",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            269.615,
+            271.982,
+            343.016,
+            293.319
+          ],
+          "office_row": 7,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 6,
+        "col": 0,
+        "row_span": 2,
+        "col_span": 1,
+        "text_raw": "임시인증검사",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            43.896,
+            293.319,
+            145.242,
+            334.434
+          ],
+          "office_row": 8,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "제1군에 속하는 선박",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            145.242,
+            293.319,
+            269.615,
+            315.615
+          ],
+          "office_row": 8,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 6,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "50,520",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            269.615,
+            293.319,
+            343.016,
+            315.615
+          ],
+          "office_row": 8,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 7,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "제2군에 속하는 선박",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            145.242,
+            315.615,
+            269.615,
+            334.434
+          ],
+          "office_row": 9,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 7,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "50,520",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            269.615,
+            315.615,
+            343.016,
+            334.434
+          ],
+          "office_row": 9,
+          "office_col": 2
+        }
+      }
+    ],
+    "context": "■ 선원법 시행규칙 [별표 6] <신설 2012.5.18>\n인증검사 수수료(제58조의10 관련)\n(단위: 원)",
+    "footnotes": [],
+    "after_table": {
+      "text_raw": "<비 고>\n1. 위 표에 따른 선박의 종류는 다음과 같다\n가. 제1군: 유조선ᆞ화학제품운반선ᆞ가스운반선ᆞ산적화물선ᆞ고속여객선ᆞ고속화물\n선 및 그 밖의 화물선\n나. 제2군: 여객선 및 이동식해양구조물\n2. 위 표에 따른 톤수계수는 다음과 같다.\n가. 총톤수 500톤 미만: 0.8\n나. 총톤수 500톤 이상 1,600톤 미만: 0.9\n다. 총톤수 1,600톤 이상: 1\n3. 공휴일에 하는 인증검사의 수수료는 위 표에 따른 수수료에 50퍼센트를 가산한 금액\n으로 하고, 국외에서의 인증검사 수수료는 위 표에 따른 수수료의 4배에 해당하는 금\n액으로 한다.\n4. 인증검사를 받으려는 자는 해당 인증검사자의 출장에 드는 여비를 부담한다.",
+      "source_location": {
+        "page": 1,
+        "after_y": 334.434
+      }
+    },
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 20,
+    "inline_cells_checked": 22
+  }
+}

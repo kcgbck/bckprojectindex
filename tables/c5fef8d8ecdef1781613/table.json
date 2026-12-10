@@ -1,0 +1,285 @@
+{
+  "schema_version": "2.0",
+  "source_key": "admrul:2062945",
+  "source_version": "2100000264514",
+  "effective_date": "2025-09-15",
+  "kind": "별표",
+  "annex_key": "000100",
+  "name": "어선운항정보의 표시방법(제5조제2항 관련)",
+  "law": "선박패스(V-Pass) 장치 등의 설치기준 및 운영 등에 관한 고시",
+  "pointer": "/AdmRulService/별표/별표단위/0",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156414309",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "fe7d5ecd3128c495e15595fe1dad23ae1a758d4f99768b940209bfdd4d378f35",
+      "size": 60102
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156414305",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWPX",
+      "sha": "979823c4d42cdca7cc36edcc6dc8b0c074ed8e7895e248bfb9f6a72f4a84c7f1",
+      "size": 9899
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156414309",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "fe7d5ecd3128c495e15595fe1dad23ae1a758d4f99768b940209bfdd4d378f35",
+    "size": 60102
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/c5fef8d8ecdef1781613/table.json",
+    "html": "tables/c5fef8d8ecdef1781613/table.html",
+    "cards": "tables/c5fef8d8ecdef1781613/cards.html"
+  },
+  "table": {
+    "rows": 6,
+    "cols": 2,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "어선운항정보 항목",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.529,
+            115.314,
+            187.099,
+            151.933
+          ],
+          "office_row": 0,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "표시방법",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            187.099,
+            115.314,
+            535.392,
+            151.933
+          ],
+          "office_row": 0,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "어선의 식별번호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.529,
+            151.933,
+            187.099,
+            191.311
+          ],
+          "office_row": 1,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "어선번호 또는 선박패스(V-PASS) 장치의 식별번호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            187.099,
+            151.933,
+            535.392,
+            191.311
+          ],
+          "office_row": 1,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "어선의 위치",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.529,
+            191.311,
+            187.099,
+            272.582
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "경도와 위도는 영문자(E, N) 또는 기호 1자리와 도(度)-분(分)을 6자리 숫자로 표시, 이때 분은 소수점 한자리까지 3자리수로 표시",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            187.099,
+            191.311,
+            535.392,
+            272.582
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "어선의 침로",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.529,
+            272.582,
+            187.099,
+            312.019
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3자리 정수로 표시",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            187.099,
+            272.582,
+            535.392,
+            312.019
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "어선의 속력",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.529,
+            312.019,
+            187.099,
+            351.456
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "소수점 한자리까지 4자리 숫자로 표시",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            187.099,
+            312.019,
+            535.392,
+            351.456
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 5,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "정보 발신 시각",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.529,
+            351.456,
+            187.099,
+            407.554
+          ],
+          "office_row": 5,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "세계표준시로 년(4)/월(2)/일(2)/시(2)/분(2)/초(2)을 14자리 숫자로 표시",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            187.099,
+            351.456,
+            535.392,
+            407.554
+          ],
+          "office_row": 5,
+          "office_col": 1
+        }
+      }
+    ],
+    "context": "■ 선박패스(V-Pass) 장치 등의 설치기준 및 운영 등에 관한 고시 [별표 1]\n어선운항정보의 표시방법(제5조제2항 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 10,
+    "inline_cells_checked": 12
+  }
+}

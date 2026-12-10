@@ -1,0 +1,241 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:014619",
+  "source_version": "0146192025052600734",
+  "effective_date": "2025-05-26",
+  "kind": "별표",
+  "annex_key": "000300E",
+  "name": "교통안전특정해역 지정항로에서의 속력(제6조제1항제2호 본문 관련)",
+  "law": "해상교통안전법 시행규칙",
+  "pointer": "/법령/별표/별표단위/2",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152212337",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "stage5",
+      "format": "PDF",
+      "sha": "d158bde4476859bdf57cc5e1039c7148f753ed0018f71650bc437b358ad63ee4",
+      "size": 89948
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152212335",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "stage5",
+      "format": "HWP",
+      "sha": "34ff42b1d46b4bd9bc55e9b9e3c7e7f6cfe4f1f7e2a2eec4586fa3563c5de685",
+      "size": 54272
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152213059",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152212337",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "stage5",
+    "format": "PDF",
+    "sha": "d158bde4476859bdf57cc5e1039c7148f753ed0018f71650bc437b358ad63ee4",
+    "size": 89948
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR_WITH_NOTES",
+  "reason": "VERIFIED_STAGE5_HASHES",
+  "outputs": {
+    "json": "tables/2899ff2ef8da3aede7fd/table.json",
+    "html": "tables/2899ff2ef8da3aede7fd/table.html",
+    "cards": "tables/2899ff2ef8da3aede7fd/cards.html"
+  },
+  "table": {
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "항로명",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            101.169,
+            124.373,
+            142.045
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "구간",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            124.373,
+            101.169,
+            406.581,
+            142.045
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "속력 (대수속력을 말한다)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            406.581,
+            101.169,
+            534.073,
+            142.045
+          ],
+          "office_row": 2,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "부산항 출입항로",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            142.045,
+            124.373,
+            450.587
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "다음 각 호의 기점을 순차적으로 연결한 선 안의  구간 1. 북위 35도04분42초, 동경 129도07분10초(항계 선) 2. 북위 35도04분25초, 동경 129도09분03초 3. 북위 35도02분53초, 동경 129도07분37초 4. 북위 35도04분12초, 동경 129도06분51초(항계 선)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            124.373,
+            142.045,
+            406.581,
+            450.587
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "가.  카페리여객선: 다 음 구분에 따른 속 력 이하. 다만, 제 한된 시계에서는  시속 10노트 이하   1) 출항하는 경우:  시속 14노트   2) 입항하는 경우:  시속 12노트 나. 쾌속여객선: 시속  18노트 이하. 다만,  제한된 시계에서는  시속 10노트 이하 다. 그 밖의 선박: 시 속 10노트 이하",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            406.581,
+            142.045,
+            534.073,
+            450.587
+          ],
+          "office_row": 3,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "광양항 출입항로",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            450.587,
+            124.373,
+            596.108
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "다음 각 호의 기점을 순차적으로 연결한 선 안의  구간 1. 북위 34도45분11초, 동경 127도49분57초 2. 북위 34도45분11초, 동경 127도48분34초 3. 북위 34도50분23초, 동경 127도46분52초 4. 북위 34도50분53초, 동경 127도48분22초 5. 북위 34도46분13초, 동경 127도49분55초",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            124.373,
+            450.587,
+            406.581,
+            596.108
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "가. 위험화물운반선:  시속 12노트 이하 나. 그 밖의 선박: 시 속 14노트 이하",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            406.581,
+            450.587,
+            534.073,
+            596.108
+          ],
+          "office_row": 4,
+          "office_col": 2
+        }
+      }
+    ],
+    "context": "■ 해상교통안전법 시행규칙 [별표 3] <개정 2025. 5. 26.>\n교통안전특정해역 지정항로에서의 속력(제6조제1항제2호 본문 관련)",
+    "footnotes": [
+      {
+        "text_raw": "비고   1. “ 카페리여객선 ” 이란 차량을 육상교통 등에 이용되는 그대로 적재ㆍ운송할 수 있는  갑판이 설치되어 있는 여객선을 말한다.   2. “ 쾌속여객선 ” 이란 최고속력 시속 25노트 이상으로 항행할 수 있는 여객선 중 카페 리여객선이 아닌 것을 말한다.",
+        "scope": "table",
+        "source_location": {
+          "page": 1
+        }
+      }
+    ],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ]
+  }
+}

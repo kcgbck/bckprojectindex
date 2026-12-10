@@ -1,0 +1,218 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:012884",
+  "source_version": "0128842026042300795",
+  "effective_date": "2026-04-23",
+  "kind": "별표",
+  "annex_key": "000100E",
+  "name": "수중레저사업의 등록기준(제10조제1항 관련)",
+  "law": "수중레저활동의 안전 및 활성화 등에 관한 법률 시행규칙",
+  "pointer": "/법령/별표/별표단위/0",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163694531",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "1a588bc541b4a296c3a99459a89940a1a57551cb7c08546076fae6a9043ae4ff",
+      "size": 64053
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163694529",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "bc49083e39006cfadbe1eddf6fa0812061223d419a0d6ecdd26b211698ee0bb7",
+      "size": 34304
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163694533",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163694531",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "1a588bc541b4a296c3a99459a89940a1a57551cb7c08546076fae6a9043ae4ff",
+    "size": 64053
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/f1f684810b11fbdd5643/table.json",
+    "html": "tables/f1f684810b11fbdd5643/table.html",
+    "cards": "tables/f1f684810b11fbdd5643/cards.html"
+  },
+  "table": {
+    "rows": 4,
+    "cols": 2,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "구분",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.488,
+            107.762,
+            139.845,
+            159.306
+          ],
+          "office_row": 1,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "등록기준",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            139.845,
+            107.762,
+            507.087,
+            159.306
+          ],
+          "office_row": 1,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1. 법 제2조 제8호 가목 의 사업",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.488,
+            159.306,
+            139.845,
+            253.163
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 가. 수중레저기구 또는 수중레저장비를 보유할 것  나.  「 고압가스 안전관리법 」  등 관계 법령에 따른  수중레저장 비에 관한 수리기술을 보유하거나, 그 수리기술을 보유하고  있는 자와  계약을 체결할 것",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            139.845,
+            159.306,
+            507.087,
+            253.163
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2. 법 제2조 제8호나목 의 사업",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.488,
+            253.163,
+            139.845,
+            347.02
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 가. 수중레저기구를 보유할 것  나.  「 선박직원법 」  또는  「 수상레저안전법 」 에 따른 수중레저 기구 조종자격을 취득하거나, 해당 자격을 가진 자를 고용할  것",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            139.845,
+            253.163,
+            507.087,
+            347.02
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3. 법 제2조 제8호다목 의 사업",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.488,
+            347.02,
+            139.845,
+            440.878
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 법 제11조제3항에 따른 수중레저교육자 자격을 취득하거나, 해 당 자격을 가진 자를 고용할 것",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            139.845,
+            347.02,
+            507.087,
+            440.878
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      }
+    ],
+    "context": "■ 수중레저활동의 안전 및 활성화 등에 관한 법률 시행규칙 [별표 1]\n수중레저사업의 등록기준(제10조제1항 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 2,
+    "inline_cells_checked": 8
+  }
+}

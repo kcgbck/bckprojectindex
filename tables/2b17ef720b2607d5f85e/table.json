@@ -1,0 +1,200 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:007456",
+  "source_version": "0074562026082500813",
+  "effective_date": "2026-08-25",
+  "kind": "별표",
+  "annex_key": "001504E",
+  "name": "복원성 기준(제32조제1항 관련)",
+  "law": "선박안전법 시행규칙",
+  "pointer": "/법령/별표/별표단위/17",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168568965",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "88d6d83190d440179a8a718f3bc9b1d6c130697c727505a7e0af926e3e7f403f",
+      "size": 45949
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168568963",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "04469bbdbe05351583d37a33ba1847c1fc45d20104f0952ab417b829ad5c38c2",
+      "size": 60416
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168568967",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168568965",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "88d6d83190d440179a8a718f3bc9b1d6c130697c727505a7e0af926e3e7f403f",
+    "size": 45949
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "MERGED",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/2b17ef720b2607d5f85e/table.json",
+    "html": "tables/2b17ef720b2607d5f85e/table.html",
+    "cards": "tables/2b17ef720b2607d5f85e/cards.html"
+  },
+  "table": {
+    "rows": 4,
+    "cols": 2,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "구 분",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            105.964,
+            131.929,
+            146.24
+          ],
+          "office_row": 1,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "복원성 기준",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            131.929,
+            105.964,
+            533.953,
+            146.24
+          ],
+          "office_row": 1,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "여객선",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            146.24,
+            131.929,
+            264.311
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "변경이나 개조 후 기선 1) 으로부터 경하상태 2) 에서의 무게중심까지의 수 직거리가 변경이나 개조 전보다 늘어나지 아니할 것. 다만, 법 제26조에  따른 선박시설기준의 제ㆍ개정 또는 새로운 적용 등에 따른 선박시설의  변경이나 개조 및 구명설비와 소방설비의 변경이나 개조에 따른 것은 그 러하지 아니하다.",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            131.929,
+            146.24,
+            533.953,
+            264.311
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "여객선 이 외의 선박",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            264.311,
+            131.929,
+            343.784
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "변경이나 개조 후 경하상태에서 액체의 자유표면의 영향을 고려한 무게 중심으로부터 횡메타센터까지의 높이( GoM) 가 영(0) 이상일 것. 다만,  법 제28조에 따른 복원성의 유지 의무가 없는 선박은 그러하지 아니하 다.",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            131.929,
+            264.311,
+            533.953,
+            343.784
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 2,
+        "text_raw": "1)「 선박톤수의 측정에 관한 규칙 」 제2조제11호에 따른 기선을 말한다. 2)  선박에 사람, 화물, 연료, 윤활유, 선박평형수, 탱크안의 청수( 淸水)  및 보일러수,  소모저장품과 여객 및 선원의  휴대품을 적재하지 아니한 상태",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            343.784,
+            533.953,
+            418.702
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      }
+    ],
+    "context": "■ 선박안전법 시행규칙 [별표 15의4] <개정 2021. 6. 30.>\n복원성 기준(제32조제1항 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 3,
+    "inline_cells_checked": 7
+  }
+}

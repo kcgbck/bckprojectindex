@@ -1,0 +1,461 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:013852",
+  "source_version": "0138522026063000802",
+  "effective_date": "2026-07-01",
+  "kind": "별표",
+  "annex_key": "000700E",
+  "name": "어선안전보건표지의 색도기준 및 용도(제15조제3항 관련)",
+  "law": "어선안전조업 및 어선원의 안전ㆍ보건 증진 등에 관한 법률 시행규칙",
+  "pointer": "/법령/별표/별표단위/6",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166346549",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "67f05bed4e795d5bf2bfda09568e94d228af50d6eb55b1846279db2625b7c680",
+      "size": 69811
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166346547",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "bed305ddf1f98522c26d6819bb170560ac79f0c9f76fcc00046b94d138d78b06",
+      "size": 33792
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166346551",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166346549",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "67f05bed4e795d5bf2bfda09568e94d228af50d6eb55b1846279db2625b7c680",
+    "size": 69811
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "MERGED",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/6890ec2bab6ce067d224/table.json",
+    "html": "tables/6890ec2bab6ce067d224/table.html",
+    "cards": "tables/6890ec2bab6ce067d224/cards.html"
+  },
+  "table": {
+    "rows": 8,
+    "cols": 3,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "색채",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            159.426,
+            210.727,
+            192.03
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "색도기준",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            210.727,
+            159.426,
+            349.012,
+            192.03
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "용도",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            349.012,
+            159.426,
+            534.073,
+            192.03
+          ],
+          "office_row": 3,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 2,
+        "col_span": 1,
+        "text_raw": "빨간색",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            192.03,
+            210.727,
+            272.222
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 2,
+        "col_span": 1,
+        "text_raw": "7.5R 4/14",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            210.727,
+            192.03,
+            349.012,
+            272.222
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "금지",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            349.012,
+            192.03,
+            534.073,
+            232.066
+          ],
+          "office_row": 4,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "안내",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            349.012,
+            232.066,
+            534.073,
+            272.222
+          ],
+          "office_row": 5,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "노란색",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            272.222,
+            210.727,
+            311.419
+          ],
+          "office_row": 6,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "5Y 8.5/12",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            210.727,
+            272.222,
+            349.012,
+            311.419
+          ],
+          "office_row": 6,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "경고",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            349.012,
+            272.222,
+            534.073,
+            311.419
+          ],
+          "office_row": 6,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "파란색",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            311.419,
+            210.727,
+            350.497
+          ],
+          "office_row": 7,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2.5PB 4/10",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            210.727,
+            311.419,
+            349.012,
+            350.497
+          ],
+          "office_row": 7,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "지시",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            349.012,
+            311.419,
+            534.073,
+            350.497
+          ],
+          "office_row": 7,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 5,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "녹색",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            350.497,
+            210.727,
+            389.694
+          ],
+          "office_row": 8,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2.5G 4/10",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            210.727,
+            350.497,
+            349.012,
+            389.694
+          ],
+          "office_row": 8,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 5,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "안내",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            349.012,
+            350.497,
+            534.073,
+            389.694
+          ],
+          "office_row": 8,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 6,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "흰색",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            389.694,
+            210.727,
+            428.891
+          ],
+          "office_row": 9,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "N9.5",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            210.727,
+            389.694,
+            349.012,
+            428.891
+          ],
+          "office_row": 9,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 6,
+        "col": 2,
+        "row_span": 2,
+        "col_span": 1,
+        "text_raw": "다른 색채의 보조색",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            349.012,
+            389.694,
+            534.073,
+            468.088
+          ],
+          "office_row": 9,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 7,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "검은색",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            428.891,
+            210.727,
+            468.088
+          ],
+          "office_row": 10,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 7,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "N0.5",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            210.727,
+            428.891,
+            349.012,
+            468.088
+          ],
+          "office_row": 10,
+          "office_col": 1
+        }
+      }
+    ],
+    "context": "■ 어선안전조업 및 어선원의 안전ㆍ보건 증진 등에 관한 법률 시행규칙 [별표 7]\n<신설 2025. 1. 3.>\n어선안전보건표지의 색도기준 및 용도(제15조제3항 관련)",
+    "footnotes": [
+      {
+        "text_raw": "비고\n1. 색상, 명도 및 채도의 허용 오차 범위는 다음 각 목과 같다.\n가. H(색상)는 ±2 이내\n나. V(명도)는 ±0.3 이내\n다. C(채도)는 ±1 이내\n2. 위 표의 색도기준은 한국산업규격(KS) 색의 3속성에 의한 표시방법((KS A\n0062)에 따른다.",
+        "source_location": {
+          "page": 1,
+          "after_y": 468.088
+        },
+        "scope": "table"
+      }
+    ],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 21,
+    "inline_cells_checked": 21
+  }
+}

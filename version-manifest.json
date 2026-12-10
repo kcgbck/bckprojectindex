@@ -1,0 +1,3717 @@
+{
+  "schema_version": "2.0",
+  "normalization_version": "1",
+  "snapshot_sha256": "6a5380bbb9b54378b572a0db927b97538ac8f23fb362eaea50c19683515be77d",
+  "as_of_kst": "2026-12-09",
+  "captured_at": "2026-12-09T00:43:36.678000+00:00",
+  "sources": [
+    {
+      "legacy_id": "2100000181898",
+      "versions": [
+        {
+          "source_key": "admrul:68861",
+          "version": "2100000181898",
+          "title": "불법조업 외국어선 사법처리 절차 등에 관한 규칙",
+          "domain": "admrul",
+          "effective_date": "2019-09-03",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "제정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%B6%88%EB%B2%95%EC%A1%B0%EC%97%85%20%EC%99%B8%EA%B5%AD%EC%96%B4%EC%84%A0%20%EC%82%AC%EB%B2%95%EC%B2%98%EB%A6%AC%20%EC%A0%88%EC%B0%A8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "legacy_id": "2100000181898",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "4e2db54d863d9abe708e9a673157d1024ca97c7af769a30d70d066e7bc982158",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 14,
+      "appendix_count": 9
+    },
+    {
+      "legacy_id": "2100000188479",
+      "versions": [
+        {
+          "source_key": "admrul:60801",
+          "version": "2100000188479",
+          "title": "수색구조수당 지급 규칙",
+          "domain": "admrul",
+          "effective_date": "2019-07-10",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%83%89%EA%B5%AC%EC%A1%B0%EC%88%98%EB%8B%B9%20%EC%A7%80%EA%B8%89%20%EA%B7%9C%EC%B9%99",
+          "legacy_id": "2100000188479",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "97bb9f762474a75cbb8cbc54e0d067c76b19f9b136f2afff831f59c2fd3e7f42",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 7,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "2100000192325",
+      "versions": [
+        {
+          "source_key": "admrul:37473",
+          "version": "2100000192325",
+          "title": "어선 출입항신고 관리 규칙",
+          "domain": "admrul",
+          "effective_date": "2020-08-28",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "전부개정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%96%B4%EC%84%A0%20%EC%B6%9C%EC%9E%85%ED%95%AD%EC%8B%A0%EA%B3%A0%20%EA%B4%80%EB%A6%AC%20%EA%B7%9C%EC%B9%99",
+          "legacy_id": "2100000192325",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "b08fb2c6ca84fe17a94f96f5551800e82f9f9de8558ec760511d773757589a87",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 17,
+      "appendix_count": 8
+    },
+    {
+      "legacy_id": "2100000215085",
+      "versions": [
+        {
+          "source_key": "admrul:50650",
+          "version": "2100000215085",
+          "title": "연안체험활동 안전교육 운영에 관한 규칙",
+          "domain": "admrul",
+          "effective_date": "2022-10-18",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%97%B0%EC%95%88%EC%B2%B4%ED%97%98%ED%99%9C%EB%8F%99%20%EC%95%88%EC%A0%84%EA%B5%90%EC%9C%A1%20%EC%9A%B4%EC%98%81%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "legacy_id": "2100000215085",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "49fa96bc0e1a5e39e92230c2eae9e88665aa7064322d0fcb2c248407fd9bf33c",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 18,
+      "appendix_count": 5
+    },
+    {
+      "legacy_id": "2100000219500",
+      "versions": [
+        {
+          "source_key": "admrul:84556",
+          "version": "2100000288280",
+          "title": "(울산해양경찰서) 수상레저활동금지구역 지정 고시",
+          "domain": "admrul",
+          "effective_date": "2026-11-13",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "폐지제정",
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%9A%B8%EC%82%B0%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "legacy_id": "2100000219500",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "9e5d2cb80a416f47da4eae6f7946112fa405ca3599bbf8a94e3a8f74159b4a1d",
+          "status": "CURRENT"
+        },
+        {
+          "source_key": "admrul:84556",
+          "version": "2100000219500",
+          "title": "(울산해양경찰서) 수상레저활동금지구역 지정 고시",
+          "domain": "admrul",
+          "effective_date": "2023-08-18",
+          "current_flag": "N",
+          "repeal": false,
+          "change_label": "제정",
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%9A%B8%EC%82%B0%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "legacy_id": "2100000219500",
+          "evidence": "HISTORICAL_RECORD",
+          "normalized_source_sha256": "ecf0daad06a21ed13d5361e7c58c585367e021da97db3f18e974dde7c52f649d",
+          "archive_file_sha256": "de7f8151c8d4a25bb578da34f6d43becb2e2d8769ce355840b931f0d3aa91a22",
+          "archive": "laws_history/admrul/84556/2100000219500.json",
+          "status": "HISTORICAL"
+        }
+      ],
+      "node_count": 1,
+      "appendix_count": 1
+    },
+    {
+      "legacy_id": "2100000225134",
+      "versions": [
+        {
+          "source_key": "admrul:73104",
+          "version": "2100000225134",
+          "title": "내수면 수상레저활동 안전관리 지원 규칙",
+          "domain": "admrul",
+          "effective_date": "2023-06-21",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%82%B4%EC%88%98%EB%A9%B4%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%20%EC%A7%80%EC%9B%90%20%EA%B7%9C%EC%B9%99",
+          "legacy_id": "2100000225134",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "a51148d67435dab48361eb97406bc4a370ecba612c37452cc1492bf4d4dab029",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 12,
+      "appendix_count": 1
+    },
+    {
+      "legacy_id": "2100000225688",
+      "versions": [
+        {
+          "source_key": "admrul:39584",
+          "version": "2100000225688",
+          "title": "동력수상레저기구 안전검사 기준",
+          "domain": "admrul",
+          "effective_date": "2023-07-06",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "전부개정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%8F%99%EB%A0%A5%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%EA%B8%B0%EA%B5%AC%20%EC%95%88%EC%A0%84%EA%B2%80%EC%82%AC%20%EA%B8%B0%EC%A4%80",
+          "legacy_id": "2100000225688",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "579325e83f74131015b7281cb44a6ba364d3a9ebaa936ec1648e2e6bf084f052",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 138,
+      "appendix_count": 23
+    },
+    {
+      "legacy_id": "2100000231428",
+      "versions": [
+        {
+          "source_key": "admrul:87086",
+          "version": "2100000231428",
+          "title": "서귀포해양경찰서 수상레저활동 금지구역 지정 고시",
+          "domain": "admrul",
+          "effective_date": "2023-11-16",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "제정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%84%9C%EA%B7%80%ED%8F%AC%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%20%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "legacy_id": "2100000231428",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "8a277b085cb280d92b7308e46bb4504effc888e01d60f49057f7f87a1cc363d6",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 1,
+      "appendix_count": 1
+    },
+    {
+      "legacy_id": "2100000234070",
+      "versions": [
+        {
+          "source_key": "admrul:2106008",
+          "version": "2100000234070",
+          "title": "(여수해양경찰서) 수상레저활동 금지구역 지정 고시",
+          "domain": "admrul",
+          "effective_date": "2024-01-01",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%97%AC%EC%88%98%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%20%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "legacy_id": "2100000234070",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "1052b02b0fd08539687460188e8442f1a6312a06cc3547bb6e97bd3524e6d0f3",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 1,
+      "appendix_count": 1
+    },
+    {
+      "legacy_id": "2100000237242",
+      "versions": [
+        {
+          "source_key": "admrul:88285",
+          "version": "2100000237242",
+          "title": "전기추진 동력수상레저기구 설비기준",
+          "domain": "admrul",
+          "effective_date": "2024-03-11",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "제정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%A0%84%EA%B8%B0%EC%B6%94%EC%A7%84%20%EB%8F%99%EB%A0%A5%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%EA%B8%B0%EA%B5%AC%20%EC%84%A4%EB%B9%84%EA%B8%B0%EC%A4%80",
+          "legacy_id": "2100000237242",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "71f533948e928b9bdb20060bcbeb720bb0ac24de30abf6831dbbec14c33ca65e",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 15,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "2100000237324",
+      "versions": [
+        {
+          "source_key": "admrul:88292",
+          "version": "2100000237324",
+          "title": "(인천해양경찰서) 수상레저활동 금지구역 지정 고시",
+          "domain": "admrul",
+          "effective_date": "2024-03-12",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "제정",
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%9D%B8%EC%B2%9C%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%20%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "legacy_id": "2100000237324",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "73a96d6297832493a09c6eb45d7f1181c3425f8cc663a1b927e3c0a39be8da6c",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 1,
+      "appendix_count": 1
+    },
+    {
+      "legacy_id": "2100000237508",
+      "versions": [
+        {
+          "source_key": "admrul:52764",
+          "version": "2100000237508",
+          "title": "(부안해양경찰서) 수상레저활동 금지구역 지정 고시",
+          "domain": "admrul",
+          "effective_date": "2024-02-29",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "폐지제정",
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EB%B6%80%EC%95%88%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%20%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "legacy_id": "2100000237508",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "a9d75ea572cbb1148eafda5edd9c051fe3fa5590a7409113362a66d00c1219b8",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 0,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "2100000244118",
+      "versions": [
+        {
+          "source_key": "admrul:78364",
+          "version": "2100000244118",
+          "title": "(보령해양경찰서) 수상레저활동 금지구역 지정 고시",
+          "domain": "admrul",
+          "effective_date": "2024-07-05",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EB%B3%B4%EB%A0%B9%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%20%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "legacy_id": "2100000244118",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "daa29bf36ad54c9ef8cd28164ee8c95f464f0fa5f4ea085cdabe54faab5092b0",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 1,
+      "appendix_count": 1
+    },
+    {
+      "legacy_id": "2100000246304",
+      "versions": [
+        {
+          "source_key": "admrul:72445",
+          "version": "2100000246304",
+          "title": "(완도해양경찰서) 수상레저활동 금지구역 지정 고시",
+          "domain": "admrul",
+          "effective_date": "2024-07-23",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "폐지제정",
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%99%84%EB%8F%84%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%20%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "legacy_id": "2100000246304",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "4831a3bc22757765ff66774c27e0f4d72a402fe1814c2fa82c2e13a1f139310a",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 0,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "2100000246764",
+      "versions": [
+        {
+          "source_key": "admrul:25504",
+          "version": "2100000246764",
+          "title": "불법 외국선박 나포 포상금 지급에 관한 규정",
+          "domain": "admrul",
+          "effective_date": "2024-09-01",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "전부개정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%B6%88%EB%B2%95%20%EC%99%B8%EA%B5%AD%EC%84%A0%EB%B0%95%20%EB%82%98%ED%8F%AC%20%ED%8F%AC%EC%83%81%EA%B8%88%20%EC%A7%80%EA%B8%89%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%A0%95",
+          "legacy_id": "2100000246764",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "9ae4f6d3edb141b72aa23cd04f7a8aed6249dffbca161c66c9bf1518b2ab070b",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 10,
+      "appendix_count": 6
+    },
+    {
+      "legacy_id": "2100000248022",
+      "versions": [
+        {
+          "source_key": "admrul:90575",
+          "version": "2100000248022",
+          "title": "(인천해양경찰서) 하나개해수욕장 갯벌 일부 출입통제 구역 고시",
+          "domain": "admrul",
+          "effective_date": "2024-10-08",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "제정",
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%9D%B8%EC%B2%9C%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%ED%95%98%EB%82%98%EA%B0%9C%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5%20%EA%B0%AF%EB%B2%8C%20%EC%9D%BC%EB%B6%80%20%EC%B6%9C%EC%9E%85%ED%86%B5%EC%A0%9C%20%EA%B5%AC%EC%97%AD%20%EA%B3%A0%EC%8B%9C",
+          "legacy_id": "2100000248022",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "f40094ec23d4c56c37367ac02144d224ebddefb34121b627856f81e0effddefd",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 0,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "2100000248176",
+      "versions": [
+        {
+          "source_key": "admrul:63495",
+          "version": "2100000248176",
+          "title": "(부산해양경찰서) 수상레저활동 금지구역 지정 고시",
+          "domain": "admrul",
+          "effective_date": "2024-10-16",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "폐지제정",
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EB%B6%80%EC%82%B0%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%20%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "legacy_id": "2100000248176",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "c33150991a8da2a75a61557d2359975eaceed1058417f4ded3f3ad73cd953754",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 1,
+      "appendix_count": 1
+    },
+    {
+      "legacy_id": "2100000249826",
+      "versions": [
+        {
+          "source_key": "admrul:25641",
+          "version": "2100000249826",
+          "title": "수상레저안전업무 처리규칙",
+          "domain": "admrul",
+          "effective_date": "2024-11-26",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%EC%95%88%EC%A0%84%EC%97%85%EB%AC%B4%20%EC%B2%98%EB%A6%AC%EA%B7%9C%EC%B9%99",
+          "legacy_id": "2100000249826",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "36f7cfed0e5f9058dacd9d303da9046b8c38467fed7072e1fb714701eecf17f2",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 8,
+      "appendix_count": 6
+    },
+    {
+      "legacy_id": "2100000249996",
+      "versions": [
+        {
+          "source_key": "admrul:86965",
+          "version": "2100000249996",
+          "title": "수상레저기구의 종류에 관한 고시",
+          "domain": "admrul",
+          "effective_date": "2024-12-02",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%EA%B8%B0%EA%B5%AC%EC%9D%98%20%EC%A2%85%EB%A5%98%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B3%A0%EC%8B%9C",
+          "legacy_id": "2100000249996",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "74fc441ffa6981c28c11f6b6dfceeffe10934107705ef4670d0802fd28e8d2c3",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 4,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "2100000251878",
+      "versions": [
+        {
+          "source_key": "admrul:48340",
+          "version": "2100000251878",
+          "title": "연안사고 안전관리규정",
+          "domain": "admrul",
+          "effective_date": "2024-12-30",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%97%B0%EC%95%88%EC%82%AC%EA%B3%A0%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "legacy_id": "2100000251878",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "29fe751a327517b952e0cebdb38015afe51d99be896635e11376bd0f5c9c7ff6",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 30,
+      "appendix_count": 7
+    },
+    {
+      "legacy_id": "2100000260854",
+      "versions": [
+        {
+          "source_key": "admrul:93246",
+          "version": "2100000260854",
+          "title": "(강릉해양경찰서) 수상레저활동 금지구역 지정 고시",
+          "domain": "admrul",
+          "effective_date": "2025-06-26",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "제정",
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EA%B0%95%EB%A6%89%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%20%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "legacy_id": "2100000260854",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "89a9419b1341830e744018b6e9f90c01aec312a96897d0d64fd2c20f45258da7",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 1,
+      "appendix_count": 1
+    },
+    {
+      "legacy_id": "2100000260990",
+      "versions": [
+        {
+          "source_key": "admrul:81977",
+          "version": "2100000260990",
+          "title": "(사천해양경찰서) 수상레저활동 금지구역 지정 고시",
+          "domain": "admrul",
+          "effective_date": "2025-07-01",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%82%AC%EC%B2%9C%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%20%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "legacy_id": "2100000260990",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "f6cacf161e60e92b9980508d9e003c5df9dba89e329a1bab9db8720a57b39631",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 1,
+      "appendix_count": 1
+    },
+    {
+      "legacy_id": "2100000261840",
+      "versions": [
+        {
+          "source_key": "admrul:64933",
+          "version": "2100000261840",
+          "title": "(동해해양경찰서) 수상레저활동 금지구역 지정 고시",
+          "domain": "admrul",
+          "effective_date": "2025-07-23",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EB%8F%99%ED%95%B4%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%20%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "legacy_id": "2100000261840",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "c2fc309201fefba82f9b2262b6fa5b5bb135bcb355b830ca5ac154446d54e4ca",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 1,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "2100000261918",
+      "versions": [
+        {
+          "source_key": "admrul:97304",
+          "version": "2100000279760",
+          "title": "수중레저 안전관리규정",
+          "domain": "admrul",
+          "effective_date": "2026-05-22",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "제정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "legacy_id": "2100000261918",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1",
+          "status": "CURRENT"
+        },
+        {
+          "source_key": "admrul:71484",
+          "version": "2100000261918",
+          "title": "수중레저 안전관리규정",
+          "domain": "admrul",
+          "effective_date": "2025-07-17",
+          "current_flag": "N",
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "legacy_id": "2100000261918",
+          "evidence": "HISTORICAL_RECORD",
+          "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185",
+          "archive_file_sha256": "0d58ad1153099ad90a53f1dd77a4c4155c1f725aa4e4ac7b7596d87d894d4d33",
+          "archive": "laws_history/admrul/71484/2100000261918.json",
+          "status": "HISTORICAL"
+        }
+      ],
+      "node_count": 11,
+      "appendix_count": 4
+    },
+    {
+      "legacy_id": "2100000262082",
+      "versions": [
+        {
+          "source_key": "admrul:76631",
+          "version": "2100000262082",
+          "title": "(목포해양경찰서) 수상레저활동 금지구역 지정 고시",
+          "domain": "admrul",
+          "effective_date": "2025-07-23",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EB%AA%A9%ED%8F%AC%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%20%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "legacy_id": "2100000262082",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "24845780d9dd9b815b1a4e63eb754bf791c191af3f604f29b9e9f4515b755983",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 1,
+      "appendix_count": 1
+    },
+    {
+      "legacy_id": "2100000262268",
+      "versions": [
+        {
+          "source_key": "admrul:2003090",
+          "version": "2100000262268",
+          "title": "해양사고의 조사 및 심판에 관한 법률의 적용대상이 아닌 수상레저기구",
+          "domain": "admrul",
+          "effective_date": "2025-07-23",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/행정규칙/%ED%95%B4%EC%96%91%EC%82%AC%EA%B3%A0%EC%9D%98%20%EC%A1%B0%EC%82%AC%20%EB%B0%8F%20%EC%8B%AC%ED%8C%90%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%EC%9D%98%20%EC%A0%81%EC%9A%A9%EB%8C%80%EC%83%81%EC%9D%B4%20%EC%95%84%EB%8B%8C%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%EA%B8%B0%EA%B5%AC",
+          "legacy_id": "2100000262268",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "3f9e02b9c42f06bec18ac585871bc10bdc57d8fa70b24eb1e2925201c7a28917",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 3,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "2100000262888",
+      "versions": [
+        {
+          "source_key": "admrul:72385",
+          "version": "2100000262888",
+          "title": "(속초해양경찰서) 수상레저활동 금지구역 지정 고시",
+          "domain": "admrul",
+          "effective_date": "2025-08-01",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%86%8D%EC%B4%88%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%20%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "legacy_id": "2100000262888",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "9fb52584ca5c78f1287c7074bf3c807a0a5aad0a8ecf99ab397e7595c1905ca7",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 1,
+      "appendix_count": 1
+    },
+    {
+      "legacy_id": "2100000263736",
+      "versions": [
+        {
+          "source_key": "admrul:93784",
+          "version": "2100000263736",
+          "title": "동해해양경찰서 테트라포드 출입통제구역 지정 고시",
+          "domain": "admrul",
+          "effective_date": "2025-09-04",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "제정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%8F%99%ED%95%B4%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%20%ED%85%8C%ED%8A%B8%EB%9D%BC%ED%8F%AC%EB%93%9C%20%EC%B6%9C%EC%9E%85%ED%86%B5%EC%A0%9C%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "legacy_id": "2100000263736",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "675cc2f5dc2d6b04607189b6ba8c85d7e433e87c03ff9cc0351ca87f3301feed",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 1,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "2100000264514",
+      "versions": [
+        {
+          "source_key": "admrul:2062945",
+          "version": "2100000264514",
+          "title": "선박패스(V-Pass) 장치 등의 설치기준 및 운영 등에 관한 고시",
+          "domain": "admrul",
+          "effective_date": "2025-09-15",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%84%A0%EB%B0%95%ED%8C%A8%EC%8A%A4%28V-Pass%29%20%EC%9E%A5%EC%B9%98%20%EB%93%B1%EC%9D%98%20%EC%84%A4%EC%B9%98%EA%B8%B0%EC%A4%80%20%EB%B0%8F%20%EC%9A%B4%EC%98%81%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B3%A0%EC%8B%9C",
+          "legacy_id": "2100000264514",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "163c2b6807c26ac5678e2a4da90375a69d1f08f6f073360c03601666e8727f32",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 15,
+      "appendix_count": 4
+    },
+    {
+      "legacy_id": "2100000272918",
+      "versions": [
+        {
+          "source_key": "admrul:37673",
+          "version": "2100000272918",
+          "title": "수상레저사업장 종사 래프팅가이드 자격관리 규칙",
+          "domain": "admrul",
+          "effective_date": "2026-01-15",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%EC%82%AC%EC%97%85%EC%9E%A5%20%EC%A2%85%EC%82%AC%20%EB%9E%98%ED%94%84%ED%8C%85%EA%B0%80%EC%9D%B4%EB%93%9C%20%EC%9E%90%EA%B2%A9%EA%B4%80%EB%A6%AC%20%EA%B7%9C%EC%B9%99",
+          "legacy_id": "2100000272918",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "d13909a5e07a08f0e5798ce40158acbff330177bc47acac119008bca86eba0c4",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 28,
+      "appendix_count": 16
+    },
+    {
+      "legacy_id": "2100000273404",
+      "versions": [
+        {
+          "source_key": "admrul:95896",
+          "version": "2100000273404",
+          "title": "(보령해양경찰서) 직언도 갯벌 인근 해역 출입통제구역 지정 공고",
+          "domain": "admrul",
+          "effective_date": "2026-01-26",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "제정",
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EB%B3%B4%EB%A0%B9%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%A7%81%EC%96%B8%EB%8F%84%20%EA%B0%AF%EB%B2%8C%20%EC%9D%B8%EA%B7%BC%20%ED%95%B4%EC%97%AD%20%EC%B6%9C%EC%9E%85%ED%86%B5%EC%A0%9C%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%B5%EA%B3%A0",
+          "legacy_id": "2100000273404",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "ce96c101b6180983a32ac2cc2ca33808ce8b97939f2296a37333984b2ce6c3b6",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 0,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "2100000275534",
+      "versions": [
+        {
+          "source_key": "admrul:83336",
+          "version": "2100000275534",
+          "title": "연안안전지킴이 운영규칙",
+          "domain": "admrul",
+          "effective_date": "2026-03-03",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%97%B0%EC%95%88%EC%95%88%EC%A0%84%EC%A7%80%ED%82%B4%EC%9D%B4%20%EC%9A%B4%EC%98%81%EA%B7%9C%EC%B9%99",
+          "legacy_id": "2100000275534",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "014991c73ee4b9de9c921b2776beca97b22123de9bc45c7ffcd1da67165a7e3f",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 23,
+      "appendix_count": 6
+    },
+    {
+      "legacy_id": "2100000275576",
+      "versions": [
+        {
+          "source_key": "admrul:2090548",
+          "version": "2100000275576",
+          "title": "수중형 체험활동 안전관리요원 자격 인정단체 지정에 관한 지침",
+          "domain": "admrul",
+          "effective_date": "2026-03-03",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%ED%98%95%20%EC%B2%B4%ED%97%98%ED%99%9C%EB%8F%99%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EC%9A%94%EC%9B%90%20%EC%9E%90%EA%B2%A9%20%EC%9D%B8%EC%A0%95%EB%8B%A8%EC%B2%B4%20%EC%A7%80%EC%A0%95%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%A7%80%EC%B9%A8",
+          "legacy_id": "2100000275576",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "ef91b3b7eaec2c693183206e02a661031c2a2662c8f922889c64b78f3e0bab2c",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 6,
+      "appendix_count": 3
+    },
+    {
+      "legacy_id": "2100000282952",
+      "versions": [
+        {
+          "source_key": "admrul:58452",
+          "version": "2100000282952",
+          "title": "(군산해양경찰서) 수상레저활동 금지구역 지정 고시 ",
+          "domain": "admrul",
+          "effective_date": "2026-07-23",
+          "current_flag": "Y",
+          "repeal": false,
+          "change_label": "폐지제정",
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EA%B5%B0%EC%82%B0%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%20%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C%20",
+          "legacy_id": "2100000282952",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "cc2cf2fa162092808be83b969f6c5a51e9775facd3ef945945df8c4e7f59eb94",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 1,
+      "appendix_count": 1
+    },
+    {
+      "legacy_id": "law_1",
+      "versions": [
+        {
+          "source_key": "law:011350",
+          "version": "0113502024122020597",
+          "title": "낚시 관리 및 육성법",
+          "domain": "law",
+          "effective_date": "2025-06-21",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EB%82%9A%EC%8B%9C%20%EA%B4%80%EB%A6%AC%20%EB%B0%8F%20%EC%9C%A1%EC%84%B1%EB%B2%95",
+          "legacy_id": "law_1",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "a34317f53bfa0c1472ce3ea0d9046e6ec30ad76581ff46db7ea49d1ea9dbb973",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 395,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_10",
+      "versions": [
+        {
+          "source_key": "law:012339",
+          "version": "0123392023121233913",
+          "title": "선박의 입항 및 출항 등에 관한 법률 시행령",
+          "domain": "law",
+          "effective_date": "2023-12-12",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%84%A0%EB%B0%95%EC%9D%98%20%EC%9E%85%ED%95%AD%20%EB%B0%8F%20%EC%B6%9C%ED%95%AD%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_10",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "b3826c13dce9f1f76233185ceb800c251b5e1755ca4e536c0106130671c465e4",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 218,
+      "appendix_count": 2
+    },
+    {
+      "legacy_id": "law_100",
+      "versions": [
+        {
+          "source_key": "law:005256",
+          "version": "0052562026120136878",
+          "title": "출입국관리법 시행령",
+          "domain": "law",
+          "effective_date": "2026-12-03",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%B6%9C%EC%9E%85%EA%B5%AD%EA%B4%80%EB%A6%AC%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_100",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "01874abac210018e083fa139e2b824d7e918c2ba5f5dd95d1f891bad8b1a2dc1",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 1003,
+      "appendix_count": 4
+    },
+    {
+      "legacy_id": "law_101",
+      "versions": [
+        {
+          "source_key": "law:008494",
+          "version": "0084942026102301172",
+          "title": "출입국관리법 시행규칙",
+          "domain": "law",
+          "effective_date": "2026-10-23",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%B6%9C%EC%9E%85%EA%B5%AD%EA%B4%80%EB%A6%AC%EB%B2%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_101",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "a796200221076b7e4f9661ba171832982c08a15642733ded9d9be2a22f1928d3",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 1145,
+      "appendix_count": 299
+    },
+    {
+      "legacy_id": "law_102",
+      "versions": [
+        {
+          "source_key": "law:000985",
+          "version": "0009852026010621304",
+          "title": "경찰관 직무집행법",
+          "domain": "law",
+          "effective_date": "2026-07-07",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EA%B2%BD%EC%B0%B0%EA%B4%80%20%EC%A7%81%EB%AC%B4%EC%A7%91%ED%96%89%EB%B2%95",
+          "legacy_id": "law_102",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "88f9ea34837bb1e7eca424fc86eb813e589117a2a74aa61a41f1bf0395278743",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 142,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_103",
+      "versions": [
+        {
+          "source_key": "law:002199",
+          "version": "0021992026063036462",
+          "title": "경찰관 직무집행법 시행령",
+          "domain": "law",
+          "effective_date": "2026-07-01",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EA%B2%BD%EC%B0%B0%EA%B4%80%20%EC%A7%81%EB%AC%B4%EC%A7%91%ED%96%89%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_103",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "3c6481f4515cf11e38c3ad5b73d96956ea5d93749b4c66d1e669b6384dcb8092",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 132,
+      "appendix_count": 8
+    },
+    {
+      "legacy_id": "law_104",
+      "versions": [
+        {
+          "source_key": "law:000047",
+          "version": "0000472023072519573",
+          "title": "해양사고의 조사 및 심판에 관한 법률",
+          "domain": "law",
+          "effective_date": "2024-01-26",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EC%82%AC%EA%B3%A0%EC%9D%98%20%EC%A1%B0%EC%82%AC%20%EB%B0%8F%20%EC%8B%AC%ED%8C%90%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0",
+          "legacy_id": "law_104",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "4346a5ab3ffa527c5598ee5212b9112fd664d46a78326eeda161c758c67f32ba",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 459,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_105",
+      "versions": [
+        {
+          "source_key": "law:005551",
+          "version": "0055512026062336423",
+          "title": "해양사고의 조사 및 심판에 관한 법률 시행령",
+          "domain": "law",
+          "effective_date": "2026-07-01",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EC%82%AC%EA%B3%A0%EC%9D%98%20%EC%A1%B0%EC%82%AC%20%EB%B0%8F%20%EC%8B%AC%ED%8C%90%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_105",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "5b3502ff47752e8d208c60da4d9ade562558de2e527724c6658f731fa6a99737",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 305,
+      "appendix_count": 2
+    },
+    {
+      "legacy_id": "law_106",
+      "versions": [
+        {
+          "source_key": "law:008663",
+          "version": "0086632024020500652",
+          "title": "해양사고의 조사 및 심판에 관한 법률 시행규칙",
+          "domain": "law",
+          "effective_date": "2024-01-26",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EC%82%AC%EA%B3%A0%EC%9D%98%20%EC%A1%B0%EC%82%AC%20%EB%B0%8F%20%EC%8B%AC%ED%8C%90%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_106",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "c96b0b9d71a2c40967cb5ec94c5a8d74cfe0216f1636ec79fe34342742f5cb43",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 109,
+      "appendix_count": 18
+    },
+    {
+      "legacy_id": "law_107",
+      "versions": [
+        {
+          "source_key": "law:012049",
+          "version": "0120492025042220946",
+          "title": "연안사고 예방에 관한 법률",
+          "domain": "law",
+          "effective_date": "2025-10-23",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%97%B0%EC%95%88%EC%82%AC%EA%B3%A0%20%EC%98%88%EB%B0%A9%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0",
+          "legacy_id": "law_107",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "590efc5ba8408b226d1ebb98db6a7cd0b180e7c46942fe53857a4e362c3bb9b5",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 157,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_108",
+      "versions": [
+        {
+          "source_key": "law:012134",
+          "version": "0121342026062336423",
+          "title": "연안사고 예방에 관한 법률 시행령",
+          "domain": "law",
+          "effective_date": "2026-07-01",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%97%B0%EC%95%88%EC%82%AC%EA%B3%A0%20%EC%98%88%EB%B0%A9%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_108",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "939c4b7fa66c1b716dd9d05a118be654e3406613a4b8dd622ae24ea889032288",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 115,
+      "appendix_count": 1
+    },
+    {
+      "legacy_id": "law_109",
+      "versions": [
+        {
+          "source_key": "law:012137",
+          "version": "0121372025101700765",
+          "title": "연안사고 예방에 관한 법률 시행규칙",
+          "domain": "law",
+          "effective_date": "2025-10-23",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%97%B0%EC%95%88%EC%82%AC%EA%B3%A0%20%EC%98%88%EB%B0%A9%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_109",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "29855785af0183ebf0a35d9f667adbf9813e52c7624a9e6f0fa0fcc167a9ca05",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 107,
+      "appendix_count": 16
+    },
+    {
+      "legacy_id": "law_11",
+      "versions": [
+        {
+          "source_key": "law:001739",
+          "version": "0017392025091621053",
+          "title": "선박직원법",
+          "domain": "law",
+          "effective_date": "2025-12-17",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%84%A0%EB%B0%95%EC%A7%81%EC%9B%90%EB%B2%95",
+          "legacy_id": "law_11",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "da5b9e4256260364a9d176ce201864cb571b7f6a9d16696692327511470ae7d6",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 219,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_12",
+      "versions": [
+        {
+          "source_key": "law:007464",
+          "version": "0074642026090100817",
+          "title": "선박직원법 시행규칙",
+          "domain": "law",
+          "effective_date": "2026-09-01",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%84%A0%EB%B0%95%EC%A7%81%EC%9B%90%EB%B2%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_12",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "f9ac115278fa56237a788bbceef179e54f75bad6d9f53562f44087b9f34fa9c9",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 245,
+      "appendix_count": 27
+    },
+    {
+      "legacy_id": "law_127",
+      "versions": [
+        {
+          "source_key": "ordin:2245363",
+          "version": "1959885",
+          "title": "강원특별자치도 비어업인의 수산자원 포획ㆍ채취 관리 기준에 관한 조례",
+          "domain": "ordin",
+          "effective_date": "2024-07-26",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "제정",
+          "official_url": "https://www.law.go.kr/자치법규/%EA%B0%95%EC%9B%90%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EB%B9%84%EC%96%B4%EC%97%85%EC%9D%B8%EC%9D%98%20%EC%88%98%EC%82%B0%EC%9E%90%EC%9B%90%20%ED%8F%AC%ED%9A%8D%E3%86%8D%EC%B1%84%EC%B7%A8%20%EA%B4%80%EB%A6%AC%20%EA%B8%B0%EC%A4%80%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%A1%B0%EB%A1%80",
+          "legacy_id": "law_127",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "4671857317c520aa5ba616e666c6d7c452c0f04f65eb66672c32a5c66b6e0a96",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 3,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_128",
+      "versions": [
+        {
+          "source_key": "law:010298",
+          "version": "0102982024020620231",
+          "title": "해양생태계의 보전 및 관리에 관한 법률",
+          "domain": "law",
+          "effective_date": "2025-08-07",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EC%83%9D%ED%83%9C%EA%B3%84%EC%9D%98%20%EB%B3%B4%EC%A0%84%20%EB%B0%8F%20%EA%B4%80%EB%A6%AC%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0",
+          "legacy_id": "law_128",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "861d198cc8afe697ff01bebd9e40a857c4316bfd4b87d9885cafbccc15ea2a4d",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 504,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_129",
+      "versions": [
+        {
+          "source_key": "law:010419",
+          "version": "0104192026012736055",
+          "title": "해양생태계의 보전 및 관리에 관한 법률 시행령",
+          "domain": "law",
+          "effective_date": "2026-02-01",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EC%83%9D%ED%83%9C%EA%B3%84%EC%9D%98%20%EB%B3%B4%EC%A0%84%20%EB%B0%8F%20%EA%B4%80%EB%A6%AC%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_129",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "d0122f313bba2797074e39473c7d41a43f0cbf61349c3ced3690435a6b39dcc9",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 348,
+      "appendix_count": 2
+    },
+    {
+      "legacy_id": "law_13",
+      "versions": [
+        {
+          "source_key": "law:003916",
+          "version": "0039162025100135811",
+          "title": "선박직원법 시행령",
+          "domain": "law",
+          "effective_date": "2025-10-01",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%84%A0%EB%B0%95%EC%A7%81%EC%9B%90%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_13",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "f05b7ba2ef5e6ae6b2fd13c07d10c8e6b5fc59f74a80e9534348f64bcc573339",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 265,
+      "appendix_count": 9
+    },
+    {
+      "legacy_id": "law_130",
+      "versions": [
+        {
+          "source_key": "law:010423",
+          "version": "0104232025122600774",
+          "title": "해양생태계의 보전 및 관리에 관한 법률 시행규칙",
+          "domain": "law",
+          "effective_date": "2025-12-26",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EC%83%9D%ED%83%9C%EA%B3%84%EC%9D%98%20%EB%B3%B4%EC%A0%84%20%EB%B0%8F%20%EA%B4%80%EB%A6%AC%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_130",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "db9d25a63d7e46ead87dd0ce3f9cdd8a8e37c226f3d8469e298292f38252b2d3",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 257,
+      "appendix_count": 40
+    },
+    {
+      "legacy_id": "law_131",
+      "versions": [
+        {
+          "source_key": "law:000068",
+          "version": "0000682022061018957",
+          "title": "선박법",
+          "domain": "law",
+          "effective_date": "2023-06-11",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%84%A0%EB%B0%95%EB%B2%95",
+          "legacy_id": "law_131",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "df28b6c6b4da1a8b13ea164254bfc671998af981ab9e427ce4be436cfcefd6d5",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 130,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_132",
+      "versions": [
+        {
+          "source_key": "law:003904",
+          "version": "0039042019100830106",
+          "title": "선박법 시행령",
+          "domain": "law",
+          "effective_date": "2019-10-08",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%84%A0%EB%B0%95%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_132",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "52abba726b77828110191bb20b7f7505290726ae8d34322a7fc15dd251f88d23",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 43,
+      "appendix_count": 1
+    },
+    {
+      "legacy_id": "law_133",
+      "versions": [
+        {
+          "source_key": "law:007449",
+          "version": "0074492025060200736",
+          "title": "선박법 시행규칙",
+          "domain": "law",
+          "effective_date": "2025-06-02",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%84%A0%EB%B0%95%EB%B2%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_133",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "1c89a0184dd70a83b58b7e474b2e13f59d150ad4cfebc32170b29b42a54960b0",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 194,
+      "appendix_count": 28
+    },
+    {
+      "legacy_id": "law_134",
+      "versions": [
+        {
+          "source_key": "law:014782",
+          "version": "0147822024120335039",
+          "title": "경찰공무원 등의 개인정보 처리에 관한 규정",
+          "domain": "law",
+          "effective_date": "2024-12-03",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "제정",
+          "official_url": "https://www.law.go.kr/법령/%EA%B2%BD%EC%B0%B0%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EB%93%B1%EC%9D%98%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%B2%98%EB%A6%AC%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%A0%95",
+          "legacy_id": "law_134",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "ced99e6a390c10275a3edf043933f5c88f465545124675a2573b9e994bbbc3bd",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 10,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_135",
+      "versions": [
+        {
+          "source_key": "law:001643",
+          "version": "0016432025010720646",
+          "title": "경찰공무원법",
+          "domain": "law",
+          "effective_date": "2025-01-07",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EA%B2%BD%EC%B0%B0%EA%B3%B5%EB%AC%B4%EC%9B%90%EB%B2%95",
+          "legacy_id": "law_135",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "c33c665db174112e427ce9ba91258c93b7a05a33a44c4cb414a7d00804497b43",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 187,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_136",
+      "versions": [
+        {
+          "source_key": "law:011558",
+          "version": "0115582024022020313",
+          "title": "경찰공무원 보건안전 및 복지 기본법",
+          "domain": "law",
+          "effective_date": "2024-02-20",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EA%B2%BD%EC%B0%B0%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EB%B3%B4%EA%B1%B4%EC%95%88%EC%A0%84%20%EB%B0%8F%20%EB%B3%B5%EC%A7%80%20%EA%B8%B0%EB%B3%B8%EB%B2%95",
+          "legacy_id": "law_136",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "a2199a26644e6b772e10a35b06abc2d031f92db71585642d06fc88b09035c6b0",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 88,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_137",
+      "versions": [
+        {
+          "source_key": "law:011681",
+          "version": "0116812025123035948",
+          "title": "경찰공무원 보건안전 및 복지 기본법 시행령",
+          "domain": "law",
+          "effective_date": "2026-01-02",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EA%B2%BD%EC%B0%B0%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EB%B3%B4%EA%B1%B4%EC%95%88%EC%A0%84%20%EB%B0%8F%20%EB%B3%B5%EC%A7%80%20%EA%B8%B0%EB%B3%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_137",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "3cdb1d093a9c67a74e6115aeb6c79966e8c1a5403c11038d2de09418855ac9ae",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 83,
+      "appendix_count": 2
+    },
+    {
+      "legacy_id": "law_138",
+      "versions": [
+        {
+          "source_key": "law:009173",
+          "version": "0091732022102400354",
+          "title": "경찰공무원 지급품에 관한 규칙",
+          "domain": "law",
+          "effective_date": "2022-10-24",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EA%B2%BD%EC%B0%B0%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EC%A7%80%EA%B8%89%ED%92%88%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_138",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "d17e81f9dcdd27b0b020fbe322404404042f24614e72665c5680f4d83bb5a575",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 16,
+      "appendix_count": 2
+    },
+    {
+      "legacy_id": "law_139",
+      "versions": [
+        {
+          "source_key": "law:014703",
+          "version": "0147032024073034766",
+          "title": "경찰착용기록장치 운영 등에 관한 규정",
+          "domain": "law",
+          "effective_date": "2024-07-31",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "제정",
+          "official_url": "https://www.law.go.kr/법령/%EA%B2%BD%EC%B0%B0%EC%B0%A9%EC%9A%A9%EA%B8%B0%EB%A1%9D%EC%9E%A5%EC%B9%98%20%EC%9A%B4%EC%98%81%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%A0%95",
+          "legacy_id": "law_139",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "cb7781494243922312fee4feab8e1e75ccc585f8359f248e6e6773e6bf95f84b",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 27,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_14",
+      "versions": [
+        {
+          "source_key": "law:001740",
+          "version": "0017402026102722126",
+          "title": "선원법",
+          "domain": "law",
+          "effective_date": "2026-10-27",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%84%A0%EC%9B%90%EB%B2%95",
+          "legacy_id": "law_14",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "afcdcc4c41b24bd24993a4de5252d3ef51bccf452c389ecc8d0abe7cb641d6a1",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 1001,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_140",
+      "versions": [
+        {
+          "source_key": "law:001147",
+          "version": "0011472020021817006",
+          "title": "밀항단속법",
+          "domain": "law",
+          "effective_date": "2020-05-19",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EB%B0%80%ED%95%AD%EB%8B%A8%EC%86%8D%EB%B2%95",
+          "legacy_id": "law_140",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "11dd53c2bd376cbaaa27ca6892ff20c2dd9c7334b5e6ba80c9e48f3fb991aabd",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 23,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_141",
+      "versions": [
+        {
+          "source_key": "law:013617",
+          "version": "0136172024122020598",
+          "title": "선박교통관제에 관한 법률",
+          "domain": "law",
+          "effective_date": "2025-06-21",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%84%A0%EB%B0%95%EA%B5%90%ED%86%B5%EA%B4%80%EC%A0%9C%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0",
+          "legacy_id": "law_141",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "8f04b9d3b10889fc53a2f01ecd359de1d9300c7175f135b201978d3ab57db9f5",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 138,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_142",
+      "versions": [
+        {
+          "source_key": "law:013767",
+          "version": "0137672026111736842",
+          "title": "선박교통관제에 관한 법률 시행령",
+          "domain": "law",
+          "effective_date": "2026-11-17",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%84%A0%EB%B0%95%EA%B5%90%ED%86%B5%EA%B4%80%EC%A0%9C%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_142",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "516b942c4a98beb2058da21f3b6d84bcf2de19a60f703cec385b8ce976dbe8c4",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 111,
+      "appendix_count": 2
+    },
+    {
+      "legacy_id": "law_143",
+      "versions": [
+        {
+          "source_key": "law:013772",
+          "version": "0137722025060900740",
+          "title": "선박교통관제에 관한 법률 시행규칙",
+          "domain": "law",
+          "effective_date": "2025-06-21",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%84%A0%EB%B0%95%EA%B5%90%ED%86%B5%EA%B4%80%EC%A0%9C%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_143",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "653e4c43cebf8b792e902a84fb5e9f5e099979b5c8f07b7cd221c2d3b1b8eaac",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 72,
+      "appendix_count": 4
+    },
+    {
+      "legacy_id": "law_144",
+      "versions": [
+        {
+          "source_key": "law:010946",
+          "version": "0109462022061018957",
+          "title": "자동차 등 특정동산 저당법",
+          "domain": "law",
+          "effective_date": "2023-06-11",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%9E%90%EB%8F%99%EC%B0%A8%20%EB%93%B1%20%ED%8A%B9%EC%A0%95%EB%8F%99%EC%82%B0%20%EC%A0%80%EB%8B%B9%EB%B2%95",
+          "legacy_id": "law_144",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "66e26ca0db77ff96e0c6f6ca41fd79fed57fd3ee20a3fdfe91fdc501cf7387c9",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 49,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_145",
+      "versions": [
+        {
+          "source_key": "law:011047",
+          "version": "0110472023060733517",
+          "title": "자동차 등 특정동산 저당법 시행령",
+          "domain": "law",
+          "effective_date": "2023-06-11",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%9E%90%EB%8F%99%EC%B0%A8%20%EB%93%B1%20%ED%8A%B9%EC%A0%95%EB%8F%99%EC%82%B0%20%EC%A0%80%EB%8B%B9%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_145",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "65936e6931de294886a8b5928e633b10e3b703301e1756acde16af61b21957f7",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 67,
+      "appendix_count": 4
+    },
+    {
+      "legacy_id": "law_146",
+      "versions": [
+        {
+          "source_key": "law:009640",
+          "version": "0096402026012121313",
+          "title": "재난 및 안전관리 기본법",
+          "domain": "law",
+          "effective_date": "2026-07-22",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%9E%AC%EB%82%9C%20%EB%B0%8F%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%20%EA%B8%B0%EB%B3%B8%EB%B2%95",
+          "legacy_id": "law_146",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "4704d4b743099be5dd826d641c5c5669c9d4432014b8fc3058cc04295c7c6a1a",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 1006,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_147",
+      "versions": [
+        {
+          "source_key": "law:009708",
+          "version": "0097082026111036826",
+          "title": "재난 및 안전관리 기본법 시행령",
+          "domain": "law",
+          "effective_date": "2026-11-12",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%9E%AC%EB%82%9C%20%EB%B0%8F%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%20%EA%B8%B0%EB%B3%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_147",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "329c0e8aa8a8eed114da3865fe12984b7e7214a1b576013858808ba4ef8caed3",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 1690,
+      "appendix_count": 11
+    },
+    {
+      "legacy_id": "law_148",
+      "versions": [
+        {
+          "source_key": "law:009717",
+          "version": "0097172025070100567",
+          "title": "재난 및 안전관리 기본법 시행규칙",
+          "domain": "law",
+          "effective_date": "2025-07-08",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%9E%AC%EB%82%9C%20%EB%B0%8F%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%20%EA%B8%B0%EB%B3%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_148",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "cdd378f95aad035740781549351a73b12fe4d313ae3d506a04f403b84f6dbe31",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 175,
+      "appendix_count": 43
+    },
+    {
+      "legacy_id": "law_149",
+      "versions": [
+        {
+          "source_key": "law:013566",
+          "version": "0135662026032421490",
+          "title": "해양경찰법",
+          "domain": "law",
+          "effective_date": "2026-10-02",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EB%B2%95",
+          "legacy_id": "law_149",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "d8c3e9fec958d411937b99a6642de090c6329f83a229495d4ef559e4ea509b86",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 113,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_15",
+      "versions": [
+        {
+          "source_key": "law:007473",
+          "version": "0074732026071300807",
+          "title": "선원법 시행규칙",
+          "domain": "law",
+          "effective_date": "2026-07-13",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%84%A0%EC%9B%90%EB%B2%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_15",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "e5c6e9c616f65b9c02c424c4d9dec9bb0af986fb45e9ade58aba12c29c4476d2",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 698,
+      "appendix_count": 76
+    },
+    {
+      "legacy_id": "law_150",
+      "versions": [
+        {
+          "source_key": "law:014014",
+          "version": "0140142021020331432",
+          "title": "해양경찰법 제11조제5항 단서에 따른 긴급하고 중요한 사건의 범위 등에 관한 규정",
+          "domain": "law",
+          "effective_date": "2021-02-03",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "제정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EB%B2%95%20%EC%A0%9C11%EC%A1%B0%EC%A0%9C5%ED%95%AD%20%EB%8B%A8%EC%84%9C%EC%97%90%20%EB%94%B0%EB%A5%B8%20%EA%B8%B4%EA%B8%89%ED%95%98%EA%B3%A0%20%EC%A4%91%EC%9A%94%ED%95%9C%20%EC%82%AC%EA%B1%B4%EC%9D%98%20%EB%B2%94%EC%9C%84%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%A0%95",
+          "legacy_id": "law_150",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "250436ec6c1de412cc486562f92638860ccf7da861080cd7ef62414f37145295",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 16,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_151",
+      "versions": [
+        {
+          "source_key": "law:013674",
+          "version": "0136742021101932063",
+          "title": "해양경찰 분야 과학기술진흥에 관한 규정",
+          "domain": "law",
+          "effective_date": "2021-10-21",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%20%EB%B6%84%EC%95%BC%20%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EC%A7%84%ED%9D%A5%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%A0%95",
+          "legacy_id": "law_151",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "ee4988eef9e057f5765980fe82cbfc1182d5a61446626a8a8d08e293918a0e82",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 30,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_152",
+      "versions": [
+        {
+          "source_key": "law:013977",
+          "version": "0139772026100200828",
+          "title": "해양경찰수사규칙",
+          "domain": "law",
+          "effective_date": "2026-10-02",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%88%98%EC%82%AC%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_152",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "f3b3ba84b0b5deb06a67a4dbe337afeb9dfae7f782f22138b777b4d95ac4e7d6",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 557,
+      "appendix_count": 162
+    },
+    {
+      "legacy_id": "law_153",
+      "versions": [
+        {
+          "source_key": "law:013673",
+          "version": "0136732020020430388",
+          "title": "해양경찰위원회 규정",
+          "domain": "law",
+          "effective_date": "2020-02-21",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "제정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%9C%84%EC%9B%90%ED%9A%8C%20%EA%B7%9C%EC%A0%95",
+          "legacy_id": "law_153",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "d9e642970e0602785108532496add3a7647e18c8ac4879b39676e3b93129821e",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 24,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_154",
+      "versions": [
+        {
+          "source_key": "law:014064",
+          "version": "0140642025013120727",
+          "title": "해양경찰장비 도입 및 관리에 관한 법률",
+          "domain": "law",
+          "effective_date": "2026-02-01",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%9E%A5%EB%B9%84%20%EB%8F%84%EC%9E%85%20%EB%B0%8F%20%EA%B4%80%EB%A6%AC%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0",
+          "legacy_id": "law_154",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "51af8de1fea88dfc8c05074a757db3c5ec2434295d61077669f53cc3bb185d7f",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 111,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_155",
+      "versions": [
+        {
+          "source_key": "law:014265",
+          "version": "0142652026050636311",
+          "title": "해양경찰장비 도입 및 관리에 관한 법률 시행령",
+          "domain": "law",
+          "effective_date": "2026-05-06",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%9E%A5%EB%B9%84%20%EB%8F%84%EC%9E%85%20%EB%B0%8F%20%EA%B4%80%EB%A6%AC%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_155",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "838b874f72d81850ab743307b3df7e5eb5598f3c67b0fa2804dad5ec2a9449f3",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 73,
+      "appendix_count": 6
+    },
+    {
+      "legacy_id": "law_156",
+      "versions": [
+        {
+          "source_key": "law:014269",
+          "version": "0142692022041300540",
+          "title": "해양경찰장비 도입 및 관리에 관한 법률 시행규칙",
+          "domain": "law",
+          "effective_date": "2022-04-14",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "제정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%9E%A5%EB%B9%84%20%EB%8F%84%EC%9E%85%20%EB%B0%8F%20%EA%B4%80%EB%A6%AC%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_156",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "5b6e3375d34dbdf2e6942dedbb680087bc94134ed26e12004a244f520733da2b",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 59,
+      "appendix_count": 6
+    },
+    {
+      "legacy_id": "law_157",
+      "versions": [
+        {
+          "source_key": "law:012916",
+          "version": "0129162026082836631",
+          "title": "해양경찰청과 그 소속기관 직제",
+          "domain": "law",
+          "effective_date": "2026-08-28",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%B2%AD%EA%B3%BC%20%EA%B7%B8%20%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%20%EC%A7%81%EC%A0%9C",
+          "legacy_id": "law_157",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "f9dae498bc1ec0c7fe5d11e15c2cf2a682896e3dc0667576e0883aa5c1345f79",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 266,
+      "appendix_count": 9
+    },
+    {
+      "legacy_id": "law_158",
+      "versions": [
+        {
+          "source_key": "law:012948",
+          "version": "0129482026111100139",
+          "title": "해양경찰청과 그 소속기관 직제 시행규칙",
+          "domain": "law",
+          "effective_date": "2026-11-11",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%B2%AD%EA%B3%BC%20%EA%B7%B8%20%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%20%EC%A7%81%EC%A0%9C%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_158",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "b400494f8ea84ad12ccf8d7824cf431536bc44b6c5d039e89f05c427b0c32b96",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 563,
+      "appendix_count": 18
+    },
+    {
+      "legacy_id": "law_159",
+      "versions": [
+        {
+          "source_key": "law:014123",
+          "version": "0141232024121035062",
+          "title": "해양경찰청 소속 경찰공무원 교육훈련규정",
+          "domain": "law",
+          "effective_date": "2024-12-10",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%B2%AD%20%EC%86%8C%EC%86%8D%20%EA%B2%BD%EC%B0%B0%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EA%B5%90%EC%9C%A1%ED%9B%88%EB%A0%A8%EA%B7%9C%EC%A0%95",
+          "legacy_id": "law_159",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "828076ded4cbb9dc81c55b02b56e619d8c46dc110eb34675deec1dbee0db8d8f",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 122,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_16",
+      "versions": [
+        {
+          "source_key": "law:003922",
+          "version": "0039222026031036173",
+          "title": "선원법 시행령",
+          "domain": "law",
+          "effective_date": "2026-03-17",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%84%A0%EC%9B%90%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_16",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "a206b20a5e30af20b71de01b7ed57743d6d9beb806f797f2a8b5c96f2fc35260",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 475,
+      "appendix_count": 2
+    },
+    {
+      "legacy_id": "law_160",
+      "versions": [
+        {
+          "source_key": "law:008669",
+          "version": "0086692024102100696",
+          "title": "해양경찰청 소속 경찰공무원 복제에 관한 규칙",
+          "domain": "law",
+          "effective_date": "2024-10-21",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%B2%AD%20%EC%86%8C%EC%86%8D%20%EA%B2%BD%EC%B0%B0%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EB%B3%B5%EC%A0%9C%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_160",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "38ab162b514b3f850a851ec64c5a1ff06b8de04d7d054e4dac379d77d7588560",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 122,
+      "appendix_count": 7
+    },
+    {
+      "legacy_id": "law_161",
+      "versions": [
+        {
+          "source_key": "law:011449",
+          "version": "0114492026031036174",
+          "title": "해양경찰청 소속 경찰공무원 임용에 관한 규정",
+          "domain": "law",
+          "effective_date": "2026-03-10",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%B2%AD%20%EC%86%8C%EC%86%8D%20%EA%B2%BD%EC%B0%B0%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EC%9E%84%EC%9A%A9%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%A0%95",
+          "legacy_id": "law_161",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "9a6b7f9c08410928776bcc8700cae7c8195928772bc6ba504bc8924b1dd27fca",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 714,
+      "appendix_count": 9
+    },
+    {
+      "legacy_id": "law_162",
+      "versions": [
+        {
+          "source_key": "law:013803",
+          "version": "0138032026033000791",
+          "title": "해양경찰청 소속 경찰공무원 임용에 관한 규정 시행규칙",
+          "domain": "law",
+          "effective_date": "2026-03-30",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%B2%AD%20%EC%86%8C%EC%86%8D%20%EA%B2%BD%EC%B0%B0%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EC%9E%84%EC%9A%A9%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%A0%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_162",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "36dd9a33adc0f52d75d8077130fb9e1771e0c01dd207562361287ab7ab5cfd42",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 399,
+      "appendix_count": 42
+    },
+    {
+      "legacy_id": "law_163",
+      "versions": [
+        {
+          "source_key": "law:006241",
+          "version": "0062412026111100139",
+          "title": "해양경찰청 소속 경찰공무원 특수지근무수당 지급규칙",
+          "domain": "law",
+          "effective_date": "2026-11-11",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%B2%AD%20%EC%86%8C%EC%86%8D%20%EA%B2%BD%EC%B0%B0%EA%B3%B5%EB%AC%B4%EC%9B%90%20%ED%8A%B9%EC%88%98%EC%A7%80%EA%B7%BC%EB%AC%B4%EC%88%98%EB%8B%B9%20%EC%A7%80%EA%B8%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_163",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "36979a299136683bd516546516141e57b11cb3c20245723ea6b03af367779fbc",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 2,
+      "appendix_count": 1
+    },
+    {
+      "legacy_id": "law_164",
+      "versions": [
+        {
+          "source_key": "law:014941",
+          "version": "0149412026070900806",
+          "title": "해양에서 발생한 재난의 긴급구조활동 평가 및 긴급구조교육에 관한 규칙",
+          "domain": "law",
+          "effective_date": "2026-07-09",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EC%97%90%EC%84%9C%20%EB%B0%9C%EC%83%9D%ED%95%9C%20%EC%9E%AC%EB%82%9C%EC%9D%98%20%EA%B8%B4%EA%B8%89%EA%B5%AC%EC%A1%B0%ED%99%9C%EB%8F%99%20%ED%8F%89%EA%B0%80%20%EB%B0%8F%20%EA%B8%B4%EA%B8%89%EA%B5%AC%EC%A1%B0%EA%B5%90%EC%9C%A1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_164",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "ee6faada2aa7da72c59bfcbaf227fb21989dea3fc9a9167e2ecfd0936b12282e",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 36,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_165",
+      "versions": [
+        {
+          "source_key": "law:014570",
+          "version": "0145702024010219911",
+          "title": "해양재난구조대의 설치 및 운영에 관한 법률",
+          "domain": "law",
+          "effective_date": "2025-01-03",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "제정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EC%9E%AC%EB%82%9C%EA%B5%AC%EC%A1%B0%EB%8C%80%EC%9D%98%20%EC%84%A4%EC%B9%98%20%EB%B0%8F%20%EC%9A%B4%EC%98%81%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0",
+          "legacy_id": "law_165",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "9d0e56b08bc655effae4e572a67fbee29fe5f97de717af7b13550cdac96eefe7",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 77,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_166",
+      "versions": [
+        {
+          "source_key": "law:014783",
+          "version": "0147832024120335045",
+          "title": "해양재난구조대의 설치 및 운영에 관한 법률 시행령",
+          "domain": "law",
+          "effective_date": "2025-01-03",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "제정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EC%9E%AC%EB%82%9C%EA%B5%AC%EC%A1%B0%EB%8C%80%EC%9D%98%20%EC%84%A4%EC%B9%98%20%EB%B0%8F%20%EC%9A%B4%EC%98%81%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_166",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "6a28813d691c3376161d0fba67f6084029440b8be7c70ccf3c52ef32e4ddfe1b",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 20,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_167",
+      "versions": [
+        {
+          "source_key": "law:014805",
+          "version": "0148052026111100139",
+          "title": "해양재난구조대의 설치 및 운영에 관한 법률 시행규칙",
+          "domain": "law",
+          "effective_date": "2026-11-11",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EC%9E%AC%EB%82%9C%EA%B5%AC%EC%A1%B0%EB%8C%80%EC%9D%98%20%EC%84%A4%EC%B9%98%20%EB%B0%8F%20%EC%9A%B4%EC%98%81%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_167",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "8a8bcf62b4d3a88ed508af603647415c3c292a6997b6b5baa60007ab28bde2ad",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 128,
+      "appendix_count": 11
+    },
+    {
+      "legacy_id": "law_17",
+      "versions": [
+        {
+          "source_key": "law:001486",
+          "version": "0014862026042121570",
+          "title": "수산업법",
+          "domain": "law",
+          "effective_date": "2026-10-22",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%88%98%EC%82%B0%EC%97%85%EB%B2%95",
+          "legacy_id": "law_17",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "82dabd91b82181162824ff45f1d27879f613efe626f18c6fbd5c61b1e8267cde",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 677,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_18",
+      "versions": [
+        {
+          "source_key": "law:014396",
+          "version": "0143962026102000832",
+          "title": "수산업법 시행규칙",
+          "domain": "law",
+          "effective_date": "2026-10-22",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%88%98%EC%82%B0%EC%97%85%EB%B2%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_18",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "8d900faa77b52a1d75f354f78b07df81649bf540f4824f40ef9e88d0ff1cbc24",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 729,
+      "appendix_count": 108
+    },
+    {
+      "legacy_id": "law_19",
+      "versions": [
+        {
+          "source_key": "law:004019",
+          "version": "0040192026102036781",
+          "title": "수산업법 시행령",
+          "domain": "law",
+          "effective_date": "2026-10-22",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%88%98%EC%82%B0%EC%97%85%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_19",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "3e9f8ece0473340e8ea503c0bfb72c055eca445dbf79a9a03b5c54ae1f952f42",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 594,
+      "appendix_count": 14
+    },
+    {
+      "legacy_id": "law_2",
+      "versions": [
+        {
+          "source_key": "law:011698",
+          "version": "0116982023080800618",
+          "title": "낚시 관리 및 육성법 시행규칙",
+          "domain": "law",
+          "effective_date": "2023-08-08",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EB%82%9A%EC%8B%9C%20%EA%B4%80%EB%A6%AC%20%EB%B0%8F%20%EC%9C%A1%EC%84%B1%EB%B2%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_2",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "18b8d023eeb2567eb6412b68454f1eabdf2b705ee7502321484b796f04411128",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 210,
+      "appendix_count": 31
+    },
+    {
+      "legacy_id": "law_20",
+      "versions": [
+        {
+          "source_key": "law:010965",
+          "version": "0109652026031721467",
+          "title": "수산자원관리법",
+          "domain": "law",
+          "effective_date": "2026-09-18",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%88%98%EC%82%B0%EC%9E%90%EC%9B%90%EA%B4%80%EB%A6%AC%EB%B2%95",
+          "legacy_id": "law_20",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "30bb32dca17a66d6f61eb15c3a1a7f3298eb87415057c4456f66ca3567bc96af",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 459,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_21",
+      "versions": [
+        {
+          "source_key": "law:011207",
+          "version": "0112072025123000775",
+          "title": "수산자원관리법 시행규칙",
+          "domain": "law",
+          "effective_date": "2025-12-30",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%88%98%EC%82%B0%EC%9E%90%EC%9B%90%EA%B4%80%EB%A6%AC%EB%B2%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_21",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "28a20d41a8a7fe80f2cc3388ec671ad63552aa2460f5531c18828c8f0fef41cc",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 333,
+      "appendix_count": 43
+    },
+    {
+      "legacy_id": "law_22",
+      "versions": [
+        {
+          "source_key": "law:011189",
+          "version": "0111892026062336423",
+          "title": "수산자원관리법 시행령",
+          "domain": "law",
+          "effective_date": "2026-07-01",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%88%98%EC%82%B0%EC%9E%90%EC%9B%90%EA%B4%80%EB%A6%AC%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_22",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "ee816b2cea0cb977661de09921634ffe65c91c406a2f889e7c07b882da2c2214",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 380,
+      "appendix_count": 20
+    },
+    {
+      "legacy_id": "law_23",
+      "versions": [
+        {
+          "source_key": "law:001988",
+          "version": "0019882024122020599",
+          "title": "수상레저안전법",
+          "domain": "law",
+          "effective_date": "2025-06-21",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%EC%95%88%EC%A0%84%EB%B2%95",
+          "legacy_id": "law_23",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "d0ab09d59af9fc9c2f1576bf54f06d50e47facd89027e1e205e4ac926d016ead",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 362,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_24",
+      "versions": [
+        {
+          "source_key": "law:007562",
+          "version": "0075622026111100139",
+          "title": "수상레저안전법 시행규칙",
+          "domain": "law",
+          "effective_date": "2026-11-11",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%EC%95%88%EC%A0%84%EB%B2%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_24",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "0a379d9d639a23983e2989ccbf47b911ba998ae6042b00126c2aef4015705ba4",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 255,
+      "appendix_count": 45
+    },
+    {
+      "legacy_id": "law_25",
+      "versions": [
+        {
+          "source_key": "law:004026",
+          "version": "0040262025121635916",
+          "title": "수상레저안전법 시행령",
+          "domain": "law",
+          "effective_date": "2025-12-21",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%EC%95%88%EC%A0%84%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_25",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "40525a89a2f5d85723ba7b495ff7d94b3a943f9e98d45ff505288c828f032358",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 279,
+      "appendix_count": 14
+    },
+    {
+      "legacy_id": "law_26",
+      "versions": [
+        {
+          "source_key": "law:012568",
+          "version": "0125682025042220944",
+          "title": "수중레저활동의 안전 및 활성화 등에 관한 법률",
+          "domain": "law",
+          "effective_date": "2026-04-23",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%EC%9D%98%20%EC%95%88%EC%A0%84%20%EB%B0%8F%20%ED%99%9C%EC%84%B1%ED%99%94%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0",
+          "legacy_id": "law_26",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "4e7117a5fcf44c477a90996686f36e16b00f2bdccd715ca3388c06b8b834aca3",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 185,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_27",
+      "versions": [
+        {
+          "source_key": "law:012884",
+          "version": "0128842026042300795",
+          "title": "수중레저활동의 안전 및 활성화 등에 관한 법률 시행규칙",
+          "domain": "law",
+          "effective_date": "2026-04-23",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%EC%9D%98%20%EC%95%88%EC%A0%84%20%EB%B0%8F%20%ED%99%9C%EC%84%B1%ED%99%94%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_27",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "28ccf706ae08d4c9ade5154d1b9caa22c93afbec2081ba4d1d7fa96f351e1aac",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 47,
+      "appendix_count": 7
+    },
+    {
+      "legacy_id": "law_28",
+      "versions": [
+        {
+          "source_key": "law:012870",
+          "version": "0128702026042136274",
+          "title": "수중레저활동의 안전 및 활성화 등에 관한 법률 시행령",
+          "domain": "law",
+          "effective_date": "2026-04-23",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%EC%9D%98%20%EC%95%88%EC%A0%84%20%EB%B0%8F%20%ED%99%9C%EC%84%B1%ED%99%94%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_28",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "eb54dedc80a7ac085a56d4d1c3fe29cef10bca94de374961b3ecd342a024e600",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 83,
+      "appendix_count": 2
+    },
+    {
+      "legacy_id": "law_29",
+      "versions": [
+        {
+          "source_key": "law:001483",
+          "version": "0014832025091621058",
+          "title": "어선법",
+          "domain": "law",
+          "effective_date": "2025-12-21",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%96%B4%EC%84%A0%EB%B2%95",
+          "legacy_id": "law_29",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "adb050a907522dd4dcdc389c1babec5acd17184d7610d761c966f5017d74106c",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 415,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_3",
+      "versions": [
+        {
+          "source_key": "law:011692",
+          "version": "0116922025032535396",
+          "title": "낚시 관리 및 육성법 시행령",
+          "domain": "law",
+          "effective_date": "2026-03-26",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EB%82%9A%EC%8B%9C%20%EA%B4%80%EB%A6%AC%20%EB%B0%8F%20%EC%9C%A1%EC%84%B1%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_3",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "832c08370fc2739fa921c571f472e2522f309983e9ec7caa1481755eaadde415",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 159,
+      "appendix_count": 7
+    },
+    {
+      "legacy_id": "law_30",
+      "versions": [
+        {
+          "source_key": "law:007684",
+          "version": "0076842025122600774",
+          "title": "어선법 시행규칙",
+          "domain": "law",
+          "effective_date": "2025-12-26",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%96%B4%EC%84%A0%EB%B2%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_30",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "76f07b6cabc9c3eb2d3362a4d2a07c26f797810d0cb1726c143dd4f36dda4687",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 656,
+      "appendix_count": 112
+    },
+    {
+      "legacy_id": "law_31",
+      "versions": [
+        {
+          "source_key": "law:004157",
+          "version": "0041572025121635915",
+          "title": "어선법 시행령",
+          "domain": "law",
+          "effective_date": "2025-12-21",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%96%B4%EC%84%A0%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_31",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "08c2a6a63b2704b5424fe482a51de16687bc4acba7a9840b95bf80871bc381db",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 96,
+      "appendix_count": 4
+    },
+    {
+      "legacy_id": "law_32",
+      "versions": [
+        {
+          "source_key": "law:013575",
+          "version": "0135752025123021282",
+          "title": "어선안전조업 및 어선원의 안전ㆍ보건 증진 등에 관한 법률",
+          "domain": "law",
+          "effective_date": "2026-07-01",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%96%B4%EC%84%A0%EC%95%88%EC%A0%84%EC%A1%B0%EC%97%85%20%EB%B0%8F%20%EC%96%B4%EC%84%A0%EC%9B%90%EC%9D%98%20%EC%95%88%EC%A0%84%E3%86%8D%EB%B3%B4%EA%B1%B4%20%EC%A6%9D%EC%A7%84%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0",
+          "legacy_id": "law_32",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "fe20f744de3437c766650bef10197dfff7cbd93c875f05039bcedd6c19e6ed49",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 302,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_33",
+      "versions": [
+        {
+          "source_key": "law:013852",
+          "version": "0138522026063000802",
+          "title": "어선안전조업 및 어선원의 안전ㆍ보건 증진 등에 관한 법률 시행규칙",
+          "domain": "law",
+          "effective_date": "2026-07-01",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%96%B4%EC%84%A0%EC%95%88%EC%A0%84%EC%A1%B0%EC%97%85%20%EB%B0%8F%20%EC%96%B4%EC%84%A0%EC%9B%90%EC%9D%98%20%EC%95%88%EC%A0%84%E3%86%8D%EB%B3%B4%EA%B1%B4%20%EC%A6%9D%EC%A7%84%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_33",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "b6fdbf13aa7c068fe869c4d58ff83c22c01b311cdca595c54c45cd89318d8ff4",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 179,
+      "appendix_count": 21
+    },
+    {
+      "legacy_id": "law_34",
+      "versions": [
+        {
+          "source_key": "law:013840",
+          "version": "0138402024123135168",
+          "title": "어선안전조업 및 어선원의 안전ㆍ보건 증진 등에 관한 법률 시행령",
+          "domain": "law",
+          "effective_date": "2025-01-03",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%96%B4%EC%84%A0%EC%95%88%EC%A0%84%EC%A1%B0%EC%97%85%20%EB%B0%8F%20%EC%96%B4%EC%84%A0%EC%9B%90%EC%9D%98%20%EC%95%88%EC%A0%84%E3%86%8D%EB%B3%B4%EA%B1%B4%20%EC%A6%9D%EC%A7%84%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_34",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "cef7bc040143bebaafa7fd316934766e7deb6230f161e2b78723a6339fa1175c",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 153,
+      "appendix_count": 5
+    },
+    {
+      "legacy_id": "law_35",
+      "versions": [
+        {
+          "source_key": "law:009943",
+          "version": "0099432026030521447",
+          "title": "어촌ㆍ어항법",
+          "domain": "law",
+          "effective_date": "2026-07-01",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%96%B4%EC%B4%8C%E3%86%8D%EC%96%B4%ED%95%AD%EB%B2%95",
+          "legacy_id": "law_35",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "a2fc1c928842e7ef2801e079795e6949108b81e48c8e75a9401c27c14976e0d0",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 481,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_36",
+      "versions": [
+        {
+          "source_key": "law:010070",
+          "version": "0100702025031100726",
+          "title": "어촌ㆍ어항법 시행규칙",
+          "domain": "law",
+          "effective_date": "2025-03-11",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%96%B4%EC%B4%8C%E3%86%8D%EC%96%B4%ED%95%AD%EB%B2%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_36",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "04b2077d478776bdff679efd4e8b30bd68fd72a1ce7d2bc6dfa4c9d628641bdc",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 205,
+      "appendix_count": 24
+    },
+    {
+      "legacy_id": "law_37",
+      "versions": [
+        {
+          "source_key": "law:010083",
+          "version": "0100832026062336424",
+          "title": "어촌ㆍ어항법 시행령",
+          "domain": "law",
+          "effective_date": "2026-07-01",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%96%B4%EC%B4%8C%E3%86%8D%EC%96%B4%ED%95%AD%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_37",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "2e632f81330d4058981b253b545c36293fad623ff034c8141f4c5d0b9a2587e4",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 403,
+      "appendix_count": 1
+    },
+    {
+      "legacy_id": "law_38",
+      "versions": [
+        {
+          "source_key": "law:000058",
+          "version": "0000582023072519572",
+          "title": "해사안전기본법",
+          "domain": "law",
+          "effective_date": "2025-07-26",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "전부개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%82%AC%EC%95%88%EC%A0%84%EA%B8%B0%EB%B3%B8%EB%B2%95",
+          "legacy_id": "law_38",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "8a9f59cdb655984dfc8519dc60ead969a42e9bec90af351c72544419dd98628c",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 133,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_39",
+      "versions": [
+        {
+          "source_key": "law:008667",
+          "version": "0086672024020500651",
+          "title": "해사안전기본법 시행규칙",
+          "domain": "law",
+          "effective_date": "2025-07-26",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "전부개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%82%AC%EC%95%88%EC%A0%84%EA%B8%B0%EB%B3%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_39",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "10d33fbc5d781a5a8789e667fb9c83353c0c2146c1287d4b1aa0c6fd96333442",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 96,
+      "appendix_count": 3
+    },
+    {
+      "legacy_id": "law_4",
+      "versions": [
+        {
+          "source_key": "law:007458",
+          "version": "0074582025010300713",
+          "title": "선박안전 조업규칙",
+          "domain": "law",
+          "effective_date": "2025-01-03",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%84%A0%EB%B0%95%EC%95%88%EC%A0%84%20%EC%A1%B0%EC%97%85%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_4",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "f1045c135fd0548c1016a635ec522adebfa9d2b4139335f097d57a896fc62c0c",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 39,
+      "appendix_count": 12
+    },
+    {
+      "legacy_id": "law_40",
+      "versions": [
+        {
+          "source_key": "law:005570",
+          "version": "0055702024011634152",
+          "title": "해사안전기본법 시행령",
+          "domain": "law",
+          "effective_date": "2025-07-26",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "전부개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%82%AC%EC%95%88%EC%A0%84%EA%B8%B0%EB%B3%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_40",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "13bbb0b69c028e578f05dac2ff995322690e1b21e3dd2fd51f835629d3d7ac91",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 80,
+      "appendix_count": 2
+    },
+    {
+      "legacy_id": "law_41",
+      "versions": [
+        {
+          "source_key": "law:011562",
+          "version": "0115622025042220948",
+          "title": "해양경비법",
+          "domain": "law",
+          "effective_date": "2025-10-23",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EA%B2%BD%EB%B9%84%EB%B2%95",
+          "legacy_id": "law_41",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "43ca01550e528c4a18ba7a2ee169a3d9ee20a0ec20ec391919a07646bb56a651",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 134,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_42",
+      "versions": [
+        {
+          "source_key": "law:011677",
+          "version": "0116772026042000793",
+          "title": "해양경비법 시행규칙",
+          "domain": "law",
+          "effective_date": "2026-04-20",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EA%B2%BD%EB%B9%84%EB%B2%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_42",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "ad268df2c80f7829b379e1dacb8a2f41a3f52ad9f5ade9b7eaa10d623b179ae5",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 37,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_43",
+      "versions": [
+        {
+          "source_key": "law:011674",
+          "version": "0116742025123035947",
+          "title": "해양경비법 시행령",
+          "domain": "law",
+          "effective_date": "2026-01-02",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EA%B2%BD%EB%B9%84%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_43",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "396d422e5b3758e26db3127a0f0bf26abd6f52cfce0d72a568190caa5f560e38",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 61,
+      "appendix_count": 1
+    },
+    {
+      "legacy_id": "law_44",
+      "versions": [
+        {
+          "source_key": "law:010379",
+          "version": "0103792026022721416",
+          "title": "해양환경관리법",
+          "domain": "law",
+          "effective_date": "2026-08-28",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%ED%99%98%EA%B2%BD%EA%B4%80%EB%A6%AC%EB%B2%95",
+          "legacy_id": "law_44",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "d2cb6b15deb7dab14c8d063824bec735d7ac67f570ba6c55f4c77b1745910fb5",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 989,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_45",
+      "versions": [
+        {
+          "source_key": "law:010636",
+          "version": "0106362026100600829",
+          "title": "해양환경관리법 시행규칙",
+          "domain": "law",
+          "effective_date": "2026-10-06",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%ED%99%98%EA%B2%BD%EA%B4%80%EB%A6%AC%EB%B2%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_45",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "d169e2dd44baeab288f70867272b6d90cab8e56c6ec2a5ab0376dfaa66706752",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 609,
+      "appendix_count": 132
+    },
+    {
+      "legacy_id": "law_46",
+      "versions": [
+        {
+          "source_key": "law:010632",
+          "version": "0106322026063036478",
+          "title": "해양환경관리법 시행령",
+          "domain": "law",
+          "effective_date": "2026-08-28",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%ED%99%98%EA%B2%BD%EA%B4%80%EB%A6%AC%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_46",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "0003ae5382e91a2479bc6997b0d57ae0358e650f215bf50cb67621ad6e942141",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 721,
+      "appendix_count": 22
+    },
+    {
+      "legacy_id": "law_47",
+      "versions": [
+        {
+          "source_key": "law:000977",
+          "version": "0009772026092221979",
+          "title": "수상에서의 수색ㆍ구조 등에 관한 법률",
+          "domain": "law",
+          "effective_date": "2026-09-22",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%88%98%EC%83%81%EC%97%90%EC%84%9C%EC%9D%98%20%EC%88%98%EC%83%89%E3%86%8D%EA%B5%AC%EC%A1%B0%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0",
+          "legacy_id": "law_47",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "ef0b531c61b17887b13dc51b50006adfd9e7724c94004c2afc9c47422f69f31f",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 305,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_48",
+      "versions": [
+        {
+          "source_key": "law:003997",
+          "version": "0039972026082536625",
+          "title": "수상에서의 수색ㆍ구조 등에 관한 법률 시행령",
+          "domain": "law",
+          "effective_date": "2026-08-25",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%88%98%EC%83%81%EC%97%90%EC%84%9C%EC%9D%98%20%EC%88%98%EC%83%89%E3%86%8D%EA%B5%AC%EC%A1%B0%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_48",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "ecaeabf4a7078ce9b221c4962638c2e08856ded29ef9c1c9eee16edd6037381a",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 314,
+      "appendix_count": 4
+    },
+    {
+      "legacy_id": "law_49",
+      "versions": [
+        {
+          "source_key": "law:007528",
+          "version": "0075282026111100139",
+          "title": "수상에서의 수색ㆍ구조 등에 관한 법률 시행규칙",
+          "domain": "law",
+          "effective_date": "2026-11-11",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%88%98%EC%83%81%EC%97%90%EC%84%9C%EC%9D%98%20%EC%88%98%EC%83%89%E3%86%8D%EA%B5%AC%EC%A1%B0%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_49",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "9569077a52c0948d38e233ffd8742a2b70e4f5da7ac7277ca206712196dfc7cc",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 197,
+      "appendix_count": 35
+    },
+    {
+      "legacy_id": "law_5",
+      "versions": [
+        {
+          "source_key": "law:001742",
+          "version": "0017422022122719134",
+          "title": "선박안전법",
+          "domain": "law",
+          "effective_date": "2023-06-28",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%84%A0%EB%B0%95%EC%95%88%EC%A0%84%EB%B2%95",
+          "legacy_id": "law_5",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "2a5031f4dc31102cff0b583961eedc9897c56a60c495f77f996b1c650b2d9f03",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 620,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_50",
+      "versions": [
+        {
+          "source_key": "law:014294",
+          "version": "0142942022061018957",
+          "title": "수상레저기구의 등록 및 검사에 관한 법률",
+          "domain": "law",
+          "effective_date": "2023-06-11",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "제정",
+          "official_url": "https://www.law.go.kr/법령/%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%EA%B8%B0%EA%B5%AC%EC%9D%98%20%EB%93%B1%EB%A1%9D%20%EB%B0%8F%20%EA%B2%80%EC%82%AC%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0",
+          "legacy_id": "law_50",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "bdad8e52e23e143733c948d34877c6ccb568cef6509ecf8a44157752200f9ee9",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 162,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_51",
+      "versions": [
+        {
+          "source_key": "law:014451",
+          "version": "0144512025122335939",
+          "title": "수상레저기구의 등록 및 검사에 관한 법률 시행령",
+          "domain": "law",
+          "effective_date": "2025-12-23",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%EA%B8%B0%EA%B5%AC%EC%9D%98%20%EB%93%B1%EB%A1%9D%20%EB%B0%8F%20%EA%B2%80%EC%82%AC%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_51",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "9ff5d2c288395742cda7f5b7aca116737e23e4cb0df1c46efce56488e36e7e6e",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 111,
+      "appendix_count": 5
+    },
+    {
+      "legacy_id": "law_52",
+      "versions": [
+        {
+          "source_key": "law:014470",
+          "version": "0144702023070600612",
+          "title": "수상레저기구의 등록 및 검사에 관한 법률 시행규칙",
+          "domain": "law",
+          "effective_date": "2023-07-06",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "제정",
+          "official_url": "https://www.law.go.kr/법령/%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%EA%B8%B0%EA%B5%AC%EC%9D%98%20%EB%93%B1%EB%A1%9D%20%EB%B0%8F%20%EA%B2%80%EC%82%AC%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_52",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "cb4a509a8c0acadca989174c9c24eb208cd4ecfc649bb8eaf5df9337fc70fe78",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 158,
+      "appendix_count": 26
+    },
+    {
+      "legacy_id": "law_6",
+      "versions": [
+        {
+          "source_key": "law:007456",
+          "version": "0074562026082500813",
+          "title": "선박안전법 시행규칙",
+          "domain": "law",
+          "effective_date": "2026-08-25",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%84%A0%EB%B0%95%EC%95%88%EC%A0%84%EB%B2%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_6",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "91a3d8fe84abd7141352ea539482478115ff95332bd7d261dd12aeea33caa7d6",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 891,
+      "appendix_count": 144
+    },
+    {
+      "legacy_id": "law_7",
+      "versions": [
+        {
+          "source_key": "law:003907",
+          "version": "0039072024111234988",
+          "title": "선박안전법 시행령",
+          "domain": "law",
+          "effective_date": "2024-11-12",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%84%A0%EB%B0%95%EC%95%88%EC%A0%84%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_7",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "e1d5bb7b919f1ab0703a706c42c9142d678ae543a9d80ebbd959487cb2e299ad",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 145,
+      "appendix_count": 3
+    },
+    {
+      "legacy_id": "law_70",
+      "versions": [
+        {
+          "source_key": "law:011186",
+          "version": "0111862026031721467",
+          "title": "공유수면 관리 및 매립에 관한 법률",
+          "domain": "law",
+          "effective_date": "2026-09-18",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EA%B3%B5%EC%9C%A0%EC%88%98%EB%A9%B4%20%EA%B4%80%EB%A6%AC%20%EB%B0%8F%20%EB%A7%A4%EB%A6%BD%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0",
+          "legacy_id": "law_70",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "431b58d718d78fccc539ad86eba0c52a144475a2cde9b7be20e39a95fcd78b25",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 510,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_71",
+      "versions": [
+        {
+          "source_key": "law:011293",
+          "version": "0112932026091536686",
+          "title": "공유수면 관리 및 매립에 관한 법률 시행령",
+          "domain": "law",
+          "effective_date": "2026-09-17",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EA%B3%B5%EC%9C%A0%EC%88%98%EB%A9%B4%20%EA%B4%80%EB%A6%AC%20%EB%B0%8F%20%EB%A7%A4%EB%A6%BD%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_71",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "487bb1c67b192548da3948d65c303cd8bfc03d03f73481cafc46056e7b44cbb0",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 533,
+      "appendix_count": 4
+    },
+    {
+      "legacy_id": "law_72",
+      "versions": [
+        {
+          "source_key": "law:011295",
+          "version": "0112952026092900827",
+          "title": "공유수면 관리 및 매립에 관한 법률 시행규칙",
+          "domain": "law",
+          "effective_date": "2026-09-29",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EA%B3%B5%EC%9C%A0%EC%88%98%EB%A9%B4%20%EA%B4%80%EB%A6%AC%20%EB%B0%8F%20%EB%A7%A4%EB%A6%BD%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_72",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "41371672f69da7d8bf1cfeba092ac3aaba3b4366e452629f3611ca4bbf9524e8",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 249,
+      "appendix_count": 44
+    },
+    {
+      "legacy_id": "law_73",
+      "versions": [
+        {
+          "source_key": "law:011016",
+          "version": "0110162023103119819",
+          "title": "마리나항만의 조성 및 관리 등에 관한 법률",
+          "domain": "law",
+          "effective_date": "2025-05-01",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EB%A7%88%EB%A6%AC%EB%82%98%ED%95%AD%EB%A7%8C%EC%9D%98%20%EC%A1%B0%EC%84%B1%20%EB%B0%8F%20%EA%B4%80%EB%A6%AC%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0",
+          "legacy_id": "law_73",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "622f6363754697ea72a41babcc48e678c15fbb2538150911a049ef8af93b9f96",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 384,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_74",
+      "versions": [
+        {
+          "source_key": "law:011115",
+          "version": "0111152026111036804",
+          "title": "마리나항만의 조성 및 관리 등에 관한 법률 시행령",
+          "domain": "law",
+          "effective_date": "2026-11-10",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EB%A7%88%EB%A6%AC%EB%82%98%ED%95%AD%EB%A7%8C%EC%9D%98%20%EC%A1%B0%EC%84%B1%20%EB%B0%8F%20%EA%B4%80%EB%A6%AC%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_74",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "b37850bf9174760ffeaacbadfd169f1afc0ef60101ca78474e045c3a7ffeb67e",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 420,
+      "appendix_count": 4
+    },
+    {
+      "legacy_id": "law_75",
+      "versions": [
+        {
+          "source_key": "law:011114",
+          "version": "0111142025040100728",
+          "title": "마리나항만의 조성 및 관리 등에 관한 법률 시행규칙",
+          "domain": "law",
+          "effective_date": "2025-05-01",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EB%A7%88%EB%A6%AC%EB%82%98%ED%95%AD%EB%A7%8C%EC%9D%98%20%EC%A1%B0%EC%84%B1%20%EB%B0%8F%20%EA%B4%80%EB%A6%AC%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_75",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "e03fea0f120c2567db2d51b9dc767f5a09845715c31104964cdfd8f716dc5e99",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 197,
+      "appendix_count": 40
+    },
+    {
+      "legacy_id": "law_76",
+      "versions": [
+        {
+          "source_key": "law:001737",
+          "version": "0017372026051221640",
+          "title": "항만법",
+          "domain": "law",
+          "effective_date": "2026-11-13",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%AD%EB%A7%8C%EB%B2%95",
+          "legacy_id": "law_76",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "5b71544c85d7ad5c4c080d710702169d9e7cbb80a4a6c94d372ef38c48a284c0",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 751,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_77",
+      "versions": [
+        {
+          "source_key": "law:005528",
+          "version": "0055282026062336439",
+          "title": "항만법 시행령",
+          "domain": "law",
+          "effective_date": "2026-07-01",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%AD%EB%A7%8C%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_77",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "0624b8dd7bbf460a1a22b313ab5978a72346d86320937faf54450cbac32e2f14",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 814,
+      "appendix_count": 7
+    },
+    {
+      "legacy_id": "law_78",
+      "versions": [
+        {
+          "source_key": "law:008651",
+          "version": "0086512026110300834",
+          "title": "항만법 시행규칙",
+          "domain": "law",
+          "effective_date": "2026-11-13",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%AD%EB%A7%8C%EB%B2%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_78",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "6e6f7236c44554bd63cb8f43bbbf99254937455d0390119177ba01c2d837f4ab",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 224,
+      "appendix_count": 30
+    },
+    {
+      "legacy_id": "law_79",
+      "versions": [
+        {
+          "source_key": "law:014410",
+          "version": "0144102026021021335",
+          "title": "자연유산의 보존 및 활용에 관한 법률",
+          "domain": "law",
+          "effective_date": "2026-06-24",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%9E%90%EC%97%B0%EC%9C%A0%EC%82%B0%EC%9D%98%20%EB%B3%B4%EC%A1%B4%20%EB%B0%8F%20%ED%99%9C%EC%9A%A9%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0",
+          "legacy_id": "law_79",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "184ae6ad026bd420db8f6d6d21c280c70f2a9e649841427e95b461aaafdc7f81",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 449,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_8",
+      "versions": [
+        {
+          "source_key": "law:012248",
+          "version": "0122482026051221638",
+          "title": "선박의 입항 및 출항 등에 관한 법률",
+          "domain": "law",
+          "effective_date": "2026-11-13",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%84%A0%EB%B0%95%EC%9D%98%20%EC%9E%85%ED%95%AD%20%EB%B0%8F%20%EC%B6%9C%ED%95%AD%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0",
+          "legacy_id": "law_8",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "5f83aaf0f9a3c28c9a5b8654dc164736c685787519e61445bc8104e72835f51a",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 409,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_80",
+      "versions": [
+        {
+          "source_key": "law:014653",
+          "version": "0146532026051236324",
+          "title": "자연유산의 보존 및 활용에 관한 법률 시행령",
+          "domain": "law",
+          "effective_date": "2026-05-17",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%9E%90%EC%97%B0%EC%9C%A0%EC%82%B0%EC%9D%98%20%EB%B3%B4%EC%A1%B4%20%EB%B0%8F%20%ED%99%9C%EC%9A%A9%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_80",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "af8c3e4891860a674f68839d0745de0da2d884db5d85e8ac3d5e9dcbca9457e2",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 285,
+      "appendix_count": 4
+    },
+    {
+      "legacy_id": "law_81",
+      "versions": [
+        {
+          "source_key": "law:014669",
+          "version": "0146692026111000652",
+          "title": "자연유산의 보존 및 활용에 관한 법률 시행규칙",
+          "domain": "law",
+          "effective_date": "2026-11-10",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%9E%90%EC%97%B0%EC%9C%A0%EC%82%B0%EC%9D%98%20%EB%B3%B4%EC%A1%B4%20%EB%B0%8F%20%ED%99%9C%EC%9A%A9%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_81",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "51ad8b967b1bebed256d99660a1828a3ba38275e47d4992048d41340337f8a7c",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 234,
+      "appendix_count": 49
+    },
+    {
+      "legacy_id": "law_82",
+      "versions": [
+        {
+          "source_key": "law:001674",
+          "version": "0016742026092922014",
+          "title": "경범죄 처벌법",
+          "domain": "law",
+          "effective_date": "2026-10-02",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EA%B2%BD%EB%B2%94%EC%A3%84%20%EC%B2%98%EB%B2%8C%EB%B2%95",
+          "legacy_id": "law_82",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "ae205f4ecd33e4e81b69a3be7b763109c6484173a2513cfb6c62d7e5a75d769a",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 89,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_83",
+      "versions": [
+        {
+          "source_key": "law:002144",
+          "version": "0021442026092936728",
+          "title": "경범죄 처벌법 시행령",
+          "domain": "law",
+          "effective_date": "2026-10-02",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EA%B2%BD%EB%B2%94%EC%A3%84%20%EC%B2%98%EB%B2%8C%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_83",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "27f9fcb1c3a0a55fc3a2c4d5eb070cb790260352a5ff68b1cd98789823f226c1",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 37,
+      "appendix_count": 1
+    },
+    {
+      "legacy_id": "law_84",
+      "versions": [
+        {
+          "source_key": "law:006220",
+          "version": "0062202021123100298",
+          "title": "경범죄 처벌법 시행규칙",
+          "domain": "law",
+          "effective_date": "2021-12-31",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EA%B2%BD%EB%B2%94%EC%A3%84%20%EC%B2%98%EB%B2%8C%EB%B2%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_84",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "485d7a6cf57c46a5f762a8c56190088808b8bf7919ff700d7ce703798f5cf010",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 14,
+      "appendix_count": 15
+    },
+    {
+      "legacy_id": "law_85",
+      "versions": [
+        {
+          "source_key": "law:014483",
+          "version": "0144832023072519573",
+          "title": "해상교통안전법",
+          "domain": "law",
+          "effective_date": "2024-07-26",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "제정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%83%81%EA%B5%90%ED%86%B5%EC%95%88%EC%A0%84%EB%B2%95",
+          "legacy_id": "law_85",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "e80b767b711c46fe77b957fffac081c20e976384a9f27cc93833f4fa661637e2",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 889,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_86",
+      "versions": [
+        {
+          "source_key": "law:014593",
+          "version": "0145932025052035531",
+          "title": "해상교통안전법 시행령",
+          "domain": "law",
+          "effective_date": "2025-05-20",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%83%81%EA%B5%90%ED%86%B5%EC%95%88%EC%A0%84%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_86",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "c6efb42b54b6e777f53b1823e495b9798eed67d69717ab71eebf48745bf6f48e",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 234,
+      "appendix_count": 10
+    },
+    {
+      "legacy_id": "law_87",
+      "versions": [
+        {
+          "source_key": "law:014619",
+          "version": "0146192025052600734",
+          "title": "해상교통안전법 시행규칙",
+          "domain": "law",
+          "effective_date": "2025-05-26",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%83%81%EA%B5%90%ED%86%B5%EC%95%88%EC%A0%84%EB%B2%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_87",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "ae5eaa2ba2d52e7e247e649ac15e5f66022a77421a2d7f557fd0d52ca99346f2",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 352,
+      "appendix_count": 54
+    },
+    {
+      "legacy_id": "law_88",
+      "versions": [
+        {
+          "source_key": "law:001015",
+          "version": "0010152023021419225",
+          "title": "유선 및 도선 사업법",
+          "domain": "law",
+          "effective_date": "2024-02-15",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%9C%A0%EC%84%A0%20%EB%B0%8F%20%EB%8F%84%EC%84%A0%20%EC%82%AC%EC%97%85%EB%B2%95",
+          "legacy_id": "law_88",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "de9f9e060224487e86bd2540a61220d23c668a61e84f4b953097c72ba98f3fe1",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 304,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_89",
+      "versions": [
+        {
+          "source_key": "law:004379",
+          "version": "0043792026092936721",
+          "title": "유선 및 도선 사업법 시행령",
+          "domain": "law",
+          "effective_date": "2026-09-29",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%9C%A0%EC%84%A0%20%EB%B0%8F%20%EB%8F%84%EC%84%A0%20%EC%82%AC%EC%97%85%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_89",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "80ae60446a25e3ebdda37d621677046a2c97458cd4a0275482193b0816c252ec",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 226,
+      "appendix_count": 3
+    },
+    {
+      "legacy_id": "law_9",
+      "versions": [
+        {
+          "source_key": "law:012344",
+          "version": "0123442026111300835",
+          "title": "선박의 입항 및 출항 등에 관한 법률 시행규칙",
+          "domain": "law",
+          "effective_date": "2026-11-13",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%84%A0%EB%B0%95%EC%9D%98%20%EC%9E%85%ED%95%AD%20%EB%B0%8F%20%EC%B6%9C%ED%95%AD%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_9",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "17c96a7bf316a9f7ec9a2c6606f28b0cd74d1bc6f58fc9b18df81d0ebcc1ccb1",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 243,
+      "appendix_count": 33
+    },
+    {
+      "legacy_id": "law_90",
+      "versions": [
+        {
+          "source_key": "law:007831",
+          "version": "0078312026100800646",
+          "title": "유선 및 도선 사업법 시행규칙",
+          "domain": "law",
+          "effective_date": "2026-10-08",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%9C%A0%EC%84%A0%20%EB%B0%8F%20%EB%8F%84%EC%84%A0%20%EC%82%AC%EC%97%85%EB%B2%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_90",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "b0d8003dc6dad8df6751de29743566603bde1a451ed8a19b81a71126f9f47bce",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 139,
+      "appendix_count": 33
+    },
+    {
+      "legacy_id": "law_91",
+      "versions": [
+        {
+          "source_key": "law:007545",
+          "version": "0075452026102000832",
+          "title": "수산관계법령 위반행위에 대한 행정처분의 기준과 절차에 관한 규칙",
+          "domain": "law",
+          "effective_date": "2026-10-22",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%88%98%EC%82%B0%EA%B4%80%EA%B3%84%EB%B2%95%EB%A0%B9%20%EC%9C%84%EB%B0%98%ED%96%89%EC%9C%84%EC%97%90%20%EB%8C%80%ED%95%9C%20%ED%96%89%EC%A0%95%EC%B2%98%EB%B6%84%EC%9D%98%20%EA%B8%B0%EC%A4%80%EA%B3%BC%20%EC%A0%88%EC%B0%A8%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_91",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "aab179f304b2f2abfef5d672a05b1c1e180a4660f3405a82d7290485f5d01316",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 54,
+      "appendix_count": 10
+    },
+    {
+      "legacy_id": "law_92",
+      "versions": [
+        {
+          "source_key": "law:012065",
+          "version": "0120652026033121519",
+          "title": "해수욕장의 이용 및 관리에 관한 법률",
+          "domain": "law",
+          "effective_date": "2026-07-01",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5%EC%9D%98%20%EC%9D%B4%EC%9A%A9%20%EB%B0%8F%20%EA%B4%80%EB%A6%AC%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0",
+          "legacy_id": "law_92",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "3fe49daad836ffbe53db70a18681bfac60bc25d7b56e2df4d133928d747e6dd9",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 255,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_93",
+      "versions": [
+        {
+          "source_key": "law:012180",
+          "version": "0121802025100135811",
+          "title": "해수욕장의 이용 및 관리에 관한 법률 시행령",
+          "domain": "law",
+          "effective_date": "2025-10-01",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5%EC%9D%98%20%EC%9D%B4%EC%9A%A9%20%EB%B0%8F%20%EA%B4%80%EB%A6%AC%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_93",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "ac2da7038e899677d44f8f2e86ec9657fa1fbd9b4e75ab4b00bdf5f9779f1ba2",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 141,
+      "appendix_count": 4
+    },
+    {
+      "legacy_id": "law_94",
+      "versions": [
+        {
+          "source_key": "law:012185",
+          "version": "0121852023062700610",
+          "title": "해수욕장의 이용 및 관리에 관한 법률 시행규칙",
+          "domain": "law",
+          "effective_date": "2023-06-28",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5%EC%9D%98%20%EC%9D%B4%EC%9A%A9%20%EB%B0%8F%20%EA%B4%80%EB%A6%AC%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_94",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "dd6e57648925a36b72978129cd4cb2bf6a47e3ffd8477246480f7f3b94394010",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 108,
+      "appendix_count": 3
+    },
+    {
+      "legacy_id": "law_95",
+      "versions": [
+        {
+          "source_key": "law:007363",
+          "version": "0073632025090100450",
+          "title": "산업안전보건기준에 관한 규칙",
+          "domain": "law",
+          "effective_date": "2026-03-02",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "일부개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%82%B0%EC%97%85%EC%95%88%EC%A0%84%EB%B3%B4%EA%B1%B4%EA%B8%B0%EC%A4%80%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_95",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "94e2355c9aa886306af068d402125a4498681a1efaf23a5d8dd0d5517c245998",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 2980,
+      "appendix_count": 23
+    },
+    {
+      "legacy_id": "law_96",
+      "versions": [
+        {
+          "source_key": "law:001766",
+          "version": "0017662026040721534",
+          "title": "산업안전보건법",
+          "domain": "law",
+          "effective_date": "2026-12-08",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%82%B0%EC%97%85%EC%95%88%EC%A0%84%EB%B3%B4%EA%B1%B4%EB%B2%95",
+          "legacy_id": "law_96",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "e82b05ec79bc3218cd288e15df6db0ba870cac01c4c9ecaa27838f0ac828f912",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 1184,
+      "appendix_count": 0
+    },
+    {
+      "legacy_id": "law_97",
+      "versions": [
+        {
+          "source_key": "law:003786",
+          "version": "0037862026120736905",
+          "title": "산업안전보건법 시행령",
+          "domain": "law",
+          "effective_date": "2026-12-08",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%82%B0%EC%97%85%EC%95%88%EC%A0%84%EB%B3%B4%EA%B1%B4%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "legacy_id": "law_97",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "f027684bca1a0cb1e08c777016d79b37959397dbb9781f4363381550247fd7cd",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 989,
+      "appendix_count": 35
+    },
+    {
+      "legacy_id": "law_98",
+      "versions": [
+        {
+          "source_key": "law:007364",
+          "version": "0073642026120800490",
+          "title": "산업안전보건법 시행규칙",
+          "domain": "law",
+          "effective_date": "2026-12-08",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%82%B0%EC%97%85%EC%95%88%EC%A0%84%EB%B3%B4%EA%B1%B4%EB%B2%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "legacy_id": "law_98",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "9238710cc6aae6736990f7ba7a98f0e7440a9745519856eeef35f54a773fa2e2",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 1595,
+      "appendix_count": 138
+    },
+    {
+      "legacy_id": "law_99",
+      "versions": [
+        {
+          "source_key": "law:001707",
+          "version": "0017072026080421857",
+          "title": "출입국관리법",
+          "domain": "law",
+          "effective_date": "2026-10-02",
+          "current_flag": null,
+          "repeal": false,
+          "change_label": "타법개정",
+          "official_url": "https://www.law.go.kr/법령/%EC%B6%9C%EC%9E%85%EA%B5%AD%EA%B4%80%EB%A6%AC%EB%B2%95",
+          "legacy_id": "law_99",
+          "evidence": "CURRENT_SNAPSHOT",
+          "normalized_source_sha256": "036722dd41f7f82da79ef91c3519b16dcade1b21763fd6da5f6e4b7929972af6",
+          "status": "CURRENT"
+        }
+      ],
+      "node_count": 1134,
+      "appendix_count": 0
+    }
+  ]
+}

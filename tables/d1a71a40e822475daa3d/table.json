@@ -1,0 +1,263 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:014619",
+  "source_version": "0146192025052600734",
+  "effective_date": "2025-05-26",
+  "kind": "별표",
+  "annex_key": "000600E",
+  "name": "해상교통안전진단기준(제12조제1항 관련)",
+  "law": "해상교통안전법 시행규칙",
+  "pointer": "/법령/별표/별표단위/5",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152213089",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "e7348b062dea22aa94e2960903e8ec275079ae71be9bc47b402bc411ce0e262c",
+      "size": 106794
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152213087",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "1c995c789ea6eb23744735c6034bc052055ba395480ff6cebe2ac24a2ea969f4",
+      "size": 58880
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152213091",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152213089",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "e7348b062dea22aa94e2960903e8ec275079ae71be9bc47b402bc411ce0e262c",
+    "size": 106794
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR_WITH_NOTES",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/d1a71a40e822475daa3d/table.json",
+    "html": "tables/d1a71a40e822475daa3d/table.html",
+    "cards": "tables/d1a71a40e822475daa3d/cards.html"
+  },
+  "table": {
+    "rows": 5,
+    "cols": 2,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "구분",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            117.112,
+            169.109,
+            146.12
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "안전진단기준",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            169.109,
+            117.112,
+            508.646,
+            146.12
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1. 공통사항",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            146.12,
+            169.109,
+            361.165
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "가. 안전진단대상사업이 시행되는 수역의 물리적ㆍ사회적 특 성에 대한 충분한 검토 나. 안전진단대상사업이 선박통항에 미치는 영향의 최소화 다.  안전진단대상사업자와 해상 이용자의 의견 대립의 최소화 라. 안전여유( Safety Margin) 에 대한 충분한 고려 마. 안전진단대상사업에 따른 잠재적 위험요인의 최소화 바. 충분한 통항안전대책 수립 사. 적정한 항로표지 설치 아. 안전진단대상사업이 시행되는 수역 또는 안전진단대상사 업의 시행으로 인한 영향이 예상되는 인근 수역에서의 장 래 개발계획의 반영",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            169.109,
+            146.12,
+            508.646,
+            361.165
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2. 항로 또는 정박 지의 지정ㆍ고시  또는 변경 및 선 박의 통항을 금 지하거나 제한하 는 수역의 설정  또는 변경",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            361.165,
+            169.109,
+            499.613
+          ],
+          "office_row": 5,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "가. 선박의 조종성능(선회성ㆍ정지거리)에 대한 충분한 고려 나. 현재 해상교통 및 항만개발계획 등을 고려한 장래 교통흐 름의 추정 다. 인근 항만 출입항 선박의 안전한 통항에 대한 고려",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            169.109,
+            361.165,
+            508.646,
+            499.613
+          ],
+          "office_row": 5,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3. 수역에 설치되 는 교량ㆍ터널ㆍ 케이블 등 시설 물의 건설ㆍ부설  또는 보수",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            499.613,
+            169.109,
+            599.584
+          ],
+          "office_row": 6,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "가. 다른 시설과 최대한 거리를 두고 설치 나. 항로횡단교량은 항로와 수직으로 설치하고, 교량의 앞뒤 로 충분한 직선거리 확보 다. 시설물 건설ㆍ부설에 따른 공사단계별 충분한 안전대책  마련",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            169.109,
+            499.613,
+            508.646,
+            599.584
+          ],
+          "office_row": 6,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "4. 항만 또는 부두 의 개발ㆍ재개발",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            599.584,
+            169.109,
+            661.197
+          ],
+          "office_row": 7,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "가. 선박의 조종성능(선회성ㆍ정지거리)에 대한 충분한 고려 나. 항만의 지형ㆍ자연특성에 대한 충분한 고려 다. 장래 교통량 예측 결과의 반영",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            169.109,
+            599.584,
+            508.646,
+            661.197
+          ],
+          "office_row": 7,
+          "office_col": 1
+        }
+      }
+    ],
+    "context": "■ 해상교통안전법 시행규칙 [별표 6]\n해상교통안전진단기준(제12조제1항 관련)",
+    "footnotes": [
+      {
+        "text_raw": "비고: 위 표에 따른 해상교통안전진단기준의 적용에 필요한 세부 기준 및 방법 등\n에 관하여 필요한 사항은 해양수산부장관이 정하여 고시한다.",
+        "source_location": {
+          "page": 1,
+          "after_y": 661.197
+        },
+        "scope": "table"
+      }
+    ],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 3,
+    "inline_cells_checked": 10
+  }
+}

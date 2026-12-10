@@ -1,0 +1,245 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:007363",
+  "source_version": "0073632025090100450",
+  "effective_date": "2026-03-02",
+  "kind": "별표",
+  "annex_key": "001300E",
+  "name": "관리대상 유해물질 관련 국소배기장치 후드의 제어풍속(제429조 관련)",
+  "law": "산업안전보건기준에 관한 규칙",
+  "pointer": "/법령/별표/별표단위/12",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164209747",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "b5dd3ac71a8932ce0357d82853f29ce23fd273cf2a3a00dc332006b6bacb1931",
+      "size": 45508
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164209745",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "cb6c761afb69c3707b55595e0f1ed0229b1821ae48911198696267335d0a2a6a",
+      "size": 54272
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164209749",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164209747",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "b5dd3ac71a8932ce0357d82853f29ce23fd273cf2a3a00dc332006b6bacb1931",
+    "size": 45508
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR_WITH_NOTES",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/36722f2747a7a8d1e36a/table.json",
+    "html": "tables/36722f2747a7a8d1e36a/table.html",
+    "cards": "tables/36722f2747a7a8d1e36a/cards.html"
+  },
+  "table": {
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "물질의 상태",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.488,
+            103.926,
+            203.051,
+            121.667
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "후드 형식",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            203.051,
+            103.926,
+            352.251,
+            121.667
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "제어풍속( m/sec)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            352.251,
+            103.926,
+            507.087,
+            121.667
+          ],
+          "office_row": 2,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "가스 상태",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.488,
+            121.667,
+            203.051,
+            193.948
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "포위식 포위형 외부식 측방흡인형 외부식 하방흡인형 외부식 상방흡인형",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            203.051,
+            121.667,
+            352.251,
+            193.948
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "0.4 0.5 0.5 1.0",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            352.251,
+            121.667,
+            507.087,
+            193.948
+          ],
+          "office_row": 3,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "입자 상태",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            59.488,
+            193.948,
+            203.051,
+            266.349
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "포위식 포위형 외부식 측방흡인형 외부식 하방흡인형 외부식 상방흡인형",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            203.051,
+            193.948,
+            352.251,
+            266.349
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "0.7 1.0 1.0 1.2",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            352.251,
+            193.948,
+            507.087,
+            266.349
+          ],
+          "office_row": 4,
+          "office_col": 2
+        }
+      }
+    ],
+    "context": "■ 산업안전보건기준에 관한 규칙 [별표 13]\n관리대상 유해물질 관련 국소배기장치 후드의 제어풍속(제429조 관련)",
+    "footnotes": [
+      {
+        "text_raw": "비고\n1. \"가스 상태\"란 관리대상 유해물질이 후드로 빨아들여질 때의 상태가 가스 또\n는 증기인 경우를 말한다.\n2. \"입자 상태\"란 관리대상 유해물질이 후드로 빨아들여질 때의 상태가 흄, 분\n진 또는 미스트인 경우를 말한다.\n3. \"제어풍속\"이란 국소배기장치의 모든 후드를 개방한 경우의 제어풍속으로서\n다음 각 목에 따른 위치에서의 풍속을 말한다.\n가. 포위식 후드에서는 후드 개구면에서의 풍속\n나. 외부식 후드에서는 해당 후드에 의하여 관리대상 유해물질을 빨아들이려\n는 범위 내에서 해당 후드 개구면으로부터 가장 먼 거리의 작업위치에서\n의 풍속",
+        "source_location": {
+          "page": 1,
+          "after_y": 266.349
+        },
+        "scope": "table"
+      }
+    ],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 5,
+    "inline_cells_checked": 9
+  }
+}

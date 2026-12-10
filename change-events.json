@@ -1,0 +1,2341 @@
+{
+  "schema_version": "2.0",
+  "normalization_version": "1",
+  "comparisons": [
+    {
+      "purpose": "OPERATING_BATCH_COMPARISON",
+      "before_captured_at": "2026-12-08T03:35:30.321000+00:00",
+      "after_captured_at": "2026-12-09T00:43:36.678000+00:00",
+      "before_sha256": "7e84439ba1ef67f52b374907e0b50857b140a10d2cdf4c8bd59837f88cdc2266",
+      "after_sha256": "c7f26d73d5bdca55388f4f517d96341ece79cdeb6223ca6af976c4569c2c34d1",
+      "sources_compared": 167,
+      "totals": {
+        "SOURCE_METADATA_CHANGED": 1
+      },
+      "events": [
+        {
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "legacy_id": "law_97",
+          "source_key": "law:003786",
+          "law_name": "산업안전보건법 시행령",
+          "official_url": "https://www.law.go.kr/법령/%EC%82%B0%EC%97%85%EC%95%88%EC%A0%84%EB%B3%B4%EA%B1%B4%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "location": {
+            "field": "연락부서"
+          },
+          "before_version": {
+            "source_key": "law:003786",
+            "version": "0037862026120736905",
+            "effective_date": "2026-12-08",
+            "normalized_source_sha256": "f7655e41f6d1b7f5f02cd1471a2d3f75974342e19f5bcdeaad664f0ce19ae944"
+          },
+          "after_version": {
+            "source_key": "law:003786",
+            "version": "0037862026120736905",
+            "effective_date": "2026-12-08",
+            "normalized_source_sha256": "f027684bca1a0cb1e08c777016d79b37959397dbb9781f4363381550247fd7cd"
+          },
+          "before": {
+            "부서단위": [
+              {
+                "부서연락처": "044-202-8910",
+                "부서키": "436055",
+                "부서명": "안전보건감독기획과-산재발생보고",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서연락처": "044-202-8996",
+                "부서키": "436057",
+                "부서명": "산업안전보건정책과-산보위·관리책임자·관리감독자",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서연락처": "044-202-8971, 8967",
+                "부서키": "436059",
+                "부서명": "화학사고예방과-MSDS, PSM",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서연락처": "044-202-8942, 8939, 8940",
+                "부서키": "436061",
+                "부서명": "건설산재예방과-안전관리비·재해예방지도기관, 환산재해율, 안전관리자-건설업",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서연락처": "044-202-8893, 8895, 8894",
+                "부서키": "436063",
+                "부서명": "직업건강증진팀-휴게시설·고객응대, 미세먼지·고열, 직무스트레스·과로",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서연락처": "044-202-8855, 8857, 8856",
+                "부서키": "436065",
+                "부서명": "산업안전기준과-도급안전조치, 인증검사, 안전관리자-제조업",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서연락처": "044-202-8876, 8874, 8878, 8875",
+                "부서키": "436069",
+                "부서명": "산업보건기준과-감염병·석면, 건강진단, 작업환경측정·유해물질, 보건관리자·보건조치",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서연락처": "044-202-8820, 8993, 8921",
+                "부서키": "436067",
+                "부서명": "안전문화협력림-안전보건교육",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서연락처": "044-202-8810, 8819, 8815, 8997",
+                "부서키": "436071",
+                "부서명": "산업안전보건정책과-과태료, 적용범위, 공표, 지자체·이사회보고",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              }
+            ]
+          },
+          "after": {
+            "부서단위": [
+              {
+                "부서연락처": "044-202-8910",
+                "부서키": "436055",
+                "부서명": "안전보건감독기획과-산재발생보고",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서연락처": "044-202-8996",
+                "부서키": "436057",
+                "부서명": "산업안전보건정책과-산보위·관리책임자·관리감독자",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서연락처": "044-202-8971, 8967",
+                "부서키": "436059",
+                "부서명": "화학사고예방과-MSDS, PSM",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서연락처": "044-202-8942, 8939, 8940",
+                "부서키": "436061",
+                "부서명": "건설산재예방과-안전관리비·재해예방지도기관, 환산재해율, 안전관리자-건설업",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서연락처": "044-202-8893, 8895, 8894",
+                "부서키": "436063",
+                "부서명": "직업건강증진팀-휴게시설·고객응대, 미세먼지·고열, 직무스트레스·과로",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서연락처": "044-202-8855, 8857, 8856",
+                "부서키": "436065",
+                "부서명": "산업안전기준과-도급안전조치, 인증검사, 안전관리자-제조업",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서연락처": "044-202-8876, 8874, 8878, 8875",
+                "부서키": "436069",
+                "부서명": "산업보건기준과-감염병·석면, 건강진단, 작업환경측정·유해물질, 보건관리자·보건조치",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서연락처": "044-202-8820, 8993, 8921",
+                "부서키": "436067",
+                "부서명": "안전문화협력팀-안전보건교육",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서연락처": "044-202-8810, 8819, 8815, 8997",
+                "부서키": "436071",
+                "부서명": "산업안전보건정책과-과태료, 적용범위, 공표, 지자체·이사회보고",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              }
+            ]
+          }
+        }
+      ],
+      "before_git_commit": "19f3472da79ce925922e8cfe8f980a768a34a1a9",
+      "after_git_commit": "a13c72269987309474b556c9b3870568519c5a9f"
+    },
+    {
+      "purpose": "WORKTREE_SOURCE_CORRECTION",
+      "before_captured_at": "2026-12-09T00:43:36.678000+00:00",
+      "after_captured_at": "2026-12-09T00:43:36.678000+00:00",
+      "before_sha256": "c7f26d73d5bdca55388f4f517d96341ece79cdeb6223ca6af976c4569c2c34d1",
+      "after_sha256": "6a5380bbb9b54378b572a0db927b97538ac8f23fb362eaea50c19683515be77d",
+      "sources_compared": 167,
+      "totals": {
+        "EFFECTIVE_VERSION_CHANGED": 2,
+        "SOURCE_METADATA_CHANGED": 16,
+        "TRANSITION_RULE_CHANGED": 2,
+        "ATTACHMENT_REFERENCES_CHANGED": 2,
+        "BODY_CHANGED": 1,
+        "APPENDIX_CHANGED": 5,
+        "ARTICLE_CHANGED": 11
+      },
+      "events": [
+        {
+          "change_type": "EFFECTIVE_VERSION_CHANGED",
+          "legacy_id": "2100000219500",
+          "source_key": "admrul:84556",
+          "law_name": "(울산해양경찰서) 수상레저활동금지구역 지정 고시",
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%9A%B8%EC%82%B0%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "location": {},
+          "before_version": {
+            "source_key": "admrul:84556",
+            "version": "2100000219500",
+            "effective_date": "2023-08-18",
+            "normalized_source_sha256": "ecf0daad06a21ed13d5361e7c58c585367e021da97db3f18e974dde7c52f649d"
+          },
+          "after_version": {
+            "source_key": "admrul:84556",
+            "version": "2100000288280",
+            "effective_date": "2026-11-13",
+            "normalized_source_sha256": "9e5d2cb80a416f47da4eae6f7946112fa405ca3599bbf8a94e3a8f74159b4a1d"
+          },
+          "before": "HISTORICAL",
+          "after": "CURRENT"
+        },
+        {
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "legacy_id": "2100000219500",
+          "source_key": "admrul:84556",
+          "law_name": "(울산해양경찰서) 수상레저활동금지구역 지정 고시",
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%9A%B8%EC%82%B0%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "location": {
+            "field": "담당자명"
+          },
+          "before_version": {
+            "source_key": "admrul:84556",
+            "version": "2100000219500",
+            "effective_date": "2023-08-18",
+            "normalized_source_sha256": "ecf0daad06a21ed13d5361e7c58c585367e021da97db3f18e974dde7c52f649d"
+          },
+          "after_version": {
+            "source_key": "admrul:84556",
+            "version": "2100000288280",
+            "effective_date": "2026-11-13",
+            "normalized_source_sha256": "9e5d2cb80a416f47da4eae6f7946112fa405ca3599bbf8a94e3a8f74159b4a1d"
+          },
+          "before": "김범준",
+          "after": "이혜정"
+        },
+        {
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "legacy_id": "2100000219500",
+          "source_key": "admrul:84556",
+          "law_name": "(울산해양경찰서) 수상레저활동금지구역 지정 고시",
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%9A%B8%EC%82%B0%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "location": {
+            "field": "발령번호"
+          },
+          "before_version": {
+            "source_key": "admrul:84556",
+            "version": "2100000219500",
+            "effective_date": "2023-08-18",
+            "normalized_source_sha256": "ecf0daad06a21ed13d5361e7c58c585367e021da97db3f18e974dde7c52f649d"
+          },
+          "after_version": {
+            "source_key": "admrul:84556",
+            "version": "2100000288280",
+            "effective_date": "2026-11-13",
+            "normalized_source_sha256": "9e5d2cb80a416f47da4eae6f7946112fa405ca3599bbf8a94e3a8f74159b4a1d"
+          },
+          "before": "2023-1",
+          "after": "2026-15"
+        },
+        {
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "legacy_id": "2100000219500",
+          "source_key": "admrul:84556",
+          "law_name": "(울산해양경찰서) 수상레저활동금지구역 지정 고시",
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%9A%B8%EC%82%B0%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "location": {
+            "field": "발령일자"
+          },
+          "before_version": {
+            "source_key": "admrul:84556",
+            "version": "2100000219500",
+            "effective_date": "2023-08-18",
+            "normalized_source_sha256": "ecf0daad06a21ed13d5361e7c58c585367e021da97db3f18e974dde7c52f649d"
+          },
+          "after_version": {
+            "source_key": "admrul:84556",
+            "version": "2100000288280",
+            "effective_date": "2026-11-13",
+            "normalized_source_sha256": "9e5d2cb80a416f47da4eae6f7946112fa405ca3599bbf8a94e3a8f74159b4a1d"
+          },
+          "before": "20230217",
+          "after": "20261113"
+        },
+        {
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "legacy_id": "2100000219500",
+          "source_key": "admrul:84556",
+          "law_name": "(울산해양경찰서) 수상레저활동금지구역 지정 고시",
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%9A%B8%EC%82%B0%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "location": {
+            "field": "제개정구분명"
+          },
+          "before_version": {
+            "source_key": "admrul:84556",
+            "version": "2100000219500",
+            "effective_date": "2023-08-18",
+            "normalized_source_sha256": "ecf0daad06a21ed13d5361e7c58c585367e021da97db3f18e974dde7c52f649d"
+          },
+          "after_version": {
+            "source_key": "admrul:84556",
+            "version": "2100000288280",
+            "effective_date": "2026-11-13",
+            "normalized_source_sha256": "9e5d2cb80a416f47da4eae6f7946112fa405ca3599bbf8a94e3a8f74159b4a1d"
+          },
+          "before": "제정",
+          "after": "폐지제정"
+        },
+        {
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "legacy_id": "2100000219500",
+          "source_key": "admrul:84556",
+          "law_name": "(울산해양경찰서) 수상레저활동금지구역 지정 고시",
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%9A%B8%EC%82%B0%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "location": {
+            "field": "제개정구분코드"
+          },
+          "before_version": {
+            "source_key": "admrul:84556",
+            "version": "2100000219500",
+            "effective_date": "2023-08-18",
+            "normalized_source_sha256": "ecf0daad06a21ed13d5361e7c58c585367e021da97db3f18e974dde7c52f649d"
+          },
+          "after_version": {
+            "source_key": "admrul:84556",
+            "version": "2100000288280",
+            "effective_date": "2026-11-13",
+            "normalized_source_sha256": "9e5d2cb80a416f47da4eae6f7946112fa405ca3599bbf8a94e3a8f74159b4a1d"
+          },
+          "before": "200401",
+          "after": "200407"
+        },
+        {
+          "change_type": "TRANSITION_RULE_CHANGED",
+          "legacy_id": "2100000219500",
+          "source_key": "admrul:84556",
+          "law_name": "(울산해양경찰서) 수상레저활동금지구역 지정 고시",
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%9A%B8%EC%82%B0%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "location": {
+            "field": "transitions"
+          },
+          "before_version": {
+            "source_key": "admrul:84556",
+            "version": "2100000219500",
+            "effective_date": "2023-08-18",
+            "normalized_source_sha256": "ecf0daad06a21ed13d5361e7c58c585367e021da97db3f18e974dde7c52f649d"
+          },
+          "after_version": {
+            "source_key": "admrul:84556",
+            "version": "2100000288280",
+            "effective_date": "2026-11-13",
+            "normalized_source_sha256": "9e5d2cb80a416f47da4eae6f7946112fa405ca3599bbf8a94e3a8f74159b4a1d"
+          },
+          "before": {
+            "sha256": "5334239340d0ca4c93a348af0fe538993f10beb5371d6fbb569a49d543c9c27b"
+          },
+          "after": {
+            "sha256": "b6da9063dfffd4edba7acfebc00988852f7332a9932b477b513b39140716a0e0"
+          }
+        },
+        {
+          "change_type": "ATTACHMENT_REFERENCES_CHANGED",
+          "legacy_id": "2100000219500",
+          "source_key": "admrul:84556",
+          "law_name": "(울산해양경찰서) 수상레저활동금지구역 지정 고시",
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%9A%B8%EC%82%B0%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "location": {
+            "field": "other_attachments"
+          },
+          "before_version": {
+            "source_key": "admrul:84556",
+            "version": "2100000219500",
+            "effective_date": "2023-08-18",
+            "normalized_source_sha256": "ecf0daad06a21ed13d5361e7c58c585367e021da97db3f18e974dde7c52f649d"
+          },
+          "after_version": {
+            "source_key": "admrul:84556",
+            "version": "2100000288280",
+            "effective_date": "2026-11-13",
+            "normalized_source_sha256": "9e5d2cb80a416f47da4eae6f7946112fa405ca3599bbf8a94e3a8f74159b4a1d"
+          },
+          "before": {
+            "sha256": "8645a1fc1a9f73f8d66c32ba8a80f2db8cce0d4e658dbfa820ae5968c5c09d4a"
+          },
+          "after": {
+            "sha256": "dc4a416c62c5272d501e9cb575fd463e6de90c8475a69648f16613c851769692"
+          }
+        },
+        {
+          "change_type": "BODY_CHANGED",
+          "legacy_id": "2100000219500",
+          "source_key": "admrul:84556",
+          "law_name": "(울산해양경찰서) 수상레저활동금지구역 지정 고시",
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%9A%B8%EC%82%B0%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "location": {
+            "path": [
+              "body"
+            ]
+          },
+          "before_version": {
+            "source_key": "admrul:84556",
+            "version": "2100000219500",
+            "effective_date": "2023-08-18",
+            "normalized_source_sha256": "ecf0daad06a21ed13d5361e7c58c585367e021da97db3f18e974dde7c52f649d"
+          },
+          "after_version": {
+            "source_key": "admrul:84556",
+            "version": "2100000288280",
+            "effective_date": "2026-11-13",
+            "normalized_source_sha256": "9e5d2cb80a416f47da4eae6f7946112fa405ca3599bbf8a94e3a8f74159b4a1d"
+          },
+          "before": {
+            "sha256": "a54e91b00e85a6299e5f3fc92350f17b95bec7e14e6f4d02efe3d416344e2f6e"
+          },
+          "after": {
+            "sha256": "0bd67e4fc755ead36e35f1ed0b498d2895e155e945087b28fcab717d72248269"
+          }
+        },
+        {
+          "change_type": "APPENDIX_CHANGED",
+          "legacy_id": "2100000219500",
+          "source_key": "admrul:84556",
+          "law_name": "(울산해양경찰서) 수상레저활동금지구역 지정 고시",
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%9A%B8%EC%82%B0%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "location": {
+            "kind": "별표",
+            "appendix_key": "000000"
+          },
+          "before_version": {
+            "source_key": "admrul:84556",
+            "version": "2100000219500",
+            "effective_date": "2023-08-18",
+            "normalized_source_sha256": "ecf0daad06a21ed13d5361e7c58c585367e021da97db3f18e974dde7c52f649d"
+          },
+          "after_version": {
+            "source_key": "admrul:84556",
+            "version": "2100000288280",
+            "effective_date": "2026-11-13",
+            "normalized_source_sha256": "9e5d2cb80a416f47da4eae6f7946112fa405ca3599bbf8a94e3a8f74159b4a1d"
+          },
+          "before": {
+            "sha256": "51a5ead24c65517834ec69bf6d4d58906a341567d9f19ce79b42b6e56da8cb16"
+          },
+          "after": {
+            "sha256": "da3eed60508548b16cb000e2203d70f366a3d125c31be155d7d5920f6c5fc7e8"
+          },
+          "before_title": "수상레저활동 금지구역 요도",
+          "after_title": "수상레저활동 금지구역 요도",
+          "before_links": {
+            "별표서식PDF파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=132607885"
+            ],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=132607881"
+            ]
+          },
+          "after_links": {
+            "별표서식PDF파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=171622633"
+            ],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=171622629"
+            ]
+          },
+          "detail_level": "OFFICIAL_APPENDIX"
+        },
+        {
+          "change_type": "EFFECTIVE_VERSION_CHANGED",
+          "legacy_id": "2100000261918",
+          "source_key": "admrul:97304",
+          "law_name": "수중레저 안전관리규정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "location": {},
+          "before_version": {
+            "source_key": "admrul:71484",
+            "version": "2100000261918",
+            "effective_date": "2025-07-17",
+            "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185"
+          },
+          "after_version": {
+            "source_key": "admrul:97304",
+            "version": "2100000279760",
+            "effective_date": "2026-05-22",
+            "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1"
+          },
+          "before": "HISTORICAL",
+          "after": "CURRENT"
+        },
+        {
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "legacy_id": "2100000261918",
+          "source_key": "admrul:97304",
+          "law_name": "수중레저 안전관리규정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "location": {
+            "field": "담당부서기관명"
+          },
+          "before_version": {
+            "source_key": "admrul:71484",
+            "version": "2100000261918",
+            "effective_date": "2025-07-17",
+            "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185"
+          },
+          "after_version": {
+            "source_key": "admrul:97304",
+            "version": "2100000279760",
+            "effective_date": "2026-05-22",
+            "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1"
+          },
+          "before": "해양수산부(해양레저관광과)",
+          "after": "해양경찰청(수상레저과)"
+        },
+        {
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "legacy_id": "2100000261918",
+          "source_key": "admrul:97304",
+          "law_name": "수중레저 안전관리규정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "location": {
+            "field": "담당부서기관코드"
+          },
+          "before_version": {
+            "source_key": "admrul:71484",
+            "version": "2100000261918",
+            "effective_date": "2025-07-17",
+            "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185"
+          },
+          "after_version": {
+            "source_key": "admrul:97304",
+            "version": "2100000279760",
+            "effective_date": "2026-05-22",
+            "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1"
+          },
+          "before": "1192569",
+          "after": "1532583"
+        },
+        {
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "legacy_id": "2100000261918",
+          "source_key": "admrul:97304",
+          "law_name": "수중레저 안전관리규정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "location": {
+            "field": "담당자명"
+          },
+          "before_version": {
+            "source_key": "admrul:71484",
+            "version": "2100000261918",
+            "effective_date": "2025-07-17",
+            "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185"
+          },
+          "after_version": {
+            "source_key": "admrul:97304",
+            "version": "2100000279760",
+            "effective_date": "2026-05-22",
+            "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1"
+          },
+          "before": "박은혜",
+          "after": "정지현"
+        },
+        {
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "legacy_id": "2100000261918",
+          "source_key": "admrul:97304",
+          "law_name": "수중레저 안전관리규정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "location": {
+            "field": "발령번호"
+          },
+          "before_version": {
+            "source_key": "admrul:71484",
+            "version": "2100000261918",
+            "effective_date": "2025-07-17",
+            "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185"
+          },
+          "after_version": {
+            "source_key": "admrul:97304",
+            "version": "2100000279760",
+            "effective_date": "2026-05-22",
+            "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1"
+          },
+          "before": "2025-123",
+          "after": "2026-6"
+        },
+        {
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "legacy_id": "2100000261918",
+          "source_key": "admrul:97304",
+          "law_name": "수중레저 안전관리규정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "location": {
+            "field": "발령일자"
+          },
+          "before_version": {
+            "source_key": "admrul:71484",
+            "version": "2100000261918",
+            "effective_date": "2025-07-17",
+            "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185"
+          },
+          "after_version": {
+            "source_key": "admrul:97304",
+            "version": "2100000279760",
+            "effective_date": "2026-05-22",
+            "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1"
+          },
+          "before": "20250717",
+          "after": "20260522"
+        },
+        {
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "legacy_id": "2100000261918",
+          "source_key": "admrul:97304",
+          "law_name": "수중레저 안전관리규정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "location": {
+            "field": "상위부처명"
+          },
+          "before_version": {
+            "source_key": "admrul:71484",
+            "version": "2100000261918",
+            "effective_date": "2025-07-17",
+            "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185"
+          },
+          "after_version": {
+            "source_key": "admrul:97304",
+            "version": "2100000279760",
+            "effective_date": "2026-05-22",
+            "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1"
+          },
+          "before": "해양수산부",
+          "after": "해양경찰청"
+        },
+        {
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "legacy_id": "2100000261918",
+          "source_key": "admrul:97304",
+          "law_name": "수중레저 안전관리규정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "location": {
+            "field": "소관부처명"
+          },
+          "before_version": {
+            "source_key": "admrul:71484",
+            "version": "2100000261918",
+            "effective_date": "2025-07-17",
+            "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185"
+          },
+          "after_version": {
+            "source_key": "admrul:97304",
+            "version": "2100000279760",
+            "effective_date": "2026-05-22",
+            "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1"
+          },
+          "before": "해양수산부",
+          "after": "해양경찰청"
+        },
+        {
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "legacy_id": "2100000261918",
+          "source_key": "admrul:97304",
+          "law_name": "수중레저 안전관리규정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "location": {
+            "field": "소관부처코드"
+          },
+          "before_version": {
+            "source_key": "admrul:71484",
+            "version": "2100000261918",
+            "effective_date": "2025-07-17",
+            "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185"
+          },
+          "after_version": {
+            "source_key": "admrul:97304",
+            "version": "2100000279760",
+            "effective_date": "2026-05-22",
+            "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1"
+          },
+          "before": "1192000",
+          "after": "1532000"
+        },
+        {
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "legacy_id": "2100000261918",
+          "source_key": "admrul:97304",
+          "law_name": "수중레저 안전관리규정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "location": {
+            "field": "전화번호"
+          },
+          "before_version": {
+            "source_key": "admrul:71484",
+            "version": "2100000261918",
+            "effective_date": "2025-07-17",
+            "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185"
+          },
+          "after_version": {
+            "source_key": "admrul:97304",
+            "version": "2100000279760",
+            "effective_date": "2026-05-22",
+            "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1"
+          },
+          "before": "051-773-5256,6186",
+          "after": "032-835-2551"
+        },
+        {
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "legacy_id": "2100000261918",
+          "source_key": "admrul:97304",
+          "law_name": "수중레저 안전관리규정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "location": {
+            "field": "제개정구분명"
+          },
+          "before_version": {
+            "source_key": "admrul:71484",
+            "version": "2100000261918",
+            "effective_date": "2025-07-17",
+            "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185"
+          },
+          "after_version": {
+            "source_key": "admrul:97304",
+            "version": "2100000279760",
+            "effective_date": "2026-05-22",
+            "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1"
+          },
+          "before": "일부개정",
+          "after": "제정"
+        },
+        {
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "legacy_id": "2100000261918",
+          "source_key": "admrul:97304",
+          "law_name": "수중레저 안전관리규정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "location": {
+            "field": "제개정구분코드"
+          },
+          "before_version": {
+            "source_key": "admrul:71484",
+            "version": "2100000261918",
+            "effective_date": "2025-07-17",
+            "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185"
+          },
+          "after_version": {
+            "source_key": "admrul:97304",
+            "version": "2100000279760",
+            "effective_date": "2026-05-22",
+            "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1"
+          },
+          "before": "200403",
+          "after": "200401"
+        },
+        {
+          "change_type": "TRANSITION_RULE_CHANGED",
+          "legacy_id": "2100000261918",
+          "source_key": "admrul:97304",
+          "law_name": "수중레저 안전관리규정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "location": {
+            "field": "transitions"
+          },
+          "before_version": {
+            "source_key": "admrul:71484",
+            "version": "2100000261918",
+            "effective_date": "2025-07-17",
+            "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185"
+          },
+          "after_version": {
+            "source_key": "admrul:97304",
+            "version": "2100000279760",
+            "effective_date": "2026-05-22",
+            "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1"
+          },
+          "before": {
+            "sha256": "bad4bd5815354725ae8ce323bb8433030b1a20fcf1cbfc6094f890d75d20ccc6"
+          },
+          "after": {
+            "sha256": "7799cf3862a65a4d988f7bcf6bf1aa44f9a0142072f8fe8c69b5a08137184a86"
+          }
+        },
+        {
+          "change_type": "ATTACHMENT_REFERENCES_CHANGED",
+          "legacy_id": "2100000261918",
+          "source_key": "admrul:97304",
+          "law_name": "수중레저 안전관리규정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "location": {
+            "field": "other_attachments"
+          },
+          "before_version": {
+            "source_key": "admrul:71484",
+            "version": "2100000261918",
+            "effective_date": "2025-07-17",
+            "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185"
+          },
+          "after_version": {
+            "source_key": "admrul:97304",
+            "version": "2100000279760",
+            "effective_date": "2026-05-22",
+            "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1"
+          },
+          "before": {
+            "sha256": "23f215bb87be8aa3e51ef99e1c14dc94481eb42a2c576d1481b343681b5c8a33"
+          },
+          "after": {
+            "sha256": "4aada5f2975856a7660ab343cc90b87b23a618a654c42cc37fb4803d58d306a9"
+          }
+        },
+        {
+          "change_type": "ARTICLE_CHANGED",
+          "legacy_id": "2100000261918",
+          "source_key": "admrul:97304",
+          "law_name": "수중레저 안전관리규정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "location": {
+            "path": [
+              "article",
+              "1"
+            ]
+          },
+          "before_version": {
+            "source_key": "admrul:71484",
+            "version": "2100000261918",
+            "effective_date": "2025-07-17",
+            "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185"
+          },
+          "after_version": {
+            "source_key": "admrul:97304",
+            "version": "2100000279760",
+            "effective_date": "2026-05-22",
+            "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1"
+          },
+          "before": {
+            "sha256": "bb73dc276d066ae2b98b0d138888c0e09a1eb582d55091fe85717c89adb43716"
+          },
+          "after": {
+            "sha256": "4ffa6f2bb8bf68aa349a004556d9867eacbbba97081fe21ed5715dda4ad337aa"
+          }
+        },
+        {
+          "change_type": "ARTICLE_CHANGED",
+          "legacy_id": "2100000261918",
+          "source_key": "admrul:97304",
+          "law_name": "수중레저 안전관리규정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "location": {
+            "path": [
+              "article",
+              "10"
+            ]
+          },
+          "before_version": {
+            "source_key": "admrul:71484",
+            "version": "2100000261918",
+            "effective_date": "2025-07-17",
+            "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185"
+          },
+          "after_version": {
+            "source_key": "admrul:97304",
+            "version": "2100000279760",
+            "effective_date": "2026-05-22",
+            "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1"
+          },
+          "before": {
+            "sha256": "9328fec29c603fba94782dca244193807a89817f3ffbaa0132bbcd747ae3117f"
+          },
+          "after": {
+            "sha256": "5cd1f3698519b0e1b1622c5d7081e4b854e540703b1287bbf3119b37f78e9e7f"
+          }
+        },
+        {
+          "change_type": "ARTICLE_CHANGED",
+          "legacy_id": "2100000261918",
+          "source_key": "admrul:97304",
+          "law_name": "수중레저 안전관리규정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "location": {
+            "path": [
+              "article",
+              "11"
+            ]
+          },
+          "before_version": {
+            "source_key": "admrul:71484",
+            "version": "2100000261918",
+            "effective_date": "2025-07-17",
+            "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185"
+          },
+          "after_version": {
+            "source_key": "admrul:97304",
+            "version": "2100000279760",
+            "effective_date": "2026-05-22",
+            "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1"
+          },
+          "before": {
+            "sha256": "16cfbf73b66cadbeea726effa46791c00bdc77bd7fd0ca59f0d8c23b3a23cb66"
+          },
+          "after": {
+            "sha256": "e04eda2d200b2a8f6f6a5c5bbc27faefd3b17efde9387b3d8b8b1653df62d4b8"
+          }
+        },
+        {
+          "change_type": "ARTICLE_CHANGED",
+          "legacy_id": "2100000261918",
+          "source_key": "admrul:97304",
+          "law_name": "수중레저 안전관리규정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "location": {
+            "path": [
+              "article",
+              "2"
+            ]
+          },
+          "before_version": {
+            "source_key": "admrul:71484",
+            "version": "2100000261918",
+            "effective_date": "2025-07-17",
+            "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185"
+          },
+          "after_version": {
+            "source_key": "admrul:97304",
+            "version": "2100000279760",
+            "effective_date": "2026-05-22",
+            "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1"
+          },
+          "before": {
+            "sha256": "16a38a4c91f9af5c2715dba041d20a60727c3bff4e25535c6ad2175ec448e7d1"
+          },
+          "after": {
+            "sha256": "8f37816f818dbfcf0307251783bd954b2ef3cb66e6ece43d831b6718611a09b0"
+          }
+        },
+        {
+          "change_type": "ARTICLE_CHANGED",
+          "legacy_id": "2100000261918",
+          "source_key": "admrul:97304",
+          "law_name": "수중레저 안전관리규정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "location": {
+            "path": [
+              "article",
+              "3"
+            ]
+          },
+          "before_version": {
+            "source_key": "admrul:71484",
+            "version": "2100000261918",
+            "effective_date": "2025-07-17",
+            "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185"
+          },
+          "after_version": {
+            "source_key": "admrul:97304",
+            "version": "2100000279760",
+            "effective_date": "2026-05-22",
+            "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1"
+          },
+          "before": {
+            "sha256": "4bcdfeba8a5418ee6449f8dbbcebc85674c596db9de0bbd2b683978c8ab9bf3d"
+          },
+          "after": {
+            "sha256": "037fc52d549f5389d5b1987451e5a32eb2dd6a354952175f30ba0f30b9a22f64"
+          }
+        },
+        {
+          "change_type": "ARTICLE_CHANGED",
+          "legacy_id": "2100000261918",
+          "source_key": "admrul:97304",
+          "law_name": "수중레저 안전관리규정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "location": {
+            "path": [
+              "article",
+              "4"
+            ]
+          },
+          "before_version": {
+            "source_key": "admrul:71484",
+            "version": "2100000261918",
+            "effective_date": "2025-07-17",
+            "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185"
+          },
+          "after_version": {
+            "source_key": "admrul:97304",
+            "version": "2100000279760",
+            "effective_date": "2026-05-22",
+            "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1"
+          },
+          "before": {
+            "sha256": "96ac8bb9bb9cc11cfb8a6eafe2df387458b0d412870be0a4c3ac5bdcddd97eb8"
+          },
+          "after": {
+            "sha256": "670bb7ea152347582d390840f6f27542359e876cdddf787c77ee0eb5fb2b4f05"
+          }
+        },
+        {
+          "change_type": "ARTICLE_CHANGED",
+          "legacy_id": "2100000261918",
+          "source_key": "admrul:97304",
+          "law_name": "수중레저 안전관리규정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "location": {
+            "path": [
+              "article",
+              "5"
+            ]
+          },
+          "before_version": {
+            "source_key": "admrul:71484",
+            "version": "2100000261918",
+            "effective_date": "2025-07-17",
+            "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185"
+          },
+          "after_version": {
+            "source_key": "admrul:97304",
+            "version": "2100000279760",
+            "effective_date": "2026-05-22",
+            "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1"
+          },
+          "before": {
+            "sha256": "14c147bfe8e33c1ae4c7f3920440c171b16318a9a431d6cc9f1a75c9b40bce0d"
+          },
+          "after": {
+            "sha256": "da0e45dec854b7b252b24105925dd251b795084fb9f08883962ceef6bf1b2788"
+          }
+        },
+        {
+          "change_type": "ARTICLE_CHANGED",
+          "legacy_id": "2100000261918",
+          "source_key": "admrul:97304",
+          "law_name": "수중레저 안전관리규정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "location": {
+            "path": [
+              "article",
+              "6"
+            ]
+          },
+          "before_version": {
+            "source_key": "admrul:71484",
+            "version": "2100000261918",
+            "effective_date": "2025-07-17",
+            "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185"
+          },
+          "after_version": {
+            "source_key": "admrul:97304",
+            "version": "2100000279760",
+            "effective_date": "2026-05-22",
+            "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1"
+          },
+          "before": {
+            "sha256": "bdf80e05e10713c7780b2d6a6aafbe6304154025a4135a3e1ca50eda1459ab17"
+          },
+          "after": {
+            "sha256": "a9cd722582a256ff6c3cabb0fa36128a283419639d7837ef4e4df9c92810bb50"
+          }
+        },
+        {
+          "change_type": "ARTICLE_CHANGED",
+          "legacy_id": "2100000261918",
+          "source_key": "admrul:97304",
+          "law_name": "수중레저 안전관리규정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "location": {
+            "path": [
+              "article",
+              "7"
+            ]
+          },
+          "before_version": {
+            "source_key": "admrul:71484",
+            "version": "2100000261918",
+            "effective_date": "2025-07-17",
+            "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185"
+          },
+          "after_version": {
+            "source_key": "admrul:97304",
+            "version": "2100000279760",
+            "effective_date": "2026-05-22",
+            "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1"
+          },
+          "before": {
+            "sha256": "79db716915904e3b128c5ca08ad5a2853b0baad6d3b784e3236b610173918e6e"
+          },
+          "after": {
+            "sha256": "32597d622b7cc8a3c8ae9df14cbe80556936a29e2052b5a33e1e6fb007d5d353"
+          }
+        },
+        {
+          "change_type": "ARTICLE_CHANGED",
+          "legacy_id": "2100000261918",
+          "source_key": "admrul:97304",
+          "law_name": "수중레저 안전관리규정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "location": {
+            "path": [
+              "article",
+              "8"
+            ]
+          },
+          "before_version": {
+            "source_key": "admrul:71484",
+            "version": "2100000261918",
+            "effective_date": "2025-07-17",
+            "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185"
+          },
+          "after_version": {
+            "source_key": "admrul:97304",
+            "version": "2100000279760",
+            "effective_date": "2026-05-22",
+            "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1"
+          },
+          "before": {
+            "sha256": "aa8846362dba8809c000c37d3c3180541221912d9c5ea2657079c0cd479d1a08"
+          },
+          "after": {
+            "sha256": "2c62acfccf68a8a23ad6717da8936f1d2d067064271650c5bcea15ee3519712f"
+          }
+        },
+        {
+          "change_type": "ARTICLE_CHANGED",
+          "legacy_id": "2100000261918",
+          "source_key": "admrul:97304",
+          "law_name": "수중레저 안전관리규정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "location": {
+            "path": [
+              "article",
+              "9"
+            ]
+          },
+          "before_version": {
+            "source_key": "admrul:71484",
+            "version": "2100000261918",
+            "effective_date": "2025-07-17",
+            "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185"
+          },
+          "after_version": {
+            "source_key": "admrul:97304",
+            "version": "2100000279760",
+            "effective_date": "2026-05-22",
+            "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1"
+          },
+          "before": {
+            "sha256": "d7e8d9015d50113a0b4088d8752effd37403d5ba2682ab4b12b4261d97cdfd79"
+          },
+          "after": {
+            "sha256": "40d7b99f4f989f9c643f5fc73db960a3bc28fc3a08c65cdca5372c62ac04f068"
+          }
+        },
+        {
+          "change_type": "APPENDIX_CHANGED",
+          "legacy_id": "2100000261918",
+          "source_key": "admrul:97304",
+          "law_name": "수중레저 안전관리규정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "location": {
+            "kind": "별지",
+            "appendix_key": "000100"
+          },
+          "before_version": {
+            "source_key": "admrul:71484",
+            "version": "2100000261918",
+            "effective_date": "2025-07-17",
+            "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185"
+          },
+          "after_version": {
+            "source_key": "admrul:97304",
+            "version": "2100000279760",
+            "effective_date": "2026-05-22",
+            "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1"
+          },
+          "before": {
+            "sha256": "3b64801ec6074f7cb69d2cf7755e5be9e2082064b7f6b09300b0de502c74c872"
+          },
+          "after": {
+            "sha256": "dbf05b5eec9b5db8bbc35e9119246047e213fa22e6647a329bafde0a7eb369fa"
+          },
+          "before_title": "수중레저장비·기구 및 시설물 점검표",
+          "after_title": "수중레저장비ㆍ기구 및 시설물 점검표 (제2조제2항 관련)",
+          "before_links": {
+            "별표서식PDF파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=154573619"
+            ],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=154573575"
+            ]
+          },
+          "after_links": {
+            "별표서식PDF파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=164514259"
+            ],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=164514255"
+            ]
+          },
+          "detail_level": "OFFICIAL_APPENDIX"
+        },
+        {
+          "change_type": "APPENDIX_CHANGED",
+          "legacy_id": "2100000261918",
+          "source_key": "admrul:97304",
+          "law_name": "수중레저 안전관리규정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "location": {
+            "kind": "별지",
+            "appendix_key": "000200"
+          },
+          "before_version": {
+            "source_key": "admrul:71484",
+            "version": "2100000261918",
+            "effective_date": "2025-07-17",
+            "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185"
+          },
+          "after_version": {
+            "source_key": "admrul:97304",
+            "version": "2100000279760",
+            "effective_date": "2026-05-22",
+            "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1"
+          },
+          "before": {
+            "sha256": "6d2491287e26fe12d92db3484e2dee90b4f29a43d303dae376d59fc41da8629a"
+          },
+          "after": {
+            "sha256": "a11526fc0e3433e78ae299efad21062269accfb7513f29bcfb4b4c1c2d406230"
+          },
+          "before_title": "수중레저장비 대여확인서",
+          "after_title": "수중레저장비 대여 확인서 (제3조제2항 관련)",
+          "before_links": {
+            "별표서식PDF파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=154573625"
+            ],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=154573621"
+            ]
+          },
+          "after_links": {
+            "별표서식PDF파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=164514265"
+            ],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=164514261"
+            ]
+          },
+          "detail_level": "OFFICIAL_APPENDIX"
+        },
+        {
+          "change_type": "APPENDIX_CHANGED",
+          "legacy_id": "2100000261918",
+          "source_key": "admrul:97304",
+          "law_name": "수중레저 안전관리규정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "location": {
+            "kind": "별지",
+            "appendix_key": "000300"
+          },
+          "before_version": {
+            "source_key": "admrul:71484",
+            "version": "2100000261918",
+            "effective_date": "2025-07-17",
+            "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185"
+          },
+          "after_version": {
+            "source_key": "admrul:97304",
+            "version": "2100000279760",
+            "effective_date": "2026-05-22",
+            "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1"
+          },
+          "before": {
+            "sha256": "bb3e1bca53c6f37ffaca74c481ebdfed93d849867cf38e8dc4282815a8a069e8"
+          },
+          "after": {
+            "sha256": "d46456d01706d91f72275183175e67dd882ac9c4b417fc4811f78ee2b48e593d"
+          },
+          "before_title": "수중레저 교육 이수증",
+          "after_title": "수중레저교육 이수증 (제8조 관련)",
+          "before_links": {
+            "별표서식PDF파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=154573631"
+            ],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=154573627"
+            ]
+          },
+          "after_links": {
+            "별표서식PDF파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=164514271"
+            ],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=164514267"
+            ]
+          },
+          "detail_level": "OFFICIAL_APPENDIX"
+        },
+        {
+          "change_type": "APPENDIX_CHANGED",
+          "legacy_id": "2100000261918",
+          "source_key": "admrul:97304",
+          "law_name": "수중레저 안전관리규정",
+          "official_url": "https://www.law.go.kr/행정규칙/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95",
+          "location": {
+            "kind": "별표",
+            "appendix_key": "000100"
+          },
+          "before_version": {
+            "source_key": "admrul:71484",
+            "version": "2100000261918",
+            "effective_date": "2025-07-17",
+            "normalized_source_sha256": "a7c3b50b0a2ab7e2c1218f4bf7e17c79de3f6bf9be4c0a34c246485d08579185"
+          },
+          "after_version": {
+            "source_key": "admrul:97304",
+            "version": "2100000279760",
+            "effective_date": "2026-05-22",
+            "normalized_source_sha256": "c75a88ed8f7782f673962307375b668c9df3ac948e669e42a84b0fbbe51d08a1"
+          },
+          "before": {
+            "sha256": "5514066a761a61d5029bca6382cdeeb36054eda2f3010df14eb81801e87cf46c"
+          },
+          "after": {
+            "sha256": "70c1a298c18eac8411ce234a7fbd65f4054ea27f6fd2a64dbfa85dea8348e6dd"
+          },
+          "before_title": " 수중레저활동구역 표시기 (제9조제1항 관련)",
+          "after_title": "수중레저활동구역 표시기 (제9조제1항 관련)",
+          "before_links": {
+            "별표서식PDF파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=154573573"
+            ],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=154573569"
+            ]
+          },
+          "after_links": {
+            "별표서식PDF파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=164514277"
+            ],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=164514273"
+            ]
+          },
+          "detail_level": "OFFICIAL_APPENDIX"
+        }
+      ],
+      "before_git_commit": "a13c72269987309474b556c9b3870568519c5a9f",
+      "after_worktree_branch": "codex/law-source-v2-stage1"
+    }
+  ],
+  "verification_date_kst": "2026-12-10",
+  "attachment_recheck": {
+    "scope": "STAGE5_OFFICIAL_URL_SAMPLE",
+    "checked": 20,
+    "confirmed": 20,
+    "events": [],
+    "observations": [
+      {
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=158938455",
+        "before": {
+          "status": "COLLECTED",
+          "sha256": "3c1c60ab96f03f93c308ba878a9fa2e50cb036da3ee7e65c41e170ee01241cce",
+          "bytes": 155789
+        },
+        "after": {
+          "status": "COLLECTED",
+          "sha256": "3c1c60ab96f03f93c308ba878a9fa2e50cb036da3ee7e65c41e170ee01241cce",
+          "bytes": 155789
+        }
+      },
+      {
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=158938453",
+        "before": {
+          "status": "COLLECTED",
+          "sha256": "0969cec4f8f1893f4815d9b955f49fa49dbebee020b6381d1940a7d438ebef2f",
+          "bytes": 65536
+        },
+        "after": {
+          "status": "COLLECTED",
+          "sha256": "0969cec4f8f1893f4815d9b955f49fa49dbebee020b6381d1940a7d438ebef2f",
+          "bytes": 65536
+        }
+      },
+      {
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335363",
+        "before": {
+          "status": "COLLECTED",
+          "sha256": "c42cab4297e3abe70b49fa2b90dced113a46f557f35dcf2ed3a75eb54a03cf3f",
+          "bytes": 133478
+        },
+        "after": {
+          "status": "COLLECTED",
+          "sha256": "c42cab4297e3abe70b49fa2b90dced113a46f557f35dcf2ed3a75eb54a03cf3f",
+          "bytes": 133478
+        }
+      },
+      {
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335361",
+        "before": {
+          "status": "COLLECTED",
+          "sha256": "8f55bb6920db3df00a7c9dc52ca8fb3ffa3f0ca2edddc6e2a3dce0ba0adab380",
+          "bytes": 62976
+        },
+        "after": {
+          "status": "COLLECTED",
+          "sha256": "8f55bb6920db3df00a7c9dc52ca8fb3ffa3f0ca2edddc6e2a3dce0ba0adab380",
+          "bytes": 62976
+        }
+      },
+      {
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335243",
+        "before": {
+          "status": "COLLECTED",
+          "sha256": "71b57feb6406403914c29ebf409747848c76652d964fcce87d456c09517a0806",
+          "bytes": 369872
+        },
+        "after": {
+          "status": "COLLECTED",
+          "sha256": "71b57feb6406403914c29ebf409747848c76652d964fcce87d456c09517a0806",
+          "bytes": 369872
+        }
+      },
+      {
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335241",
+        "before": {
+          "status": "COLLECTED",
+          "sha256": "c92655a8a214d906643f688e5e7a42974484cee23a828739c042ae90799d9cfb",
+          "bytes": 463872
+        },
+        "after": {
+          "status": "COLLECTED",
+          "sha256": "c92655a8a214d906643f688e5e7a42974484cee23a828739c042ae90799d9cfb",
+          "bytes": 463872
+        }
+      },
+      {
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159218609",
+        "before": {
+          "status": "COLLECTED",
+          "sha256": "441a8dc02847346fe8793830a559cfa99bc6ceab8c89f4061a617e8bb18b3740",
+          "bytes": 160344
+        },
+        "after": {
+          "status": "COLLECTED",
+          "sha256": "441a8dc02847346fe8793830a559cfa99bc6ceab8c89f4061a617e8bb18b3740",
+          "bytes": 160344
+        }
+      },
+      {
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159218607",
+        "before": {
+          "status": "COLLECTED",
+          "sha256": "f843227694d52d69c5cd1f527c987b2c2313913a334ad8f56d0d52d0e3cc0592",
+          "bytes": 67072
+        },
+        "after": {
+          "status": "COLLECTED",
+          "sha256": "f843227694d52d69c5cd1f527c987b2c2313913a334ad8f56d0d52d0e3cc0592",
+          "bytes": 67072
+        }
+      },
+      {
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059791",
+        "before": {
+          "status": "COLLECTED",
+          "sha256": "78dc7b07ecdf1d72b5c31c83611a5c2b2fc8a79a49ca1b66c5dfd957e2853360",
+          "bytes": 168035
+        },
+        "after": {
+          "status": "COLLECTED",
+          "sha256": "78dc7b07ecdf1d72b5c31c83611a5c2b2fc8a79a49ca1b66c5dfd957e2853360",
+          "bytes": 168035
+        }
+      },
+      {
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059789",
+        "before": {
+          "status": "COLLECTED",
+          "sha256": "1d2b6f24e21c007aabba2079068e4848e85c11802ddffa90371c100fabc7ff66",
+          "bytes": 180224
+        },
+        "after": {
+          "status": "COLLECTED",
+          "sha256": "1d2b6f24e21c007aabba2079068e4848e85c11802ddffa90371c100fabc7ff66",
+          "bytes": 180224
+        }
+      },
+      {
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059807",
+        "before": {
+          "status": "COLLECTED",
+          "sha256": "aaf38503f48f86f328a53d94072283c25431f1dc5449edf456d00d84c3422b4b",
+          "bytes": 320075
+        },
+        "after": {
+          "status": "COLLECTED",
+          "sha256": "aaf38503f48f86f328a53d94072283c25431f1dc5449edf456d00d84c3422b4b",
+          "bytes": 320075
+        }
+      },
+      {
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059805",
+        "before": {
+          "status": "COLLECTED",
+          "sha256": "1d004387d2c8b690820e953adf4abc3eb690e1cccab96950afed5395a860064a",
+          "bytes": 672256
+        },
+        "after": {
+          "status": "COLLECTED",
+          "sha256": "1d004387d2c8b690820e953adf4abc3eb690e1cccab96950afed5395a860064a",
+          "bytes": 672256
+        }
+      },
+      {
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569083",
+        "before": {
+          "status": "COLLECTED",
+          "sha256": "a0b7f0af8f465ec2f9d225eb19e9b0b50ddc781e9578c0f834b2f503e6030ae6",
+          "bytes": 111232
+        },
+        "after": {
+          "status": "COLLECTED",
+          "sha256": "a0b7f0af8f465ec2f9d225eb19e9b0b50ddc781e9578c0f834b2f503e6030ae6",
+          "bytes": 111232
+        }
+      },
+      {
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569081",
+        "before": {
+          "status": "COLLECTED",
+          "sha256": "7890ddcad8cc6a42c957d6bb3c883ba73a150041891c7e78cadc79e791b1227b",
+          "bytes": 57856
+        },
+        "after": {
+          "status": "COLLECTED",
+          "sha256": "7890ddcad8cc6a42c957d6bb3c883ba73a150041891c7e78cadc79e791b1227b",
+          "bytes": 57856
+        }
+      },
+      {
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152212337",
+        "before": {
+          "status": "COLLECTED",
+          "sha256": "d158bde4476859bdf57cc5e1039c7148f753ed0018f71650bc437b358ad63ee4",
+          "bytes": 89948
+        },
+        "after": {
+          "status": "COLLECTED",
+          "sha256": "d158bde4476859bdf57cc5e1039c7148f753ed0018f71650bc437b358ad63ee4",
+          "bytes": 89948
+        }
+      },
+      {
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152212335",
+        "before": {
+          "status": "COLLECTED",
+          "sha256": "34ff42b1d46b4bd9bc55e9b9e3c7e7f6cfe4f1f7e2a2eec4586fa3563c5de685",
+          "bytes": 54272
+        },
+        "after": {
+          "status": "COLLECTED",
+          "sha256": "34ff42b1d46b4bd9bc55e9b9e3c7e7f6cfe4f1f7e2a2eec4586fa3563c5de685",
+          "bytes": 54272
+        }
+      },
+      {
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169573799",
+        "before": {
+          "status": "COLLECTED",
+          "sha256": "60e08086ca271fb70e64b3937373b1e18c8a9fb681a81c0524808bd8da5b7fd3",
+          "bytes": 126775
+        },
+        "after": {
+          "status": "COLLECTED",
+          "sha256": "60e08086ca271fb70e64b3937373b1e18c8a9fb681a81c0524808bd8da5b7fd3",
+          "bytes": 126775
+        }
+      },
+      {
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169573797",
+        "before": {
+          "status": "COLLECTED",
+          "sha256": "25dd479487180796dab2aa3f8ff93ae67f6bc4dd38831b768e6d1d47c98770bb",
+          "bytes": 116224
+        },
+        "after": {
+          "status": "COLLECTED",
+          "sha256": "25dd479487180796dab2aa3f8ff93ae67f6bc4dd38831b768e6d1d47c98770bb",
+          "bytes": 116224
+        }
+      },
+      {
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=153594863",
+        "before": {
+          "status": "COLLECTED",
+          "sha256": "96d5bd9311a239087ed4dc166278acd1407ce0dfbef4f119910f21067ff8037c",
+          "bytes": 314253
+        },
+        "after": {
+          "status": "COLLECTED",
+          "sha256": "96d5bd9311a239087ed4dc166278acd1407ce0dfbef4f119910f21067ff8037c",
+          "bytes": 314253
+        }
+      },
+      {
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=153594853",
+        "before": {
+          "status": "COLLECTED",
+          "sha256": "9789ec72e52a9057b8a2944bd21acc07d6eb46ab20e30b9abe4728b8d5a0d239",
+          "bytes": 900497
+        },
+        "after": {
+          "status": "COLLECTED",
+          "sha256": "9789ec72e52a9057b8a2944bd21acc07d6eb46ab20e30b9abe4728b8d5a0d239",
+          "bytes": 900497
+        }
+      }
+    ]
+  },
+  "controlled_fixtures": {
+    "scope": "TEST_DATA_ONLY",
+    "tests_run": 13,
+    "failures": 0,
+    "errors": 0,
+    "fixtures": {
+      "test_appendix_add_remove_move_and_notes": [
+        {
+          "change_type": "APPENDIX_MOVED",
+          "legacy_id": "test-law",
+          "source_key": "law:004026",
+          "law_name": "검증 표본",
+          "official_url": "https://www.law.go.kr/법령/%EA%B2%80%EC%A6%9D%20%ED%91%9C%EB%B3%B8",
+          "location": {
+            "kind": "별표",
+            "from": "000100E",
+            "to": "000400E"
+          },
+          "before_version": {
+            "source_key": "law:004026",
+            "version": "0040262025121635916",
+            "effective_date": "2025-12-21",
+            "normalized_source_sha256": "68f338b9ac1bfc515eeb90f45cf7ba671486741f6f776c05c1221fa03a0ed3f6"
+          },
+          "after_version": {
+            "source_key": "law:004026",
+            "version": "0040262025121635916",
+            "effective_date": "2025-12-21",
+            "normalized_source_sha256": "d12bb043298ac8650b49b9e68faad1866e744379a75d61f01b265fc68d29f894"
+          },
+          "before": {
+            "sha256": "321893f1ff5116d5b19883fa5b800357a472ec43ebfe3ef1f4ea61fa279610d8"
+          },
+          "after": {
+            "sha256": "321893f1ff5116d5b19883fa5b800357a472ec43ebfe3ef1f4ea61fa279610d8"
+          },
+          "match": "IDENTICAL_CONTENT_AND_OFFICIAL_LINKS"
+        },
+        {
+          "change_type": "APPENDIX_REMOVED",
+          "legacy_id": "test-law",
+          "source_key": "law:004026",
+          "law_name": "검증 표본",
+          "official_url": "https://www.law.go.kr/법령/%EA%B2%80%EC%A6%9D%20%ED%91%9C%EB%B3%B8",
+          "location": {
+            "kind": "별표",
+            "appendix_key": "000200E"
+          },
+          "before_version": {
+            "source_key": "law:004026",
+            "version": "0040262025121635916",
+            "effective_date": "2025-12-21",
+            "normalized_source_sha256": "68f338b9ac1bfc515eeb90f45cf7ba671486741f6f776c05c1221fa03a0ed3f6"
+          },
+          "after_version": {
+            "source_key": "law:004026",
+            "version": "0040262025121635916",
+            "effective_date": "2025-12-21",
+            "normalized_source_sha256": "d12bb043298ac8650b49b9e68faad1866e744379a75d61f01b265fc68d29f894"
+          },
+          "before": {
+            "sha256": "62dde8debfb837ede23969b14a1477c1e4fb0a1eee17d7701f42025f565c7302"
+          },
+          "after": null,
+          "before_title": "삭제",
+          "after_title": null,
+          "before_links": {
+            "별표서식PDF파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=152212337"
+            ],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": []
+          },
+          "after_links": null,
+          "detail_level": "OFFICIAL_APPENDIX"
+        },
+        {
+          "change_type": "APPENDIX_CHANGED",
+          "legacy_id": "test-law",
+          "source_key": "law:004026",
+          "law_name": "검증 표본",
+          "official_url": "https://www.law.go.kr/법령/%EA%B2%80%EC%A6%9D%20%ED%91%9C%EB%B3%B8",
+          "location": {
+            "kind": "별표",
+            "appendix_key": "000300E"
+          },
+          "before_version": {
+            "source_key": "law:004026",
+            "version": "0040262025121635916",
+            "effective_date": "2025-12-21",
+            "normalized_source_sha256": "68f338b9ac1bfc515eeb90f45cf7ba671486741f6f776c05c1221fa03a0ed3f6"
+          },
+          "after_version": {
+            "source_key": "law:004026",
+            "version": "0040262025121635916",
+            "effective_date": "2025-12-21",
+            "normalized_source_sha256": "d12bb043298ac8650b49b9e68faad1866e744379a75d61f01b265fc68d29f894"
+          },
+          "before": {
+            "sha256": "ee73748ff6825fcd141a8de8d1267071d885fd1172224d5bdc9915291b34c7ab"
+          },
+          "after": {
+            "sha256": "ddb5af34c87b4e7f6df10f0323c70351855fd84b8f133d8a381c3b7e0effbb25"
+          },
+          "before_title": "비고 변경",
+          "after_title": "비고 변경",
+          "before_links": {
+            "별표서식PDF파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=152212337"
+            ],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": []
+          },
+          "after_links": {
+            "별표서식PDF파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=152212337"
+            ],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": []
+          },
+          "detail_level": "OFFICIAL_APPENDIX"
+        },
+        {
+          "change_type": "APPENDIX_ADDED",
+          "legacy_id": "test-law",
+          "source_key": "law:004026",
+          "law_name": "검증 표본",
+          "official_url": "https://www.law.go.kr/법령/%EA%B2%80%EC%A6%9D%20%ED%91%9C%EB%B3%B8",
+          "location": {
+            "kind": "별표",
+            "appendix_key": "000500E"
+          },
+          "before_version": {
+            "source_key": "law:004026",
+            "version": "0040262025121635916",
+            "effective_date": "2025-12-21",
+            "normalized_source_sha256": "68f338b9ac1bfc515eeb90f45cf7ba671486741f6f776c05c1221fa03a0ed3f6"
+          },
+          "after_version": {
+            "source_key": "law:004026",
+            "version": "0040262025121635916",
+            "effective_date": "2025-12-21",
+            "normalized_source_sha256": "d12bb043298ac8650b49b9e68faad1866e744379a75d61f01b265fc68d29f894"
+          },
+          "before": null,
+          "after": {
+            "sha256": "99d5e95a35e5351d29a696780263d9de268588993e2440a1ed32069a1462daf2"
+          },
+          "before_title": null,
+          "after_title": "신설",
+          "before_links": null,
+          "after_links": {
+            "별표서식PDF파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=152212337"
+            ],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": []
+          },
+          "detail_level": "OFFICIAL_APPENDIX"
+        }
+      ],
+      "test_array_order_is_preserved": [
+        {
+          "change_type": "BODY_ORDER_CHANGED",
+          "legacy_id": "test-law",
+          "source_key": "law:004026",
+          "law_name": "검증 표본",
+          "official_url": "https://www.law.go.kr/법령/%EA%B2%80%EC%A6%9D%20%ED%91%9C%EB%B3%B8",
+          "location": {
+            "path": []
+          },
+          "before_version": {
+            "source_key": "law:004026",
+            "version": "0040262025121635916",
+            "effective_date": "2025-12-21",
+            "normalized_source_sha256": "1c557103f1c464b999787f96eb0466f97d1fe7d5d3da150e77a49eabf5a76ad7"
+          },
+          "after_version": {
+            "source_key": "law:004026",
+            "version": "0040262025121635916",
+            "effective_date": "2025-12-21",
+            "normalized_source_sha256": "83731ba1281c7e7fee2372c24fb95f9c4edce52574552a135e4cd077ee56c56e"
+          },
+          "before": [
+            [
+              "article",
+              "1"
+            ],
+            [
+              "article",
+              "2"
+            ]
+          ],
+          "after": [
+            [
+              "article",
+              "2"
+            ],
+            [
+              "article",
+              "1"
+            ]
+          ]
+        }
+      ],
+      "test_article_add_remove_move": [
+        {
+          "change_type": "ARTICLE_MOVED",
+          "legacy_id": "test-law",
+          "source_key": "law:004026",
+          "law_name": "검증 표본",
+          "official_url": "https://www.law.go.kr/법령/%EA%B2%80%EC%A6%9D%20%ED%91%9C%EB%B3%B8",
+          "location": {
+            "from": [
+              "article",
+              "3"
+            ],
+            "to": [
+              "article",
+              "4"
+            ]
+          },
+          "before_version": {
+            "source_key": "law:004026",
+            "version": "0040262025121635916",
+            "effective_date": "2025-12-21",
+            "normalized_source_sha256": "90ebf9053c9d8edb649d41215e7709385d999de5c66b7ab716327483a6005c88"
+          },
+          "after_version": {
+            "source_key": "law:004026",
+            "version": "0040262025121635916",
+            "effective_date": "2025-12-21",
+            "normalized_source_sha256": "e23ed1a83f1d04b08624177e23958cc1be718b6241f9a51efbdd91afca4b0ebc"
+          },
+          "before": {
+            "sha256": "43cc770b78dc2ea979ba5be8a43dac53ab5bade6ee7e68d6f26fd2ed1745a89f"
+          },
+          "after": {
+            "sha256": "e3604a215c3b968a933319d39f1301d4c01c10dcf6bc9beba3f5a65b61edd5a6"
+          },
+          "match": "OFFICIAL_MOVE_REFERENCE",
+          "content_changed": false
+        },
+        {
+          "change_type": "ARTICLE_MOVED",
+          "legacy_id": "test-law",
+          "source_key": "law:004026",
+          "law_name": "검증 표본",
+          "official_url": "https://www.law.go.kr/법령/%EA%B2%80%EC%A6%9D%20%ED%91%9C%EB%B3%B8",
+          "location": {
+            "from": [
+              "article",
+              "6"
+            ],
+            "to": [
+              "article",
+              "7"
+            ]
+          },
+          "before_version": {
+            "source_key": "law:004026",
+            "version": "0040262025121635916",
+            "effective_date": "2025-12-21",
+            "normalized_source_sha256": "90ebf9053c9d8edb649d41215e7709385d999de5c66b7ab716327483a6005c88"
+          },
+          "after_version": {
+            "source_key": "law:004026",
+            "version": "0040262025121635916",
+            "effective_date": "2025-12-21",
+            "normalized_source_sha256": "e23ed1a83f1d04b08624177e23958cc1be718b6241f9a51efbdd91afca4b0ebc"
+          },
+          "before": {
+            "sha256": "cf881fa33e44bfb36516d5f4467ae4191dd7f440ce7177b7bcf014e090d93fd4"
+          },
+          "after": {
+            "sha256": "deb94383872629d259b30ac88a81e455344c9f21c51c681c050cdbd0f743ba01"
+          },
+          "match": "OFFICIAL_MOVE_REFERENCE",
+          "content_changed": true
+        },
+        {
+          "change_type": "ARTICLE_REMOVED",
+          "legacy_id": "test-law",
+          "source_key": "law:004026",
+          "law_name": "검증 표본",
+          "official_url": "https://www.law.go.kr/법령/%EA%B2%80%EC%A6%9D%20%ED%91%9C%EB%B3%B8",
+          "location": {
+            "path": [
+              "article",
+              "1"
+            ]
+          },
+          "before_version": {
+            "source_key": "law:004026",
+            "version": "0040262025121635916",
+            "effective_date": "2025-12-21",
+            "normalized_source_sha256": "90ebf9053c9d8edb649d41215e7709385d999de5c66b7ab716327483a6005c88"
+          },
+          "after_version": {
+            "source_key": "law:004026",
+            "version": "0040262025121635916",
+            "effective_date": "2025-12-21",
+            "normalized_source_sha256": "e23ed1a83f1d04b08624177e23958cc1be718b6241f9a51efbdd91afca4b0ebc"
+          },
+          "before": {
+            "sha256": "fcf5ae0afd68e3d554f05a3c6c1771af5cd92a0f25c6b6b654ebf4b4b78aa361"
+          },
+          "after": null
+        },
+        {
+          "change_type": "ARTICLE_CHANGED",
+          "legacy_id": "test-law",
+          "source_key": "law:004026",
+          "law_name": "검증 표본",
+          "official_url": "https://www.law.go.kr/법령/%EA%B2%80%EC%A6%9D%20%ED%91%9C%EB%B3%B8",
+          "location": {
+            "path": [
+              "article",
+              "2"
+            ]
+          },
+          "before_version": {
+            "source_key": "law:004026",
+            "version": "0040262025121635916",
+            "effective_date": "2025-12-21",
+            "normalized_source_sha256": "90ebf9053c9d8edb649d41215e7709385d999de5c66b7ab716327483a6005c88"
+          },
+          "after_version": {
+            "source_key": "law:004026",
+            "version": "0040262025121635916",
+            "effective_date": "2025-12-21",
+            "normalized_source_sha256": "e23ed1a83f1d04b08624177e23958cc1be718b6241f9a51efbdd91afca4b0ebc"
+          },
+          "before": {
+            "sha256": "ee570c6b9fd13051ee5a2505d901283e11b6cce9f3b1a7f59159d16dc69fb719"
+          },
+          "after": {
+            "sha256": "4b35a5326232a046cb34040f5630784194ee99f8c07e581c6c7061fba4e82f46"
+          }
+        },
+        {
+          "change_type": "ARTICLE_ADDED",
+          "legacy_id": "test-law",
+          "source_key": "law:004026",
+          "law_name": "검증 표본",
+          "official_url": "https://www.law.go.kr/법령/%EA%B2%80%EC%A6%9D%20%ED%91%9C%EB%B3%B8",
+          "location": {
+            "path": [
+              "article",
+              "5"
+            ]
+          },
+          "before_version": {
+            "source_key": "law:004026",
+            "version": "0040262025121635916",
+            "effective_date": "2025-12-21",
+            "normalized_source_sha256": "90ebf9053c9d8edb649d41215e7709385d999de5c66b7ab716327483a6005c88"
+          },
+          "after_version": {
+            "source_key": "law:004026",
+            "version": "0040262025121635916",
+            "effective_date": "2025-12-21",
+            "normalized_source_sha256": "e23ed1a83f1d04b08624177e23958cc1be718b6241f9a51efbdd91afca4b0ebc"
+          },
+          "before": null,
+          "after": {
+            "sha256": "d5db512c346d58b2bba1163b18f52cb66076768b76f603947c85a7073dd73a4e"
+          }
+        }
+      ],
+      "test_kst_boundary_in_snapshot": {
+        "as_of_kst": "2026-12-10",
+        "ignored_lastUpdated": true
+      },
+      "test_missing_and_past_are_not_inferred_repeal": {
+        "missing": "LAW_MISSING",
+        "explicit_repeal": {
+          "change_type": "LAW_REPEALED",
+          "legacy_id": "test-law",
+          "source_key": "law:004026",
+          "law_name": "검증 표본",
+          "official_url": "https://www.law.go.kr/법령/%EA%B2%80%EC%A6%9D%20%ED%91%9C%EB%B3%B8",
+          "location": {},
+          "before_version": {
+            "source_key": "law:004026",
+            "version": "0040262025121635916",
+            "effective_date": "2025-12-21",
+            "normalized_source_sha256": "7693ab3f673193569d6ba08e4bf58cbec346c442f95075e2ca79e73d4ad0cc04"
+          },
+          "after_version": {
+            "source_key": "law:004026",
+            "version": "0040262026121035919",
+            "effective_date": "2026-12-10",
+            "normalized_source_sha256": "9f56f5b04c3f3de71986b8ba06d6d479c7029ab19eb08634d21de3cfd597bcb6"
+          },
+          "before": "CURRENT",
+          "after": "REPEALED"
+        }
+      },
+      "test_notices_manifest_and_unknown_evidence": {
+        "upcoming_activation": true,
+        "unverified_excluded": true
+      },
+      "test_order_only_keys_and_capture_time_have_no_legal_events": {
+        "events_on_order_and_timestamp_only": 0,
+        "unit_change": true
+      },
+      "test_ordinance_multiple_identical_numbers": {
+        "duplicate_alias_confirmed": true,
+        "conflicting_alias_rejected": true
+      },
+      "test_same_url_replacement_with_history_and_failure": {
+        "events": [
+          {
+            "change_type": "ATTACHMENT_CHANGED",
+            "official_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152212337",
+            "before": {
+              "status": "COLLECTED",
+              "sha256": "8930d9eeaf41324c34574dd2df2e1895fd03341079d70344174305a72bc0c9e7"
+            },
+            "after": {
+              "status": "COLLECTED",
+              "sha256": "0e660e6edf4714fb7762c7184e62be7d21f929b45e110944d1a50c6cc46155c3"
+            },
+            "location": {
+              "flSeq": "152212337"
+            },
+            "match": "SAME_URL_DIFFERENT_BYTES"
+          }
+        ],
+        "history_hashes": [
+          "8930d9eeaf41324c34574dd2df2e1895fd03341079d70344174305a72bc0c9e7",
+          "0e660e6edf4714fb7762c7184e62be7d21f929b45e110944d1a50c6cc46155c3"
+        ],
+        "identical_bytes_false_events": 0,
+        "failed_fetch_false_events": 0,
+        "source": "CONTROLLED_TRANSPORT_FIXTURE"
+      },
+      "test_structured_article_nested_change": [
+        {
+          "change_type": "PROVISION_CHANGED",
+          "legacy_id": "test-law",
+          "source_key": "law:004026",
+          "law_name": "검증 표본",
+          "official_url": "https://www.law.go.kr/법령/%EA%B2%80%EC%A6%9D%20%ED%91%9C%EB%B3%B8",
+          "location": {
+            "path": [
+              "article",
+              "3",
+              "항",
+              "①"
+            ]
+          },
+          "before_version": {
+            "source_key": "law:004026",
+            "version": "0040262025121635916",
+            "effective_date": "2025-12-21",
+            "normalized_source_sha256": "1f31792d4ab96bda3288fe6a3bd15922358b819acf632117e3379dbc28684ea9"
+          },
+          "after_version": {
+            "source_key": "law:004026",
+            "version": "0040262025121635916",
+            "effective_date": "2025-12-21",
+            "normalized_source_sha256": "294f85178acd5ee83082881e29408efd3460b38e88fef5172ac01ae223031282"
+          },
+          "before": {
+            "sha256": "4e9a363d28ad538926c8b5d8f40db1f9da4af99cb97f7a1009dca3f435dc132d"
+          },
+          "after": {
+            "sha256": "b87f9387ee3dcd9100281877c55dfb693651c574fa464c1ce5ab436d462e0746"
+          }
+        },
+        {
+          "change_type": "PROVISION_CHANGED",
+          "legacy_id": "test-law",
+          "source_key": "law:004026",
+          "law_name": "검증 표본",
+          "official_url": "https://www.law.go.kr/법령/%EA%B2%80%EC%A6%9D%20%ED%91%9C%EB%B3%B8",
+          "location": {
+            "path": [
+              "article",
+              "3",
+              "항",
+              "①",
+              "호",
+              "1."
+            ]
+          },
+          "before_version": {
+            "source_key": "law:004026",
+            "version": "0040262025121635916",
+            "effective_date": "2025-12-21",
+            "normalized_source_sha256": "1f31792d4ab96bda3288fe6a3bd15922358b819acf632117e3379dbc28684ea9"
+          },
+          "after_version": {
+            "source_key": "law:004026",
+            "version": "0040262025121635916",
+            "effective_date": "2025-12-21",
+            "normalized_source_sha256": "294f85178acd5ee83082881e29408efd3460b38e88fef5172ac01ae223031282"
+          },
+          "before": {
+            "sha256": "5f33626835609e7f96fd2f15556a9ae5bb88d3f5a84d25ffb05dc2e0a3b088db"
+          },
+          "after": {
+            "sha256": "770f4d0ffd2a53254747d89d2ac0b8298195f9002510bf3a6670515790d615e1"
+          }
+        },
+        {
+          "change_type": "PROVISION_CHANGED",
+          "legacy_id": "test-law",
+          "source_key": "law:004026",
+          "law_name": "검증 표본",
+          "official_url": "https://www.law.go.kr/법령/%EA%B2%80%EC%A6%9D%20%ED%91%9C%EB%B3%B8",
+          "location": {
+            "path": [
+              "article",
+              "3",
+              "항",
+              "①",
+              "호",
+              "1.",
+              "목",
+              "가."
+            ]
+          },
+          "before_version": {
+            "source_key": "law:004026",
+            "version": "0040262025121635916",
+            "effective_date": "2025-12-21",
+            "normalized_source_sha256": "1f31792d4ab96bda3288fe6a3bd15922358b819acf632117e3379dbc28684ea9"
+          },
+          "after_version": {
+            "source_key": "law:004026",
+            "version": "0040262025121635916",
+            "effective_date": "2025-12-21",
+            "normalized_source_sha256": "294f85178acd5ee83082881e29408efd3460b38e88fef5172ac01ae223031282"
+          },
+          "before": {
+            "sha256": "8d42218f4c02a1b4cb8a8320f7fb80fbf0d6b4ad371c9c6c7c5cd67e3745a6a6"
+          },
+          "after": {
+            "sha256": "2cbb1c8f18c3f81a50d33466b6490c5553ae1a72f9859afe55186fdf7a61ccd8"
+          }
+        }
+      ],
+      "test_text_rule_unambiguous_article_and_incomplete_structure": {
+        "article_events": [
+          {
+            "change_type": "ARTICLE_CHANGED",
+            "legacy_id": "test-law",
+            "source_key": "admrul:73104",
+            "law_name": "검증 규정",
+            "official_url": "https://www.law.go.kr/행정규칙/%EA%B2%80%EC%A6%9D%20%EA%B7%9C%EC%A0%95",
+            "location": {
+              "path": [
+                "article",
+                "1"
+              ]
+            },
+            "before_version": {
+              "source_key": "admrul:73104",
+              "version": "2100000261918",
+              "effective_date": "2025-12-21",
+              "normalized_source_sha256": "0c3a83ca7b517b2829c317abd61fe546fd4bd48e3e6ce95850f30a32ed2fa207"
+            },
+            "after_version": {
+              "source_key": "admrul:73104",
+              "version": "2100000261918",
+              "effective_date": "2025-12-21",
+              "normalized_source_sha256": "0b0b5928c3b86fcb84766a4fe3332c474c1b1b351a11adc9ca22e33f3fed6e73"
+            },
+            "before": {
+              "sha256": "8996d40dbe5aafdc84fa8623cc679efcb6e0a22d9d6684bd7d10e7f9b2677052"
+            },
+            "after": {
+              "sha256": "18a03655a3bf73c8bc30b06a242cb8e6c9c976ceda98217258ec063d633ab095"
+            }
+          }
+        ],
+        "ambiguous_body_fallback": true
+      },
+      "test_verified_table_changes_and_unverified_coarse_fallback": {
+        "cell_and_footnote": [
+          {
+            "change_type": "TABLE_CELL_CHANGED",
+            "location": {
+              "appendix_key": "001400E",
+              "row": 1,
+              "col": 1
+            },
+            "before": [
+              "20만원",
+              1,
+              1
+            ],
+            "after": [
+              "30만원",
+              1,
+              1
+            ]
+          },
+          {
+            "change_type": "TABLE_FOOTNOTE_CHANGED",
+            "location": {
+              "appendix_key": "001400E"
+            },
+            "before": [
+              [
+                "주: 10미터",
+                "table"
+              ]
+            ],
+            "after": [
+              [
+                "주: 20미터",
+                "table"
+              ]
+            ]
+          }
+        ],
+        "column_order": [
+          {
+            "change_type": "TABLE_COLUMN_ORDER_CHANGED",
+            "location": {
+              "appendix_key": "001400E"
+            },
+            "before": [
+              "대상",
+              "금액"
+            ],
+            "after": [
+              "금액",
+              "대상"
+            ]
+          }
+        ],
+        "unverified": [
+          {
+            "change_type": "APPENDIX_CHANGED",
+            "location": {
+              "appendix_key": "001400E"
+            },
+            "detail_level": "OFFICIAL_APPENDIX"
+          }
+        ]
+      },
+      "test_version_states_and_effective_repeal_boundary": [
+        {
+          "as_of_kst": "2026-12-10",
+          "version_states": [
+            {
+              "version": "0040262025121635916",
+              "status": "CURRENT"
+            },
+            {
+              "version": "0040262026121535917",
+              "status": "UPCOMING"
+            },
+            {
+              "version": "0040262026122035918",
+              "status": "UPCOMING"
+            }
+          ]
+        },
+        {
+          "as_of_kst": "2026-12-15",
+          "version_states": [
+            {
+              "version": "0040262025121635916",
+              "status": "HISTORICAL"
+            },
+            {
+              "version": "0040262026121535917",
+              "status": "CURRENT"
+            },
+            {
+              "version": "0040262026122035918",
+              "status": "UPCOMING"
+            }
+          ]
+        },
+        {
+          "as_of_kst": "2026-12-20",
+          "version_states": [
+            {
+              "version": "0040262025121635916",
+              "status": "HISTORICAL"
+            },
+            {
+              "version": "0040262026121535917",
+              "status": "HISTORICAL"
+            },
+            {
+              "version": "0040262026122035918",
+              "status": "REPEALED"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "gate": {
+    "status": "PASS",
+    "source_count": 167,
+    "normalized_nodes": 46085,
+    "appendix_count": 2374,
+    "ignored_last_updated_rows": 133,
+    "unverified_table_cell_events": 0,
+    "manifest_version_status": {
+      "CURRENT": 167,
+      "HISTORICAL": 2
+    }
+  }
+}

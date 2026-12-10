@@ -1,0 +1,2054 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:014805",
+  "source_version": "0148052026111100139",
+  "effective_date": "2026-11-11",
+  "kind": "서식",
+  "annex_key": "000600F",
+  "name": "해양재난구조대원 경력(재직)증명서 발급대장",
+  "law": "해양재난구조대의 설치 및 운영에 관한 법률 시행규칙",
+  "pointer": "/법령/별표/별표단위/8",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171336299",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "5c45e840ff8276f251d3451e8e6315c20a1ac8de8501a6e0c745af0b424cd940",
+      "size": 27998
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171336297",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "61f1ad467a3ad8e18c0ebb375df2a126418fd1802709e88050aac67eab655b6f",
+      "size": 71168
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171336301",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171336299",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "5c45e840ff8276f251d3451e8e6315c20a1ac8de8501a6e0c745af0b424cd940",
+    "size": 27998
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/0e88120d8a3118446a8d/table.json",
+    "html": "tables/0e88120d8a3118446a8d/table.html",
+    "cards": "tables/0e88120d8a3118446a8d/cards.html"
+  },
+  "table": {
+    "rows": 11,
+    "cols": 10,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "발급 번호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.489,
+            130.537,
+            91.151,
+            169.375
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "발급일",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            91.151,
+            130.537,
+            139.365,
+            169.375
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "소속",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            139.365,
+            130.537,
+            190.458,
+            169.375
+          ],
+          "office_row": 3,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 0,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "성명",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            190.458,
+            130.537,
+            250.665,
+            169.375
+          ],
+          "office_row": 3,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 0,
+        "col": 4,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "생년월일",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            250.665,
+            130.537,
+            301.878,
+            169.375
+          ],
+          "office_row": 3,
+          "office_col": 4
+        }
+      },
+      {
+        "row": 0,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "재직기간 (연월)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            301.878,
+            130.537,
+            362.085,
+            169.375
+          ],
+          "office_row": 3,
+          "office_col": 5
+        }
+      },
+      {
+        "row": 0,
+        "col": 6,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "용도",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            362.085,
+            130.537,
+            413.298,
+            169.375
+          ],
+          "office_row": 3,
+          "office_col": 6
+        }
+      },
+      {
+        "row": 0,
+        "col": 7,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "통수",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            413.298,
+            130.537,
+            455.395,
+            169.375
+          ],
+          "office_row": 3,
+          "office_col": 7
+        }
+      },
+      {
+        "row": 0,
+        "col": 8,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "취급자",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            455.395,
+            130.537,
+            509.606,
+            169.375
+          ],
+          "office_row": 3,
+          "office_col": 8
+        }
+      },
+      {
+        "row": 0,
+        "col": 9,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "비고",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            509.606,
+            130.537,
+            538.031,
+            169.375
+          ],
+          "office_row": 3,
+          "office_col": 9
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.489,
+            169.375,
+            91.151,
+            231.707
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            91.151,
+            169.375,
+            139.365,
+            231.707
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            139.365,
+            169.375,
+            190.458,
+            231.707
+          ],
+          "office_row": 4,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 1,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            190.458,
+            169.375,
+            250.665,
+            231.707
+          ],
+          "office_row": 4,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 1,
+        "col": 4,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            250.665,
+            169.375,
+            301.878,
+            231.707
+          ],
+          "office_row": 4,
+          "office_col": 4
+        }
+      },
+      {
+        "row": 1,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            301.878,
+            169.375,
+            362.085,
+            231.707
+          ],
+          "office_row": 4,
+          "office_col": 5
+        }
+      },
+      {
+        "row": 1,
+        "col": 6,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            362.085,
+            169.375,
+            413.298,
+            231.707
+          ],
+          "office_row": 4,
+          "office_col": 6
+        }
+      },
+      {
+        "row": 1,
+        "col": 7,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            413.298,
+            169.375,
+            455.395,
+            231.707
+          ],
+          "office_row": 4,
+          "office_col": 7
+        }
+      },
+      {
+        "row": 1,
+        "col": 8,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            455.395,
+            169.375,
+            509.606,
+            231.707
+          ],
+          "office_row": 4,
+          "office_col": 8
+        }
+      },
+      {
+        "row": 1,
+        "col": 9,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            509.606,
+            169.375,
+            538.031,
+            231.707
+          ],
+          "office_row": 4,
+          "office_col": 9
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.489,
+            231.707,
+            91.151,
+            294.038
+          ],
+          "office_row": 5,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            91.151,
+            231.707,
+            139.365,
+            294.038
+          ],
+          "office_row": 5,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            139.365,
+            231.707,
+            190.458,
+            294.038
+          ],
+          "office_row": 5,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            190.458,
+            231.707,
+            250.665,
+            294.038
+          ],
+          "office_row": 5,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 2,
+        "col": 4,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            250.665,
+            231.707,
+            301.878,
+            294.038
+          ],
+          "office_row": 5,
+          "office_col": 4
+        }
+      },
+      {
+        "row": 2,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            301.878,
+            231.707,
+            362.085,
+            294.038
+          ],
+          "office_row": 5,
+          "office_col": 5
+        }
+      },
+      {
+        "row": 2,
+        "col": 6,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            362.085,
+            231.707,
+            413.298,
+            294.038
+          ],
+          "office_row": 5,
+          "office_col": 6
+        }
+      },
+      {
+        "row": 2,
+        "col": 7,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            413.298,
+            231.707,
+            455.395,
+            294.038
+          ],
+          "office_row": 5,
+          "office_col": 7
+        }
+      },
+      {
+        "row": 2,
+        "col": 8,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            455.395,
+            231.707,
+            509.606,
+            294.038
+          ],
+          "office_row": 5,
+          "office_col": 8
+        }
+      },
+      {
+        "row": 2,
+        "col": 9,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            509.606,
+            231.707,
+            538.031,
+            294.038
+          ],
+          "office_row": 5,
+          "office_col": 9
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.489,
+            294.038,
+            91.151,
+            356.37
+          ],
+          "office_row": 6,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            91.151,
+            294.038,
+            139.365,
+            356.37
+          ],
+          "office_row": 6,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            139.365,
+            294.038,
+            190.458,
+            356.37
+          ],
+          "office_row": 6,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            190.458,
+            294.038,
+            250.665,
+            356.37
+          ],
+          "office_row": 6,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 3,
+        "col": 4,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            250.665,
+            294.038,
+            301.878,
+            356.37
+          ],
+          "office_row": 6,
+          "office_col": 4
+        }
+      },
+      {
+        "row": 3,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            301.878,
+            294.038,
+            362.085,
+            356.37
+          ],
+          "office_row": 6,
+          "office_col": 5
+        }
+      },
+      {
+        "row": 3,
+        "col": 6,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            362.085,
+            294.038,
+            413.298,
+            356.37
+          ],
+          "office_row": 6,
+          "office_col": 6
+        }
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            413.298,
+            294.038,
+            455.395,
+            356.37
+          ],
+          "office_row": 6,
+          "office_col": 7
+        }
+      },
+      {
+        "row": 3,
+        "col": 8,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            455.395,
+            294.038,
+            509.606,
+            356.37
+          ],
+          "office_row": 6,
+          "office_col": 8
+        }
+      },
+      {
+        "row": 3,
+        "col": 9,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            509.606,
+            294.038,
+            538.031,
+            356.37
+          ],
+          "office_row": 6,
+          "office_col": 9
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.489,
+            356.37,
+            91.151,
+            418.702
+          ],
+          "office_row": 7,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            91.151,
+            356.37,
+            139.365,
+            418.702
+          ],
+          "office_row": 7,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            139.365,
+            356.37,
+            190.458,
+            418.702
+          ],
+          "office_row": 7,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 4,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            190.458,
+            356.37,
+            250.665,
+            418.702
+          ],
+          "office_row": 7,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 4,
+        "col": 4,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            250.665,
+            356.37,
+            301.878,
+            418.702
+          ],
+          "office_row": 7,
+          "office_col": 4
+        }
+      },
+      {
+        "row": 4,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            301.878,
+            356.37,
+            362.085,
+            418.702
+          ],
+          "office_row": 7,
+          "office_col": 5
+        }
+      },
+      {
+        "row": 4,
+        "col": 6,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            362.085,
+            356.37,
+            413.298,
+            418.702
+          ],
+          "office_row": 7,
+          "office_col": 6
+        }
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            413.298,
+            356.37,
+            455.395,
+            418.702
+          ],
+          "office_row": 7,
+          "office_col": 7
+        }
+      },
+      {
+        "row": 4,
+        "col": 8,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            455.395,
+            356.37,
+            509.606,
+            418.702
+          ],
+          "office_row": 7,
+          "office_col": 8
+        }
+      },
+      {
+        "row": 4,
+        "col": 9,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            509.606,
+            356.37,
+            538.031,
+            418.702
+          ],
+          "office_row": 7,
+          "office_col": 9
+        }
+      },
+      {
+        "row": 5,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.489,
+            418.702,
+            91.151,
+            481.034
+          ],
+          "office_row": 8,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            91.151,
+            418.702,
+            139.365,
+            481.034
+          ],
+          "office_row": 8,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 5,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            139.365,
+            418.702,
+            190.458,
+            481.034
+          ],
+          "office_row": 8,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 5,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            190.458,
+            418.702,
+            250.665,
+            481.034
+          ],
+          "office_row": 8,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 5,
+        "col": 4,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            250.665,
+            418.702,
+            301.878,
+            481.034
+          ],
+          "office_row": 8,
+          "office_col": 4
+        }
+      },
+      {
+        "row": 5,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            301.878,
+            418.702,
+            362.085,
+            481.034
+          ],
+          "office_row": 8,
+          "office_col": 5
+        }
+      },
+      {
+        "row": 5,
+        "col": 6,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            362.085,
+            418.702,
+            413.298,
+            481.034
+          ],
+          "office_row": 8,
+          "office_col": 6
+        }
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            413.298,
+            418.702,
+            455.395,
+            481.034
+          ],
+          "office_row": 8,
+          "office_col": 7
+        }
+      },
+      {
+        "row": 5,
+        "col": 8,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            455.395,
+            418.702,
+            509.606,
+            481.034
+          ],
+          "office_row": 8,
+          "office_col": 8
+        }
+      },
+      {
+        "row": 5,
+        "col": 9,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            509.606,
+            418.702,
+            538.031,
+            481.034
+          ],
+          "office_row": 8,
+          "office_col": 9
+        }
+      },
+      {
+        "row": 6,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.489,
+            481.034,
+            91.151,
+            543.366
+          ],
+          "office_row": 9,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            91.151,
+            481.034,
+            139.365,
+            543.366
+          ],
+          "office_row": 9,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 6,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            139.365,
+            481.034,
+            190.458,
+            543.366
+          ],
+          "office_row": 9,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 6,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            190.458,
+            481.034,
+            250.665,
+            543.366
+          ],
+          "office_row": 9,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 6,
+        "col": 4,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            250.665,
+            481.034,
+            301.878,
+            543.366
+          ],
+          "office_row": 9,
+          "office_col": 4
+        }
+      },
+      {
+        "row": 6,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            301.878,
+            481.034,
+            362.085,
+            543.366
+          ],
+          "office_row": 9,
+          "office_col": 5
+        }
+      },
+      {
+        "row": 6,
+        "col": 6,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            362.085,
+            481.034,
+            413.298,
+            543.366
+          ],
+          "office_row": 9,
+          "office_col": 6
+        }
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            413.298,
+            481.034,
+            455.395,
+            543.366
+          ],
+          "office_row": 9,
+          "office_col": 7
+        }
+      },
+      {
+        "row": 6,
+        "col": 8,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            455.395,
+            481.034,
+            509.606,
+            543.366
+          ],
+          "office_row": 9,
+          "office_col": 8
+        }
+      },
+      {
+        "row": 6,
+        "col": 9,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            509.606,
+            481.034,
+            538.031,
+            543.366
+          ],
+          "office_row": 9,
+          "office_col": 9
+        }
+      },
+      {
+        "row": 7,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.489,
+            543.366,
+            91.151,
+            605.697
+          ],
+          "office_row": 10,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 7,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            91.151,
+            543.366,
+            139.365,
+            605.697
+          ],
+          "office_row": 10,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 7,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            139.365,
+            543.366,
+            190.458,
+            605.697
+          ],
+          "office_row": 10,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 7,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            190.458,
+            543.366,
+            250.665,
+            605.697
+          ],
+          "office_row": 10,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            250.665,
+            543.366,
+            301.878,
+            605.697
+          ],
+          "office_row": 10,
+          "office_col": 4
+        }
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            301.878,
+            543.366,
+            362.085,
+            605.697
+          ],
+          "office_row": 10,
+          "office_col": 5
+        }
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            362.085,
+            543.366,
+            413.298,
+            605.697
+          ],
+          "office_row": 10,
+          "office_col": 6
+        }
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            413.298,
+            543.366,
+            455.395,
+            605.697
+          ],
+          "office_row": 10,
+          "office_col": 7
+        }
+      },
+      {
+        "row": 7,
+        "col": 8,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            455.395,
+            543.366,
+            509.606,
+            605.697
+          ],
+          "office_row": 10,
+          "office_col": 8
+        }
+      },
+      {
+        "row": 7,
+        "col": 9,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            509.606,
+            543.366,
+            538.031,
+            605.697
+          ],
+          "office_row": 10,
+          "office_col": 9
+        }
+      },
+      {
+        "row": 8,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.489,
+            605.697,
+            91.151,
+            668.029
+          ],
+          "office_row": 11,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 8,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            91.151,
+            605.697,
+            139.365,
+            668.029
+          ],
+          "office_row": 11,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 8,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            139.365,
+            605.697,
+            190.458,
+            668.029
+          ],
+          "office_row": 11,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 8,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            190.458,
+            605.697,
+            250.665,
+            668.029
+          ],
+          "office_row": 11,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 8,
+        "col": 4,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            250.665,
+            605.697,
+            301.878,
+            668.029
+          ],
+          "office_row": 11,
+          "office_col": 4
+        }
+      },
+      {
+        "row": 8,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            301.878,
+            605.697,
+            362.085,
+            668.029
+          ],
+          "office_row": 11,
+          "office_col": 5
+        }
+      },
+      {
+        "row": 8,
+        "col": 6,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            362.085,
+            605.697,
+            413.298,
+            668.029
+          ],
+          "office_row": 11,
+          "office_col": 6
+        }
+      },
+      {
+        "row": 8,
+        "col": 7,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            413.298,
+            605.697,
+            455.395,
+            668.029
+          ],
+          "office_row": 11,
+          "office_col": 7
+        }
+      },
+      {
+        "row": 8,
+        "col": 8,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            455.395,
+            605.697,
+            509.606,
+            668.029
+          ],
+          "office_row": 11,
+          "office_col": 8
+        }
+      },
+      {
+        "row": 8,
+        "col": 9,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            509.606,
+            605.697,
+            538.031,
+            668.029
+          ],
+          "office_row": 11,
+          "office_col": 9
+        }
+      },
+      {
+        "row": 9,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.489,
+            668.029,
+            91.151,
+            730.361
+          ],
+          "office_row": 12,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 9,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            91.151,
+            668.029,
+            139.365,
+            730.361
+          ],
+          "office_row": 12,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 9,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            139.365,
+            668.029,
+            190.458,
+            730.361
+          ],
+          "office_row": 12,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 9,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            190.458,
+            668.029,
+            250.665,
+            730.361
+          ],
+          "office_row": 12,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 9,
+        "col": 4,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            250.665,
+            668.029,
+            301.878,
+            730.361
+          ],
+          "office_row": 12,
+          "office_col": 4
+        }
+      },
+      {
+        "row": 9,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            301.878,
+            668.029,
+            362.085,
+            730.361
+          ],
+          "office_row": 12,
+          "office_col": 5
+        }
+      },
+      {
+        "row": 9,
+        "col": 6,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            362.085,
+            668.029,
+            413.298,
+            730.361
+          ],
+          "office_row": 12,
+          "office_col": 6
+        }
+      },
+      {
+        "row": 9,
+        "col": 7,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            413.298,
+            668.029,
+            455.395,
+            730.361
+          ],
+          "office_row": 12,
+          "office_col": 7
+        }
+      },
+      {
+        "row": 9,
+        "col": 8,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            455.395,
+            668.029,
+            509.606,
+            730.361
+          ],
+          "office_row": 12,
+          "office_col": 8
+        }
+      },
+      {
+        "row": 9,
+        "col": 9,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            509.606,
+            668.029,
+            538.031,
+            730.361
+          ],
+          "office_row": 12,
+          "office_col": 9
+        }
+      },
+      {
+        "row": 10,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.489,
+            730.361,
+            91.151,
+            792.693
+          ],
+          "office_row": 13,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 10,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            91.151,
+            730.361,
+            139.365,
+            792.693
+          ],
+          "office_row": 13,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 10,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            139.365,
+            730.361,
+            190.458,
+            792.693
+          ],
+          "office_row": 13,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 10,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            190.458,
+            730.361,
+            250.665,
+            792.693
+          ],
+          "office_row": 13,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 10,
+        "col": 4,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            250.665,
+            730.361,
+            301.878,
+            792.693
+          ],
+          "office_row": 13,
+          "office_col": 4
+        }
+      },
+      {
+        "row": 10,
+        "col": 5,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            301.878,
+            730.361,
+            362.085,
+            792.693
+          ],
+          "office_row": 13,
+          "office_col": 5
+        }
+      },
+      {
+        "row": 10,
+        "col": 6,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            362.085,
+            730.361,
+            413.298,
+            792.693
+          ],
+          "office_row": 13,
+          "office_col": 6
+        }
+      },
+      {
+        "row": 10,
+        "col": 7,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            413.298,
+            730.361,
+            455.395,
+            792.693
+          ],
+          "office_row": 13,
+          "office_col": 7
+        }
+      },
+      {
+        "row": 10,
+        "col": 8,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            455.395,
+            730.361,
+            509.606,
+            792.693
+          ],
+          "office_row": 13,
+          "office_col": 8
+        }
+      },
+      {
+        "row": 10,
+        "col": 9,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            509.606,
+            730.361,
+            538.031,
+            792.693
+          ],
+          "office_row": 13,
+          "office_col": 9
+        }
+      }
+    ],
+    "context": "■ 해양재난구조대의 설치 및 운영에 관한 법률 시행규칙 [별지 제6호서식]\n해양재난구조대원 경력(재직)증명서 발급대장",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 8,
+    "inline_cells_checked": 10
+  }
+}

@@ -1,0 +1,929 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:011293",
+  "source_version": "0112932026091536686",
+  "effective_date": "2026-09-17",
+  "kind": "별표",
+  "annex_key": "000300E",
+  "name": "이행강제금의 부과 기준(제68조의2제1항 관련)",
+  "law": "공유수면 관리 및 매립에 관한 법률 시행령",
+  "pointer": "/법령/별표/별표단위/2",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169080619",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "d30513f45ae12a68737121b901acccb912e2caa15d478a6b4759b5a238e0504f",
+      "size": 80801
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169080337",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "stage4",
+      "format": "HWP",
+      "sha": "837bc6a6e66fb182656278a08cfda5d2395d03f2459dec554c4ab0947123b089",
+      "size": 54272
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169080621",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169080619",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "d30513f45ae12a68737121b901acccb912e2caa15d478a6b4759b5a238e0504f",
+    "size": 80801
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_TEXT_ROW_MATCH",
+  "outputs": {
+    "json": "tables/b395ca5ee7f406bd94e4/table.json",
+    "html": "tables/b395ca5ee7f406bd94e4/table.html",
+    "cards": "tables/b395ca5ee7f406bd94e4/cards.html"
+  },
+  "table": {
+    "rows": 15,
+    "cols": 3,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "위반행위",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.201,
+            143.123,
+            386.912,
+            167.217
+          ],
+          "office_row": 2,
+          "office_col": 0,
+          "layout": "PDF_RULED_CELL"
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "근거 법조문",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            386.912,
+            143.123,
+            467.748,
+            167.217
+          ],
+          "office_row": 2,
+          "office_col": 1,
+          "layout": "PDF_RULED_CELL"
+        }
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "부과금액",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            467.748,
+            143.123,
+            525.917,
+            167.217
+          ],
+          "office_row": 2,
+          "office_col": 2,
+          "layout": "PDF_RULED_CELL"
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1. 다음 각 목의 행위에 대하여 법 제21조제2항에 따른  원상회복 명령을 받은 자가 원상회복 명령에서 정한 시 정기간 내에 그 명령을 이행하지 않은 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.201,
+            167.217,
+            386.912,
+            234.224
+          ],
+          "office_row": 3,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "법 제54조의2 제1항",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            386.912,
+            167.217,
+            467.748,
+            234.224
+          ],
+          "office_row": 3,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            467.748,
+            167.217,
+            525.917,
+            234.224
+          ],
+          "office_row": 3,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "  가. 법 제8조제1항제1호의 행위 [ 건축물( 「 건축법 」  제 2조제1항제2호에 따른 건축물로서 공유수면에 토지 를 조성하지 않고 설치한 건축물을 말한다) 또는 그  밖의 인공구조물을 신축ㆍ개축ㆍ증축 또는 변경하 거나 제거하는 행위로 한정한다 ]",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.201,
+            234.224,
+            386.912,
+            343.784
+          ],
+          "office_row": 4,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            386.912,
+            234.224,
+            467.748,
+            343.784
+          ],
+          "office_row": 4,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "500만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            467.748,
+            234.224,
+            525.917,
+            343.784
+          ],
+          "office_row": 4,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "  나. 법 제8조제1항제1호의 행위(가목의 행위를 제외한 다)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.201,
+            343.784,
+            386.912,
+            388.675
+          ],
+          "office_row": 5,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            386.912,
+            343.784,
+            467.748,
+            388.675
+          ],
+          "office_row": 5,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1천만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            467.748,
+            343.784,
+            525.917,
+            388.675
+          ],
+          "office_row": 5,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "  다. 법 제8조제1항제2호의 행위",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.201,
+            388.675,
+            386.912,
+            411.99
+          ],
+          "office_row": 6,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            386.912,
+            388.675,
+            467.748,
+            411.99
+          ],
+          "office_row": 6,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1천만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            467.748,
+            388.675,
+            525.917,
+            411.99
+          ],
+          "office_row": 6,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 5,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "  라. 법 제8조제1항제3호의 행위",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.201,
+            411.99,
+            386.912,
+            434.891
+          ],
+          "office_row": 7,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            386.912,
+            411.99,
+            467.748,
+            434.891
+          ],
+          "office_row": 7,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 5,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1천만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            467.748,
+            411.99,
+            525.917,
+            434.891
+          ],
+          "office_row": 7,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 6,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "  마. 법 제8조제1항제4호의 행위(점용ㆍ사용허가를 받 고 한 행위는 제외한다)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.201,
+            434.891,
+            386.912,
+            480.075
+          ],
+          "office_row": 8,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            386.912,
+            434.891,
+            467.748,
+            480.075
+          ],
+          "office_row": 8,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 6,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1천만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            467.748,
+            434.891,
+            525.917,
+            480.075
+          ],
+          "office_row": 8,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 7,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "  바. 법 제8조제1항제5호의 행위",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.201,
+            480.075,
+            386.912,
+            503.39
+          ],
+          "office_row": 9,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 7,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            386.912,
+            480.075,
+            467.748,
+            503.39
+          ],
+          "office_row": 9,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 7,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "200만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            467.748,
+            480.075,
+            525.917,
+            503.39
+          ],
+          "office_row": 9,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 8,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "  사. 법 제8조제1항제6호의 행위",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.201,
+            503.39,
+            386.912,
+            526.704
+          ],
+          "office_row": 10,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 8,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            386.912,
+            503.39,
+            467.748,
+            526.704
+          ],
+          "office_row": 10,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 8,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1천만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            467.748,
+            503.39,
+            525.917,
+            526.704
+          ],
+          "office_row": 10,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 9,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "  아. 법 제8조제1항제7호의 행위",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.201,
+            526.704,
+            386.912,
+            549.959
+          ],
+          "office_row": 11,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 9,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            386.912,
+            526.704,
+            467.748,
+            549.959
+          ],
+          "office_row": 11,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 9,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "200만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            467.748,
+            526.704,
+            525.917,
+            549.959
+          ],
+          "office_row": 11,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 10,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "  자. 법 제8조제1항제8호의 행위",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.201,
+            549.959,
+            386.912,
+            573.214
+          ],
+          "office_row": 12,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 10,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            386.912,
+            549.959,
+            467.748,
+            573.214
+          ],
+          "office_row": 12,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 10,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "500만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            467.748,
+            549.959,
+            525.917,
+            573.214
+          ],
+          "office_row": 12,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 11,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "  차. 법 제8조제1항제9호의 행위",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.201,
+            573.214,
+            386.912,
+            596.528
+          ],
+          "office_row": 13,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 11,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            386.912,
+            573.214,
+            467.748,
+            596.528
+          ],
+          "office_row": 13,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 11,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "500만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            467.748,
+            573.214,
+            525.917,
+            596.528
+          ],
+          "office_row": 13,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 12,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "  카. 법 제8조제1항제10호의 행위",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.201,
+            596.528,
+            386.912,
+            619.843
+          ],
+          "office_row": 14,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 12,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            386.912,
+            596.528,
+            467.748,
+            619.843
+          ],
+          "office_row": 14,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 12,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1천만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            467.748,
+            596.528,
+            525.917,
+            619.843
+          ],
+          "office_row": 14,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 13,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "  타. 법 제8조제1항제11호의 행위",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.201,
+            619.843,
+            386.912,
+            642.497
+          ],
+          "office_row": 15,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 13,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            386.912,
+            619.843,
+            467.748,
+            642.497
+          ],
+          "office_row": 15,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 13,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "200만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            467.748,
+            619.843,
+            525.917,
+            642.497
+          ],
+          "office_row": 15,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 14,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2. 법 제54조제2항에 따른 원상회복 명령을 받은 자가 원 상회복 명령에서 정한 시정기간 내에 그 명령을 이행하 지 않은 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.201,
+            642.497,
+            386.912,
+            708.904
+          ],
+          "office_row": 16,
+          "office_col": 0,
+          "layout": "PDF_RULED_CELL"
+        }
+      },
+      {
+        "row": 14,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "법 제54조의2 제1항",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            386.912,
+            642.497,
+            467.748,
+            708.904
+          ],
+          "office_row": 16,
+          "office_col": 1,
+          "layout": "PDF_RULED_CELL"
+        }
+      },
+      {
+        "row": 14,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1천만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            467.748,
+            642.497,
+            525.917,
+            708.904
+          ],
+          "office_row": 16,
+          "office_col": 2,
+          "layout": "PDF_RULED_CELL"
+        }
+      }
+    ],
+    "context": "■ 공유수면 관리 및 매립에 관한 법률 시행령 [별표 3] <신설 2026. 9. 15.>\n이행강제금의 부과 기준(제68조의2제1항 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 25,
+    "inline_cells_checked": 32
+  }
+}

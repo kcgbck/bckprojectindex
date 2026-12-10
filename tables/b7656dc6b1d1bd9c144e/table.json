@@ -1,0 +1,473 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:007456",
+  "source_version": "0074562026082500813",
+  "effective_date": "2026-08-25",
+  "kind": "별표",
+  "annex_key": "001503E",
+  "name": "두께측정지정업체의 지정 취소 또는 측정 업무정지 처분의 기준(제31조의3제7항 관련)",
+  "law": "선박안전법 시행규칙",
+  "pointer": "/법령/별표/별표단위/16",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168568959",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "a59690beaafe8e98f16bc7b9a91b7057540929bf0924edcefea6ee72a314f0c7",
+      "size": 34036
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168568957",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "858381add5e95151488b14715a49589a183d020cdfc03c46587e807f415eacd0",
+      "size": 71168
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168568961",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168568959",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "a59690beaafe8e98f16bc7b9a91b7057540929bf0924edcefea6ee72a314f0c7",
+    "size": 34036
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_TEXT_ROW_MATCH",
+  "outputs": {
+    "json": "tables/b7656dc6b1d1bd9c144e/table.json",
+    "html": "tables/b7656dc6b1d1bd9c144e/table.html",
+    "cards": "tables/b7656dc6b1d1bd9c144e/cards.html"
+  },
+  "table": {
+    "rows": 7,
+    "cols": 3,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "위반행위",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            405.876,
+            287.485,
+            432.007
+          ],
+          "office_row": 3,
+          "office_col": 0,
+          "layout": "PDF_RULED_CELL"
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "근거 법조문",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            287.485,
+            405.876,
+            417.855,
+            432.007
+          ],
+          "office_row": 3,
+          "office_col": 1,
+          "layout": "PDF_RULED_CELL"
+        }
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "처분기준",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            417.855,
+            405.876,
+            508.646,
+            432.007
+          ],
+          "office_row": 3,
+          "office_col": 2,
+          "layout": "PDF_RULED_CELL"
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "가. 거짓이나 그 밖의 부정한 방법으로  지정을 받은 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            432.007,
+            287.485,
+            477.858
+          ],
+          "office_row": 4,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "법 제14조제5항제1호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            287.485,
+            432.007,
+            417.855,
+            477.858
+          ],
+          "office_row": 4,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "지정취소",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            417.855,
+            432.007,
+            508.646,
+            477.858
+          ],
+          "office_row": 4,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "나. 거짓이나 그 밖의 부정한 방법으로  선체두께를 측정한 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            477.858,
+            287.485,
+            527.304
+          ],
+          "office_row": 5,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "법 제14조제5항제2호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            287.485,
+            477.858,
+            417.855,
+            527.304
+          ],
+          "office_row": 5,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "지정취소",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            417.855,
+            477.858,
+            508.646,
+            527.304
+          ],
+          "office_row": 5,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "다. 두께측정지정업체가 그 사업을 폐업 한 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            527.304,
+            287.485,
+            576.75
+          ],
+          "office_row": 6,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "법 제14조제5항제3호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            287.485,
+            527.304,
+            417.855,
+            576.75
+          ],
+          "office_row": 6,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "지정취소",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            417.855,
+            527.304,
+            508.646,
+            576.75
+          ],
+          "office_row": 6,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "라. 법 제14조제4항에 따른 지정기준에  미달하게 된 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            576.75,
+            287.485,
+            626.256
+          ],
+          "office_row": 7,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "법 제14조제5항제4호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            287.485,
+            576.75,
+            417.855,
+            626.256
+          ],
+          "office_row": 7,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "업무정지 6개월",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            417.855,
+            576.75,
+            508.646,
+            626.256
+          ],
+          "office_row": 7,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 5,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "마. 정당한 사유 없이 계속하여 1년 이상  선체두께 측정 업무를 하지 않은 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            626.256,
+            287.485,
+            671.866
+          ],
+          "office_row": 8,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "법 제14조제5항제5호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            287.485,
+            626.256,
+            417.855,
+            671.866
+          ],
+          "office_row": 8,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 5,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "업무정지 3개월",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            417.855,
+            626.256,
+            508.646,
+            671.866
+          ],
+          "office_row": 8,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 6,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "바. 법 제75조제1항에 따른 보고ㆍ자료제 출명령을 따르지 않은 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            671.866,
+            287.485,
+            713.34
+          ],
+          "office_row": 9,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "법 제14조제5항제6호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            287.485,
+            671.866,
+            417.855,
+            713.34
+          ],
+          "office_row": 9,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 6,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "업무정지 2개월",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            417.855,
+            671.866,
+            508.646,
+            713.34
+          ],
+          "office_row": 9,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      }
+    ],
+    "context": "■ 선박안전법 시행규칙 [별표 15의3] <개정 2023. 4. 25.>\n두께측정지정업체의 지정 취소 또는 측정 업무정지 처분의 기준\n(제31조의3제7항 관련)\n1. 일반기준\n가. 처분권자는 위반행위의 동기ㆍ내용ㆍ횟수 및 정도 등을 고려하여 제2호의\n개별기준에 따른 업무정지기간을 2분의 1 범위에서 가중하거나 감경할 수 있\n다. 다만, 업무정지 처분을 가중하는 경우에도 그 업무정지기간은 6개월을 넘\n을 수 없다.\n나. 처분권자는 고의 또는 중과실이 없는 위반행위자가 「소상공인기본법」 제2조\n에 따른 소상공인에 해당하고, 제2호의 개별기준에 따른 처분이 업무정지인 경\n우에는 다음의 사항을 고려하여 그 처분기준의 100분의 70 범위에서 감경할\n수 있다. 다만, 가목 본문에 따른 감경과 중복하여 적용하지 않는다.\n1) 해당 행정처분으로 위반행위자가 더 이상 영업을 영위하기 어렵다고 객관\n적으로 인정되는지 여부\n2) 경제위기 등으로 위반행위자가 속한 시장ㆍ산업 여건이 현저하게 변동되거\n나 지속적으로 악화된 상태인지 여부\n2. 개별기준",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 15,
+    "inline_cells_checked": 21
+  }
+}

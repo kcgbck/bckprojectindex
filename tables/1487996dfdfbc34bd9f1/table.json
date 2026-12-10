@@ -1,0 +1,650 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:007456",
+  "source_version": "0074562026082500813",
+  "effective_date": "2026-08-25",
+  "kind": "별표",
+  "annex_key": "000200E",
+  "name": "만재흘수선의 종류별로 적용되는 대역 또는 구역, 계절기간 또는 기간 및 이에 대응하는 건현(제14조제1항제1호 관련)",
+  "law": "선박안전법 시행규칙",
+  "pointer": "/법령/별표/별표단위/1",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168568797",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "afa115a9d172c09f53d5ab44e0053bfe40e9c39e4f5ed51844a5045cfbe7c820",
+      "size": 65370
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168568795",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "bdf095c0a69f0ec4c4884826bd174b20ef7271ff16c4b1fa54f5d23c17dc40a5",
+      "size": 14848
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168568799",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168568797",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "afa115a9d172c09f53d5ab44e0053bfe40e9c39e4f5ed51844a5045cfbe7c820",
+    "size": 65370
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "MERGED",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/1487996dfdfbc34bd9f1/table.json",
+    "html": "tables/1487996dfdfbc34bd9f1/table.html",
+    "cards": "tables/1487996dfdfbc34bd9f1/cards.html"
+  },
+  "table": {
+    "rows": 9,
+    "cols": 4,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "만재흘수 선의 종류",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            220.199,
+            137.086,
+            275.459
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "적용되는 대역 또는 구역",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            137.086,
+            220.199,
+            386.432,
+            275.459
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "적용되는 계절기간  또는  기 간",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            386.432,
+            220.199,
+            459.833,
+            275.459
+          ],
+          "office_row": 2,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 0,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "건현",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            459.833,
+            220.199,
+            521.719,
+            275.459
+          ],
+          "office_row": 2,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 2,
+        "col_span": 1,
+        "text_raw": "하기 만재흘수 선",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            275.459,
+            137.086,
+            415.585
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 하기대역",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            137.086,
+            275.459,
+            386.432,
+            298.713
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "연중",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            386.432,
+            275.459,
+            459.833,
+            298.713
+          ],
+          "office_row": 3,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 1,
+        "col": 3,
+        "row_span": 2,
+        "col_span": 1,
+        "text_raw": "하기 건현",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            459.833,
+            275.459,
+            521.719,
+            415.585
+          ],
+          "office_row": 3,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 북대서양동기계절대역 Ⅰ  북대서양동기계절대역 Ⅱ  북대서양동기계절구역  북태평양동기계절구역  남부동기계절대역  계절열대구역 및 선박길이가 100미터 이하 인 선박에 적용되는 동기계절구역",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            137.086,
+            298.713,
+            386.432,
+            415.585
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "하기",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            386.432,
+            298.713,
+            459.833,
+            415.585
+          ],
+          "office_row": 4,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "동기 만재흘수 선",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            415.585,
+            137.086,
+            516.755
+          ],
+          "office_row": 5,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 북대서양동기계절대역 Ⅱ( 서경 15도의 자오 선과 서경 50도의 자오선에 의하여 둘러싸 인 해면은 제외한다), 북대서양동기계절구 역, 북태평양동기계절대역, 남부동기계절대 역 및 선박길이가 100미터 이하인 선박에  적용하는 동기계절구역",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            137.086,
+            415.585,
+            386.432,
+            516.755
+          ],
+          "office_row": 5,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "동기",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            386.432,
+            415.585,
+            459.833,
+            516.755
+          ],
+          "office_row": 5,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "동기 건현",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            459.833,
+            415.585,
+            521.719,
+            516.755
+          ],
+          "office_row": 5,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "동기  북대서양 만재흘수 선",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            516.755,
+            137.086,
+            581.124
+          ],
+          "office_row": 6,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 북대서양동기계절대역 Ⅰ  및 북대서양 동기 계절대역 Ⅱ( 서경 15도의 자오선과 서경 50 도의 자오선에 의하여 둘러싸인 해면으로  한정한다)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            137.086,
+            516.755,
+            386.432,
+            581.124
+          ],
+          "office_row": 6,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "동기",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            386.432,
+            516.755,
+            459.833,
+            581.124
+          ],
+          "office_row": 6,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 4,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "동기  북대서양 건현",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            459.833,
+            516.755,
+            521.719,
+            581.124
+          ],
+          "office_row": 6,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 5,
+        "col": 0,
+        "row_span": 2,
+        "col_span": 1,
+        "text_raw": "열대 만재흘수 선",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            581.124,
+            137.086,
+            627.753
+          ],
+          "office_row": 7,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 열대대역",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            137.086,
+            581.124,
+            386.432,
+            604.499
+          ],
+          "office_row": 7,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 5,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "연중",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            386.432,
+            581.124,
+            459.833,
+            604.499
+          ],
+          "office_row": 7,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 5,
+        "col": 3,
+        "row_span": 2,
+        "col_span": 1,
+        "text_raw": "열대 건현",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            459.833,
+            581.124,
+            521.719,
+            627.753
+          ],
+          "office_row": 7,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 계절열대구역",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            137.086,
+            604.499,
+            386.432,
+            627.753
+          ],
+          "office_row": 8,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 6,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "열대",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            386.432,
+            604.499,
+            459.833,
+            627.753
+          ],
+          "office_row": 8,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 7,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "하기담수 만재흘수선",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            627.753,
+            137.086,
+            682.294
+          ],
+          "office_row": 9,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 7,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 하기 만재흘수선란에 적혀 있는 대역 또는  구역에서 비중이 1.000인 수면",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            137.086,
+            627.753,
+            386.432,
+            682.294
+          ],
+          "office_row": 9,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 7,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "하기 만재흘 수선란에 따 른 기간",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            386.432,
+            627.753,
+            459.833,
+            682.294
+          ],
+          "office_row": 9,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 7,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "하기담수 건현",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            459.833,
+            627.753,
+            521.719,
+            682.294
+          ],
+          "office_row": 9,
+          "office_col": 3
+        }
+      },
+      {
+        "row": 8,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "열대담수 만재흘수선",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            682.294,
+            137.086,
+            736.714
+          ],
+          "office_row": 10,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 8,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 열대 만재흘수선란에 적혀 있는 대역 또는  구역에서 비중이 1.000인 수면",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            137.086,
+            682.294,
+            386.432,
+            736.714
+          ],
+          "office_row": 10,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 8,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "열대 만재흘 수선란에 따 른 기간",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            386.432,
+            682.294,
+            459.833,
+            736.714
+          ],
+          "office_row": 10,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 8,
+        "col": 3,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "열대담수 건현",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            459.833,
+            682.294,
+            521.719,
+            736.714
+          ],
+          "office_row": 10,
+          "office_col": 3
+        }
+      }
+    ],
+    "context": "■ 선박안전법 시행규칙 [별표 2]\n만재흘수선의 종류별로 적용되는 대역 또는 구역, 계절기간 또는 기간 및\n이에 대응하는 건현\n(제14조제1항제1호 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 17,
+    "inline_cells_checked": 32
+  }
+}

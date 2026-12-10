@@ -1,0 +1,263 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:011189",
+  "source_version": "0111892026062336423",
+  "effective_date": "2026-07-01",
+  "kind": "별표",
+  "annex_key": "001400E",
+  "name": "조성금의 부과기준(제26조 관련)",
+  "law": "수산자원관리법 시행령",
+  "pointer": "/법령/별표/별표단위/14",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060197",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "0f20f52040270f0c8d314ba08826439ed3b499fb8d1b1a401bfa926721beb2df",
+      "size": 85567
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060195",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "f75ef542b83c74626a796eb4fc8026367127bc1c9c1bc6804f5fab11b6b1a095",
+      "size": 44544
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060199",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060197",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "0f20f52040270f0c8d314ba08826439ed3b499fb8d1b1a401bfa926721beb2df",
+    "size": 85567
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR_WITH_NOTES",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/ccb8e17dc2927deb57d5/table.json",
+    "html": "tables/ccb8e17dc2927deb57d5/table.html",
+    "cards": "tables/ccb8e17dc2927deb57d5/cards.html"
+  },
+  "table": {
+    "rows": 5,
+    "cols": 2,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "구분",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.241,
+            116.872,
+            319.508,
+            139.168
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "부과금액",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            319.508,
+            116.872,
+            518.721,
+            139.168
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1. 법 제35조제2항 단서에 따른 원상회복조 치의 명령대상에서 제외된 자로서 다음 각  목의 어느 하나에 해당하는 자  가. 법 제35조를 위반하여 처벌받은 자  나. 법 제38조를 위반하여 처벌받은 자  다. 법 제40조를 위반하여 처벌받은 자",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.241,
+            139.168,
+            319.508,
+            258.677
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "건당 300만원 건당 250만원 건당 200만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            319.508,
+            139.168,
+            518.721,
+            258.677
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2. 법 제38조제2항에 따른 배분량을 초과하 여 어획한 자 또는 법 제39조제3항에 따른  부수어획량을 초과하여 어획한 자",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.241,
+            258.677,
+            319.508,
+            317.053
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "0.1톤당 50만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            319.508,
+            258.677,
+            518.721,
+            317.053
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3. 법 제52조제2항제3호 및 이 영 별표 16 제 3호바목에 따른 공유수면의 준설, 준설토를  버리는 장소의 조성, 골재의 채취와 지하자 원의 개발을 위한 탐사 및 광물의 채광 행 위 허가를 받은 자",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.241,
+            317.053,
+            319.508,
+            416.185
+          ],
+          "office_row": 5,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "건당 500만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            319.508,
+            317.053,
+            518.721,
+            416.185
+          ],
+          "office_row": 5,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "4. 「 공유수면 관리 및 매립에 관한 법률 」  제28조에 따른 공유수면의 매립면허를 받 은 자(같은 조를 의제하는 법률에 따라 공 유수면의 매립면허를 받은 자를 포함한다)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.241,
+            416.185,
+            319.508,
+            494.939
+          ],
+          "office_row": 6,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "헥타르당 21만6천원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            319.508,
+            416.185,
+            518.721,
+            494.939
+          ],
+          "office_row": 6,
+          "office_col": 1
+        }
+      }
+    ],
+    "context": "■ 수산자원관리법 시행령 [별표 14] <개정 2026. 4. 14.>\n조성금의 부과기준(제26조 관련)",
+    "footnotes": [
+      {
+        "text_raw": "비고: 제1호에 따른 조성금의 부과는 법 제35조제1항 각 호의 명령을 위반하여\n수산자원의 피해가 발생한 경우로 한정한다.",
+        "source_location": {
+          "page": 1,
+          "after_y": 494.939
+        },
+        "scope": "table"
+      }
+    ],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 5,
+    "inline_cells_checked": 10
+  }
+}

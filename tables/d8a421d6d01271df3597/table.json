@@ -1,0 +1,146 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:010632",
+  "source_version": "0106322026063036478",
+  "effective_date": "2026-08-28",
+  "kind": "별표",
+  "annex_key": "000302E",
+  "name": "선박 또는 해양시설에서 배출되는 오염물질(제25조의2제1항 관련)",
+  "law": "해양환경관리법 시행령",
+  "pointer": "/법령/별표/별표단위/3",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166116587",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "4af5ee512fec582128e20de5811f0f55d0ee243359ab71d9c525ad5195480600",
+      "size": 36641
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166116585",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "5f54b324436585871cf5cd1e38b4c09ff990aa745ef5a847dd20a8eff641a50a",
+      "size": 10240
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166116589",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166116587",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "4af5ee512fec582128e20de5811f0f55d0ee243359ab71d9c525ad5195480600",
+    "size": 36641
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/d8a421d6d01271df3597/table.json",
+    "html": "tables/d8a421d6d01271df3597/table.html",
+    "cards": "tables/d8a421d6d01271df3597/cards.html"
+  },
+  "table": {
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "오염물질",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            87.913,
+            148.398,
+            315.67,
+            170.693
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "배출규모",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            315.67,
+            148.398,
+            534.912,
+            170.693
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 기름",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            87.913,
+            170.693,
+            315.67,
+            192.989
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1,000리터( ℓ)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            315.67,
+            170.693,
+            534.912,
+            192.989
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      }
+    ],
+    "context": "■ 해양환경관리법 시행령 [별표 3의2] <신설 2009.12.31>\n선박 또는 해양시설에서 배출되는 오염물질(제25조의2제1항 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 4,
+    "inline_cells_checked": 4
+  }
+}

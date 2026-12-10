@@ -1,0 +1,530 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:007456",
+  "source_version": "0074562026082500813",
+  "effective_date": "2026-08-25",
+  "kind": "별표",
+  "annex_key": "002300E",
+  "name": "지정사업장의 지정취소 및 효력정지 처분의 기준(제53조제1항 관련)",
+  "law": "선박안전법 시행규칙",
+  "pointer": "/법령/별표/별표단위/26",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569025",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "df4872c862d9ba8789d350b67903a8cd158d743ec9bb206b18747705a8de8d02",
+      "size": 77746
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569023",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "863a78f45be59d0e867f84b02209e3fc3a346620926cd0cb320663bb44c6758e",
+      "size": 43008
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569027",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569025",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "df4872c862d9ba8789d350b67903a8cd158d743ec9bb206b18747705a8de8d02",
+    "size": 77746
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_TEXT_ROW_MATCH",
+  "outputs": {
+    "json": "tables/7d6a7ff1a2315105a2fe/table.json",
+    "html": "tables/7d6a7ff1a2315105a2fe/table.html",
+    "cards": "tables/7d6a7ff1a2315105a2fe/cards.html"
+  },
+  "table": {
+    "rows": 8,
+    "cols": 3,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "위반행위",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            161.224,
+            310.153,
+            187.355
+          ],
+          "office_row": 2,
+          "office_col": 0,
+          "layout": "PDF_RULED_CELL"
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "해당 법조문",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            310.153,
+            161.224,
+            432.128,
+            187.355
+          ],
+          "office_row": 2,
+          "office_col": 1,
+          "layout": "PDF_RULED_CELL"
+        }
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "처분내용",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            432.128,
+            161.224,
+            522.919,
+            187.355
+          ],
+          "office_row": 2,
+          "office_col": 2,
+          "layout": "PDF_RULED_CELL"
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1. 거짓 그 밖의 부정한 방법으로 지정사 업장의 지정을 받은 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            187.355,
+            310.153,
+            229.549
+          ],
+          "office_row": 3,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "법 제21조제1항제1호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            310.153,
+            187.355,
+            432.128,
+            229.549
+          ],
+          "office_row": 3,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "지정취소",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            432.128,
+            187.355,
+            522.919,
+            229.549
+          ],
+          "office_row": 3,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2. 제조하거나 정비한 선박용물건 또는 소 형선박이 법 제26조에 따른 선박시설기 준에 적합하지 아니하게 된 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            229.549,
+            310.153,
+            286.847
+          ],
+          "office_row": 4,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "법 제21조제1항제2호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            310.153,
+            229.549,
+            432.128,
+            286.847
+          ],
+          "office_row": 4,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "지정취소",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            432.128,
+            229.549,
+            522.919,
+            286.847
+          ],
+          "office_row": 4,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3. 유효기간이 경과한 선박용물건을 판매 한 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            286.847,
+            310.153,
+            328.081
+          ],
+          "office_row": 5,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "법 제21조제1항제3호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            310.153,
+            286.847,
+            432.128,
+            328.081
+          ],
+          "office_row": 5,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "효력정지 6개월",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            432.128,
+            286.847,
+            522.919,
+            328.081
+          ],
+          "office_row": 5,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "4. 정당한 사유 없이 1년 이상 계속하여  해당 선박용물건 또는 소형선박을 제 조하거나 정비하지 아니한 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            328.081,
+            310.153,
+            385.858
+          ],
+          "office_row": 6,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "법 제21조제1항제4호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            310.153,
+            328.081,
+            432.128,
+            385.858
+          ],
+          "office_row": 6,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "효력정지 3개월",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            432.128,
+            328.081,
+            522.919,
+            385.858
+          ],
+          "office_row": 6,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 5,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "5. 해당 사업장이 법 제20조제2항에 따른  지정기준에 미달하게 된 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            385.858,
+            310.153,
+            427.573
+          ],
+          "office_row": 7,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "법 제21조제1항제5호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            310.153,
+            385.858,
+            432.128,
+            427.573
+          ],
+          "office_row": 7,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 5,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "효력정지 6개월",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            432.128,
+            385.858,
+            522.919,
+            427.573
+          ],
+          "office_row": 7,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 6,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "6. 부정한 방법으로 법 제20조제3항 단서 에 따른 확인을 받은 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            427.573,
+            310.153,
+            468.934
+          ],
+          "office_row": 8,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "법 제21조제1항제6호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            310.153,
+            427.573,
+            432.128,
+            468.934
+          ],
+          "office_row": 8,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 6,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "효력정지 6개월",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            432.128,
+            427.573,
+            522.919,
+            468.934
+          ],
+          "office_row": 8,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 7,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "7. 법 제75조에 따른 보고ㆍ자료제출명령 을 거부한 경우",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            468.934,
+            310.153,
+            510.402
+          ],
+          "office_row": 9,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 7,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "법 제21조제1항제7호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            310.153,
+            468.934,
+            432.128,
+            510.402
+          ],
+          "office_row": 9,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 7,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "효력정지 2개월",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            432.128,
+            468.934,
+            522.919,
+            510.402
+          ],
+          "office_row": 9,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      }
+    ],
+    "context": "■ 선박안전법 시행규칙 [별표 23] <개정 2015.7.15.>\n지정사업장의 지정취소 및 효력정지 처분의 기준(제53조제1항 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 17,
+    "inline_cells_checked": 24
+  }
+}
