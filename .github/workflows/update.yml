@@ -13,6 +13,7 @@ on:
           - stage2
           - live-v2
           - publish-v2
+          - publish-live-v2
       audit_id:
         description: Optional verification identifier
         type: string
@@ -43,6 +44,10 @@ on:
         required: false
       publication_previous:
         description: Current publication branch commit, or empty on its first use
+        type: string
+        required: false
+      publication_previous_manifest:
+        description: Trusted manifest SHA-256 of the previous live publication baseline
         type: string
         required: false
 
@@ -222,9 +227,12 @@ jobs:
           printf '%s\n' 'Live V2 validation failed. No production publication was attempted.' >> "$GITHUB_STEP_SUMMARY"
 
   prepare-publication-artifact:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/codex/law-v2-publication' && inputs.phase == 'publish-v2'
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/codex/law-v2-publication' && (inputs.phase == 'publish-v2' || inputs.phase == 'publish-live-v2')
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 35
+    outputs:
+      batch_sha256: ${{ steps.verify-public.outputs.batch_sha256 }}
+      manifest_sha256: ${{ steps.verify-public.outputs.manifest_sha256 }}
     permissions:
       actions: read
       contents: read
@@ -233,15 +241,59 @@ jobs:
         uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - name: Read the exact earlier publication from Git
+        if: inputs.phase == 'publish-live-v2'
+        env:
+          EXPECTED_CURRENT: ${{ inputs.publication_previous }}
+        run: |
+          [[ "$EXPECTED_CURRENT" =~ ^[0-9a-f]{40}$ ]]
+          git fetch --no-tags origin refs/heads/codex/law-v2-published
+          [[ "$(git rev-parse FETCH_HEAD)" == "$EXPECTED_CURRENT" ]]
+          mkdir "$RUNNER_TEMP/law-v2-previous"
+          git archive "$EXPECTED_CURRENT" > "$RUNNER_TEMP/law-v2-previous.tar"
+          tar --extract --file "$RUNNER_TEMP/law-v2-previous.tar" --directory "$RUNNER_TEMP/law-v2-previous"
+      - name: Set up Node.js for the live batch
+        if: inputs.phase == 'publish-live-v2'
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Collect and validate the live publication batch
+        if: inputs.phase == 'publish-live-v2'
+        env:
+          LAW_API_KEY: ${{ secrets.LAW_API_KEY }}
+        run: |
+          test -n "$LAW_API_KEY"
+          batch="$RUNNER_TEMP/law-live-v2"
+          mkdir "$batch"
+          cd "$batch"
+          node "$GITHUB_WORKSPACE/update_laws.js"
+          node "$GITHUB_WORKSPACE/validate_batch_publication.cjs" "$batch"
+          node "$GITHUB_WORKSPACE/validate_laws.js" "$batch"
+      - name: Build the public payload from the live batch
+        if: inputs.phase == 'publish-live-v2'
+        env:
+          EXPECTED_CURRENT: ${{ inputs.publication_previous }}
+          EXPECTED_BASE: ${{ inputs.publication_base }}
+          PREVIOUS_MANIFEST: ${{ inputs.publication_previous_manifest }}
+        run: |
+          python3 -B law_live_publication.py \
+            --batch "$RUNNER_TEMP/law-live-v2" \
+            --previous "$RUNNER_TEMP/law-v2-previous" \
+            --output "$RUNNER_TEMP/law-v2-public" \
+            --report "$RUNNER_TEMP/law-v2-public-report.json" \
+            --ref "$GITHUB_SHA" --base "$EXPECTED_BASE" \
+            --previous-commit "$EXPECTED_CURRENT" --previous-manifest "$PREVIOUS_MANIFEST"
+          python3 -c 'import json, pathlib, sys; print("V2_LIVE_PUBLICATION " + json.dumps(json.loads(pathlib.Path(sys.argv[1]).read_bytes()), ensure_ascii=False, separators=(",", ":")))' "$RUNNER_TEMP/law-v2-public-report.json"
+          cat "$RUNNER_TEMP/law-v2-public-report.json" >> "$GITHUB_STEP_SUMMARY"
       - name: Require an exact artifact selection
-        if: inputs.publication_source_run != ''
+        if: inputs.phase == 'publish-v2' && inputs.publication_source_run != ''
         env:
           SOURCE_RUN: ${{ inputs.publication_source_run }}
           ARTIFACT: ${{ inputs.publication_artifact }}
         run: |
           [[ "$SOURCE_RUN" =~ ^[1-9][0-9]*$ && -n "$ARTIFACT" ]]
       - name: Download the prepared public package
-        if: inputs.publication_source_run != ''
+        if: inputs.phase == 'publish-v2' && inputs.publication_source_run != ''
         uses: actions/download-artifact@v4
         with:
           name: ${{ inputs.publication_artifact }}
@@ -249,7 +301,7 @@ jobs:
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/law-v2-public
       - name: Unpack the pinned validation seed
-        if: inputs.publication_source_run == ''
+        if: inputs.phase == 'publish-v2' && inputs.publication_source_run == ''
         env:
           EXPECTED_SEED: ${{ inputs.publication_seed_sha }}
         run: |
@@ -260,16 +312,23 @@ jobs:
           tar --extract --gzip --file "$seed" --directory "$RUNNER_TEMP/law-v2-public" \
             --no-same-owner --no-same-permissions
       - name: Verify the public files before artifact upload
+        id: verify-public
         env:
+          PHASE: ${{ inputs.phase }}
           EXPECTED_BASE: ${{ inputs.publication_base }}
           EXPECTED_BATCH: ${{ inputs.publication_batch }}
           EXPECTED_MANIFEST: ${{ inputs.publication_manifest }}
         run: |
+          if [[ "$PHASE" == 'publish-live-v2' ]]; then
+            EXPECTED_BATCH=$(jq -er .batch_sha256 "$RUNNER_TEMP/law-v2-public-report.json")
+            EXPECTED_MANIFEST=$(jq -er .manifest_sha256 "$RUNNER_TEMP/law-v2-public-report.json")
+          fi
           python3 -B law_publication.py verify \
             --package "$RUNNER_TEMP/law-v2-public" \
             --expected-base "$EXPECTED_BASE" \
             --expected-batch "$EXPECTED_BATCH" \
             --expected-manifest "$EXPECTED_MANIFEST" >> "$GITHUB_STEP_SUMMARY"
+          printf 'batch_sha256=%s\nmanifest_sha256=%s\n' "$EXPECTED_BATCH" "$EXPECTED_MANIFEST" >> "$GITHUB_OUTPUT"
       - name: Upload the verified public artifact
         uses: actions/upload-artifact@v4
         with:
@@ -281,7 +340,7 @@ jobs:
 
   publish-v2:
     needs: prepare-publication-artifact
-    if: github.ref == 'refs/heads/codex/law-v2-publication' && inputs.phase == 'publish-v2'
+    if: github.ref == 'refs/heads/codex/law-v2-publication' && (inputs.phase == 'publish-v2' || inputs.phase == 'publish-live-v2')
     runs-on: ubuntu-latest
     timeout-minutes: 25
     permissions:
@@ -298,8 +357,8 @@ jobs:
         env:
           EXPECTED_CURRENT: ${{ inputs.publication_previous }}
           EXPECTED_BASE: ${{ inputs.publication_base }}
-          EXPECTED_BATCH: ${{ inputs.publication_batch }}
-          EXPECTED_MANIFEST: ${{ inputs.publication_manifest }}
+          EXPECTED_BATCH: ${{ needs.prepare-publication-artifact.outputs.batch_sha256 }}
+          EXPECTED_MANIFEST: ${{ needs.prepare-publication-artifact.outputs.manifest_sha256 }}
         run: |
           python3 -B law_publication.py publish \
             --package "$RUNNER_TEMP/law-v2-candidate" \

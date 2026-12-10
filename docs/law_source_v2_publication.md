@@ -32,3 +32,9 @@ python3 -B law_publication.py publish --package "$PUBLIC_PAYLOAD" --expected-cur
 3. 발행 전 검증이나 Git 전송이 거부되면 데이터 브랜치가 기존 커밋에 남는다. 원인을 제거한 뒤 원래 입력과 직전 커밋으로 재시도한다. 서버가 발행을 받아들인 뒤 응답만 유실됐으면 `ALREADY_CURRENT`를 반환한다. 다른 스냅샷이 먼저 확정됐다면 새 최신 커밋에서 대상을 다시 비교한다. 데이터 브랜치는 정상 발행의 fast-forward 이력으로 관리한다.
 
 별도 bare Git 저장소를 이용한 회귀 시험은 `python -B -m unittest test_law_publication`으로 실행한다. 실제 GitHub 발행과 예약 활성화는 검증 패키지 및 운영 승인 범위가 확정된 뒤 진행한다.
+
+## 실수집으로 발행
+
+`codex/law-v2-publication`에서 `phase=publish-live-v2`로 수동 실행한다. `publication_previous`에 현재 데이터 브랜치의 Git SHA, `publication_previous_manifest`에 그 커밋의 `latest.json`이 가리키는 매니페스트 SHA-256, `publication_base`에 해당 매니페스트의 기준 커밋을 입력한다. 워크플로가 기존 `LAW_API_KEY`로 수집한 신규 법령 167건과 NotebookLM TXT 10개를 검증하고, 그 실행의 공개 Artifact를 발행 작업에 넘긴다.
+
+별표와 첨부 링크는 첨부 참조 목록, 별표 정의, 관련 원천 버전이 이전과 일치할 때 이전 검증 결과를 사용한다. 실제 첨부 바이트를 다시 수신하지 않으므로 `ancillary_provenance`에 해당 검증의 커밋과 배치 해시를 기록한다. 이 범위의 차이가 감지되면 새 부속자료를 검증할 때까지 현재 공개본을 유지한다. 새 본문의 변경 이벤트와 현행·이력 매니페스트는 수집 배치로 다시 만든다.

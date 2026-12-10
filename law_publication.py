@@ -72,7 +72,7 @@ def prepare(package, output, expected_base, expected_batch, expected_manifest):
     return manifest
 
 
-def verify_public(payload, expected_base, expected_batch, expected_manifest):
+def verify_public(payload, expected_base, expected_batch, expected_manifest, published=False):
     manifest_path = payload / "manifest.json"
     require(not manifest_path.is_symlink(), "공개 매니페스트가 링크입니다.")
     raw = manifest_path.read_bytes()
@@ -85,9 +85,14 @@ def verify_public(payload, expected_base, expected_batch, expected_manifest):
     files = manifest["files"]
     entries = list(payload.rglob("*"))
     require(not any(entry.is_symlink() for entry in entries), "공개 스냅샷에 링크가 있습니다.")
+    envelope = {"manifest.json", "latest.json"} if published else {"manifest.json"}
     require({entry.relative_to(payload).as_posix() for entry in entries if entry.is_file()}
-            == set(files) | {"manifest.json"} and ROOT_ASSETS <= files.keys(),
+            == set(files) | envelope and ROOT_ASSETS <= files.keys(),
             "공개 스냅샷 파일 누락 또는 추가")
+    if published:
+        pointer = json.loads((payload / "latest.json").read_bytes())
+        require(pointer["schema_version"] == SCHEMA and pointer["snapshot_id"] == manifest["snapshot_id"]
+                and pointer["manifest_sha256"] == expected_manifest, "이전 공개 스냅샷 포인터 불일치")
     require(manifest["coverage"]["laws"] == 167 and files["laws_data.json"]["sha256"] == expected_batch,
             "공개 본문 배치 불일치")
     require((payload / ".gitattributes").read_bytes() == GIT_ATTRIBUTES, "공개 파일 줄바꿈 속성 불일치")
