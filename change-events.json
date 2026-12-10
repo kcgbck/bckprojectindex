@@ -1,86 +1,14 @@
 {
   "comparisons": [
     {
-      "after_captured_at": "2026-12-10T03:40:58.093000+00:00",
-      "after_sha256": "bb4c0576ab889def36bb5a5d94ae326f4afee56129a3d79b512c075b1366338a",
-      "before_captured_at": "2026-12-09T00:43:36.678000+00:00",
-      "before_sha256": "6a5380bbb9b54378b572a0db927b97538ac8f23fb362eaea50c19683515be77d",
-      "events": [
-        {
-          "after": {
-            "부서단위": {
-              "부서명": "해양생태과",
-              "부서연락처": "051-773-5318",
-              "부서키": "436727",
-              "소관부처명": "해양수산부",
-              "소관부처코드": "1192000"
-            }
-          },
-          "after_version": {
-            "effective_date": "2025-12-26",
-            "normalized_source_sha256": "d9b1dec835be34a4a9924c06588b60104551f0e3cba65b9615d3720a87af5055",
-            "source_key": "law:010423",
-            "version": "0104232025122600774"
-          },
-          "before": {
-            "부서단위": {
-              "부서명": "해양생태과",
-              "부서연락처": "051-773-5318",
-              "부서키": "403381",
-              "소관부처명": "해양수산부",
-              "소관부처코드": "1192000"
-            }
-          },
-          "before_version": {
-            "effective_date": "2025-12-26",
-            "normalized_source_sha256": "db9d25a63d7e46ead87dd0ce3f9cdd8a8e37c226f3d8469e298292f38252b2d3",
-            "source_key": "law:010423",
-            "version": "0104232025122600774"
-          },
-          "change_type": "SOURCE_METADATA_CHANGED",
-          "law_name": "해양생태계의 보전 및 관리에 관한 법률 시행규칙",
-          "legacy_id": "law_130",
-          "location": {
-            "field": "연락부서"
-          },
-          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EC%83%9D%ED%83%9C%EA%B3%84%EC%9D%98%20%EB%B3%B4%EC%A0%84%20%EB%B0%8F%20%EA%B4%80%EB%A6%AC%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
-          "source_key": "law:010423"
-        },
-        {
-          "after": {
-            "sha256": "a4ba475dd503feeebecb6f7daf1fe70d46d5e668a0781193f55a4c47285b9e1f"
-          },
-          "after_version": {
-            "effective_date": "2025-12-26",
-            "normalized_source_sha256": "d9b1dec835be34a4a9924c06588b60104551f0e3cba65b9615d3720a87af5055",
-            "source_key": "law:010423",
-            "version": "0104232025122600774"
-          },
-          "before": {
-            "sha256": "d67d689981fd19f3d347b98a6f0bd9ba53c62a6becaa25449932238591d32460"
-          },
-          "before_version": {
-            "effective_date": "2025-12-26",
-            "normalized_source_sha256": "db9d25a63d7e46ead87dd0ce3f9cdd8a8e37c226f3d8469e298292f38252b2d3",
-            "source_key": "law:010423",
-            "version": "0104232025122600774"
-          },
-          "change_type": "TRANSITION_RULE_CHANGED",
-          "law_name": "해양생태계의 보전 및 관리에 관한 법률 시행규칙",
-          "legacy_id": "law_130",
-          "location": {
-            "field": "transitions"
-          },
-          "official_url": "https://www.law.go.kr/법령/%ED%95%B4%EC%96%91%EC%83%9D%ED%83%9C%EA%B3%84%EC%9D%98%20%EB%B3%B4%EC%A0%84%20%EB%B0%8F%20%EA%B4%80%EB%A6%AC%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
-          "source_key": "law:010423"
-        }
-      ],
+      "after_captured_at": "2026-12-10T14:07:36.833000+00:00",
+      "after_sha256": "664f7fd3411a2f757d4f9ede35115b57881aba2b3cc3e51ecde65c95bfe819a8",
+      "before_captured_at": "2026-12-10T03:40:58.093000+00:00",
+      "before_sha256": "bb4c0576ab889def36bb5a5d94ae326f4afee56129a3d79b512c075b1366338a",
+      "events": [],
       "purpose": "LIVE_PUBLICATION",
       "sources_compared": 167,
-      "totals": {
-        "SOURCE_METADATA_CHANGED": 1,
-        "TRANSITION_RULE_CHANGED": 1
-      }
+      "totals": {}
     }
   ],
   "normalization_version": "1",

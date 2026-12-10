@@ -5,8 +5,8 @@
     "snapshot_id": "c4f85db2b572fb3b8097dfc4a6a8ec11808a6a2b0ce34027cc95cdd5d0236087"
   },
   "base_commit": "a13c72269987309474b556c9b3870568519c5a9f",
-  "batch_sha256": "bb4c0576ab889def36bb5a5d94ae326f4afee56129a3d79b512c075b1366338a",
-  "captured_at": "2026-12-10T03:40:58.093000+00:00",
+  "batch_sha256": "664f7fd3411a2f757d4f9ede35115b57881aba2b3cc3e51ecde65c95bfe819a8",
+  "captured_at": "2026-12-10T14:07:36.833000+00:00",
   "collection_commit": "0964e89504a313794c8f27d34e92a07a6cfef780",
   "coverage": {
     "annexes": 2374,
@@ -44,8 +44,8 @@
       "sha256": "71f0ec34eeb9813d5854ea0aef1ffd813ea2d2c48df3dd2d5bf5f8f3ca0e5c92"
     },
     "change-events.json": {
-      "bytes": 3714,
-      "sha256": "4b12c0f13bdeeee2a1c4eab3942031741fa5f82cc12d5482119952677561dd6f"
+      "bytes": 513,
+      "sha256": "a84763b2bcbde55b7508b8b4e0712ae403a252f8b716b88fcb075edfd89aa4aa"
     },
     "index.html": {
       "bytes": 695060,
@@ -93,7 +93,7 @@
     },
     "laws_data.json": {
       "bytes": 48406751,
-      "sha256": "bb4c0576ab889def36bb5a5d94ae326f4afee56129a3d79b512c075b1366338a"
+      "sha256": "664f7fd3411a2f757d4f9ede35115b57881aba2b3cc3e51ecde65c95bfe819a8"
     },
     "laws_history/admrul/71484/2100000261918.json": {
       "bytes": 30580,
@@ -1753,15 +1753,15 @@
     },
     "version-manifest.json": {
       "bytes": 148645,
-      "sha256": "466d06c482b20189afb963952d327108ce5772f4023845a5f1b8dd96a1b7f779"
+      "sha256": "43eb51305f574bb62e5e28e4d30b25d5bbba96685205cfc2f6d955fd8c9d6bf1"
     },
     "versions.json": {
       "bytes": 58,
       "sha256": "7d1259adfb8307e107f29676e08934d6e5c001900a37e70b264f7adde65c9a2f"
     }
   },
-  "previous_publication_commit": "2389558e40786b64750961c8bbcfd1a830c2ce11",
+  "previous_publication_commit": "19fa4945988997447aef5a0d5b43ecbac01739b6",
   "schema_version": 1,
-  "snapshot_id": "65e73070e76cabdc6243247cef9732a588bef3ee4abf6bbfcaf188359807ca44",
-  "source_manifest_sha256": "f4b671332f29be71da6ce02b91bbd1c17c06c5ded7c880f6536beadab0c5cfd4"
+  "snapshot_id": "e68f5a47d92b49d9599ebf93c83eab5cac111ca1e3d262a17c5fe7eb9258fb9f",
+  "source_manifest_sha256": "51a1229aa7bbb88286c942baa98b1592db950b5d8185e52601672cd329174907"
 }
