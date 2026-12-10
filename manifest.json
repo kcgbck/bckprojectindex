@@ -5,8 +5,8 @@
     "snapshot_id": "c4f85db2b572fb3b8097dfc4a6a8ec11808a6a2b0ce34027cc95cdd5d0236087"
   },
   "base_commit": "a13c72269987309474b556c9b3870568519c5a9f",
-  "batch_sha256": "664f7fd3411a2f757d4f9ede35115b57881aba2b3cc3e51ecde65c95bfe819a8",
-  "captured_at": "2026-12-10T14:07:36.833000+00:00",
+  "batch_sha256": "e37aed2bcb5da7b00c16d38949db2317e898f6c233ae2e1d57b741ad2e46b8ba",
+  "captured_at": "2026-12-10T15:26:50.295000+00:00",
   "collection_commit": "0964e89504a313794c8f27d34e92a07a6cfef780",
   "coverage": {
     "annexes": 2374,
@@ -45,7 +45,7 @@
     },
     "change-events.json": {
       "bytes": 513,
-      "sha256": "a84763b2bcbde55b7508b8b4e0712ae403a252f8b716b88fcb075edfd89aa4aa"
+      "sha256": "300e738c32966bf461161e064b9bd393f929410d4e30a5aaa632072a96bbbca2"
     },
     "index.html": {
       "bytes": 695060,
@@ -93,7 +93,7 @@
     },
     "laws_data.json": {
       "bytes": 48406751,
-      "sha256": "664f7fd3411a2f757d4f9ede35115b57881aba2b3cc3e51ecde65c95bfe819a8"
+      "sha256": "e37aed2bcb5da7b00c16d38949db2317e898f6c233ae2e1d57b741ad2e46b8ba"
     },
     "laws_history/admrul/71484/2100000261918.json": {
       "bytes": 30580,
@@ -1753,15 +1753,15 @@
     },
     "version-manifest.json": {
       "bytes": 148645,
-      "sha256": "43eb51305f574bb62e5e28e4d30b25d5bbba96685205cfc2f6d955fd8c9d6bf1"
+      "sha256": "52c359eea94badcbbda15d50e117505fc6b9a72708648d534631a33a1fff6568"
     },
     "versions.json": {
       "bytes": 58,
       "sha256": "7d1259adfb8307e107f29676e08934d6e5c001900a37e70b264f7adde65c9a2f"
     }
   },
-  "previous_publication_commit": "19fa4945988997447aef5a0d5b43ecbac01739b6",
+  "previous_publication_commit": "a47fceb9e41bd41b60f7c91781b7344f08c15782",
   "schema_version": 1,
-  "snapshot_id": "e68f5a47d92b49d9599ebf93c83eab5cac111ca1e3d262a17c5fe7eb9258fb9f",
-  "source_manifest_sha256": "51a1229aa7bbb88286c942baa98b1592db950b5d8185e52601672cd329174907"
+  "snapshot_id": "f60197ce8fb1ad2e150fb7af3636e56a6d34ebaaed73a9b99212923da6445f96",
+  "source_manifest_sha256": "faabfa551f11b3484905c4d0cbfd951de71e2a68d56ef986172f7519a96b9f9e"
 }
