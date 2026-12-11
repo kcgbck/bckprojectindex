@@ -5,9 +5,9 @@
     "snapshot_id": "c4f85db2b572fb3b8097dfc4a6a8ec11808a6a2b0ce34027cc95cdd5d0236087"
   },
   "base_commit": "a13c72269987309474b556c9b3870568519c5a9f",
-  "batch_sha256": "36b7a5c3cba6cb1adf4e11f176b92e9d92fff4bd384cc4a27b9f855a1f51ed83",
-  "captured_at": "2026-12-11T18:46:50.126000+00:00",
-  "collection_commit": "d47afa65e4462dd349779100b9faab9c58a60735",
+  "batch_sha256": "fd96580afe6f28b6cfea43add94a9f50e6ec0f999d276de5de666195983ce882",
+  "captured_at": "2026-12-11T18:59:05.914000+00:00",
+  "collection_commit": "cea7205cfd78122e36ed35305ec2632a941270b1",
   "coverage": {
     "annexes": 2777,
     "attachment_kind_counts": {
@@ -37,8 +37,8 @@
       "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
     },
     "attachments.json": {
-      "bytes": 5809399,
-      "sha256": "2c8964ff265d1b265c81de94fc242c7c5948b57e36d2538cae8a4988b358e89d"
+      "bytes": 5869356,
+      "sha256": "93e5dba17b5f5e8ff3e9e1f4666c3ec8888e123330d8e7b2d56511f9d5c6eb6b"
     },
     "catalog.json": {
       "bytes": 4916887,
@@ -46,11 +46,11 @@
     },
     "change-events.json": {
       "bytes": 513,
-      "sha256": "4b86791184d951dbfd306e4894df8b1a11e0145db95ca8d8fda09c5c3f1233ee"
+      "sha256": "cca303738063a073ee425652903dc84a144ea646aab08545e13f697fe9a4f028"
     },
     "events.json": {
       "bytes": 245,
-      "sha256": "6a8135b4d04000764115444b6b30d3932f39d8be750a787666a7203a1ce27dd8"
+      "sha256": "35070c7e0ca5dc1f944d3d3db443a820da6c645e7664fb93a1a5230911c724e9"
     },
     "index.html": {
       "bytes": 814455,
@@ -102,7 +102,7 @@
     },
     "laws_data.json": {
       "bytes": 57765217,
-      "sha256": "36b7a5c3cba6cb1adf4e11f176b92e9d92fff4bd384cc4a27b9f855a1f51ed83"
+      "sha256": "fd96580afe6f28b6cfea43add94a9f50e6ec0f999d276de5de666195983ce882"
     },
     "laws_history/admrul/71484/2100000261918.json": {
       "bytes": 30580,
@@ -837,20 +837,20 @@
       "sha256": "a2a1e274f2eeee1d07148f4e8a5251f419b0d7f79f6ea4392056f4ab6bf4361a"
     },
     "revision-impact.json": {
-      "bytes": 769,
-      "sha256": "20c3a26bae5f9991b485788c7d43a69843d97f6f33a9fb443df06c0e912b826c"
+      "bytes": 831,
+      "sha256": "534f40f7ed939581f4b799aa1ee225685100c0ccce66b0534766f89475ee851f"
     },
     "run-status.json": {
-      "bytes": 370545,
-      "sha256": "dd6359ef665204355fabcd4ce6b76cdfbded9fcd97fd16d6e471cf6833bb3b31"
+      "bytes": 427911,
+      "sha256": "6f919399b837aa683a6439c4a93689bb0630384b46edc661bfdd5784a91dcb48"
     },
     "styles.css": {
       "bytes": 1467,
       "sha256": "7390862315247150758c3ed2146a9f89bdff9006d4eaf43eefd244740bc52673"
     },
     "summary.json": {
-      "bytes": 2643,
-      "sha256": "78fe77f02cdd578018327e33b225ea21739d30cf6e1a3ba3608b1fee279cb000"
+      "bytes": 2645,
+      "sha256": "77b76a665138f47a6433d6d96a64cf7181f79885a030c891b2b1d9390c733d1f"
     },
     "tables/0e88120d8a3118446a8d/cards.html": {
       "bytes": 4321,
@@ -1982,16 +1982,16 @@
     },
     "version-manifest.json": {
       "bytes": 165812,
-      "sha256": "915931c090536868f6e508400807e2e0a8746cbea78207face84471fd8e35fdb"
+      "sha256": "272a79d25d15867e969223d80c281251d369708446d69cca5210e77ec6bf0f76"
     },
     "versions.json": {
       "bytes": 251,
       "sha256": "7f0326e48c501d1f795064a085ae4c81a7dfaa300b913befaec2e5fd6d6dc66d"
     }
   },
-  "previous_publication_commit": "6aa979ecbc448f077a00382275008926b2dcf964",
+  "previous_publication_commit": "3f06288401ae3b49e96e666e320ef2ace725df5e",
   "schema_version": 1,
-  "semantic_sha256": "1d4c16e5a58bcb200a028b88ddd0cc528a81919e1c9aa4062ad8f1ba2059e502",
-  "snapshot_id": "9a7a02348129fd0f919e26e15d8cc56b917ade9d35c44b313912bd7d7a95455a",
-  "source_manifest_sha256": "2420185ee52bb2fdae117b5790df13cfbf4895b30e734d7dc88bfcd189f7203c"
+  "semantic_sha256": "231b3b1287f3650f1a2cb0308ab5d5aa6906191e1ceb59719425a519bd803165",
+  "snapshot_id": "d5bdacc48a7731d5a89f4389c356905e473a377165387345374493c7f314bd05",
+  "source_manifest_sha256": "be7e55fc54ce2a7d05641689830879aa57d034f5361be7a347316239a5427384"
 }

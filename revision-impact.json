@@ -2,12 +2,13 @@
   "impact": {
     "affected_laws": [],
     "byte_check": {
+      "actual_attempts": 96,
       "observations": 96,
       "scope": "PERIODIC_OBSERVATIONS"
     },
-    "current_batch_sha256": "36b7a5c3cba6cb1adf4e11f176b92e9d92fff4bd384cc4a27b9f855a1f51ed83",
+    "current_batch_sha256": "fd96580afe6f28b6cfea43add94a9f50e6ec0f999d276de5de666195983ce882",
     "laws_checked": 178,
-    "previous_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+    "previous_batch_sha256": "36b7a5c3cba6cb1adf4e11f176b92e9d92fff4bd384cc4a27b9f855a1f51ed83",
     "requires_revalidation": false,
     "revalidate_attachment_ids": [],
     "schema_version": 1,
@@ -17,13 +18,14 @@
     "annexes_revalidated": 0,
     "checked": 96,
     "periodic_checked": 96,
-    "periodic_deferred": 10325,
-    "received_bytes": 4162562,
+    "periodic_deferred": 10229,
+    "received_bytes": 20265395,
     "removed": [],
     "results": {
       "COLLECTED": 96
     },
     "retried": [],
-    "same_url_changes": []
+    "same_url_changes": [],
+    "stale_validator_items": 0
   }
 }
