@@ -96,6 +96,12 @@ class Archive:
 def bundle_members(release_dir, sources, expected_titles=None):
     result = {}
     seen = set()
+    fragments = {}
+
+    def check_original(title, value):
+        if release_dir is not None:
+            plain = json.loads(release_dir.read("laws_txt/" + title + ".txt"))
+            require(value == plain, f"NotebookLM 개별 TXT 본문 불일치: {title}")
     for name, raw in sorted(sources.items()):
         source = raw.decode("utf-8")
         matches = list(SECTION.finditer(source))
@@ -105,15 +111,30 @@ def bundle_members(release_dir, sources, expected_titles=None):
         for idx, match in enumerate(matches):
             title, number, category = match.groups()
             end = matches[idx + 1].start() if idx + 1 < len(matches) else len(source)
-            value = json.loads(source[match.end():end].strip())
+            content = source[match.end():end]
+            entry = {"title": title, "number": int(number), "category": category}
+            piece = re.match(r"【원천 분할】 (\d+)/(\d+)\n", content)
             require(title not in seen, f"NotebookLM 법령 중복: {title}")
-            seen.add(title)
-            law_entries.append({"title": title, "number": int(number), "category": category})
-            if release_dir is not None:
-                plain = json.loads(release_dir.read("laws_txt/" + title + ".txt"))
-                require(value == plain, f"NotebookLM 개별 TXT 본문 불일치: {title}")
+            if piece:
+                part, total = map(int, piece.groups())
+                require(len(matches) == 1 and 2 <= total <= 1024 and 1 <= part <= total,
+                        f"NotebookLM 분할 정보 오류: {title}")
+                signature = (entry["number"], category, total)
+                prior, pieces = fragments.setdefault(title, (signature, {}))
+                require(prior == signature and part not in pieces, f"NotebookLM 분할 중복 또는 버전 불일치: {title}")
+                pieces[part] = content[piece.end():]
+                entry.update(fragment=part, fragment_total=total)
+            else:
+                require(title not in fragments, f"NotebookLM 분할 및 전체 법령 중복: {title}")
+                check_original(title, json.loads(content.strip()))
+                seen.add(title)
+            law_entries.append(entry)
         result[name] = {"bytes": len(raw), "whitespace_words": len(source.split()),
                         "sha256": digest(raw), "laws": law_entries}
+    for title, ((_, _, total), pieces) in fragments.items():
+        require(set(pieces) == set(range(1, total + 1)), f"NotebookLM 분할 누락: {title}")
+        check_original(title, json.loads("".join(pieces[i] for i in range(1, total + 1)).strip()))
+        seen.add(title)
     require(result and (expected_titles is None or seen == expected_titles), "NotebookLM 통합본 법령 구성 불일치")
     return result
 

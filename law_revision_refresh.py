@@ -28,6 +28,19 @@ RULES_VERSION = "law-v22.1"
 GROUPS = ("pdf", "office", "other", "image")
 
 
+def extractor_sha256():
+    source = Path(__file__).parent
+    names = ("verify_law_tables.py", "verify_law_table_samples.py", "requirements-law-parsers.txt",
+             "requirements-law-hwp.txt")
+    return sha256(b"\0".join((source / name).read_bytes().replace(b"\r\n", b"\n") for name in names)).hexdigest()
+
+
+def stale_validator_items(catalog, extractor):
+    return {(row["source_key"], row["source_version"], row["kind"], row["annex_key"])
+            for row in catalog if (stamp := row.get("verification_evidence", {})).get("extractor_sha256")
+            and (stamp["extractor_sha256"] != extractor or stamp.get("rules_version") != RULES_VERSION)}
+
+
 def evidence(record):
     return {k: record[k] for k in ("status", "sha256", "bytes", "format") if k in record}
 
@@ -199,7 +212,8 @@ def observe_due(cache, index, current_ids, mandatory, captured_at, fetch=downloa
     selected = {seq for _, seq in due[:limit]}
     observed, received = receive_changed(cache, index, selected, fetch, budget=OBSERVATION_BYTES,
                                          seconds=OBSERVATION_SECONDS)
-    return observed, received, len(due) - len(observed)
+    deferred = sum(record["status"] == "BUDGET_DEFERRED" for record in observed.values())
+    return observed, received, len(due) - len(observed) + deferred
 
 
 def stamp_observation(row, record, batch_sha, captured_at, prior):
@@ -252,7 +266,7 @@ def revalidation_closure(index, current_keys, docs, selected, check_ids, aliases
 
 
 def refresh(previous, output, current, before, after, impact, hwp_tools, scratch, fetch=download,
-            periodic=None, periodic_bytes=0, periodic_deferred=0, prior_index=None):
+            periodic=None, periodic_bytes=0, periodic_deferred=0, prior_index=None, stale=None, extractor=None):
     from verify_law_tables import inspect_annex, record_map, render_output, summarize
 
     previous_list = read_json(previous / "attachments.json")
@@ -273,6 +287,10 @@ def refresh(previous, output, current, before, after, impact, hwp_tools, scratch
     selected = {key: {(row["kind"], row["annex_key"]) for row in value["annexes"]}
                 for key, value in affected.items()}
     current_keys = {doc["version"]["source_key"]: key for key, doc in after["docs"].items()}
+    for source, version, kind, annex in sorted(stale or []):
+        key = current_keys.get(source)
+        if key and after["docs"][key]["version"]["version"] == version and (kind, annex) in after["docs"][key]["appendices"]:
+            selected.setdefault(key, set()).add((kind, annex))
     broken_aliases = revalidation_closure(index, current_keys, after["docs"], selected, check_ids, aliases)
     affected_annexes = {(after["docs"][key]["version"]["source_key"], *annex)
                         for key, entries in selected.items() for annex in entries}
@@ -330,7 +348,11 @@ def refresh(previous, output, current, before, after, impact, hwp_tools, scratch
     for item in updated:
         sources = [{"url": ref["url"], "sha256": ref.get("sha"), "status": ref["status"]}
                    for ref in item["sources"]]
+        identity = [item["source_key"], item["source_version"], item["kind"], item["annex_key"], item["pointer"],
+                    extractor, RULES_VERSION, sources]
+        valid_key = sha256(encoded(identity)).hexdigest() if all(ref["status"] == "COLLECTED" for ref in sources) and sources else None
         item["verification_evidence"] = {"source_version": item["source_version"],
+            "extractor_sha256": extractor, "evidence_key": valid_key,
             "source_location": item["pointer"], "observed_at": after["captured_at"],
             "evidence_batch_sha256": after["file_sha256"], "rules_version": RULES_VERSION,
             "result": item["status"], "sources": sources}
@@ -372,6 +394,7 @@ def refresh(previous, output, current, before, after, impact, hwp_tools, scratch
     report = {"checked": len(observed), "received_bytes": received, "retried": sorted(check_ids),
               "results": dict(Counter(row["status"] for row in observed.values())),
               "removed": sorted(old_index.keys() - index.keys()), "annexes_revalidated": len(updated),
-              "same_url_changes": byte_events, "periodic_checked": len(periodic),
-              "periodic_deferred": periodic_deferred}
+              "same_url_changes": byte_events,
+              "periodic_checked": sum(row["status"] != "BUDGET_DEFERRED" for row in periodic.values()),
+              "periodic_deferred": periodic_deferred, "stale_validator_items": len(stale or [])}
     return coverage, dict(Counter(row["delivery"] for row in index.values())), report

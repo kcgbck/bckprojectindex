@@ -3,6 +3,8 @@ name: Validate Law V2.2 in isolation
 on:
   push:
     branches: [codex/law-v22]
+    paths-ignore:
+      - 'docs/law_v22_verification.md'
 
 permissions: {}
 
@@ -18,7 +20,7 @@ env:
 jobs:
   prepare:
     if: github.repository == 'kcgbck/bckprojectindex'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 60
     permissions:
       contents: read
@@ -34,12 +36,14 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
-          node-version: '20'
+          node-version: '20.20.2'
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.13.11'
       - name: Install annex validators
         run: |
-          python3 -m pip install --target "$RUNNER_TEMP/law-parsers" pdfplumber==0.11.10 pdfminer.six==20260107 \
-            PyMuPDF==1.28.2 pypdfium2==5.13.0 Pillow==12.2.0
-          python3 -m pip install --target "$RUNNER_TEMP/hwp-tools" pyhwp==0.1b15 olefile==0.47 six==1.17.0
+          python3 -m pip install --no-deps --target "$RUNNER_TEMP/law-parsers" -r requirements-law-parsers.txt
+          python3 -m pip install --no-deps --target "$RUNNER_TEMP/hwp-tools" -r requirements-law-hwp.txt
       - name: Run regression and integration tests
         run: |
           PYTHONPATH="$RUNNER_TEMP/law-parsers" python3 -B -m unittest discover -v
@@ -63,6 +67,7 @@ jobs:
           [[ "$exists" == true || "$observed" == "$SEED_SHA256" ]]
           base=$(jq -er .base_commit "$RUNNER_TEMP/previous/manifest.json")
           [[ "$base" =~ ^[a-f0-9]{40}$ ]]
+          python3 -B law_publication_checks.py age "$RUNNER_TEMP/previous" | tee -a "$GITHUB_STEP_SUMMARY"
           printf 'parent=%s\nexisting=%s\nbase=%s\nmanifest=%s\n' "$parent" "$exists" "$base" "$observed" >> "$GITHUB_OUTPUT"
       - name: Collect and validate the authenticated full batch
         env:
@@ -79,15 +84,7 @@ jobs:
           LAW_API_KEY: ${{ secrets.LAW_API_KEY }}
         run: node law_future.cjs "$RUNNER_TEMP/batch/laws_data.json" "$RUNNER_TEMP/future.json"
       - name: Download previously approved immutable assets
-        run: |
-          mkdir "$RUNNER_TEMP/releases"
-          cd "$RUNNER_TEMP/releases"
-          for key in zip_url sha256_url; do
-            url=$(jq -er ".assets.$key" "$GITHUB_WORKSPACE/config/law_attachment_releases.json")
-            [[ "$url" =~ ^https://github\.com/kcgbck/bckprojectindex/releases/download/[a-z0-9-]+/[a-z0-9.-]+$ ]]
-            curl --proto '=https' --proto-redir '=https' --fail --silent --show-error --max-time 45 --max-filesize 67108864 \
-              --location --output "${url##*/}" "$url"
-          done
+        run: python3 -B fetch_law_release_assets.py --output "$RUNNER_TEMP/releases"
       - name: Build the publication payload
         id: payload
         env:
@@ -103,6 +100,10 @@ jobs:
             --release-directory "$RUNNER_TEMP/releases"
           jq -c '{snapshot_id, batch_sha256, manifest_sha256, files, future, material, revalidation: (.revalidation | del(.retried)), live}' "$RUNNER_TEMP/report.json" | tee -a "$GITHUB_STEP_SUMMARY"
           jq -r '"batch_sha=\(.batch_sha256)\nmanifest_sha=\(.manifest_sha256)"' "$RUNNER_TEMP/report.json" >> "$GITHUB_OUTPUT"
+      - name: Refuse to include a credential in the published package
+        env:
+          LAW_API_KEY: ${{ secrets.LAW_API_KEY }}
+        run: python3 -B law_publication_checks.py secrets "$RUNNER_TEMP/public"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: law-v22-payload
@@ -121,12 +122,15 @@ jobs:
 
   isolated-publication:
     needs: prepare
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 25
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.13.11'
       - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
         with:
           name: law-v22-payload

@@ -452,6 +452,10 @@ def table_events(before, after):
     if digest(notes(a)) != digest(notes(b)):
         events.append({"change_type": "TABLE_FOOTNOTE_CHANGED", "location": place,
                        "before": notes(a), "after": notes(b)})
+    context = lambda table: (table.get("context"), (table.get("after_table") or {}).get("text_raw"))
+    if digest(context(a)) != digest(context(b)):
+        events.append({"change_type": "TABLE_CONTEXT_CHANGED", "location": place,
+                       "before": context(a), "after": context(b)})
     return events
 
 

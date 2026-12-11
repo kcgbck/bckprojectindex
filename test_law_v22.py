@@ -8,7 +8,7 @@ import unittest
 
 from collect_law_attachments import Transfer
 from law_revision_impact import checked_attachments
-from law_revision_refresh import LINK, observe_due, previous_checks, receive_changed, revalidation_closure, stamp_observation
+from law_revision_refresh import LINK, observe_due, previous_checks, receive_changed, revalidation_closure, stale_validator_items, stamp_observation
 from law_version_events import integrated_events
 
 
@@ -74,6 +74,13 @@ class ObservationTests(unittest.TestCase):
         self.assertEqual(selected, {"a": set(cases["a"]), "b": set(cases["b"])})
         self.assertEqual((check, invalid), (set(graph), {"4"}))
         self.assertEqual(revalidation_closure(graph, {"a": "a", "b": "b"}, sources, {}, set(), {"4": "5"}), {"4"})
+
+    def test_an_extractor_upgrade_invalidates_bound_results(self):
+        item = {"source_key": "law:001", "source_version": "17", "kind": "별표", "annex_key": "E1",
+                "verification_evidence": {"extractor_sha256": "a" * 64, "rules_version": "law-v22.1"}}
+        identity = ("law:001", "17", "별표", "E1")
+        self.assertEqual(stale_validator_items([item], "b" * 64), {identity})
+        self.assertFalse(stale_validator_items([item], "a" * 64))
 
     def test_event_identity_deduplicates_a_replayed_envelope(self):
         event = {"source_key": "admrul:87086", "change_type": "ATTACHMENT_CHANGED", "location": {"flSeq": "1"}}

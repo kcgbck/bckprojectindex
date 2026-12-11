@@ -80,7 +80,8 @@ def verify_sources(batch, package, ref):
     return {**{k: v for k, v in manifest.items() if k not in {"packages", "notebooklm"}},
             "hashes": sums, "package_bytes": {name: row["bytes"] for name, row in archives.items()},
             "zip_entries_checked": sum(len(a["members"]) for a in archives.values()),
-            "notebooklm_count": len(covered), "notebooklm_source_count": sum(len(n["laws"]) for n in covered.values()),
+            "notebooklm_count": len(covered),
+            "notebooklm_source_count": len({entry["title"] for group in covered.values() for entry in group["laws"]}),
             "notebooklm_max_bytes": max(n["bytes"] for n in covered.values()),
             "archive_build_verify_seconds": round(perf_counter() - start, 3)}
 

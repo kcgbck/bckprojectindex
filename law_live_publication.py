@@ -14,7 +14,7 @@ from law_publication_state import CANDIDATE_STATUS, CURRENT_STATUS, capture_stat
 from law_release_package import COMMIT, SHA256, digest, encoded, file_record, manifest_identity, read_json, require
 from law_retained_originals import retained_links
 from law_revision_impact import revision_impact
-from law_revision_refresh import LINK, observe_due, previous_checks, refresh
+from law_revision_refresh import LINK, extractor_sha256, observe_due, previous_checks, refresh, stale_validator_items
 from law_version_events import (NORMALIZATION_VERSION, SCHEMA_VERSION, comparison, integrated_events,
                                 manifest, material_events, read_registry, read_snapshot, same_version_events)
 
@@ -52,6 +52,9 @@ def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifes
     retry = {seq for seq, row in index.items()
              if row.get("verification", {}).get("status") not in (None, "COLLECTED", "PDF_ALTERNATIVE")}
     changes = comparison(before, after, "LIVE_PUBLICATION")
+    prior_catalog = read_json(previous / "catalog.json")["items"]
+    extractor = extractor_sha256()
+    stale = stale_validator_items(prior_catalog, extractor)
     with TemporaryDirectory(dir=output.parent) as directory:
         package = Path(directory) / "source"
         verified = verify_sources(batch, package, ref)
@@ -64,15 +67,16 @@ def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifes
                                                          mandatory, after["captured_at"],
                                                          limit=observation_limit, **extra)
             if periodic:
-                checked = previous_checks(index, read_json(previous / "catalog.json")["items"])
+                checked = previous_checks(index, prior_catalog)
                 impact, _ = revision_impact(prior_rows, rows, before, after, {
                     "before": {LINK + seq: checked[seq] for seq in periodic.keys() & checked.keys()},
                     "after": {LINK + seq: record for seq, record in periodic.items()},
                 })
-                impact["byte_check"]["scope"] = "PERIODIC_OBSERVATIONS"
+                impact["byte_check"].update(scope="PERIODIC_OBSERVATIONS", actual_attempts=sum(
+                    record["status"] != "BUDGET_DEFERRED" for record in periodic.values()))
         if impact_report is not None:
             replace_json(impact_report.parent, impact_report.name, impact)
-        refresh_needed = impact["requires_revalidation"] or retry or periodic
+        refresh_needed = impact["requires_revalidation"] or retry or periodic or stale
         if not refresh_needed:
             require(ids == index.keys(), "이전 첨부 목록과 현재 원문 참조 목록 불일치")
         output.mkdir()
@@ -81,7 +85,8 @@ def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifes
         if refresh_needed:
             coverage, deliveries, revalidation = refresh(previous, output, rows, before, after, impact,
                                                          hwp_tools, Path(directory), periodic=periodic,
-                                                         periodic_bytes=received, periodic_deferred=deferred, prior_index=index, **extra)
+                                                         periodic_bytes=received, periodic_deferred=deferred, prior_index=index,
+                                                         stale=stale, extractor=extractor, **extra)
             require(set(read_json(output / "attachments.json")["attachments"]) == ids, "갱신 후 공식 첨부 참조 누락")
         else:
             coverage = previous_manifest["coverage"]

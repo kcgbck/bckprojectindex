@@ -5,7 +5,9 @@ const lawsTxtDir = path.join(__dirname, 'laws_txt');
 const outDir = path.join(__dirname, 'laws_consolidated');
 
 // 최대 크기 6.4 MB (6.5 MB 미만 보장)
-const MAX_PART_SIZE_BYTES = 6.4 * 1024 * 1024;
+const MAX_PART_SIZE_BYTES = Math.floor(6.4 * 1024 * 1024);
+const MAX_PART_WORDS = 499999;
+const FRAGMENT_MAX_BYTES = 800000;
 
 // JSON 본문을 운영 통합본의 CRLF로 고정해 새 수집이나 OS에 따라 분할 경계가 바뀌지 않게 한다.
 function readNotebookBody(filePath) {
@@ -111,6 +113,31 @@ for (const file of allTxtFiles) {
   bundles[bundleFileName].push(section);
 }
 
+function wordCount(text) {
+  return (text.match(/[^\s\u001c-\u001f\u0085]+/gu) || []).length;
+}
+
+function splitOversizedSection(section) {
+  const headerEnd = section.indexOf('\n\n') + 2;
+  const header = section.slice(0, headerEnd);
+  const body = section.slice(headerEnd);
+  const chunks = [];
+  let start = 0;
+  while (start < body.length) {
+    // A UTF-16 window of 200,000 code units is at most 800,000 UTF-8 bytes.
+    let end = Math.min(start + FRAGMENT_MAX_BYTES / 4, body.length);
+    if (end < body.length) {
+      const line = body.lastIndexOf('\n', end - 1);
+      if (line > start + (end - start) / 2) end = line + 1;
+      if (/^[\uDC00-\uDFFF]$/.test(body[end])) end -= 1;
+      if (body[end] === '\n' && body[end - 1] === '\r') end -= 1;
+    }
+    chunks.push(body.slice(start, end));
+    start = end;
+  }
+  return chunks.map((part, index) => `${header}【원천 분할】 ${index + 1}/${chunks.length}\n${part}`);
+}
+
 console.log('=== [통합 법령집 생성 시작 (NotebookLM 소스용, 파일당 최대 6.5 MB 분할)] ===');
 let totalBundledLaws = 0;
 let totalCreatedFiles = 0;
@@ -119,16 +146,28 @@ for (const [baseFileName, sections] of Object.entries(bundles)) {
   const parts = [];
   let currentPart = [];
   let currentBytes = 0;
+  let currentWords = 0;
 
   for (const sec of sections) {
     const secBytes = Buffer.byteLength(sec, 'utf8') + 1;
-    if (currentPart.length > 0 && currentBytes + secBytes > MAX_PART_SIZE_BYTES) {
+    const secWords = wordCount(sec);
+    if (secBytes > MAX_PART_SIZE_BYTES || secWords > MAX_PART_WORDS) {
+      if (currentPart.length) parts.push(currentPart);
+      for (const fragment of splitOversizedSection(sec)) parts.push([fragment]);
+      currentPart = [];
+      currentBytes = 0;
+      currentWords = 0;
+      continue;
+    }
+    if (currentPart.length > 0 && (currentBytes + secBytes > MAX_PART_SIZE_BYTES || currentWords + secWords > MAX_PART_WORDS)) {
       parts.push(currentPart);
       currentPart = [sec];
       currentBytes = secBytes;
+      currentWords = secWords;
     } else {
       currentPart.push(sec);
       currentBytes += secBytes;
+      currentWords += secWords;
     }
   }
   if (currentPart.length > 0) {
@@ -142,11 +181,14 @@ for (const [baseFileName, sections] of Object.entries(bundles)) {
 
     const outPath = path.join(outDir, fileName);
     const combined = parts[i].join('\n');
+    if (Buffer.byteLength(combined, 'utf8') > MAX_PART_SIZE_BYTES || wordCount(combined) > MAX_PART_WORDS) {
+      throw new Error('[FAIL] NotebookLM 통합본 허용 용량 초과');
+    }
     fs.writeFileSync(outPath, combined, 'utf8');
 
     const sizeMb = (Buffer.byteLength(combined, 'utf8') / (1024 * 1024)).toFixed(2);
     console.log(`- ${fileName}: ${parts[i].length}개 법령 포함 (${sizeMb} MB)`);
-    totalBundledLaws += parts[i].length;
+    totalBundledLaws += parts[i].filter(section => !/\n【원천 분할】 (?!1\/)[0-9]+\/[0-9]+\n/.test(section)).length;
     totalCreatedFiles++;
   }
 }

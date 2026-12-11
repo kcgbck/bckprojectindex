@@ -1,0 +1,9 @@
+cffi==2.1.1
+charset-normalizer==3.5.3
+cryptography==51.0.1
+pdfminer.six==20260107
+pdfplumber==0.11.10
+Pillow==12.2.0
+pycparser==3.12
+PyMuPDF==1.28.2
+pypdfium2==5.13.0

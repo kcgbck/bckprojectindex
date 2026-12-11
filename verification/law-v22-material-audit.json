@@ -1,0 +1,812 @@
+{
+  "baseline_commit": "b63ee3f0d0f26b19c2ec42a06872e7ea7f157ac4",
+  "bytes_reused": 12859300,
+  "classification": {
+    "attachment_retention": {
+      "total": 10613,
+      "verified_release": 75
+    },
+    "schema_version": 1,
+    "table_validation": {
+      "denominator": 582,
+      "pass": 87
+    },
+    "types": {
+      "DELETED": {
+        "retention": {
+          "OFFICIAL_ONLY": 4
+        },
+        "source": {
+          "NOT_APPLICABLE": 4
+        },
+        "structure": {
+          "NOT_APPLICABLE": 4
+        },
+        "total": 4
+      },
+      "FORM": {
+        "retention": {
+          "OFFICIAL_ONLY": 1969
+        },
+        "source": {
+          "COLLECTED": 1969
+        },
+        "structure": {
+          "ORIGINAL": 1969
+        },
+        "total": 1969
+      },
+      "MAP": {
+        "retention": {
+          "OFFICIAL_ONLY": 9
+        },
+        "source": {
+          "COLLECTED": 9
+        },
+        "structure": {
+          "ORIGINAL": 9
+        },
+        "total": 9
+      },
+      "MIXED": {
+        "retention": {
+          "OFFICIAL_ONLY": 136
+        },
+        "source": {
+          "COLLECTED": 136
+        },
+        "structure": {
+          "REVIEW": 136
+        },
+        "total": 136
+      },
+      "TABLE": {
+        "retention": {
+          "OFFICIAL_ONLY": 582
+        },
+        "source": {
+          "COLLECTED": 582
+        },
+        "structure": {
+          "FAIL": 12,
+          "PASS": 87,
+          "REVIEW": 483
+        },
+        "total": 582
+      },
+      "TEXT": {
+        "retention": {
+          "OFFICIAL_ONLY": 54
+        },
+        "source": {
+          "COLLECTED": 54
+        },
+        "structure": {
+          "ORIGINAL": 54
+        },
+        "total": 54
+      },
+      "UNCLASSIFIED": {
+        "retention": {
+          "OFFICIAL_ONLY": 23
+        },
+        "source": {
+          "COLLECTED": 23
+        },
+        "structure": {
+          "REVIEW": 23
+        },
+        "total": 23
+      }
+    }
+  },
+  "exact_using_original_proof": 94,
+  "original_lookup": {
+    "HASH_VERIFIED_CACHE": 186,
+    "RECEIVED": 76
+  },
+  "previous_pass": 94,
+  "priority": [
+    {
+      "annex_key": "000300",
+      "baseline_status": "REVIEW",
+      "full_table_equal": null,
+      "kind": "별표",
+      "law": "수상레저안전업무 처리규칙",
+      "name": "실기시험 진행 및 채점능력 평가기준(제3조제2항제2호 관련)",
+      "originals": {
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=145831063": {
+          "baseline_sha256": "dff2e25442f42b55e73b170ac941e3a0387c2487b3add8a84d52358526fe6ab9",
+          "bytes": 15814,
+          "format": "HWPX",
+          "sha256": "dff2e25442f42b55e73b170ac941e3a0387c2487b3add8a84d52358526fe6ab9",
+          "status": "HASH_VERIFIED_CACHE"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=145831069": {
+          "baseline_sha256": "1d542404096944756bc1a8f96985578ad1248b1b5e98d2a3c71919e85fe9c399",
+          "bytes": 85115,
+          "format": "PDF",
+          "sha256": "1d542404096944756bc1a8f96985578ad1248b1b5e98d2a3c71919e85fe9c399",
+          "status": "HASH_VERIFIED_CACHE"
+        }
+      },
+      "reason": "PAGE_CONTINUITY_UNPROVEN",
+      "source_key": "admrul:25641",
+      "source_version": "2100000249826",
+      "status": "REVIEW"
+    },
+    {
+      "annex_key": "000000",
+      "baseline_status": "REVIEW",
+      "full_table_equal": null,
+      "kind": "별표",
+      "law": "서귀포해양경찰서 수상레저활동 금지구역 지정 고시",
+      "name": "수상레저활동 금지구역도",
+      "originals": {
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=172416681": {
+          "baseline_sha256": "4d59964fffec9c75999222cdf282505fab2b644d2476bf30aef7796058ffd6a9",
+          "bytes": 912252,
+          "format": "HWPX",
+          "sha256": "4d59964fffec9c75999222cdf282505fab2b644d2476bf30aef7796058ffd6a9",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=172416689": {
+          "baseline_sha256": "3e38c4523ae9f03e2ca679051d2122efc419d89219b91e8f17f3ba5c78377aee",
+          "bytes": 227112,
+          "format": "PDF",
+          "sha256": "3e38c4523ae9f03e2ca679051d2122efc419d89219b91e8f17f3ba5c78377aee",
+          "status": "RECEIVED"
+        }
+      },
+      "reason": "GRAPHIC_RELATION_UNPROVEN",
+      "source_key": "admrul:87086",
+      "source_version": "2100000289380",
+      "status": "REVIEW"
+    },
+    {
+      "annex_key": "000000",
+      "baseline_status": "REVIEW",
+      "full_table_equal": null,
+      "kind": "별표",
+      "law": "(강릉해양경찰서) 수상레저활동 금지구역 지정 고시",
+      "name": "수상레저활동 금지구역도",
+      "originals": {
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=153594853": {
+          "baseline_sha256": "9789ec72e52a9057b8a2944bd21acc07d6eb46ab20e30b9abe4728b8d5a0d239",
+          "bytes": 900497,
+          "format": "HWPX",
+          "sha256": "9789ec72e52a9057b8a2944bd21acc07d6eb46ab20e30b9abe4728b8d5a0d239",
+          "status": "HASH_VERIFIED_CACHE"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=153594863": {
+          "baseline_sha256": "96d5bd9311a239087ed4dc166278acd1407ce0dfbef4f119910f21067ff8037c",
+          "bytes": 314253,
+          "format": "PDF",
+          "sha256": "96d5bd9311a239087ed4dc166278acd1407ce0dfbef4f119910f21067ff8037c",
+          "status": "HASH_VERIFIED_CACHE"
+        }
+      },
+      "reason": "GRAPHIC_RELATION_UNPROVEN",
+      "source_key": "admrul:93246",
+      "source_version": "2100000260854",
+      "status": "REVIEW"
+    },
+    {
+      "annex_key": "000000E",
+      "baseline_status": "REVIEW",
+      "full_table_equal": null,
+      "kind": "별표",
+      "law": "경범죄 처벌법 시행령",
+      "name": "범칙행위 및 범칙금액(제2조 관련)",
+      "originals": {
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169573797": {
+          "baseline_sha256": "25dd479487180796dab2aa3f8ff93ae67f6bc4dd38831b768e6d1d47c98770bb",
+          "bytes": 116224,
+          "format": "HWP",
+          "sha256": "25dd479487180796dab2aa3f8ff93ae67f6bc4dd38831b768e6d1d47c98770bb",
+          "status": "HASH_VERIFIED_CACHE"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169573799": {
+          "baseline_sha256": "60e08086ca271fb70e64b3937373b1e18c8a9fb681a81c0524808bd8da5b7fd3",
+          "bytes": 126775,
+          "format": "PDF",
+          "sha256": "60e08086ca271fb70e64b3937373b1e18c8a9fb681a81c0524808bd8da5b7fd3",
+          "status": "HASH_VERIFIED_CACHE"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169573801": {
+          "baseline_sha256": null,
+          "bytes": 103895,
+          "format": null,
+          "sha256": "cc00d44842ba673f582086b4f287fc6a2fc11afa398b818d5640453d815e2afb",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169573803": {
+          "baseline_sha256": null,
+          "bytes": 88409,
+          "format": null,
+          "sha256": "cac163c447d5f6d47208152798cb1ce2ffec85b96719bfd93ecaef0671782efc",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169573805": {
+          "baseline_sha256": null,
+          "bytes": 105263,
+          "format": null,
+          "sha256": "24eaa696357c0059be3788d4638e8bce1a81a243acb3627947bb33fc2b0ca983",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169573807": {
+          "baseline_sha256": null,
+          "bytes": 104404,
+          "format": null,
+          "sha256": "c27ef219b248e459f02a24986413d4e65e29185d8a9b909c24055778fb6666a7",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=169573809": {
+          "baseline_sha256": null,
+          "bytes": 100961,
+          "format": null,
+          "sha256": "093ac6ec616cfe1cf3ceac8fa3ccecee5903ece8667daa2631924e508e633a03",
+          "status": "RECEIVED"
+        }
+      },
+      "reason": "PAGE_GRID_INCOMPLETE",
+      "source_key": "law:002144",
+      "source_version": "0021442026092936728",
+      "status": "REVIEW"
+    },
+    {
+      "annex_key": "000300E",
+      "baseline_status": "REVIEW",
+      "full_table_equal": null,
+      "kind": "별표",
+      "law": "수상레저안전법 시행령",
+      "name": "실기시험용 동력수상레저기구의 규격(제9조제4항 관련)",
+      "originals": {
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=158938375": {
+          "baseline_sha256": "23cd3cff9c48aef6185fea07b4a821e6469f8b973b58433ddb8df438bc51eacc",
+          "bytes": 38912,
+          "format": "HWP",
+          "sha256": "23cd3cff9c48aef6185fea07b4a821e6469f8b973b58433ddb8df438bc51eacc",
+          "status": "HASH_VERIFIED_CACHE"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=158938377": {
+          "baseline_sha256": "9f7cb39843e75ebe1daf15a717cde26aabe5f7d20af6502285dbe217c8f5a5e4",
+          "bytes": 80806,
+          "format": "PDF",
+          "sha256": "9f7cb39843e75ebe1daf15a717cde26aabe5f7d20af6502285dbe217c8f5a5e4",
+          "status": "HASH_VERIFIED_CACHE"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=158938379": {
+          "baseline_sha256": null,
+          "bytes": 31372,
+          "format": null,
+          "sha256": "41bf46b44121af99ad27c12bae0037dbd81a1febe4c6aad776293a628acb5e94",
+          "status": "RECEIVED"
+        }
+      },
+      "reason": "TABLE_COUNT_UNPROVEN",
+      "source_key": "law:004026",
+      "source_version": "0040262025121635916",
+      "status": "REVIEW"
+    },
+    {
+      "annex_key": "001400E",
+      "baseline_status": "REVIEW",
+      "full_table_equal": null,
+      "kind": "별표",
+      "law": "수상레저안전법 시행령",
+      "name": "과태료의 부과기준(제39조 관련)",
+      "originals": {
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=158938453": {
+          "baseline_sha256": "0969cec4f8f1893f4815d9b955f49fa49dbebee020b6381d1940a7d438ebef2f",
+          "bytes": 65536,
+          "format": "HWP",
+          "sha256": "0969cec4f8f1893f4815d9b955f49fa49dbebee020b6381d1940a7d438ebef2f",
+          "status": "HASH_VERIFIED_CACHE"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=158938455": {
+          "baseline_sha256": "3c1c60ab96f03f93c308ba878a9fa2e50cb036da3ee7e65c41e170ee01241cce",
+          "bytes": 155789,
+          "format": "PDF",
+          "sha256": "3c1c60ab96f03f93c308ba878a9fa2e50cb036da3ee7e65c41e170ee01241cce",
+          "status": "HASH_VERIFIED_CACHE"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=158938457": {
+          "baseline_sha256": null,
+          "bytes": 64730,
+          "format": null,
+          "sha256": "55eee0fa11e5f1983a0244df9d41a43730caf3ddaa490ce212456fc2f144f4de",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=158938459": {
+          "baseline_sha256": null,
+          "bytes": 57537,
+          "format": null,
+          "sha256": "bc70fc6ea95c2b874ad945e677b77f469f544c040e1d0211324e5345ad192e58",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=158938461": {
+          "baseline_sha256": null,
+          "bytes": 57025,
+          "format": null,
+          "sha256": "6bc12dcd27442ff1ccaa9eecd5d17d7938886c7569b0d95fea2ebcc741ded0ac",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=158938463": {
+          "baseline_sha256": null,
+          "bytes": 19261,
+          "format": null,
+          "sha256": "08ae47a381ca5dfcf1ce9dc3a67f6d20ce0c36107255c481e4d105268f2cb065",
+          "status": "RECEIVED"
+        }
+      },
+      "reason": "PAGE_COLUMN_COUNT_CHANGED",
+      "source_key": "law:004026",
+      "source_version": "0040262025121635916",
+      "status": "REVIEW"
+    },
+    {
+      "annex_key": "000200E",
+      "baseline_status": "REVIEW",
+      "full_table_equal": null,
+      "kind": "별표",
+      "law": "어선법 시행령",
+      "name": "과태료의 부과기준(제19조 관련)",
+      "originals": {
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=159218607": {
+          "baseline_sha256": "f843227694d52d69c5cd1f527c987b2c2313913a334ad8f56d0d52d0e3cc0592",
+          "bytes": 67072,
+          "format": "HWP",
+          "sha256": "f843227694d52d69c5cd1f527c987b2c2313913a334ad8f56d0d52d0e3cc0592",
+          "status": "HASH_VERIFIED_CACHE"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=159218609": {
+          "baseline_sha256": "441a8dc02847346fe8793830a559cfa99bc6ceab8c89f4061a617e8bb18b3740",
+          "bytes": 160344,
+          "format": "PDF",
+          "sha256": "441a8dc02847346fe8793830a559cfa99bc6ceab8c89f4061a617e8bb18b3740",
+          "status": "HASH_VERIFIED_CACHE"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=159218611": {
+          "baseline_sha256": null,
+          "bytes": 62663,
+          "format": null,
+          "sha256": "e803053d9ed1e83f19639bc4562c329af8b02ee2d64bf667dac725d280194a5e",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=159218613": {
+          "baseline_sha256": null,
+          "bytes": 58479,
+          "format": null,
+          "sha256": "8c03479b8a3e1728aa61b4acf1d66853147cb60a604355b746b1064a4b8430d1",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=159218615": {
+          "baseline_sha256": null,
+          "bytes": 58803,
+          "format": null,
+          "sha256": "446231f9efd417f2e82bc0f66d184c7eed3d336aead9dcc5a44a9e46dbed52ff",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=159218617": {
+          "baseline_sha256": null,
+          "bytes": 34576,
+          "format": null,
+          "sha256": "f5b6a46f74665ea74dfbab3ce1af85409d74cc9122ebbe5394773ed3536df8ae",
+          "status": "RECEIVED"
+        }
+      },
+      "reason": "PAGE_CONTINUITY_UNPROVEN",
+      "source_key": "law:004157",
+      "source_version": "0041572025121635915",
+      "status": "REVIEW"
+    },
+    {
+      "annex_key": "000300E",
+      "baseline_status": "REVIEW",
+      "full_table_equal": null,
+      "kind": "별표",
+      "law": "수상에서의 수색ㆍ구조 등에 관한 법률 시행규칙",
+      "name": "실기시험 채점 기준(제12조의3제1항 관련)",
+      "originals": {
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339139": {
+          "baseline_sha256": "a737c7e084a87c8d9f1f152b5617c8185bb50de355e3e31f889e2c174cd2d05a",
+          "bytes": 58368,
+          "format": "HWP",
+          "sha256": "a737c7e084a87c8d9f1f152b5617c8185bb50de355e3e31f889e2c174cd2d05a",
+          "status": "HASH_VERIFIED_CACHE"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339141": {
+          "baseline_sha256": "086b40951c0a97ca64dadb1a16e77a7dbc3e335de63492d428c41bbcf7c198df",
+          "bytes": 135399,
+          "format": "PDF",
+          "sha256": "086b40951c0a97ca64dadb1a16e77a7dbc3e335de63492d428c41bbcf7c198df",
+          "status": "HASH_VERIFIED_CACHE"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339143": {
+          "baseline_sha256": null,
+          "bytes": 48894,
+          "format": null,
+          "sha256": "04fb022b8e950eb037e28d244d87ba467657700eb0662e2a97248e5a3d86858c",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339145": {
+          "baseline_sha256": null,
+          "bytes": 43825,
+          "format": null,
+          "sha256": "edb5424ec6876daa52e6eead56f24a5e6f9c06d4067de549b5ec0e4d1c38f20e",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339147": {
+          "baseline_sha256": null,
+          "bytes": 35674,
+          "format": null,
+          "sha256": "b4e01128bf7f72e17171aa0574d7f1d57e00a014900bfa339f0a749d1cea1592",
+          "status": "RECEIVED"
+        }
+      },
+      "reason": "PAGE_CONTINUITY_UNPROVEN",
+      "source_key": "law:007528",
+      "source_version": "0075282026111100139",
+      "status": "REVIEW"
+    },
+    {
+      "annex_key": "000100E",
+      "baseline_status": "REVIEW",
+      "full_table_equal": null,
+      "kind": "별표",
+      "law": "수상레저안전법 시행규칙",
+      "name": "실기시험의 채점기준과 운항코스(제7조제1항 관련)",
+      "originals": {
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335241": {
+          "baseline_sha256": "c92655a8a214d906643f688e5e7a42974484cee23a828739c042ae90799d9cfb",
+          "bytes": 463872,
+          "format": "HWP",
+          "sha256": "c92655a8a214d906643f688e5e7a42974484cee23a828739c042ae90799d9cfb",
+          "status": "HASH_VERIFIED_CACHE"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335243": {
+          "baseline_sha256": "71b57feb6406403914c29ebf409747848c76652d964fcce87d456c09517a0806",
+          "bytes": 369872,
+          "format": "PDF",
+          "sha256": "71b57feb6406403914c29ebf409747848c76652d964fcce87d456c09517a0806",
+          "status": "HASH_VERIFIED_CACHE"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335245": {
+          "baseline_sha256": null,
+          "bytes": 48713,
+          "format": null,
+          "sha256": "7280a3ae5f38bd3ec17719ac57386e092d1b4fb7d4a938b977902e0f03f3f935",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335247": {
+          "baseline_sha256": null,
+          "bytes": 53481,
+          "format": null,
+          "sha256": "4f861778ee2a1d67c63c5a7aa6efd2edc7540ea9f568850b2800bd83ddcce00b",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335249": {
+          "baseline_sha256": null,
+          "bytes": 48260,
+          "format": null,
+          "sha256": "4172e2fb84c4096c24aae83547033e383cc2bc8619b7401a1f6120d7267a6043",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335251": {
+          "baseline_sha256": null,
+          "bytes": 51995,
+          "format": null,
+          "sha256": "9084a51860747e06a269be8ca15608d6fe5b06bef923a275d3a1c2dd4470c4f4",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335253": {
+          "baseline_sha256": null,
+          "bytes": 49795,
+          "format": null,
+          "sha256": "4e435fcaedd05280f094c38bb3849968c7d831a6f4c052a05fd667fe85ff4feb",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335255": {
+          "baseline_sha256": null,
+          "bytes": 52932,
+          "format": null,
+          "sha256": "8cadc9236da2272ae9410d4d8ea49358212470867aca066cdd7696e770af9edc",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335257": {
+          "baseline_sha256": null,
+          "bytes": 54985,
+          "format": null,
+          "sha256": "fd3e3d4c59daad3b3ba056fef26da1de68db00ee7d830e1908b8c28891215a04",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335299": {
+          "baseline_sha256": null,
+          "bytes": 60013,
+          "format": null,
+          "sha256": "cb7c3edb1f95d99b1d299bd5d3ab85c4f6f6cd88723fca23f31ca57b75c6ba8a",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335301": {
+          "baseline_sha256": null,
+          "bytes": 38358,
+          "format": null,
+          "sha256": "d0e20a708121eb959df79ecd1348fd198cd237c752cea0034f8446aececc2761",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335303": {
+          "baseline_sha256": null,
+          "bytes": 39727,
+          "format": null,
+          "sha256": "c5d9bcbe9948519afa03ed5ecfd9780ea9f25b3222f431aa09eb8d069d6abed4",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335305": {
+          "baseline_sha256": null,
+          "bytes": 50953,
+          "format": null,
+          "sha256": "33af5158c3930e9495da7759adbf141e65346dff8cdae0b281dd1c4dc25baabd",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335307": {
+          "baseline_sha256": null,
+          "bytes": 46138,
+          "format": null,
+          "sha256": "c172d37c392d0fcf8606f9421d3124617f84c36af699c27de8fb1f0c7d9f0071",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335309": {
+          "baseline_sha256": null,
+          "bytes": 47235,
+          "format": null,
+          "sha256": "9337f76f1926062ea620e7658150e787b72990559ab0265b9d9123d4a5769248",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335311": {
+          "baseline_sha256": null,
+          "bytes": 43658,
+          "format": null,
+          "sha256": "c591e84362ba36d85e1d125a56a53ccc60c986bd72fe749fd72d839be5be93af",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335313": {
+          "baseline_sha256": null,
+          "bytes": 49463,
+          "format": null,
+          "sha256": "0ba21327ab75a1a3f88b05c2e5e7a62cff8d8853c965606ef215820f92a87484",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335315": {
+          "baseline_sha256": null,
+          "bytes": 52650,
+          "format": null,
+          "sha256": "b4d9076b4522050aae375686084cc512fb9ce8557a8c143b7269c6c1e89615dd",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335317": {
+          "baseline_sha256": null,
+          "bytes": 38376,
+          "format": null,
+          "sha256": "402f60def03acb357c26c37475e1d5f65db14b21e653602b3137d219c53752c7",
+          "status": "RECEIVED"
+        }
+      },
+      "reason": "GRAPHIC_RELATION_UNPROVEN",
+      "source_key": "law:007562",
+      "source_version": "0075622026111100139",
+      "status": "REVIEW"
+    },
+    {
+      "annex_key": "000700E",
+      "baseline_status": "REVIEW",
+      "full_table_equal": null,
+      "kind": "별표",
+      "law": "수상레저안전법 시행규칙",
+      "name": "야간 운항장비의 세부 기준(제29조제1항 관련)",
+      "originals": {
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335361": {
+          "baseline_sha256": "8f55bb6920db3df00a7c9dc52ca8fb3ffa3f0ca2edddc6e2a3dce0ba0adab380",
+          "bytes": 62976,
+          "format": "HWP",
+          "sha256": "8f55bb6920db3df00a7c9dc52ca8fb3ffa3f0ca2edddc6e2a3dce0ba0adab380",
+          "status": "HASH_VERIFIED_CACHE"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335363": {
+          "baseline_sha256": "c42cab4297e3abe70b49fa2b90dced113a46f557f35dcf2ed3a75eb54a03cf3f",
+          "bytes": 133478,
+          "format": "PDF",
+          "sha256": "c42cab4297e3abe70b49fa2b90dced113a46f557f35dcf2ed3a75eb54a03cf3f",
+          "status": "HASH_VERIFIED_CACHE"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335365": {
+          "baseline_sha256": null,
+          "bytes": 60831,
+          "format": null,
+          "sha256": "ea31e6f67143a6deaebbe6ae6ee3d07dc3e9568c50467aeed2a5dc71fd8dedda",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335367": {
+          "baseline_sha256": null,
+          "bytes": 13528,
+          "format": null,
+          "sha256": "4b09df7478b7eb78cf04927e811a03a90fe896cf7ab775bb296cbe92bbab35fc",
+          "status": "RECEIVED"
+        }
+      },
+      "reason": "PAGE_CONTINUITY_UNPROVEN",
+      "source_key": "law:007562",
+      "source_version": "0075622026111100139",
+      "status": "REVIEW"
+    },
+    {
+      "annex_key": "000100E",
+      "baseline_status": "REVIEW",
+      "full_table_equal": null,
+      "kind": "별표",
+      "law": "수산자원관리법 시행령",
+      "name": "수산자원의 포획ㆍ채취 금지 기간ㆍ구역 및 수심(제6조제1항 관련)",
+      "originals": {
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059789": {
+          "baseline_sha256": "1d2b6f24e21c007aabba2079068e4848e85c11802ddffa90371c100fabc7ff66",
+          "bytes": 180224,
+          "format": "HWP",
+          "sha256": "1d2b6f24e21c007aabba2079068e4848e85c11802ddffa90371c100fabc7ff66",
+          "status": "HASH_VERIFIED_CACHE"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059791": {
+          "baseline_sha256": "78dc7b07ecdf1d72b5c31c83611a5c2b2fc8a79a49ca1b66c5dfd957e2853360",
+          "bytes": 168035,
+          "format": "PDF",
+          "sha256": "78dc7b07ecdf1d72b5c31c83611a5c2b2fc8a79a49ca1b66c5dfd957e2853360",
+          "status": "HASH_VERIFIED_CACHE"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059793": {
+          "baseline_sha256": null,
+          "bytes": 75145,
+          "format": null,
+          "sha256": "5d9f4a45f4eb54c44b15d012ef96c9082928058c8bb5074224c6b4552ea4a77e",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059795": {
+          "baseline_sha256": null,
+          "bytes": 84240,
+          "format": null,
+          "sha256": "f1218a99b15beddb5a9226dafb472c91c634fe42f21558575245b4d575ab256a",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059797": {
+          "baseline_sha256": null,
+          "bytes": 76617,
+          "format": null,
+          "sha256": "6e5ae6b15a776d1c4b62f8090ea5d0472b218e95304791e323012d712e4f3571",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059799": {
+          "baseline_sha256": null,
+          "bytes": 73103,
+          "format": null,
+          "sha256": "a19620698ff3749bbd869a23478f2171afd0b185f6d1b0b078accecc0ef4d2d3",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059801": {
+          "baseline_sha256": null,
+          "bytes": 41362,
+          "format": null,
+          "sha256": "a3a680720323594bdfb0cc2fad965705d23343e35b3c62d45cda879cff617ae0",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059803": {
+          "baseline_sha256": null,
+          "bytes": 13218,
+          "format": null,
+          "sha256": "7bc4ef42f11ec52b3712ae9868894ae3d471d80c7424444282558e59dc4a1bbc",
+          "status": "RECEIVED"
+        }
+      },
+      "reason": "GRAPHIC_RELATION_UNPROVEN",
+      "source_key": "law:011189",
+      "source_version": "0111892026062336423",
+      "status": "REVIEW"
+    },
+    {
+      "annex_key": "000200E",
+      "baseline_status": "REVIEW",
+      "full_table_equal": null,
+      "kind": "별표",
+      "law": "수산자원관리법 시행령",
+      "name": "수산자원의 포획ㆍ채취금지 체장 또는 체중(제6조제2항 관련), 수산동물의 종류별 체장 계측도",
+      "originals": {
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059805": {
+          "baseline_sha256": "1d004387d2c8b690820e953adf4abc3eb690e1cccab96950afed5395a860064a",
+          "bytes": 672256,
+          "format": "HWP",
+          "sha256": "1d004387d2c8b690820e953adf4abc3eb690e1cccab96950afed5395a860064a",
+          "status": "HASH_VERIFIED_CACHE"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059807": {
+          "baseline_sha256": "aaf38503f48f86f328a53d94072283c25431f1dc5449edf456d00d84c3422b4b",
+          "bytes": 320075,
+          "format": "PDF",
+          "sha256": "aaf38503f48f86f328a53d94072283c25431f1dc5449edf456d00d84c3422b4b",
+          "status": "HASH_VERIFIED_CACHE"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059809": {
+          "baseline_sha256": null,
+          "bytes": 57187,
+          "format": null,
+          "sha256": "b582342dfdbcb436f4591f3c1aff87d63fbb5e7685c274d55cbd4cd8b73ee36e",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059811": {
+          "baseline_sha256": null,
+          "bytes": 56373,
+          "format": null,
+          "sha256": "7d87bfb0991c1a868a5ef27d1906f76c0e9faee6513010e6eb17f3c66d468f68",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059813": {
+          "baseline_sha256": null,
+          "bytes": 36095,
+          "format": null,
+          "sha256": "1df3cf09e9ebaa6660126b72ac7c7e59a473196743e0783ba7dc36d80ea06a5d",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059815": {
+          "baseline_sha256": null,
+          "bytes": 52683,
+          "format": null,
+          "sha256": "7c60f023b563bf9f9c10d9d6a2643137fa7e4206afec06b416b6063bc49c8d36",
+          "status": "RECEIVED"
+        }
+      },
+      "reason": "GRAPHIC_RELATION_UNPROVEN",
+      "source_key": "law:011189",
+      "source_version": "0111892026062336423",
+      "status": "REVIEW"
+    },
+    {
+      "annex_key": "001700E",
+      "baseline_status": "REVIEW",
+      "full_table_equal": null,
+      "kind": "별표",
+      "law": "수산자원관리법 시행령",
+      "name": "과태료의 부과기준(제53조 관련)",
+      "originals": {
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060219": {
+          "baseline_sha256": "7f03943a674fa919cfa0c49d56f7cf902c42db2fb99f62b27151ec5ad4730d4c",
+          "bytes": 58880,
+          "format": "HWP",
+          "sha256": "7f03943a674fa919cfa0c49d56f7cf902c42db2fb99f62b27151ec5ad4730d4c",
+          "status": "HASH_VERIFIED_CACHE"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060221": {
+          "baseline_sha256": "f96b8a44cd6dbecfcb61e34e8b0988400d03b890a38f2b052fc8925cb6724133",
+          "bytes": 77695,
+          "format": "PDF",
+          "sha256": "f96b8a44cd6dbecfcb61e34e8b0988400d03b890a38f2b052fc8925cb6724133",
+          "status": "HASH_VERIFIED_CACHE"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060223": {
+          "baseline_sha256": null,
+          "bytes": 64405,
+          "format": null,
+          "sha256": "7325a57592fdc780ad6b7714f7993415ea1a79be38346e627c51c40a1c566160",
+          "status": "RECEIVED"
+        },
+        "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060225": {
+          "baseline_sha256": null,
+          "bytes": 38728,
+          "format": null,
+          "sha256": "e2211996606e959d47b558fb61c6be9d1cbfb43d831b79b52388bdb6e15d44dd",
+          "status": "RECEIVED"
+        }
+      },
+      "reason": "PAGE_CONTINUITY_UNPROVEN",
+      "source_key": "law:011189",
+      "source_version": "0111892026062336423",
+      "status": "REVIEW"
+    }
+  ],
+  "received_bytes": 4781446
+}
