@@ -21,7 +21,8 @@ ROOT_ASSETS = {".gitattributes", "laws_data.json", "attachments.json", "catalog.
                "styles.css", "versions.json", "version-manifest.json", "change-events.json"}
 GIT_ATTRIBUTES = b"* -text\n"
 ASSET_PATH = re.compile(r"(?:laws_txt|laws_consolidated)/[^/]+\.txt|"
-                        r"laws_history/(?:law|admrul|ordin)/[0-9]+/[0-9]+\.json|"
+                        r"laws_history/(?:law|admrul|ordin)/[0-9]+/[0-9]+(?:/[a-f0-9]{64})?\.json|"
+                        r"laws_upcoming/law/[0-9]+/[0-9]+\.json|"
                         r"tables/[0-9a-f]+/(?:table\.(?:html|json)|cards\.html)")
 
 
@@ -103,7 +104,7 @@ def verify_public(payload, expected_base, expected_batch, expected_manifest, pub
             and files["laws_data.json"]["sha256"] == expected_batch, "공개 본문 배치 불일치")
     require((payload / ".gitattributes").read_bytes() == GIT_ATTRIBUTES, "공개 파일 줄바꿈 속성 불일치")
     for name, record in files.items():
-        require(safe_member(name) in ROOT_ASSETS | {"revision-impact.json", "events.json", CANDIDATE_STATUS} or ASSET_PATH.fullmatch(name), f"공개 허용 경로가 아닙니다: {name}")
+        require(safe_member(name) in ROOT_ASSETS | {"revision-impact.json", "events.json", CANDIDATE_STATUS, "material-status.json", "retained-originals.json"} or ASSET_PATH.fullmatch(name), f"공개 허용 경로가 아닙니다: {name}")
         require(file_record(payload / name) == record, f"공개 파일 해시 불일치: {name}")
     if "semantic_sha256" in manifest:
         state = check_status(json.loads((payload / CANDIDATE_STATUS).read_bytes()), manifest)

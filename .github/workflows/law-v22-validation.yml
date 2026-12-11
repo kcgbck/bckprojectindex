@@ -43,7 +43,7 @@ jobs:
       - name: Run regression and integration tests
         run: |
           PYTHONPATH="$RUNNER_TEMP/law-parsers" python3 -B -m unittest discover -v
-          node --test test_batch_publication.cjs test_law_source.cjs test_notebooklm_line_endings.cjs
+          node --test test_batch_publication.cjs test_law_source.cjs test_notebooklm_line_endings.cjs test_law_future.cjs
       - name: Pin an isolated predecessor or the signed-off baseline
         id: baseline
         run: |
@@ -74,6 +74,20 @@ jobs:
           node "$GITHUB_WORKSPACE/update_laws.js"
           node "$GITHUB_WORKSPACE/validate_batch_publication.cjs" "$PWD"
           node "$GITHUB_WORKSPACE/validate_laws.js" "$PWD"
+      - name: Check future versions independently
+        env:
+          LAW_API_KEY: ${{ secrets.LAW_API_KEY }}
+        run: node law_future.cjs "$RUNNER_TEMP/batch/laws_data.json" "$RUNNER_TEMP/future.json"
+      - name: Download previously approved immutable assets
+        run: |
+          mkdir "$RUNNER_TEMP/releases"
+          cd "$RUNNER_TEMP/releases"
+          for key in zip_url sha256_url; do
+            url=$(jq -er ".assets.$key" "$GITHUB_WORKSPACE/config/law_attachment_releases.json")
+            [[ "$url" =~ ^https://github\.com/kcgbck/bckprojectindex/releases/download/[a-z0-9-]+/[a-z0-9.-]+$ ]]
+            curl --proto '=https' --proto-redir '=https' --fail --silent --show-error --max-time 45 --max-filesize 67108864 \
+              --location --output "${url##*/}" "$url"
+          done
       - name: Build the publication payload
         id: payload
         env:
@@ -85,8 +99,9 @@ jobs:
             --batch "$RUNNER_TEMP/batch" --previous "$RUNNER_TEMP/previous" --output "$RUNNER_TEMP/public" \
             --ref "$GITHUB_SHA" --previous-commit "$PARENT" --base "$BASE" --previous-manifest "$PREVIOUS_SHA256" \
             --hwp-tools "$RUNNER_TEMP/hwp-tools" --report "$RUNNER_TEMP/report.json" \
-            --impact-report "$RUNNER_TEMP/impact.json"
-          jq -c '{snapshot_id, batch_sha256, manifest_sha256, files, revalidation: (.revalidation | del(.retried)), live}' "$RUNNER_TEMP/report.json" | tee -a "$GITHUB_STEP_SUMMARY"
+            --impact-report "$RUNNER_TEMP/impact.json" --future-input "$RUNNER_TEMP/future.json" \
+            --release-directory "$RUNNER_TEMP/releases"
+          jq -c '{snapshot_id, batch_sha256, manifest_sha256, files, future, material, revalidation: (.revalidation | del(.retried)), live}' "$RUNNER_TEMP/report.json" | tee -a "$GITHUB_STEP_SUMMARY"
           jq -r '"batch_sha=\(.batch_sha256)\nmanifest_sha=\(.manifest_sha256)"' "$RUNNER_TEMP/report.json" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:

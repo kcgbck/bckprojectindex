@@ -4,20 +4,19 @@ from concurrent.futures import ThreadPoolExecutor
 from contextlib import closing
 from datetime import datetime, timedelta
 from hashlib import sha256
-from io import BytesIO
 from pathlib import Path
 import sqlite3
 import time
-from zipfile import BadZipFile, ZipFile
 
 from collect_law_attachments import FILE_LIMIT, IMAGE_FORMATS, MIB, detect_format, download, official_sequence
-from law_release_package import encoded, read_json, require
+from law_release_package import encoded, read_json, release_link, require
 from law_revision_impact import reference_locations
 from law_table_sources import EXPECTED, FIELDS, SCHEMA, cache_file
 from law_version_events import attachment_events, many, raw_info
 
 
 LINK = "https://www.law.go.kr/LSW/flDownload.do?flSeq="
+RELEASE_REGISTRY = Path(__file__).with_name("config") / "law_attachment_releases.json"
 BATCH_BYTES = 1536 * MIB
 WORKERS = 8
 OBSERVATION_LIMIT = 96
@@ -119,13 +118,6 @@ def allowed_type(payload, role):
     allowed = EXPECTED.get(role, IMAGE_FORMATS if role == "image" else None)
     if not fmt or (allowed is not None and fmt not in allowed):
         return None
-    if fmt == "HWPX":
-        try:
-            with ZipFile(BytesIO(payload)) as archive:
-                if sum(member.file_size for member in archive.infolist()) > 128 * MIB:
-                    return None
-        except BadZipFile:
-            return None
     return fmt
 
 
@@ -320,13 +312,15 @@ def refresh(previous, output, current, before, after, impact, hwp_tools, scratch
         received += extra_bytes
     received += periodic_bytes
 
+    approvals = read_json(RELEASE_REGISTRY)
     for seq, record in observed.items():
         row = index[seq]
         previous_row = old_index.get(seq, {})
         prior = checks.get(seq, {}) | previous_row.get("verification", {})
         row["verification"] = stamp_observation(row, record, after["file_sha256"], after["captured_at"], prior)
         if (row["delivery"] == "OFFICIAL_LINK" and previous_row.get("delivery") == "APPROVED_RELEASE"
-                and record.get("sha256") == previous_row["release"]["member_sha256"]):
+                and record.get("sha256") == previous_row["release"]["member_sha256"]
+                and release_link(approvals, seq, row) == previous_row["release"]):
             row.update(delivery="APPROVED_RELEASE", release=previous_row["release"])
 
 

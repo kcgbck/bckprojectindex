@@ -23,8 +23,19 @@ def compact(text):
     return re.sub(r"\s+", "", (text or "").replace("ㆍ", "·"))
 
 
+class NoXmlDeclarations(ET.TreeBuilder):
+    def doctype(self, name, public_id, system_id):
+        raise ValueError("Office XML declarations must not contain a DTD")
+
+
+def parse_office_xml(payload):
+    if len(payload) > 32 * 1024 * 1024:
+        raise ValueError("Office XML exceeds parser limit")
+    return ET.fromstring(payload, parser=ET.XMLParser(target=NoXmlDeclarations()))
+
+
 def office_tables(payload, mode):
-    return parse_office_tables(ET.fromstring(payload), mode)
+    return parse_office_tables(parse_office_xml(payload), mode)
 
 
 def parse_office_tables(root, mode):
@@ -45,6 +56,8 @@ def parse_office_tables(root, mode):
             if (row, col) in cells or min(height, width) < 1:
                 raise ValueError("셀 주소 중복 또는 잘못된 병합 범위")
             cells[row, col] = {"text": text, "span": [height, width]}
+            if cell.get("header") in ("1", "true"):
+                cells[row, col]["header"] = True
         if not cells:
             raise ValueError("표 셀의 원천 주소를 읽지 못함")
         tables.append(cells)

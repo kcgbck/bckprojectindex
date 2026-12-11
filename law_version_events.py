@@ -100,7 +100,7 @@ def version_states(versions, as_of):
     for v in versions:
         effective = iso_date(v["effective_date"])
         if effective > as_of:
-            status = "UPCOMING" if v["evidence"] in ("CURRENT_SNAPSHOT", "CONFIRMED_NOTICE") else "UNVERIFIED"
+            status = "UPCOMING" if v["evidence"] in ("CURRENT_SNAPSHOT", "CONFIRMED_NOTICE", "OFFICIAL_NOT_YET_CURRENT") else "UNVERIFIED"
         elif v["repeal"] and v["evidence"] in ("CURRENT_SNAPSHOT", "CONFIRMED_NOTICE"):
             status = "REPEALED"
         elif v in winners:
@@ -392,6 +392,19 @@ def compare_snapshots(before, after):
     return events
 
 
+def same_version_events(before, after):
+    events = []
+    old, new = before["docs"], after["docs"]
+    identity = ("source_key", "version", "effective_date")
+    for key in sorted(old.keys() & new.keys()):
+        va, vb = old[key]["version"], new[key]["version"]
+        if (all(va[field] == vb[field] for field in identity)
+                and va["normalized_source_sha256"] != vb["normalized_source_sha256"]):
+            events.append(event("SAME_VERSION_CORRECTED", va, vb, {}, va["normalized_source_sha256"],
+                                vb["normalized_source_sha256"]))
+    return events
+
+
 def attachment_events(before, after):
     """Compare confirmed URL observations. Failure, missing input and equal bytes are non-events."""
     events = []
@@ -417,6 +430,9 @@ def table_events(before, after):
         if digest(before.get("sources", [])) != digest(after.get("sources", [])):
             return [{"change_type": "APPENDIX_CHANGED", "location": place, "detail_level": "OFFICIAL_APPENDIX"}]
         return []
+    if "parts" in a or "parts" in b:
+        return ([{"change_type": "TABLE_STRUCTURE_CHANGED", "location": place, "before": evidence(a), "after": evidence(b)}]
+                if digest(a) != digest(b) else [])
     make_index = lambda tab: {(c["row"], c["col"]): (c["text_raw"], c["row_span"], c["col_span"]) for c in tab["cells"]}
     x, y = make_index(a), make_index(b)
     old_headers = [x[p][0] for p in sorted(x) if p[0] == 0]
@@ -513,8 +529,10 @@ def read_notices(path, registry, as_of):
     return evidence
 
 
-def manifest(snapshot, registry, archive_dir=None, notices=None, as_of=None):
+def manifest(snapshot, registry, archive_dir=None, notices=None, as_of=None, future_records=None):
     histories = defaultdict(list)
+    corrections = defaultdict(list)
+    future_records = future_records or {}
     if archive_dir:
         source_ids = {source: key for key, entry in registry.items()
                       for source in (entry["source_key"], entry.get("previous_source_key")) if source}
@@ -523,9 +541,16 @@ def manifest(snapshot, registry, archive_dir=None, notices=None, as_of=None):
             raw = json.loads(payload)
             _, _, fields = raw_info(raw)
             key = source_ids[fields["source_key"]]
-            histories[key].append(fields | {"legacy_id": key, "evidence": "HISTORICAL_RECORD",
-                                            "normalized_source_sha256": digest(raw), "archive_file_sha256": sha256(payload).hexdigest(),
-                                            "archive": p.relative_to(archive_dir.parent).as_posix()})
+            normalized = digest(raw)
+            record = fields | {"legacy_id": key, "evidence": "HISTORICAL_RECORD",
+                               "normalized_source_sha256": normalized, "archive_file_sha256": sha256(payload).hexdigest(),
+                               "archive": p.relative_to(archive_dir.parent).as_posix()}
+            if len(p.relative_to(archive_dir).parts) == 4:
+                if p.stem != normalized or p.parent.name != fields["version"]:
+                    raise ValueError("Same-version archive hash or version mismatch")
+                corrections[key].append(record | {"status": "HISTORICAL"})
+            else:
+                histories[key].append(record)
     as_of = as_of or snapshot["as_of"]
     if as_of < snapshot["as_of"]:
         raise ValueError("관측 배치보다 이른 날짜의 현행 상태를 이 배치로 보증할 수 없습니다.")
@@ -533,14 +558,14 @@ def manifest(snapshot, registry, archive_dir=None, notices=None, as_of=None):
     rows = []
     for key, doc in sorted(snapshot["docs"].items()):
         observed = {}
-        for version in [doc["version"], *confirmed[key], *histories[key]]:
+        for version in [doc["version"], *confirmed[key], *future_records.get(key, []), *histories[key]]:
             identity = version["source_key"], version["version"]
             prior = observed.setdefault(identity, version)
             if prior["effective_date"] != version["effective_date"] or prior["repeal"] != version["repeal"]:
                 raise ValueError(f"같은 버전의 상태 근거 충돌: {identity}")
         versions = version_states(list(observed.values()), as_of)
         rows.append({"legacy_id": key, "versions": versions, "node_count": len(doc["nodes"]),
-                     "appendix_count": len(doc["appendices"])})
+                     "appendix_count": len(doc["appendices"]), "same_version_corrections": corrections[key]})
     return {"schema_version": SCHEMA_VERSION, "normalization_version": NORMALIZATION_VERSION,
             "snapshot_sha256": snapshot["file_sha256"], "as_of_kst": as_of.isoformat(),
             "captured_at": snapshot["captured_at"], "sources": rows}

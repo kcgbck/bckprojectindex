@@ -6,14 +6,17 @@ import shutil
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
+from law_future import prepare_future
 from law_live_validation import verify_sources
+from law_material_status import classify
 from law_publication import SCHEMA, unpack_text, verify_public
 from law_publication_state import CANDIDATE_STATUS, CURRENT_STATUS, capture_status, previous_observations
 from law_release_package import COMMIT, SHA256, digest, encoded, file_record, manifest_identity, read_json, require
+from law_retained_originals import retained_links
 from law_revision_impact import revision_impact
 from law_revision_refresh import LINK, observe_due, previous_checks, refresh
 from law_version_events import (NORMALIZATION_VERSION, SCHEMA_VERSION, comparison, integrated_events,
-                                manifest, material_events, read_registry, read_snapshot)
+                                manifest, material_events, read_registry, read_snapshot, same_version_events)
 
 
 ROOT = Path(__file__).resolve().parent
@@ -26,7 +29,8 @@ def replace_json(output, name, value):
 
 
 def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifest_sha,
-                 impact_report=None, observations=None, hwp_tools=None, fetch=None, observation_limit=96):
+                 impact_report=None, observations=None, hwp_tools=None, fetch=None, observation_limit=96,
+                 future_input=None, release_directory=None):
     require(COMMIT.fullmatch(ref) and COMMIT.fullmatch(prior_commit) and COMMIT.fullmatch(base)
             and SHA256.fullmatch(prior_manifest_sha), "실수집 발행 기준 SHA 형식 오류")
     previous_manifest = verify_public(previous, base, file_record(previous / "laws_data.json")["sha256"],
@@ -48,7 +52,6 @@ def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifes
     retry = {seq for seq, row in index.items()
              if row.get("verification", {}).get("status") not in (None, "COLLECTED", "PDF_ALTERNATIVE")}
     changes = comparison(before, after, "LIVE_PUBLICATION")
-    require(not read_json(previous / "versions.json")["versions"], "예정 법령의 공식 근거를 다시 공급해야 합니다.")
     with TemporaryDirectory(dir=output.parent) as directory:
         package = Path(directory) / "source"
         verified = verify_sources(batch, package, ref)
@@ -96,28 +99,44 @@ def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifes
         replace_json(output, "attachments.json", old_links | {"attachments": index})
     for key in before["docs"].keys() & after["docs"].keys():
         old, new = before["docs"][key]["version"], after["docs"][key]["version"]
-        if (old["source_key"], old["version"]) != (new["source_key"], new["version"]):
+        modified = (old["source_key"], old["version"]) != (new["source_key"], new["version"])
+        corrected = not modified and old["normalized_source_sha256"] != new["normalized_source_sha256"]
+        if modified or corrected:
             domain, source_id = old["source_key"].split(":")
-            path = output / "laws_history" / domain / source_id / f"{old['version']}.json"
+            folder = output / "laws_history" / domain / source_id
+            name = f"{old['version']}.json"
+            if corrected:
+                folder /= old["version"]
+                name = old["normalized_source_sha256"] + ".json"
+            path = folder / name
             if not path.exists():
                 path.parent.mkdir(parents=True, exist_ok=True)
                 replace_json(path.parent, path.name, prior_rows[key]["raw_data"])
-    versions = manifest(after, registry, output / "laws_history")
+    observed, state = prepare_future(previous, output, future_input, registry, after["docs"], after["as_of"])
+    versions = manifest(after, registry, output / "laws_history", future_records=observed)
     upcoming = [item for row in versions["sources"] for item in row["versions"] if item["status"] == "UPCOMING"]
-    replace_json(output, "versions.json", {"coverage": "FIXED_MANIFEST_ONLY", "versions": upcoming})
+    replace_json(output, "versions.json", state | {"versions": upcoming})
+    attachments = read_json(output / "attachments.json")["attachments"]
+    retained = (retained_links(read_json(ROOT / "config/law_attachment_releases.json"), attachments, release_directory)
+                if release_directory else {})
+    material = classify(read_json(output / "catalog.json")["items"], attachments, retained)
+    replace_json(output, "material-status.json", material)
+    if release_directory:
+        replace_json(output, "retained-originals.json", {"schema_version": 1, "attachments": retained})
     replace_json(output, "version-manifest.json", versions)
     replace_json(output, "change-events.json", {"schema_version": SCHEMA_VERSION,
                  "normalization_version": NORMALIZATION_VERSION, "comparisons": [changes]})
     if refresh_needed:
         replace_json(output, "revision-impact.json", {"impact": impact, "verification": revalidation})
-    events = changes["events"] + material_events(before, after, previous, output, revalidation)
+    events = (changes["events"] + same_version_events(before, after)
+              + material_events(before, after, previous, output, revalidation))
     replace_json(output, "events.json", integrated_events(events, prior_commit, after["file_sha256"],
                                                           after["captured_at"]))
     origin = previous_manifest.get("ancillary_provenance", {
         "commit": prior_commit, "snapshot_id": previous_manifest["snapshot_id"],
         "batch_sha256": previous_manifest["batch_sha256"],
     })
-    coverage = coverage | {"upcoming": len(upcoming), "laws": len(rows)}
+    coverage = coverage | {"upcoming": len(upcoming), "laws": len(rows), "originals_verified_in_release": len(retained)}
     state = capture_status(output, after["docs"], versions, coverage, revalidation, after)
     replace_json(output, CANDIDATE_STATUS, state)
     public = {"schema_version": SCHEMA, "semantic_sha256": state["semantic_sha256"], "source_manifest_sha256": verified["hashes"]["manifest.json"],
@@ -133,7 +152,9 @@ def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifes
     return {"snapshot_id": public["snapshot_id"], "base_commit": base, "batch_sha256": public["batch_sha256"],
             "manifest_sha256": public_sha, "previous_publication_commit": prior_commit,
             "ancillary_provenance": origin, "files": len(public["files"]), "attachment_routes": deliveries,
-            "law_changes": changes["totals"], "revalidation": revalidation, "live": verified}
+            "law_changes": changes["totals"], "revalidation": revalidation, "live": verified,
+            "future": {"coverage": state["coverage"], "upcoming": len(upcoming)},
+            "material": {k: v for k, v in material.items() if k != "materials"}}
 
 
 def main():
@@ -146,6 +167,8 @@ def main():
     parser.add_argument("--attachment-observations", type=Path,
                         help="공식 URL을 키로 하는 before/after 수신 상태 및 SHA-256 JSON")
     parser.add_argument("--observation-limit", type=int, default=96, help="Maximum due attachments per batch")
+    parser.add_argument("--future-input", type=Path, help="Authenticated official future source candidates")
+    parser.add_argument("--release-directory", type=Path, help="Downloaded pinned archive and checksum")
     parser.add_argument("--hwp-tools", type=Path, default=ROOT / ".hwp-tools")
     args = parser.parse_args()
     if not 0 <= args.observation_limit <= 512:
@@ -153,7 +176,8 @@ def main():
     observations = read_json(args.attachment_observations) if args.attachment_observations else None
     report = prepare_live(args.batch, args.previous, args.output, args.ref, args.previous_commit,
                           args.base, args.previous_manifest, args.impact_report, observations, args.hwp_tools,
-                          observation_limit=args.observation_limit)
+                          observation_limit=args.observation_limit, future_input=args.future_input,
+                          release_directory=args.release_directory)
     with args.report.open("xb") as output:
         output.write(encoded(report))
 

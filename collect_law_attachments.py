@@ -57,6 +57,24 @@ class OfficialRedirect(HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
+def safe_hwpx_members(archive):
+    seen = set()
+    total = 0
+    for member in archive.infolist():
+        name = member.filename.rstrip("/")
+        case = name.casefold()
+        mode = (member.external_attr >> 16) & 0o170000
+        if (not name or case in seen or "\\" in name or ":" in name or
+                any(part in ("", ".", "..") for part in name.split("/")) or
+                mode not in ((0, 0o040000) if member.is_dir() else (0, 0o100000)) or member.flag_bits & 1):
+            return False
+        seen.add(case)
+        total += member.file_size
+        if total > 128 * MIB or len(seen) > 4096:
+            return False
+    return True
+
+
 def detect_format(body):
     if body.startswith(b"%PDF-") and body.rstrip().endswith(b"%%EOF"):
         return "PDF"
@@ -67,7 +85,7 @@ def detect_format(body):
         try:
             with zipfile.ZipFile(io.BytesIO(body)) as archive:
                 mime = archive.getinfo("mimetype")
-                if (mime.file_size <= 128 and archive.read(mime) in
+                if (safe_hwpx_members(archive) and mime.file_size <= 128 and archive.read(mime) in
                     (b"application/hwp+zip", b"application/vnd.hancom.hwpx")
                     and archive.getinfo("Contents/content.hpf").file_size > 0):
                     return "HWPX"

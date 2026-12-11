@@ -6,7 +6,8 @@ from law_release_package import SHA256, digest, encoded, read_json, require
 
 CANDIDATE_STATUS = "run-status.json"
 CURRENT_STATUS = "status.json"
-VOLATILE = {"observed_at", "next_check_at", "last_verified_at", "observation_batch_sha256", "evidence_batch_sha256"}
+VOLATILE = {"observed_at", "next_check_at", "last_verified_at", "observation_batch_sha256", "evidence_batch_sha256",
+            "observed_on", "freshness"}
 
 
 def stable(value):
@@ -21,7 +22,7 @@ def capture_status(payload, documents, versions, coverage, revalidation, batch):
     attachments = read_json(payload / "attachments.json")["attachments"]
     catalog = read_json(payload / "catalog.json")["items"]
     material = {"documents": {key: value["version"]["normalized_source_sha256"] for key, value in documents.items()},
-                "versions": versions["sources"], "coverage": coverage, "attachments": stable(attachments),
+                "versions": stable(versions["sources"]), "coverage": coverage, "attachments": stable(attachments),
                 "catalog": stable(catalog),
                 "tables": {item["outputs"]["json"]: read_json(payload / item["outputs"]["json"])["table"]
                            for item in catalog if item["status"] == "PASS"}}

@@ -12,7 +12,6 @@ import re
 import sqlite3
 from tempfile import TemporaryDirectory
 import time
-from xml.etree import ElementTree as ET
 from zipfile import ZipFile, BadZipFile
 
 import pdfplumber
@@ -21,7 +20,7 @@ import pymupdf
 
 from collect_law_attachments import official_sequence
 from law_table_sources import load_annexes, targets
-from verify_law_table_samples import compact, inspect_source, office_xml, parse_office_tables, read_hwpx
+from verify_law_table_samples import compact, inspect_source, office_xml, parse_office_tables, parse_office_xml, read_hwpx
 
 NUMBERS = re.compile(r"[+\-−]?\d+(?:[.,]\d+)*")
 NOTE_MARK = re.compile(r"※|[†‡*]|주\s*\d+")
@@ -59,9 +58,11 @@ def hwpx_paragraph(paragraph, bullets):
 
 
 def extract_office_document(path, mode, hwp_tools):
-    root = ET.fromstring(office_xml(path, mode, hwp_tools))
+    root = parse_office_xml(office_xml(path, mode, hwp_tools))
     tables = parse_office_tables(root, mode)
-    if len(tables) != 1:
+    if len(tables) > 1:
+        return tables, multi_office_context(root, mode, len(tables)), ""
+    if not tables:
         return tables, "", ""
     if mode == "HWP":
         body = root.find("BodyText")
@@ -72,7 +73,7 @@ def extract_office_document(path, mode, hwp_tools):
         table = root.find(".//{*}tbl")
         text_tag = "{*}t"
         with ZipFile(path) as archive:
-            bullets = hwpx_bullets(ET.fromstring(read_hwpx(archive, "Contents/header.xml")))
+            bullets = hwpx_bullets(parse_office_xml(read_hwpx(archive, "Contents/header.xml")))
         for cell in table.findall("./{*}tr/{*}tc"):
             address = cell.find("{*}cellAddr")
             pos = int(address.attrib["rowAddr"]), int(address.attrib["colAddr"])
@@ -334,12 +335,99 @@ def same_header(first, another, cols):
                for col in range(cols) for a, b in [(first.get((0, col)), another.get((0, col)))])
 
 
+def multi_office_context(root, mode, expected_count):
+    body = root.find("BodyText") if mode == "HWP" else root
+    if body is None:
+        return None
+    table_nodes = body.findall(".//TableControl" if mode == "HWP" else ".//{*}tbl")
+    if len(table_nodes) != expected_count or any(
+        inner is not outer and inner in set(outer.iter()) for outer in table_nodes for inner in table_nodes
+    ):
+        return None
+    if mode == "HWPX" and any(node.get("paraPrIDRef") is not None for node in root.findall(".//{*}p")):
+        # Multiple-table HWPX with numbering or generated glyphs requires separate paragraph evidence.
+        return None
+    text_nodes = set(body.findall(".//Text" if mode == "HWP" else ".//{*}t"))
+    skipped = {node for table in table_nodes for node in table.iter() if node is not table}
+    contexts = [[]]
+    for node in body.iter():
+        if node in table_nodes:
+            if mode == "HWP" and node.get("inline") != "1":
+                return None
+            contexts.append([])
+        elif node in text_nodes and node not in skipped:
+            contexts[-1].append("".join(node.itertext()))
+    return [" ".join(part) for part in contexts]
+
+
+def verified_headers(office, rows, cols):
+    if all((cell := office.get((0, col))) and cell["text"].strip() and cell["span"] == [1, 1]
+           for col in range(cols)) and not any(r for (r, _), cell in office.items() if cell.get("header")):
+        return 1, None
+    marked = [(r, c, cell) for (r, c), cell in office.items() if cell.get("header")]
+    depth = max((r + cell["span"][0] for r, _, cell in marked), default=0)
+    if not 0 < depth < rows or any(bool(cell.get("header")) != (r < depth)
+                                  for (r, _), cell in office.items()):
+        return 0, None
+    paths = [[cell["text"] for r, c, cell in sorted(marked) if c <= col < c + cell["span"][1]]
+             for col in range(cols)]
+    if len({tuple(path) for path in paths}) != cols or any(not path or not all(t.strip() for t in path) for path in paths):
+        return 0, None
+    return depth, paths
+
+
+def compare_independent_tables(pdf, detected, tables, contexts):
+    if (not isinstance(contexts, list) or len(contexts) != len(tables) + 1
+            or sum(map(len, detected)) != len(tables) or any(not values for values in detected)):
+        return None
+    parts, seen_context = [], [""]
+    for page, found in zip(pdf.pages, detected, strict=True):
+        top = 0
+        for table in sorted(found, key=lambda item: item.bbox[1]):
+            if table.bbox[1] < top or compact(page_context(page, table)[2]):
+                return None
+            if table.bbox[1] > top:
+                seen_context[-1] += " " + (page.crop((0, top, page.width, table.bbox[1])).extract_text() or "")
+            top = table.bbox[3]
+            measured, rows, cols = pdf_cells(table)
+            office = tables[len(parts)]
+            if min(rows, cols) < 2 or not grid_covered(measured, rows, cols):
+                return None
+            if office.keys() != measured.keys() or any(
+                cell["span"] != measured[pos]["span"] or not exact_text(cell["text"], measured[pos]["text"])
+                or unresolved_note(cell["text"], measured[pos]["text"]) for pos, cell in office.items()
+            ):
+                return None
+            depth, paths = verified_headers(office, rows, cols)
+            if not depth:
+                return None
+            locations = {pos: cell | {"page": page.page_number} for pos, cell in measured.items()}
+            parts.append({"table_id": f"table-{len(parts) + 1}", "pdf_pages": [page.page_number],
+                          "rows": rows, "cols": cols, "cells": normalize_cells(office, locations, 0),
+                          "header_rows": depth, "header_paths": paths, "footnotes": [], "context": ""})
+            seen_context.append("")
+        if page.height > top:
+            seen_context[-1] += " " + (page.crop((0, top, page.width, page.height)).extract_text() or "")
+    if not all(exact_text(a, b) for a, b in zip(contexts, seen_context, strict=True)):
+        return None
+    for position, part in enumerate(parts):
+        part["context"] = seen_context[position].strip()
+    return outcome("PASS", "MULTIPLE_TABLES", "INDEPENDENT_TABLE_ORDER_AND_CONTEXT_MATCH", table={
+        "representation": "MULTIPLE_TABLES", "parts": parts, "footnotes": [], "context": "",
+        "after_table": {"text_raw": seen_context[-1].strip()}, "checks": list(STAGE5_CHECKS),
+    })
+
+
 def compare_document(row, pdf, tables, document_before="", document_after=""):
     multipage = len(pdf.pages) > 1
     detected = [page.find_tables() for page in pdf.pages]
     total_detected = sum(map(len, detected))
     if not total_detected and not tables:
         return outcome("REVIEW", "NO_GRID", "NO_TABULAR_GRID")
+    if len(tables) > 1:
+        confirmed = compare_independent_tables(pdf, detected, tables, document_before)
+        if confirmed:
+            return confirmed
     if any(len(found) != 1 for found in detected) or len(tables) != 1:
         table_type = "MULTIPAGE" if multipage else (
             "MULTIPLE_TABLES" if max(total_detected, len(tables)) > 1 else "IRREGULAR")
@@ -393,8 +481,8 @@ def compare_document(row, pdf, tables, document_before="", document_after=""):
     office, before, after, offset = matched[0]
     if any(unresolved_note(cell["text"], measured[pos]["text"]) for pos, cell in office.items()):
         return outcome("REVIEW", table_type, "NOTE_REFERENCE_UNPROVEN")
-    if any(pos not in office or not office[pos]["text"].strip() or office[pos]["span"] != [1, 1]
-           for pos in ((0, c) for c in range(cols))):
+    depth, paths = verified_headers(office, rows, cols)
+    if not depth:
         return outcome("REVIEW", "MULTILEVEL_HEADER", "COLUMN_HEADERS_UNPROVEN")
 
     heading, tail, outside = contexts[0]
@@ -402,14 +490,21 @@ def compare_document(row, pdf, tables, document_before="", document_after=""):
     same_context = (not multipage and not compact(outside)
                     and exact_text(f"{document_before} {before}", heading)
                     and exact_text(f"{after} {document_after}", tail))
-    if not legacy_context and not same_context:
-        return outcome("REVIEW", table_type, "OUTSIDE_CONTEXT_UNPROVEN")
-    if any(
-        not context_proven(row, head, end, "", "", sides) and
-        (not exact_text(head, heading) or compact(end) or compact(sides))
+    tail_page = 1
+    later_context_ok = all(
+        context_proven(row, head, end, "", "", sides) or
+        (exact_text(head, heading) and not compact(end) and not compact(sides))
         for head, end, sides in contexts[1:]
-    ):
-        return outcome("REVIEW", table_type, "OUTSIDE_CONTEXT_UNPROVEN")
+    )
+    if not ((legacy_context or same_context) and later_context_ok):
+        if not (multipage and not compact(tail) and not compact(outside)
+                and exact_text(f"{document_before} {before}", heading)
+                and exact_text(f"{after} {document_after}", contexts[-1][1])
+                and all((not compact(head) or exact_text(head, heading)) and not compact(sides)
+                        for head, _, sides in contexts[1:])
+                and all(not compact(end) for _, end, _ in contexts[1:-1])):
+            return outcome("REVIEW", table_type, "OUTSIDE_CONTEXT_UNPROVEN")
+        tail, tail_page = contexts[-1][1], pdf.pages[-1].page_number
 
     inline = compact(json.dumps(row["inline"], ensure_ascii=False)) if row["inline"] else ""
     text_cells = [compact(cell["text"]) for cell in office.values() if compact(cell["text"])]
@@ -417,8 +512,8 @@ def compare_document(row, pdf, tables, document_before="", document_after=""):
     notes = []
     trailing_context = {}
     if tail.strip():
-        bottom = max(c["bbox"][3] for c in measured.values())
-        trailing = {"text_raw": tail, "source_location": {"page": 1, "after_y": bottom}}
+        bottom = max(c["bbox"][3] for c in measured.values() if c["page"] == tail_page)
+        trailing = {"text_raw": tail, "source_location": {"page": tail_page, "after_y": bottom}}
         if compact(tail).startswith(("비고", "※")):
             notes.append(trailing | {"scope": "table"})
             table_type = "REGULAR_WITH_NOTES" if table_type == "REGULAR" else table_type
@@ -427,7 +522,7 @@ def compare_document(row, pdf, tables, document_before="", document_after=""):
     reason = "INDEPENDENT_CELL_AND_TEXT_ROW_MATCH" if inferred else "INDEPENDENT_CELL_AND_LAYOUT_MATCH"
     return outcome("PASS", table_type, reason,
                    table={"rows": rows, "cols": cols, "cells": cells, "context": heading, "footnotes": notes,
-                          **trailing_context,
+                          **trailing_context, **({"header_rows": depth, "header_paths": paths} if paths else {}),
                           "repeated_headers": repeated_headers,
                           "checks": list(STAGE5_CHECKS), "inline_cell_matches": sum(x in inline for x in text_cells),
                           "inline_cells_checked": len(text_cells) if inline else 0})
@@ -613,27 +708,37 @@ def page(title, body, style):
 
 
 def render_table(table):
+    if "parts" in table:
+        return "".join('<p class="context">' + escape(part["context"]) + "</p>" + render_table(part)
+                       for part in table["parts"])
+    depth = table.get("header_rows", 1)
     cells = table["cells"]
     groups = []
     for row in range(table["rows"]):
-        tag = "th" if row == 0 else "td"
-        scope = ' scope="col"' if row == 0 else ""
+        tag = "th" if row < depth else "td"
+        scope = ' scope="col"' if row < depth else ""
         content = "".join(
             f'<{tag} rowspan="{c["row_span"]}" colspan="{c["col_span"]}"'
             f'{scope}>{escape(c["text_raw"])}</{tag}>'
             for c in cells if c["row"] == row
         )
         groups.append(f"<tr>{content}</tr>")
-    return '<div class="grid" tabindex="0"><table><thead>' + groups[0] + "</thead><tbody>" + "".join(groups[1:]) + "</tbody></table></div>"
+    return '<div class="grid" tabindex="0"><table><thead>' + "".join(groups[:depth]) + "</thead><tbody>" + "".join(groups[depth:]) + "</tbody></table></div>"
 
 
 def render_cards(table):
-    headers = {c["col"]: c["text_raw"] for c in table["cells"] if c["row"] == 0}
+    if "parts" in table:
+        return "".join('<p class="context">' + escape(part["context"]) + "</p>" + render_cards(part)
+                       for part in table["parts"])
+    depth = table.get("header_rows", 1)
+    paths = table.get("header_paths")
+    headers = (dict(enumerate(" › ".join(path) for path in paths)) if paths else
+               {c["col"]: c["text_raw"] for c in table["cells"] if c["row"] == 0})
     cards = []
-    for row in range(1, table["rows"]):
+    for row in range(depth, table["rows"]):
         contents = []
         for c in table["cells"]:
-            if c["row"] == 0 or not c["row"] <= row < c["row"] + c["row_span"]:
+            if c["row"] < depth or not c["row"] <= row < c["row"] + c["row_span"]:
                 continue
             fields = [headers[col] for col in range(c["col"], c["col"] + c["col_span"])]
             scope = (f'<small class="scope">데이터 {c["row"]}~{c["row"] + c["row_span"] - 1}행에 적용</small>'
