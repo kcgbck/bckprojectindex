@@ -10,8 +10,9 @@ from law_live_validation import verify_sources
 from law_publication import SCHEMA, unpack_text, verify_public
 from law_release_package import COMMIT, SHA256, digest, encoded, file_record, manifest_identity, read_json, require
 from law_revision_impact import revision_impact
-from law_revision_refresh import refresh
-from law_version_events import NORMALIZATION_VERSION, SCHEMA_VERSION, comparison, manifest, read_registry, read_snapshot
+from law_revision_refresh import LINK, observe_due, previous_checks, refresh
+from law_version_events import (NORMALIZATION_VERSION, SCHEMA_VERSION, comparison, integrated_events,
+                                manifest, material_events, read_registry, read_snapshot)
 
 
 ROOT = Path(__file__).resolve().parent
@@ -24,7 +25,7 @@ def replace_json(output, name, value):
 
 
 def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifest_sha,
-                 impact_report=None, observations=None, hwp_tools=None, fetch=None):
+                 impact_report=None, observations=None, hwp_tools=None, fetch=None, observation_limit=96):
     require(COMMIT.fullmatch(ref) and COMMIT.fullmatch(prior_commit) and COMMIT.fullmatch(base)
             and SHA256.fullmatch(prior_manifest_sha), "실수집 발행 기준 SHA 형식 오류")
     previous_manifest = verify_public(previous, base, file_record(previous / "laws_data.json")["sha256"],
@@ -37,26 +38,41 @@ def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifes
     prior_rows = {str(row["id"]): row for row in read_json(previous / "laws_data.json")["data"]}
     rows = {str(row["id"]): row for row in read_json(batch / "laws_data.json")["data"]}
     impact, ids = revision_impact(prior_rows, rows, before, after, observations)
-    if impact_report is not None:
-        replace_json(impact_report.parent, impact_report.name, impact)
     index = read_json(previous / "attachments.json")["attachments"]
-    retry = any(row.get("verification", {}).get("status") not in (None, "COLLECTED", "PDF_ALTERNATIVE")
-                for row in index.values())
-    refresh_needed = impact["requires_revalidation"] or retry
-    if not refresh_needed:
-        require(ids == index.keys(), "이전 첨부 목록과 현재 원문 참조 목록 불일치")
+    retry = {seq for seq, row in index.items()
+             if row.get("verification", {}).get("status") not in (None, "COLLECTED", "PDF_ALTERNATIVE")}
     changes = comparison(before, after, "LIVE_PUBLICATION")
     require(not read_json(previous / "versions.json")["versions"], "예정 법령의 공식 근거를 다시 공급해야 합니다.")
     with TemporaryDirectory(dir=output.parent) as directory:
         package = Path(directory) / "source"
         verified = verify_sources(batch, package, ref)
+        periodic = {}
+        received = deferred = 0
+        extra = {"fetch": fetch} if fetch else {}
+        if observations is None and observation_limit:
+            mandatory = set(impact["revalidate_attachment_ids"]) | retry
+            periodic, received, deferred = observe_due(Path(directory) / "attachments.sqlite3", index, ids,
+                                                         mandatory, after["captured_at"],
+                                                         limit=observation_limit, **extra)
+            if periodic:
+                checked = previous_checks(index, read_json(previous / "catalog.json")["items"])
+                impact, _ = revision_impact(prior_rows, rows, before, after, {
+                    "before": {LINK + seq: checked[seq] for seq in periodic.keys() & checked.keys()},
+                    "after": {LINK + seq: record for seq, record in periodic.items()},
+                })
+                impact["byte_check"]["scope"] = "PERIODIC_OBSERVATIONS"
+        if impact_report is not None:
+            replace_json(impact_report.parent, impact_report.name, impact)
+        refresh_needed = impact["requires_revalidation"] or retry or periodic
+        if not refresh_needed:
+            require(ids == index.keys(), "이전 첨부 목록과 현재 원문 참조 목록 불일치")
         output.mkdir()
         unpack_text(package, "laws-current.zip", output)
         unpack_text(package, "laws-notebooklm.zip", output, prefix="laws_consolidated/")
         if refresh_needed:
-            extra = {"fetch": fetch} if fetch else {}
             coverage, deliveries, revalidation = refresh(previous, output, rows, before, after, impact,
-                                                         hwp_tools, Path(directory), **extra)
+                                                         hwp_tools, Path(directory), periodic=periodic,
+                                                         periodic_bytes=received, periodic_deferred=deferred, **extra)
             require(set(read_json(output / "attachments.json")["attachments"]) == ids, "갱신 후 공식 첨부 참조 누락")
         else:
             coverage = previous_manifest["coverage"]
@@ -85,6 +101,9 @@ def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifes
                  "normalization_version": NORMALIZATION_VERSION, "comparisons": [changes]})
     if refresh_needed:
         replace_json(output, "revision-impact.json", {"impact": impact, "verification": revalidation})
+    events = changes["events"] + material_events(before, after, previous, output, revalidation)
+    replace_json(output, "events.json", integrated_events(events, prior_commit, after["file_sha256"],
+                                                          after["captured_at"]))
     origin = previous_manifest.get("ancillary_provenance", {
         "commit": prior_commit, "snapshot_id": previous_manifest["snapshot_id"],
         "batch_sha256": previous_manifest["batch_sha256"],
@@ -114,11 +133,15 @@ def main():
     parser.add_argument("--impact-report", type=Path, help="발행 차단 시에도 남길 개정 영향 보고서")
     parser.add_argument("--attachment-observations", type=Path,
                         help="공식 URL을 키로 하는 before/after 수신 상태 및 SHA-256 JSON")
+    parser.add_argument("--observation-limit", type=int, default=96, help="Maximum due attachments per batch")
     parser.add_argument("--hwp-tools", type=Path, default=ROOT / ".hwp-tools")
     args = parser.parse_args()
+    if not 0 <= args.observation_limit <= 512:
+        parser.error("--observation-limit must be between 0 and 512")
     observations = read_json(args.attachment_observations) if args.attachment_observations else None
     report = prepare_live(args.batch, args.previous, args.output, args.ref, args.previous_commit,
-                          args.base, args.previous_manifest, args.impact_report, observations, args.hwp_tools)
+                          args.base, args.previous_manifest, args.impact_report, observations, args.hwp_tools,
+                          observation_limit=args.observation_limit)
     with args.report.open("xb") as output:
         output.write(encoded(report))
 

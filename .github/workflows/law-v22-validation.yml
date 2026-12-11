@@ -1,0 +1,146 @@
+name: Validate Law V2.2 in isolation
+
+on:
+  push:
+    branches: [codex/law-v22]
+
+permissions: {}
+
+concurrency:
+  group: law-v22-validation
+  cancel-in-progress: false
+
+env:
+  VALIDATION_REF: refs/heads/codex/law-v22-validation-data
+  SEED: b63ee3f0d0f26b19c2ec42a06872e7ea7f157ac4
+  SEED_SHA256: 649b6c7d90a46b887a2dc564a6a6d9a2534bb6c3a3ed8b0b3a13b94d11d496c4
+
+jobs:
+  prepare:
+    if: github.repository == 'kcgbck/bckprojectindex'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: read
+    outputs:
+      parent: ${{ steps.baseline.outputs.parent }}
+      existing: ${{ steps.baseline.outputs.existing }}
+      base: ${{ steps.baseline.outputs.base }}
+      batch_sha: ${{ steps.payload.outputs.batch_sha }}
+      manifest_sha: ${{ steps.payload.outputs.manifest_sha }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '20'
+      - name: Install annex validators
+        run: |
+          python3 -m pip install --target "$RUNNER_TEMP/law-parsers" pdfplumber==0.11.10 pdfminer.six==20260107 \
+            PyMuPDF==1.28.2 pypdfium2==5.13.0 Pillow==12.2.0
+          python3 -m pip install --target "$RUNNER_TEMP/hwp-tools" pyhwp==0.1b15 olefile==0.47 six==1.17.0
+      - name: Run regression and integration tests
+        run: |
+          PYTHONPATH="$RUNNER_TEMP/law-parsers" python3 -B -m unittest discover -v
+          node --test test_batch_publication.cjs test_law_source.cjs test_notebooklm_line_endings.cjs
+      - name: Pin an isolated predecessor or the signed-off baseline
+        id: baseline
+        run: |
+          existing=$(git ls-remote --refs origin "$VALIDATION_REF")
+          if [[ -z "$existing" ]]; then
+            parent="$SEED"
+            exists=false
+          else
+            parent=$(cut -f1 <<< "$existing")
+            exists=true
+          fi
+          [[ "$parent" =~ ^[a-f0-9]{40}$ ]]
+          git fetch --no-tags --depth=1 origin "$parent"
+          mkdir "$RUNNER_TEMP/previous"
+          git archive "$parent" | tar -xf - -C "$RUNNER_TEMP/previous"
+          observed=$(sha256sum "$RUNNER_TEMP/previous/manifest.json" | cut -d' ' -f1)
+          [[ "$exists" == true || "$observed" == "$SEED_SHA256" ]]
+          base=$(jq -er .base_commit "$RUNNER_TEMP/previous/manifest.json")
+          [[ "$base" =~ ^[a-f0-9]{40}$ ]]
+          printf 'parent=%s\nexisting=%s\nbase=%s\nmanifest=%s\n' "$parent" "$exists" "$base" "$observed" >> "$GITHUB_OUTPUT"
+      - name: Collect and validate the authenticated full batch
+        env:
+          LAW_API_KEY: ${{ secrets.LAW_API_KEY }}
+        run: |
+          test -n "$LAW_API_KEY"
+          mkdir "$RUNNER_TEMP/batch"
+          cd "$RUNNER_TEMP/batch"
+          node "$GITHUB_WORKSPACE/update_laws.js"
+          node "$GITHUB_WORKSPACE/validate_batch_publication.cjs" "$PWD"
+          node "$GITHUB_WORKSPACE/validate_laws.js" "$PWD"
+      - name: Build the publication payload
+        id: payload
+        env:
+          PARENT: ${{ steps.baseline.outputs.parent }}
+          BASE: ${{ steps.baseline.outputs.base }}
+          PREVIOUS_SHA256: ${{ steps.baseline.outputs.manifest }}
+        run: |
+          PYTHONPATH="$RUNNER_TEMP/law-parsers" python3 -B law_live_publication.py \
+            --batch "$RUNNER_TEMP/batch" --previous "$RUNNER_TEMP/previous" --output "$RUNNER_TEMP/public" \
+            --ref "$GITHUB_SHA" --previous-commit "$PARENT" --base "$BASE" --previous-manifest "$PREVIOUS_SHA256" \
+            --hwp-tools "$RUNNER_TEMP/hwp-tools" --report "$RUNNER_TEMP/report.json" \
+            --impact-report "$RUNNER_TEMP/impact.json"
+          jq -c '{snapshot_id, batch_sha256, manifest_sha256, files, revalidation: (.revalidation | del(.retried)), live}' "$RUNNER_TEMP/report.json" | tee -a "$GITHUB_STEP_SUMMARY"
+          jq -r '"batch_sha=\(.batch_sha256)\nmanifest_sha=\(.manifest_sha256)"' "$RUNNER_TEMP/report.json" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: law-v22-payload
+          path: ${{ runner.temp }}/public/
+          include-hidden-files: true
+          retention-days: 1
+          if-no-files-found: error
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: law-v22-verification-report
+          path: |
+            ${{ runner.temp }}/report.json
+            ${{ runner.temp }}/impact.json
+          retention-days: 5
+
+  isolated-publication:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: law-v22-payload
+          path: ${{ runner.temp }}/public
+      - name: Verify, publish and read back the isolated snapshot
+        env:
+          PARENT: ${{ needs.prepare.outputs.parent }}
+          EXISTING: ${{ needs.prepare.outputs.existing }}
+          BASE: ${{ needs.prepare.outputs.base }}
+          BATCH_SHA256: ${{ needs.prepare.outputs.batch_sha }}
+          MANIFEST_SHA256: ${{ needs.prepare.outputs.manifest_sha }}
+        run: |
+          python3 -B law_publication.py verify --package "$RUNNER_TEMP/public" \
+            --expected-base "$BASE" --expected-batch "$BATCH_SHA256" --expected-manifest "$MANIFEST_SHA256"
+          if [[ "$EXISTING" == false ]]; then
+            [[ "$PARENT" == "$SEED" ]]
+            git fetch --no-tags origin "$SEED"
+            git push --no-follow-tags origin "$SEED:$VALIDATION_REF"
+          fi
+          python3 -B law_publication.py publish --validation --package "$RUNNER_TEMP/public" \
+            --expected-base "$BASE" --expected-batch "$BATCH_SHA256" --expected-manifest "$MANIFEST_SHA256" \
+            --expected-current "$PARENT" | tee "$RUNNER_TEMP/published.json"
+          pin=$(jq -er .commit "$RUNNER_TEMP/published.json")
+          git fetch --no-tags origin "$VALIDATION_REF"
+          [[ "$(git rev-parse FETCH_HEAD)" == "$pin" ]]
+          mkdir "$RUNNER_TEMP/readback"
+          git archive "$pin" | tar -xf - -C "$RUNNER_TEMP/readback"
+          python3 -B -c 'from pathlib import Path; import sys; from law_publication import verify_public; verify_public(Path(sys.argv[1]), *sys.argv[2:], published=True)' \
+            "$RUNNER_TEMP/readback" "$BASE" "$BATCH_SHA256" "$MANIFEST_SHA256"
+          [[ "$(jq -er .previous_commit "$RUNNER_TEMP/readback/latest.json")" == "$PARENT" ]]
+          python3 -B law_event_history.py --cursor "$PARENT" --head "$pin" > "$RUNNER_TEMP/history.json"
+          cat "$RUNNER_TEMP/published.json" >> "$GITHUB_STEP_SUMMARY"

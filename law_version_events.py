@@ -439,6 +439,63 @@ def table_events(before, after):
     return events
 
 
+def material_events(before, after, previous, output, verification):
+    events = []
+    if not (output / "catalog.json").exists():
+        return events
+    old_catalog = json.loads((previous / "catalog.json").read_bytes())["items"]
+    new_catalog = json.loads((output / "catalog.json").read_bytes())["items"]
+    identity = lambda row: (row["source_key"], row["kind"], row["annex_key"])
+    earlier = {identity(item): item for item in old_catalog}
+    latest = {identity(item): item for item in new_catalog}
+    old_docs = {doc["version"]["source_key"]: doc["version"] for doc in before["docs"].values()}
+    new_docs = {doc["version"]["source_key"]: doc["version"] for doc in after["docs"].values()}
+    for key in sorted(earlier.keys() & latest.keys()):
+        a, b = earlier[key], latest[key]
+        location = {"kind": key[1], "appendix_key": key[2]}
+        states = {"validation_before": a["status"], "validation_after": b["status"]}
+        versions = old_docs[key[0]], new_docs[key[0]]
+        if a["status"] != b["status"]:
+            events.append(event("APPENDIX_VALIDATION_CHANGED", *versions, location,
+                                a["status"], b["status"], **states))
+        if a["status"] == b["status"] and a.get("outputs") == b.get("outputs") and a["sources"] == b["sources"]:
+            if a["status"] != "PASS":
+                continue
+            if ((previous / a["outputs"]["json"]).read_bytes() ==
+                    (output / b["outputs"]["json"]).read_bytes()):
+                continue
+        def load(item, folder):
+            structure = (json.loads((folder / item["outputs"]["json"]).read_bytes())["table"]
+                         if item["status"] == "PASS" else None)
+            return item | {"appendix_key": key[2], "table": structure}
+        for difference in table_events(load(a, previous), load(b, output)):
+            changes = dict(difference)
+            kind = changes.pop("change_type")
+            place = location | changes.pop("location")
+            events.append(event(kind, *versions, place, **changes, **states))
+    links = json.loads((output / "attachments.json").read_bytes())["attachments"]
+    for difference in verification.get("same_url_changes", []):
+        sequence = difference["location"]["flSeq"]
+        for owner in links[sequence]["owners"]:
+            source = owner["source_key"]
+            events.append(event("ATTACHMENT_CHANGED", old_docs.get(source), new_docs[source],
+                                difference["location"] | {k: v for k, v in owner.items()
+                                                          if k not in ("source_key", "source_version")},
+                                difference["before"], difference["after"],
+                                evidence={"official_url": difference["official_url"], "method": difference["match"]}))
+    return events
+
+
+def integrated_events(events, from_commit, batch_sha, observed_at):
+    result = {}
+    for row in events:
+        payload = row | {"from_commit": from_commit, "to_batch_sha256": batch_sha, "observed_at": observed_at}
+        event_id = digest(payload)
+        result[event_id] = payload | {"event_id": event_id}
+    return {"schema_version": 1, "from_commit": from_commit, "to_batch_sha256": batch_sha,
+            "observed_at": observed_at, "events": list(result.values())}
+
+
 def read_notices(path, registry, as_of):
     by_source = {s: key for key, r in registry.items()
                  for s in (r["source_key"], r.get("previous_source_key")) if s}

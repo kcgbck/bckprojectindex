@@ -13,6 +13,7 @@ from law_release_package import COMMIT, SHA256, digest, encoded, file_record, re
 
 
 PUBLIC_REF = "refs/heads/codex/law-v2-published"
+VALIDATION_REF = "refs/heads/codex/law-v22-validation-data"
 SCHEMA = 1
 TEXT_FORMATS = {".json", ".txt", ".html", ".css"}
 ROOT_ASSETS = {".gitattributes", "laws_data.json", "attachments.json", "catalog.json", "index.html", "summary.json",
@@ -98,7 +99,7 @@ def verify_public(payload, expected_base, expected_batch, expected_manifest, pub
             and files["laws_data.json"]["sha256"] == expected_batch, "공개 본문 배치 불일치")
     require((payload / ".gitattributes").read_bytes() == GIT_ATTRIBUTES, "공개 파일 줄바꿈 속성 불일치")
     for name, record in files.items():
-        require(safe_member(name) in ROOT_ASSETS | {"revision-impact.json"} or ASSET_PATH.fullmatch(name), f"공개 허용 경로가 아닙니다: {name}")
+        require(safe_member(name) in ROOT_ASSETS | {"revision-impact.json", "events.json"} or ASSET_PATH.fullmatch(name), f"공개 허용 경로가 아닙니다: {name}")
         require(file_record(payload / name) == record, f"공개 파일 해시 불일치: {name}")
     return manifest
 
@@ -111,17 +112,17 @@ def git(repo, *args, input_data=None, index=None):
                           check=True, stdout=subprocess.PIPE).stdout
 
 
-def remote_commit(repo):
-    line = git(repo, "ls-remote", "--refs", "origin", PUBLIC_REF).decode("ascii").strip()
+def remote_commit(repo, target=PUBLIC_REF):
+    line = git(repo, "ls-remote", "--refs", "origin", target).decode("ascii").strip()
     if not line:
         return None
     commit, ref = line.split("\t")
-    require(COMMIT.fullmatch(commit) and ref == PUBLIC_REF, "원격 발행 브랜치 응답 오류")
+    require(COMMIT.fullmatch(commit) and ref == target, "원격 발행 브랜치 응답 오류")
     return commit
 
 
-def previous_pointer(repo, commit):
-    git(repo, "fetch", "--no-tags", "--no-write-fetch-head", "origin", PUBLIC_REF)
+def previous_pointer(repo, commit, target=PUBLIC_REF):
+    git(repo, "fetch", "--no-tags", "--no-write-fetch-head", "origin", target)
     pointer = json.loads(git(repo, "show", f"{commit}:latest.json"))
     manifest_bytes = git(repo, "show", f"{commit}:manifest.json")
     manifest = json.loads(manifest_bytes)
@@ -143,12 +144,14 @@ def snapshot_tree(repo, files, scratch):
     return git(repo, "write-tree", index=index).decode("ascii").strip()
 
 
-def publish(repo, payload, manifest, expected_current, scratch):
+def publish(repo, payload, manifest, expected_current, scratch, target=PUBLIC_REF):
+    require(target in {PUBLIC_REF, VALIDATION_REF}, "허용되지 않은 발행 브랜치")
     require(expected_current == "empty" or COMMIT.fullmatch(expected_current), "이전 발행 커밋 형식 오류")
     identifier = manifest["snapshot_id"]
     manifest_sha = file_record(payload / "manifest.json")["sha256"]
-    parent = remote_commit(repo)
-    previous = previous_pointer(repo, parent) if parent else None
+    observe_remote = lambda: remote_commit(repo) if target == PUBLIC_REF else remote_commit(repo, target)
+    parent = observe_remote()
+    previous = previous_pointer(repo, parent, target) if parent else None
     if previous and previous["snapshot_id"] == identifier:
         require(previous["manifest_sha256"] == manifest_sha, "동일 스냅샷의 공개 파일이 달라졌습니다.")
         return previous | {"commit": parent, "result": "ALREADY_CURRENT"}
@@ -162,10 +165,10 @@ def publish(repo, payload, manifest, expected_current, scratch):
     ancestry = ["-p", parent] if parent else []
     commit = git(repo, "-c", "user.name=law-v2[bot]", "-c", "user.email=law-v2@users.noreply.github.com",
                  "commit-tree", tree, *ancestry, "-m", f"Publish law snapshot {identifier}").decode("ascii").strip()
-    require(remote_commit(repo) == parent, "발행 준비 중 최신 커밋이 바뀌었습니다.")
+    require(observe_remote() == parent, "발행 준비 중 최신 커밋이 바뀌었습니다.")
     # A regular fast-forward push commits the data and latest.json together.
-    git(repo, "push", "--no-follow-tags", "origin", f"{commit}:{PUBLIC_REF}")
-    require(remote_commit(repo) == commit, "발행 커밋의 원격 확인에 실패했습니다.")
+    git(repo, "push", "--no-follow-tags", "origin", f"{commit}:{target}")
+    require(observe_remote() == commit, "발행 커밋의 원격 확인에 실패했습니다.")
     return pointer | {"commit": commit, "result": "PUBLISHED"}
 
 
@@ -176,6 +179,7 @@ def main():
     project.add_argument("--output", type=Path, required=True)
     check = commands.add_parser("verify", help="Verify a prepared public payload without publishing")
     ship = commands.add_parser("publish", help="Verify and publish the public payload to Git")
+    ship.add_argument("--validation", action="store_true", help="Publish to the isolated V2.2 validation ref")
     ship.add_argument("--repository", type=Path, default=Path.cwd())
     ship.add_argument("--expected-current", required=True, help="Current publication Git commit, or empty")
     for command in (project, check, ship):
@@ -205,7 +209,8 @@ def main():
         staged = scratch / "public"
         shutil.copytree(payload, staged, symlinks=True)
         manifest = verify_public(staged, *expected)
-        result = publish(args.repository.resolve(), staged, manifest, args.expected_current, scratch)
+        result = publish(args.repository.resolve(), staged, manifest, args.expected_current, scratch,
+                         target=VALIDATION_REF if args.validation else PUBLIC_REF)
         print(encoded(result).decode("utf-8"), end="")
 
 

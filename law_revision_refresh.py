@@ -1,7 +1,8 @@
 """Rebuild changed public attachments and annexes from the current official batch."""
-from collections import Counter
+from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import closing
+from datetime import datetime, timedelta
 from hashlib import sha256
 from io import BytesIO
 from pathlib import Path
@@ -19,6 +20,12 @@ from law_version_events import attachment_events, many, raw_info
 LINK = "https://www.law.go.kr/LSW/flDownload.do?flSeq="
 BATCH_BYTES = 1536 * MIB
 WORKERS = 8
+OBSERVATION_LIMIT = 96
+OBSERVATION_BYTES = 128 * MIB
+OBSERVATION_SECONDS = 180
+TRANSFER_SECONDS = 35 * 60
+RULES_VERSION = "law-v22.1"
+
 GROUPS = ("pdf", "office", "other", "image")
 
 
@@ -43,14 +50,15 @@ def current_attachments(previous, current, affected, before_docs, after_docs, ch
     for key in sorted(affected):
         version = after_docs[key]["version"]
         for seq, places in reference_locations(current[key]["raw_data"]).items():
-            for pointer, placement, representation, _ in sorted(places):
+            for pointer, placement, representation, occurrence in sorted(places):
                 context = dict(placement)
                 kind = attachment_kind(pointer, representation)
                 role = context.get("별표구분")
                 if role is None and kind == "image":
                     role = next((label for label in ("부칙", "제개정이유") if label in pointer.split("/")), "본문")
                 owner = {"source_key": version["source_key"], "source_version": version["version"],
-                         "kind": role, "annex_key": context.get("별표키"), "pointer": pointer}
+                         "kind": role, "annex_key": context.get("별표키"), "pointer": pointer,
+                         "placement": [list(part) for part in placement], "occurrence": occurrence}
                 old = previous.get(seq)
                 unchanged = old and old["kind"] == kind and seq not in check_ids
                 row = result.setdefault(seq, (old | {"owners": []}) if unchanged else
@@ -121,7 +129,7 @@ def allowed_type(payload, role):
     return fmt
 
 
-def receive_changed(db_path, index, ids, fetch):
+def receive_changed(db_path, index, ids, fetch, *, budget=BATCH_BYTES, seconds=TRANSFER_SECONDS):
     observations = {}
     received = 0
     started = time.monotonic()
@@ -131,8 +139,8 @@ def receive_changed(db_path, index, ids, fetch):
             ordered = sorted(seq for seq in ids if index[seq]["kind"] == role)
             for start in range(0, len(ordered), WORKERS):
                 group = ordered[start:start + WORKERS]
-                limit = min(FILE_LIMIT, (BATCH_BYTES - received) // len(group))
-                if limit <= 0 or time.monotonic() - started > 35 * 60:
+                limit = min(FILE_LIMIT, (budget - received) // len(group))
+                if limit <= 0 or time.monotonic() - started >= seconds:
                     for seq in group:
                         observations[seq] = {"status": "BUDGET_DEFERRED"}
                     continue
@@ -152,7 +160,7 @@ def receive_changed(db_path, index, ids, fetch):
                     elif role == "image" and fmt:
                         with db:
                             db.execute("INSERT OR IGNORE INTO blobs VALUES (?,?)", (current["sha256"], body))
-                            db.execute("INSERT INTO files VALUES (?,?,?,?,?,?,?,?,?,?)",
+                            db.execute("INSERT OR REPLACE INTO files VALUES (?,?,?,?,?,?,?,?,?,?)",
                                        (seq, LINK + seq, role, status, transfer.detail, fmt, current["sha256"],
                                         current["bytes"], transfer.received, transfer.requests))
     return observations, received
@@ -164,6 +172,8 @@ def previous_checks(index, catalog):
         status = row.get("verification", {})
         if status.get("status") == "COLLECTED":
             result[seq] = evidence(status)
+        elif status.get("last_verified_sha256"):
+            result[seq] = {"status": "COLLECTED", "sha256": status["last_verified_sha256"]}
         if row.get("delivery") == "APPROVED_RELEASE":
             release = row["release"]
             result.setdefault(seq, {"status": "COLLECTED", "sha256": release["member_sha256"],
@@ -176,7 +186,81 @@ def previous_checks(index, catalog):
     return result
 
 
-def refresh(previous, output, current, before, after, impact, hwp_tools, scratch, fetch=download):
+def inspection_interval(row):
+    important = row["kind"] in ("pdf", "office") or (
+        row["kind"] == "image" and any(owner.get("kind") == "본문" for owner in row["owners"]))
+    return timedelta(days=7 if important else 30)
+
+
+def observe_due(cache, index, current_ids, mandatory, captured_at, fetch=download, limit=OBSERVATION_LIMIT):
+    now = datetime.fromisoformat(captured_at)
+    due = []
+    for seq in index.keys() & current_ids - mandatory:
+        row = index[seq]
+        record = row.get("verification", {})
+        when = record.get("next_check_at")
+        if when is None or datetime.fromisoformat(when) <= now:
+            # Initial rotation gives weekly material priority. Once attempted, use its due date.
+            order = when or (now - timedelta(days=365) + inspection_interval(row)).isoformat()
+            due.append((order, seq))
+    due.sort()
+    selected = {seq for _, seq in due[:limit]}
+    observed, received = receive_changed(cache, index, selected, fetch, budget=OBSERVATION_BYTES,
+                                         seconds=OBSERVATION_SECONDS)
+    return observed, received, len(due) - len(observed)
+
+
+def stamp_observation(row, record, batch_sha, captured_at, prior):
+    status = record["status"]
+    verified = status == "COLLECTED"
+    interval = inspection_interval(row) if verified else timedelta(days=1)
+    stamp = record | {"observed_at": captured_at, "observation_batch_sha256": batch_sha,
+                      "rules_version": RULES_VERSION,
+                      "next_check_at": (datetime.fromisoformat(captured_at) + interval).isoformat()}
+    if verified:
+        stamp["last_verified_at"] = captured_at
+        stamp["last_verified_sha256"] = record["sha256"]
+    elif prior.get("sha256") or prior.get("last_verified_sha256"):
+        stamp["last_verified_sha256"] = prior.get("last_verified_sha256") or prior["sha256"]
+        stamp["last_verified_at"] = prior.get("last_verified_at")
+    return stamp
+
+
+def revalidation_closure(index, current_keys, docs, selected, check_ids, aliases):
+    by_annex = defaultdict(set)
+    by_attachment = defaultdict(set)
+    for seq, row in index.items():
+        for owner in row["owners"]:
+            key = current_keys[owner["source_key"]]
+            annex = owner["kind"], owner["annex_key"]
+            if annex in docs[key]["appendices"]:
+                by_annex[key, annex].add(seq)
+                by_attachment[seq].add((key, annex))
+    dependents = defaultdict(set)
+    for seq, target in aliases.items():
+        dependents[target].add(seq)
+    for key, entries in selected.items():
+        for annex in entries:
+            check_ids.update(by_annex[key, annex])
+    broken = {seq for seq, target in aliases.items() if target not in index}
+    check_ids.update(broken)
+    pending = list(check_ids)
+    while pending:
+        seq = pending.pop()
+        linked = set(dependents[seq])
+        broken.update(linked)
+        for key, annex in by_attachment[seq]:
+            chosen = selected.setdefault(key, set())
+            if annex not in chosen:
+                chosen.add(annex)
+                linked.update(by_annex[key, annex])
+        pending.extend(linked - check_ids)
+        check_ids.update(linked)
+    return broken
+
+
+def refresh(previous, output, current, before, after, impact, hwp_tools, scratch, fetch=download,
+            periodic=None, periodic_bytes=0, periodic_deferred=0):
     from verify_law_tables import inspect_annex, record_map, render_output, summarize
 
     previous_list = read_json(previous / "attachments.json")
@@ -189,60 +273,76 @@ def refresh(previous, output, current, before, after, impact, hwp_tools, scratch
                      if row.get("verification", {}).get("status") not in (None, "COLLECTED", "PDF_ALTERNATIVE"))
     index = current_attachments(old_index, current, affected, before["docs"], after["docs"], check_ids)
     check_ids.intersection_update(index)
+    checks = previous_checks(old_index, catalog)
+    periodic = periodic or {}
+    aliases = {seq: row["alternative_pdf"]["attachment_id"] for seq, row in old_index.items()
+               if seq in index and row.get("alternative_pdf")}
 
     selected = {key: {(row["kind"], row["annex_key"]) for row in value["annexes"]}
                 for key, value in affected.items()}
-    for item in catalog:
-        if any(official_sequence(ref["url"]) in check_ids for ref in item["sources"]):
-            key = next((k for k, doc in after["docs"].items()
-                        if doc["version"]["source_key"] == item["source_key"]), None)
-            if key is not None:
-                annex_key = item["kind"], item["annex_key"]
-                if annex_key in after["docs"][key]["appendices"]:
-                    selected.setdefault(key, set()).add(annex_key)
+    current_keys = {doc["version"]["source_key"]: key for key, doc in after["docs"].items()}
+    broken_aliases = revalidation_closure(index, current_keys, after["docs"], selected, check_ids, aliases)
     affected_annexes = {(after["docs"][key]["version"]["source_key"], *annex)
                         for key, entries in selected.items() for annex in entries}
     affected_annexes.update((before["docs"][key]["version"]["source_key"], *annex)
                             for key, entries in selected.items() if key in before["docs"] for annex in entries)
     drafts = [row for key, entries in selected.items()
               for row in annex_rows(current[key], entries & after["docs"][key]["appendices"].keys())]
-    for draft in drafts:
-        check_ids.update(official_sequence(ref["url"]) for refs in draft["files"].values() for ref in refs)
-    require(check_ids <= index.keys(), "재검증할 별표와 공식 첨부 목록 불일치")
+    require(all(official_sequence(ref["url"]) in check_ids
+                for draft in drafts for refs in draft["files"].values() for ref in refs),
+            "재검증할 별표와 공식 첨부 목록 불일치")
     for seq in check_ids:
         index[seq]["delivery"] = "OFFICIAL_LINK"
         index[seq].pop("release", None)
         index[seq].pop("alternative_pdf", None)
 
-    alternatives = image_alternatives(index, check_ids)
-    checks = previous_checks(old_index, catalog)
+    alternatives = image_alternatives(index, check_ids - broken_aliases - periodic.keys())
     cache = scratch / "attachments.sqlite3"
-    observed, received = receive_changed(cache, index, check_ids - alternatives.keys(), fetch)
+    started = time.monotonic()
+    observed, received = receive_changed(cache, index, check_ids - alternatives.keys() - periodic.keys(), fetch,
+                                         budget=BATCH_BYTES - periodic_bytes)
+    observed = periodic | observed
+    fallback = set()
     for seq, target in alternatives.items():
         checked = observed.get(target) or checks.get(target, {})
         if checked.get("status") == "COLLECTED":
             index[seq]["delivery"] = "OFFICIAL_PDF_ALTERNATIVE"
-            index[seq]["alternative_pdf"] = {"attachment_id": target, "url": index[target]["url"]}
+            index[seq]["alternative_pdf"] = {"attachment_id": target, "url": index[target]["url"],
+                                             "target_sha256": checked["sha256"], "equivalence": "UNVERIFIED"}
             observed[seq] = {"status": "PDF_ALTERNATIVE"}
         else:
-            observed[seq] = {"status": "BUDGET_DEFERRED"}
+            fallback.add(seq)
+    if fallback:
+        direct, extra_bytes = receive_changed(cache, index, fallback, fetch,
+                                              budget=BATCH_BYTES - periodic_bytes - received,
+                                              seconds=TRANSFER_SECONDS - (time.monotonic() - started))
+        observed.update(direct)
+        received += extra_bytes
+    received += periodic_bytes
 
     for seq, record in observed.items():
-        index[seq]["verification"] = record
-    for seq, row in index.items():
-        replacement = row.get("alternative_pdf", {}).get("attachment_id")
-        if replacement and (replacement not in index or
-                            observed.get(replacement, {}).get("status") not in ("COLLECTED", None)):
-            row["delivery"] = "OFFICIAL_LINK"
-            row.pop("alternative_pdf")
-            row["verification"] = {"status": "BUDGET_DEFERRED"}
+        row = index[seq]
+        previous_row = old_index.get(seq, {})
+        prior = checks.get(seq, {}) | previous_row.get("verification", {})
+        row["verification"] = stamp_observation(row, record, after["file_sha256"], after["captured_at"], prior)
+        if (row["delivery"] == "OFFICIAL_LINK" and previous_row.get("delivery") == "APPROVED_RELEASE"
+                and record.get("sha256") == previous_row["release"]["member_sha256"]):
+            row.update(delivery="APPROVED_RELEASE", release=previous_row["release"])
+
 
     with closing(sqlite3.connect(cache)) as db:
         records = record_map(db)
     updated = [inspect_annex(cache, row, records, hwp_tools, None) for row in drafts]
     for item in updated:
+        sources = [{"url": ref["url"], "sha256": ref.get("sha"), "status": ref["status"]}
+                   for ref in item["sources"]]
+        item["verification_evidence"] = {"source_version": item["source_version"],
+            "source_location": item["pointer"], "observed_at": after["captured_at"],
+            "evidence_batch_sha256": after["file_sha256"], "rules_version": RULES_VERSION,
+            "result": item["status"], "sources": sources}
         if item["status"] == "SOURCE_MISSING" and (item["original"] or {}).get("status") == "COLLECTED":
             item.update(status="REVIEW", type="GRAPHIC", reason="VERIFIED_IMAGE_ONLY")
+            item["verification_evidence"]["result"] = "REVIEW"
     untouched = [item for item in catalog
                  if (item["source_key"], item["kind"], item["annex_key"]) not in affected_annexes]
     for item in untouched:
@@ -255,7 +355,8 @@ def refresh(previous, output, current, before, after, impact, hwp_tools, scratch
     keys = {(row["source_key"], row["source_version"], row["kind"], row["annex_key"]) for row in results}
     require(len(results) == len(keys) and keys == current_defs, "현재 별표 전체 목록 또는 검증 결과 누락")
     stats = summarize(results, [], cache, after["file_sha256"])
-    known = {seq: record for seq, record in checks.items() if seq in index} | observed
+    known = {seq: record for seq, record in checks.items() if seq in index}
+    known.update({seq: row["verification"] for seq, row in index.items() if "verification" in row})
     official_sources = {official_sequence(ref["url"]) for row in results for ref in row["sources"]}
     stats["files"] = dict(Counter(known.get(seq, {}).get("status", "REFERENCE_ONLY") for seq in official_sources))
     stats["received_bytes"] = received
@@ -277,5 +378,6 @@ def refresh(previous, output, current, before, after, impact, hwp_tools, scratch
     report = {"checked": len(observed), "received_bytes": received, "retried": sorted(check_ids),
               "results": dict(Counter(row["status"] for row in observed.values())),
               "removed": sorted(old_index.keys() - index.keys()), "annexes_revalidated": len(updated),
-              "same_url_changes": byte_events}
+              "same_url_changes": byte_events, "periodic_checked": len(periodic),
+              "periodic_deferred": periodic_deferred}
     return coverage, dict(Counter(row["delivery"] for row in index.values())), report
