@@ -9,6 +9,7 @@ import subprocess
 import tempfile
 from zipfile import ZipFile
 
+from law_publication_state import CANDIDATE_STATUS, CURRENT_STATUS, check_status
 from law_release_package import COMMIT, SHA256, digest, encoded, file_record, require, safe_member, verify
 
 
@@ -87,6 +88,9 @@ def verify_public(payload, expected_base, expected_batch, expected_manifest, pub
     entries = list(payload.rglob("*"))
     require(not any(entry.is_symlink() for entry in entries), "공개 스냅샷에 링크가 있습니다.")
     envelope = {"manifest.json", "latest.json"} if published else {"manifest.json"}
+    if published and (payload / CURRENT_STATUS).is_file():
+        check_status(json.loads((payload / CURRENT_STATUS).read_bytes()), manifest)
+        envelope.add(CURRENT_STATUS)
     require({entry.relative_to(payload).as_posix() for entry in entries if entry.is_file()}
             == set(files) | envelope and ROOT_ASSETS <= files.keys(),
             "공개 스냅샷 파일 누락 또는 추가")
@@ -99,8 +103,12 @@ def verify_public(payload, expected_base, expected_batch, expected_manifest, pub
             and files["laws_data.json"]["sha256"] == expected_batch, "공개 본문 배치 불일치")
     require((payload / ".gitattributes").read_bytes() == GIT_ATTRIBUTES, "공개 파일 줄바꿈 속성 불일치")
     for name, record in files.items():
-        require(safe_member(name) in ROOT_ASSETS | {"revision-impact.json", "events.json"} or ASSET_PATH.fullmatch(name), f"공개 허용 경로가 아닙니다: {name}")
+        require(safe_member(name) in ROOT_ASSETS | {"revision-impact.json", "events.json", CANDIDATE_STATUS} or ASSET_PATH.fullmatch(name), f"공개 허용 경로가 아닙니다: {name}")
         require(file_record(payload / name) == record, f"공개 파일 해시 불일치: {name}")
+    if "semantic_sha256" in manifest:
+        state = check_status(json.loads((payload / CANDIDATE_STATUS).read_bytes()), manifest)
+        require(state["checked_at"] == manifest["captured_at"] and state["checked_batch_sha256"] == expected_batch,
+                "Observation and candidate batch do not match")
     return manifest
 
 
@@ -144,6 +152,14 @@ def snapshot_tree(repo, files, scratch):
     return git(repo, "write-tree", index=index).decode("ascii").strip()
 
 
+def status_tree(repo, parent, status, scratch):
+    index = scratch / "publication-status-index"
+    git(repo, "read-tree", parent, index=index)
+    blob = git(repo, "hash-object", "--no-filters", "-w", str(status)).decode("ascii").strip()
+    git(repo, "update-index", "--add", "--cacheinfo", f"100644,{blob},{CURRENT_STATUS}", index=index)
+    return git(repo, "write-tree", index=index).decode("ascii").strip()
+
+
 def publish(repo, payload, manifest, expected_current, scratch, target=PUBLIC_REF):
     require(target in {PUBLIC_REF, VALIDATION_REF}, "허용되지 않은 발행 브랜치")
     require(expected_current == "empty" or COMMIT.fullmatch(expected_current), "이전 발행 커밋 형식 오류")
@@ -156,20 +172,30 @@ def publish(repo, payload, manifest, expected_current, scratch, target=PUBLIC_RE
         require(previous["manifest_sha256"] == manifest_sha, "동일 스냅샷의 공개 파일이 달라졌습니다.")
         return previous | {"commit": parent, "result": "ALREADY_CURRENT"}
     require((parent or "empty") == expected_current, "다른 실행이 최신 발행 커밋을 변경했습니다.")
-    pointer = {"schema_version": SCHEMA, "snapshot_id": identifier, "manifest_sha256": manifest_sha,
-               "previous_snapshot_id": previous["snapshot_id"] if previous else None, "previous_commit": parent}
-    pointer_path = scratch / "latest.json"
-    pointer_path.write_bytes(encoded(pointer))
-    files = {name: payload / name for name in sorted([*manifest["files"], "manifest.json"])}
-    tree = snapshot_tree(repo, files | {"latest.json": pointer_path}, scratch)
+    prior_manifest = (json.loads(git(repo, "show", f"{parent}:manifest.json"))
+                      if previous and "semantic_sha256" in manifest else {})
+    unchanged = ("semantic_sha256" in prior_manifest
+                 and prior_manifest["semantic_sha256"] == manifest["semantic_sha256"])
+    if unchanged:
+        pointer = previous
+        tree = status_tree(repo, parent, payload / CANDIDATE_STATUS, scratch)
+        summary = f"Record law observation {manifest['captured_at']}"
+    else:
+        pointer = {"schema_version": SCHEMA, "snapshot_id": identifier, "manifest_sha256": manifest_sha,
+                   "previous_snapshot_id": previous["snapshot_id"] if previous else None, "previous_commit": parent}
+        pointer_path = scratch / "latest.json"
+        pointer_path.write_bytes(encoded(pointer))
+        files = {name: payload / name for name in sorted([*manifest["files"], "manifest.json"])}
+        tree = snapshot_tree(repo, files | {"latest.json": pointer_path}, scratch)
+        summary = f"Publish law snapshot {identifier}"
     ancestry = ["-p", parent] if parent else []
     commit = git(repo, "-c", "user.name=law-v2[bot]", "-c", "user.email=law-v2@users.noreply.github.com",
-                 "commit-tree", tree, *ancestry, "-m", f"Publish law snapshot {identifier}").decode("ascii").strip()
+                 "commit-tree", tree, *ancestry, "-m", summary).decode("ascii").strip()
     require(observe_remote() == parent, "발행 준비 중 최신 커밋이 바뀌었습니다.")
     # A regular fast-forward push commits the data and latest.json together.
     git(repo, "push", "--no-follow-tags", "origin", f"{commit}:{target}")
     require(observe_remote() == commit, "발행 커밋의 원격 확인에 실패했습니다.")
-    return pointer | {"commit": commit, "result": "PUBLISHED"}
+    return pointer | {"commit": commit, "result": "VERIFIED_UNCHANGED" if unchanged else "PUBLISHED"}
 
 
 def main():

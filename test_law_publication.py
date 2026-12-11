@@ -33,7 +33,7 @@ class PublicationTests(unittest.TestCase):
     def git_remote(self, *args):
         return publication.git(self.remote, *args)
 
-    def send(self, label, current, client=None):
+    def send(self, label, current, client=None, state=None):
         with TemporaryDirectory(dir=self.root) as location:
             scratch = Path(location)
             payload = scratch / "public"
@@ -42,6 +42,10 @@ class PublicationTests(unittest.TestCase):
             body.write_bytes((label + "\r\n").encode("utf-8"))
             manifest = {"schema_version": publication.SCHEMA, "snapshot_id": digest(label.encode()),
                         "files": {body.relative_to(payload).as_posix(): file_record(body)}}
+            if state:
+                manifest.update(semantic_sha256=state["semantic_sha256"], captured_at=state["checked_at"])
+                (payload / "run-status.json").write_bytes(encoded(state))
+                manifest["files"]["run-status.json"] = file_record(payload / "run-status.json")
             (payload / "manifest.json").write_bytes(encoded(manifest))
             return publication.publish(client or self.client, payload, manifest, current, scratch)
 
@@ -95,6 +99,17 @@ class PublicationTests(unittest.TestCase):
         self.read_snapshot(remote_head, "next")
         retry = self.send("next", initial["commit"], self.checkout("retry"))
         self.assertEqual((retry["result"], retry["commit"]), ("ALREADY_CURRENT", remote_head))
+
+    def test_unmodified_semantic_content_writes_only_status(self):
+        checked = {"semantic_sha256": digest(b"same data"), "checked_at": "2026-12-12T23:00:00+09:00"}
+        latest = self.send("previous collection", "empty", state=checked)
+        next_check = checked | {"checked_at": "2026-12-13T23:00:00+09:00"}
+        current = self.send("new capture of same data", latest["commit"], state=next_check)
+        self.assertEqual(current["result"], "VERIFIED_UNCHANGED")
+        self.assertEqual(current["snapshot_id"], latest["snapshot_id"])
+        files = self.git_remote("diff-tree", "--no-commit-id", "--name-only", "-r", latest["commit"], current["commit"])
+        self.assertEqual(files.decode().splitlines(), ["status.json"])
+        self.assertEqual(json.loads(self.git_remote("show", current["commit"] + ":status.json")), next_check)
 
     def test_two_writers_cannot_replace_same_parent(self):
         initial = self.send("previous", "empty")

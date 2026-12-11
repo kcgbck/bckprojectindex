@@ -260,11 +260,11 @@ def revalidation_closure(index, current_keys, docs, selected, check_ids, aliases
 
 
 def refresh(previous, output, current, before, after, impact, hwp_tools, scratch, fetch=download,
-            periodic=None, periodic_bytes=0, periodic_deferred=0):
+            periodic=None, periodic_bytes=0, periodic_deferred=0, prior_index=None):
     from verify_law_tables import inspect_annex, record_map, render_output, summarize
 
     previous_list = read_json(previous / "attachments.json")
-    old_index = previous_list["attachments"]
+    old_index = previous_list["attachments"] if prior_index is None else prior_index
     catalog = read_json(previous / "catalog.json")["items"]
     affected = {item["legacy_id"]: item for item in impact["affected_laws"]}
     check_ids = set(impact["revalidate_attachment_ids"])

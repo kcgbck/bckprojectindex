@@ -8,6 +8,7 @@ from tempfile import TemporaryDirectory
 
 from law_live_validation import verify_sources
 from law_publication import SCHEMA, unpack_text, verify_public
+from law_publication_state import CANDIDATE_STATUS, CURRENT_STATUS, capture_status, previous_observations
 from law_release_package import COMMIT, SHA256, digest, encoded, file_record, manifest_identity, read_json, require
 from law_revision_impact import revision_impact
 from law_revision_refresh import LINK, observe_due, previous_checks, refresh
@@ -39,6 +40,11 @@ def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifes
     rows = {str(row["id"]): row for row in read_json(batch / "laws_data.json")["data"]}
     impact, ids = revision_impact(prior_rows, rows, before, after, observations)
     index = read_json(previous / "attachments.json")["attachments"]
+    index = previous_observations(previous, previous_manifest, index)
+    if (previous / CURRENT_STATUS).is_file():
+        last_check = read_json(previous / CURRENT_STATUS)["checked_at"]
+        require(datetime.fromisoformat(after["captured_at"]) > datetime.fromisoformat(last_check),
+                "이전 상태 확인보다 최신인 배치가 필요합니다.")
     retry = {seq for seq, row in index.items()
              if row.get("verification", {}).get("status") not in (None, "COLLECTED", "PDF_ALTERNATIVE")}
     changes = comparison(before, after, "LIVE_PUBLICATION")
@@ -72,7 +78,7 @@ def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifes
         if refresh_needed:
             coverage, deliveries, revalidation = refresh(previous, output, rows, before, after, impact,
                                                          hwp_tools, Path(directory), periodic=periodic,
-                                                         periodic_bytes=received, periodic_deferred=deferred, **extra)
+                                                         periodic_bytes=received, periodic_deferred=deferred, prior_index=index, **extra)
             require(set(read_json(output / "attachments.json")["attachments"]) == ids, "갱신 후 공식 첨부 참조 누락")
         else:
             coverage = previous_manifest["coverage"]
@@ -80,11 +86,14 @@ def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifes
             revalidation = {"checked": 0, "annexes_revalidated": 0, "results": {}, "same_url_changes": []}
     for name in previous_manifest["files"]:
         if name == ".gitattributes" or name.startswith("laws_history/") or (
-            not refresh_needed and (name in TABLE_FILES | {"attachments.json"} or name.startswith("tables/"))
+            not refresh_needed and (name in TABLE_FILES or name.startswith("tables/"))
         ):
             target = output / name
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(previous / name, target)
+    if not refresh_needed:
+        old_links = read_json(previous / "attachments.json")
+        replace_json(output, "attachments.json", old_links | {"attachments": index})
     for key in before["docs"].keys() & after["docs"].keys():
         old, new = before["docs"][key]["version"], after["docs"][key]["version"]
         if (old["source_key"], old["version"]) != (new["source_key"], new["version"]):
@@ -108,10 +117,13 @@ def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifes
         "commit": prior_commit, "snapshot_id": previous_manifest["snapshot_id"],
         "batch_sha256": previous_manifest["batch_sha256"],
     })
-    public = {"schema_version": SCHEMA, "source_manifest_sha256": verified["hashes"]["manifest.json"],
+    coverage = coverage | {"upcoming": len(upcoming), "laws": len(rows)}
+    state = capture_status(output, after["docs"], versions, coverage, revalidation, after)
+    replace_json(output, CANDIDATE_STATUS, state)
+    public = {"schema_version": SCHEMA, "semantic_sha256": state["semantic_sha256"], "source_manifest_sha256": verified["hashes"]["manifest.json"],
               "base_commit": base, "batch_sha256": verified["source_sha256"], "collection_commit": ref,
               "captured_at": verified["captured_at"], "previous_publication_commit": prior_commit,
-              "ancillary_provenance": origin, "coverage": coverage | {"upcoming": len(upcoming), "laws": len(rows)},
+              "ancillary_provenance": origin, "coverage": coverage,
               "files": {file.relative_to(output).as_posix(): file_record(file)
                         for file in sorted(output.rglob("*")) if file.is_file()}}
     public["snapshot_id"] = manifest_identity(public)

@@ -1,4 +1,6 @@
 """V2.2 regressions at the observation, provenance and event boundaries."""
+import ast
+from datetime import datetime, timedelta, timezone
 from hashlib import sha256
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -80,6 +82,26 @@ class ObservationTests(unittest.TestCase):
         self.assertEqual(observed, integrated_events([event], *args))
         self.assertEqual(len(observed["events"]), 1)
         self.assertNotEqual(observed, integrated_events([event], "c" * 40, *args[1:]))
+
+
+class SchedulerTests(unittest.TestCase):
+    def test_delayed_primary_and_recovery_use_the_same_kst_day(self):
+        candidate = Path(__file__).with_name("verification") / "law-v22-main-update.yml"
+        script = candidate.read_text(encoding="utf-8").split("python3 - <<'PYTHON'\n", 1)[1]
+        import textwrap
+        body = ast.parse(textwrap.dedent(script).removesuffix("PYTHON\n"))
+        defs = [node for node in body.body if isinstance(node, ast.FunctionDef) and node.name == "scheduled_day"]
+        scope = {"timezone": timezone, "timedelta": timedelta}
+        exec(compile(ast.Module(body=defs, type_ignores=[]), str(candidate), "exec"), scope)
+        day = scope["scheduled_day"]
+        created = datetime.fromisoformat("2026-12-13T07:05:00+00:00")
+        self.assertEqual(day(created, "0 14 * * *"), "2026-12-12")
+        self.assertEqual(day(created, "35 14 * * *"), "2026-12-12")
+        original = datetime.fromisoformat("2026-12-12T14:01:00+00:00")
+        self.assertEqual(day(original, "0 14 * * *"), "2026-12-12")
+        self.assertEqual(day(original, "35 14 * * *"), "2026-12-11")
+        self.assertIn("(60 + 25 + 25) * 60", script)
+        self.assertIn("timeout-minutes: 120", candidate.read_text(encoding="utf-8"))
 
 
 if __name__ == "__main__":

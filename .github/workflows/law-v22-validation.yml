@@ -139,8 +139,15 @@ jobs:
           [[ "$(git rev-parse FETCH_HEAD)" == "$pin" ]]
           mkdir "$RUNNER_TEMP/readback"
           git archive "$pin" | tar -xf - -C "$RUNNER_TEMP/readback"
+          if [[ "$(jq -er .result "$RUNNER_TEMP/published.json")" == VERIFIED_UNCHANGED ]]; then
+            [[ "$(jq -er .checked_batch_sha256 "$RUNNER_TEMP/readback/status.json")" == "$BATCH_SHA256" ]]
+            [[ "$(git diff-tree --no-commit-id --name-only -r "$PARENT" "$pin")" == status.json ]]
+            BATCH_SHA256=$(jq -er .batch_sha256 "$RUNNER_TEMP/readback/manifest.json")
+            MANIFEST_SHA256=$(jq -er .manifest_sha256 "$RUNNER_TEMP/readback/latest.json")
+          else
+            [[ "$(jq -er .previous_commit "$RUNNER_TEMP/readback/latest.json")" == "$PARENT" ]]
+          fi
           python3 -B -c 'from pathlib import Path; import sys; from law_publication import verify_public; verify_public(Path(sys.argv[1]), *sys.argv[2:], published=True)' \
             "$RUNNER_TEMP/readback" "$BASE" "$BATCH_SHA256" "$MANIFEST_SHA256"
-          [[ "$(jq -er .previous_commit "$RUNNER_TEMP/readback/latest.json")" == "$PARENT" ]]
           python3 -B law_event_history.py --cursor "$PARENT" --head "$pin" > "$RUNNER_TEMP/history.json"
           cat "$RUNNER_TEMP/published.json" >> "$GITHUB_STEP_SUMMARY"
