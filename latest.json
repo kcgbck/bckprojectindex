@@ -1,7 +1,7 @@
 {
-  "manifest_sha256": "9cd9b01f62ebb023da357e170e720a6a9449f205d53f9c85aded2f763d12bf18",
-  "previous_commit": "0d9f6b960f7f6a142292d2d40aada0300cabd4ef",
-  "previous_snapshot_id": "148de6441b3c741c9d465c43faa930f6b3680e53c5ab27f0b1e1ec57fb4c0b3a",
+  "manifest_sha256": "78dced7df18635dfb7223ed347a4934bbea912d837692dd5fe606e1aa395c861",
+  "previous_commit": "6aa979ecbc448f077a00382275008926b2dcf964",
+  "previous_snapshot_id": "2fac7ba3eeb8be5723a9b0411e18f118d92f0b5348355e63b140464490a8e7ac",
   "schema_version": 1,
-  "snapshot_id": "2fac7ba3eeb8be5723a9b0411e18f118d92f0b5348355e63b140464490a8e7ac"
+  "snapshot_id": "9a7a02348129fd0f919e26e15d8cc56b917ade9d35c44b313912bd7d7a95455a"
 }

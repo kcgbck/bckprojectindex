@@ -5,9 +5,9 @@
     "snapshot_id": "c4f85db2b572fb3b8097dfc4a6a8ec11808a6a2b0ce34027cc95cdd5d0236087"
   },
   "base_commit": "a13c72269987309474b556c9b3870568519c5a9f",
-  "batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
-  "captured_at": "2026-12-11T18:35:06.187000+00:00",
-  "collection_commit": "a3ac1e61fcf2139f6045b6f2352f5cd21a96b0a9",
+  "batch_sha256": "36b7a5c3cba6cb1adf4e11f176b92e9d92fff4bd384cc4a27b9f855a1f51ed83",
+  "captured_at": "2026-12-11T18:46:50.126000+00:00",
+  "collection_commit": "d47afa65e4462dd349779100b9faab9c58a60735",
   "coverage": {
     "annexes": 2777,
     "attachment_kind_counts": {
@@ -23,6 +23,7 @@
       "REFERENCE_ONLY": 4984
     },
     "laws": 178,
+    "originals_verified_in_release": 75,
     "table_status": {
       "FAIL": 28,
       "PASS": 94,
@@ -36,8 +37,8 @@
       "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
     },
     "attachments.json": {
-      "bytes": 5749492,
-      "sha256": "11560997b6dde19763b9247656cd8b5f2d7464b0f03031a21bdcf5f66572d34b"
+      "bytes": 5809399,
+      "sha256": "2c8964ff265d1b265c81de94fc242c7c5948b57e36d2538cae8a4988b358e89d"
     },
     "catalog.json": {
       "bytes": 4916887,
@@ -45,11 +46,11 @@
     },
     "change-events.json": {
       "bytes": 513,
-      "sha256": "8a5a4a109a9d5eb64b89f18389625ef74eae3443a4180950df8967e8d1bbd40d"
+      "sha256": "4b86791184d951dbfd306e4894df8b1a11e0145db95ca8d8fda09c5c3f1233ee"
     },
     "events.json": {
       "bytes": 245,
-      "sha256": "cd9dc911a91552347f42d88ab29098bd8d27f82d34d70c49d3a916831f1d8912"
+      "sha256": "6a8135b4d04000764115444b6b30d3932f39d8be750a787666a7203a1ce27dd8"
     },
     "index.html": {
       "bytes": 814455,
@@ -101,7 +102,7 @@
     },
     "laws_data.json": {
       "bytes": 57765217,
-      "sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c"
+      "sha256": "36b7a5c3cba6cb1adf4e11f176b92e9d92fff4bd384cc4a27b9f855a1f51ed83"
     },
     "laws_history/admrul/71484/2100000261918.json": {
       "bytes": 30580,
@@ -827,13 +828,21 @@
       "bytes": 814820,
       "sha256": "ce8d0f8ac932bb75c8727eb10e7040751240f20d091dcd66cfc92bff59d91f44"
     },
+    "material-status.json": {
+      "bytes": 1751295,
+      "sha256": "f56619443c3f0aa6e71f03338cf02c0ab8a464cb9bc9fcd94a62f4380d868318"
+    },
+    "retained-originals.json": {
+      "bytes": 52305,
+      "sha256": "a2a1e274f2eeee1d07148f4e8a5251f419b0d7f79f6ea4392056f4ab6bf4361a"
+    },
     "revision-impact.json": {
       "bytes": 769,
-      "sha256": "e0a9398941bf53b99d2369613af484debcf64a012e3ca5d69683b3f0063af21a"
+      "sha256": "20c3a26bae5f9991b485788c7d43a69843d97f6f33a9fb443df06c0e912b826c"
     },
     "run-status.json": {
-      "bytes": 313189,
-      "sha256": "2fd08b5f3838628aaccfdb2174ff7723e94a06c7cbe7e86c56d94bad4f7a76cb"
+      "bytes": 370545,
+      "sha256": "dd6359ef665204355fabcd4ce6b76cdfbded9fcd97fd16d6e471cf6833bb3b31"
     },
     "styles.css": {
       "bytes": 1467,
@@ -841,7 +850,7 @@
     },
     "summary.json": {
       "bytes": 2643,
-      "sha256": "9d92b934a59c777481681d58bd2367822dad7ad4eb65228ff148dd81398758ef"
+      "sha256": "78fe77f02cdd578018327e33b225ea21739d30cf6e1a3ba3608b1fee279cb000"
     },
     "tables/0e88120d8a3118446a8d/cards.html": {
       "bytes": 4321,
@@ -1972,17 +1981,17 @@
       "sha256": "6af13d5bb2b11e93b495fdf0c0815c1b963d0560dd46360dd96453a8f8d4b176"
     },
     "version-manifest.json": {
-      "bytes": 159048,
-      "sha256": "7e767bf211dd1fbff1a45394215b977a15cf0b5942da0732985a95c0c3013a6b"
+      "bytes": 165812,
+      "sha256": "915931c090536868f6e508400807e2e0a8746cbea78207face84471fd8e35fdb"
     },
     "versions.json": {
-      "bytes": 58,
-      "sha256": "7d1259adfb8307e107f29676e08934d6e5c001900a37e70b264f7adde65c9a2f"
+      "bytes": 251,
+      "sha256": "7f0326e48c501d1f795064a085ae4c81a7dfaa300b913befaec2e5fd6d6dc66d"
     }
   },
-  "previous_publication_commit": "0d9f6b960f7f6a142292d2d40aada0300cabd4ef",
+  "previous_publication_commit": "6aa979ecbc448f077a00382275008926b2dcf964",
   "schema_version": 1,
-  "semantic_sha256": "4d6e74f39132fddfa6f82e514db255dc08182a457a9b0464adf51872d54d3646",
-  "snapshot_id": "2fac7ba3eeb8be5723a9b0411e18f118d92f0b5348355e63b140464490a8e7ac",
-  "source_manifest_sha256": "75152025dd729227bed21ec0abb2249194d667cfa4ada13afdbbeae435e91979"
+  "semantic_sha256": "1d4c16e5a58bcb200a028b88ddd0cc528a81919e1c9aa4062ad8f1ba2059e502",
+  "snapshot_id": "9a7a02348129fd0f919e26e15d8cc56b917ade9d35c44b313912bd7d7a95455a",
+  "source_manifest_sha256": "2420185ee52bb2fdae117b5790df13cfbf4895b30e734d7dc88bfcd189f7203c"
 }
