@@ -93,8 +93,9 @@ def verify_public(payload, expected_base, expected_batch, expected_manifest, pub
         pointer = json.loads((payload / "latest.json").read_bytes())
         require(pointer["schema_version"] == SCHEMA and pointer["snapshot_id"] == manifest["snapshot_id"]
                 and pointer["manifest_sha256"] == expected_manifest, "이전 공개 스냅샷 포인터 불일치")
-    require(manifest["coverage"]["laws"] == 167 and files["laws_data.json"]["sha256"] == expected_batch,
-            "공개 본문 배치 불일치")
+    rows = json.loads((payload / "laws_data.json").read_bytes())["data"]
+    require(len(rows) > 0 and len(rows) == len({str(row["id"]) for row in rows}) == manifest["coverage"]["laws"]
+            and files["laws_data.json"]["sha256"] == expected_batch, "공개 본문 배치 불일치")
     require((payload / ".gitattributes").read_bytes() == GIT_ATTRIBUTES, "공개 파일 줄바꿈 속성 불일치")
     for name, record in files.items():
         require(safe_member(name) in ROOT_ASSETS | {"revision-impact.json"} or ASSET_PATH.fullmatch(name), f"공개 허용 경로가 아닙니다: {name}")

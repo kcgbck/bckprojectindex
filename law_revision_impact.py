@@ -102,12 +102,13 @@ def revision_impact(previous_source, current_source, before, after, observations
     previous_ids = set()
     affected = []
     for key, new_doc in sorted(after["docs"].items()):
-        old_doc = before["docs"][key]
-        old = reference_locations(previous_source[key]["raw_data"])
+        old_doc = before["docs"].get(key)
+        old = reference_locations(previous_source[key]["raw_data"]) if old_doc else {}
         new = reference_locations(current_source[key]["raw_data"])
         current_ids.update(new)
         previous_ids.update(old)
-        version_changed = any(old_doc["version"][field] != new_doc["version"][field] for field in VERSION_FIELDS)
+        version_changed = old_doc is not None and any(
+            old_doc["version"][field] != new_doc["version"][field] for field in VERSION_FIELDS)
         attachments = []
         for seq in sorted(old.keys() | new.keys()):
             earlier, latest = old.get(seq, {}), new.get(seq, {})
@@ -131,11 +132,12 @@ def revision_impact(previous_source, current_source, before, after, observations
                     entry["sha256"] = changed_bytes[seq]
                 attachments.append(entry)
 
-        annexes = annex_impacts(old_doc["appendices"], new_doc["appendices"], version_changed,
+        annexes = annex_impacts(old_doc["appendices"] if old_doc else {}, new_doc["appendices"], version_changed,
                                changed_bytes.keys() | unverified)
         if attachments or annexes:
             affected.append({"legacy_id": key,
-                             "before_version": {field: old_doc["version"][field] for field in VERSION_FIELDS},
+                             "before_version": ({field: old_doc["version"][field] for field in VERSION_FIELDS}
+                                                if old_doc else None),
                              "after_version": {field: new_doc["version"][field] for field in VERSION_FIELDS},
                              "attachments": attachments, "annexes": annexes})
     check_scope = "SUPPLIED_OBSERVATIONS" if observations_count else "NOT_CHECKED"

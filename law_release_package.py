@@ -93,7 +93,7 @@ class Archive:
         return file_record(self.path) | {"members": self.members}
 
 
-def bundle_members(release_dir, sources):
+def bundle_members(release_dir, sources, expected_titles=None):
     result = {}
     seen = set()
     for name, raw in sorted(sources.items()):
@@ -114,7 +114,7 @@ def bundle_members(release_dir, sources):
                 require(value == plain, f"NotebookLM 개별 TXT 본문 불일치: {title}")
         result[name] = {"bytes": len(raw), "whitespace_words": len(source.split()),
                         "sha256": digest(raw), "laws": law_entries}
-    require(len(result) == 10 and len(seen) == 167, "NotebookLM 통합본 10개 또는 법령 167건 불일치")
+    require(result and (expected_titles is None or seen == expected_titles), "NotebookLM 통합본 법령 구성 불일치")
     return result
 
 
@@ -406,13 +406,14 @@ def verify_semantics(folder, manifest):
         raw = source.read("laws_data.json")
         batch = json.loads(raw)["data"]
         registry = {r["id"]: r for r in batch}
-        require(len(registry) == len(batch) == 167, "본문 스냅샷 법령 수 불일치")
+        require(len(registry) == len(batch) == manifest["coverage"]["laws"], "본문 스냅샷 법령 수 불일치")
         require(source.namelist() and set(source.namelist()) == {"laws_data.json"} | {
             "laws_txt/" + r["title"] + ".txt" for r in batch}, "호환 TXT 구성 불일치")
         for row in batch:
             require(json.loads(source.read("laws_txt/" + row["title"] + ".txt")) == row["raw_data"],
                     f"배치와 개별 TXT가 다름: {row['title']}")
-        notebook_details = bundle_members(source, {f: notebook.read(f) for f in notebook.namelist()})
+        notebook_details = bundle_members(source, {f: notebook.read(f) for f in notebook.namelist()},
+                                          {row["title"] for row in batch})
         require(notebook_details == manifest["notebooklm"]["files"], "NotebookLM 매니페스트와 실제 통합본 불일치")
         versions = json.loads(evidence.read("version-manifest.json"))
         changes = json.loads(evidence.read("change-events.json"))

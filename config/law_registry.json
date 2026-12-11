@@ -1168,5 +1168,82 @@
     "api": "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=014805&type=JSON",
     "source_key": "law:014805",
     "legacy_id": "law_167"
+  },
+  {
+    "no": 168,
+    "name": "형법",
+    "api": "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=001692&type=JSON",
+    "source_key": "law:001692",
+    "legacy_id": "law_168"
+  },
+  {
+    "no": 169,
+    "name": "형사소송법",
+    "api": "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=001671&type=JSON",
+    "source_key": "law:001671",
+    "legacy_id": "law_169"
+  },
+  {
+    "no": 170,
+    "name": "도로교통법",
+    "api": "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=001638&type=JSON",
+    "source_key": "law:001638",
+    "legacy_id": "law_170"
+  },
+  {
+    "no": 171,
+    "name": "도로교통법 시행령",
+    "api": "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=003395&type=JSON",
+    "source_key": "law:003395",
+    "legacy_id": "law_171"
+  },
+  {
+    "no": 172,
+    "name": "도로교통법 시행규칙",
+    "api": "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=007079&type=JSON",
+    "source_key": "law:007079",
+    "legacy_id": "law_172"
+  },
+  {
+    "no": 173,
+    "name": "스토킹범죄의 처벌 등에 관한 법률",
+    "api": "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=014070&type=JSON",
+    "source_key": "law:014070",
+    "legacy_id": "law_173"
+  },
+  {
+    "no": 174,
+    "name": "스토킹범죄의 처벌 등에 관한 법률 시행령",
+    "api": "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=014109&type=JSON",
+    "source_key": "law:014109",
+    "legacy_id": "law_174"
+  },
+  {
+    "no": 175,
+    "name": "폭력행위 등 처벌에 관한 법률",
+    "api": "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=001135&type=JSON",
+    "source_key": "law:001135",
+    "legacy_id": "law_175"
+  },
+  {
+    "no": 176,
+    "name": "총포·도검·화약류 등의 안전관리에 관한 법률",
+    "api": "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=001642&type=JSON",
+    "source_key": "law:001642",
+    "legacy_id": "law_176"
+  },
+  {
+    "no": 177,
+    "name": "총포·도검·화약류 등의 안전관리에 관한 법률 시행령",
+    "api": "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=005245&type=JSON",
+    "source_key": "law:005245",
+    "legacy_id": "law_177"
+  },
+  {
+    "no": 178,
+    "name": "총포·도검·화약류 등의 안전관리에 관한 법률 시행규칙",
+    "api": "https://www.law.go.kr/DRF/lawService.do?target=eflaw&ID=008478&type=JSON",
+    "source_key": "law:008478",
+    "legacy_id": "law_178"
   }
 ]

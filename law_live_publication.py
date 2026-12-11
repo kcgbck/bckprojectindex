@@ -30,7 +30,7 @@ def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifes
     previous_manifest = verify_public(previous, base, file_record(previous / "laws_data.json")["sha256"],
                                       prior_manifest_sha, published=True)
     registry = read_registry(ROOT / "config/law_registry.json")
-    before = read_snapshot(previous / "laws_data.json", registry)
+    before = read_snapshot(previous / "laws_data.json", registry, exact=False)
     after = read_snapshot(batch / "laws_data.json", registry)
     require(datetime.fromisoformat(after["captured_at"]) > datetime.fromisoformat(before["captured_at"]),
             "실수집 배치는 이전 발행보다 새로 수집한 자료여야 합니다.")

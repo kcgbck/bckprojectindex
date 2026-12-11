@@ -29,6 +29,15 @@ def received(payload):
 
 
 class RevisionImpactTests(unittest.TestCase):
+    def test_added_source_needs_no_previous_registry_row(self):
+        empty = {"docs": {}, "file_sha256": "a" * 64}
+        current = snapshot(annexes={KEY: {"links": {"pdf": [URL]}, "content": {}}})
+        plan, refs = revision_impact({}, source(doc(URL)), empty, current)
+        self.assertEqual(refs, {"100"})
+        self.assertEqual(plan["revalidate_attachment_ids"], ["100"])
+        self.assertIsNone(plan["affected_laws"][0]["before_version"])
+        self.assertEqual(plan["affected_laws"][0]["annexes"][0]["reason"], "ADDED")
+
     def test_metadata_change_without_reference_drift_reuses_evidence(self):
         old = doc(IMAGE)
         new = deepcopy(old)

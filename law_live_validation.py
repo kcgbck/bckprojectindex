@@ -21,10 +21,11 @@ def verify_sources(batch, package, ref):
     batch_file = batch / "laws_data.json"
     batch_json = read_json(batch_file)
     meta = batch_json["metadata"]
-    require((meta["attemptedCount"], meta["fetchedCount"], meta["retainedPreviousCount"], meta["failCount"])
-            == (167, 167, 0, 0), "신규 수집 167건 조건 미충족")
     registry = read_registry(ROOT / "config/law_registry.json")
-    before = read_snapshot(ROOT / "laws_data.json", registry)
+    count = len(registry)
+    require((meta["attemptedCount"], meta["fetchedCount"], meta["retainedPreviousCount"], meta["failCount"])
+            == (count, count, 0, 0), f"등록 법령 신규 수집 {count}건 조건 미충족")
+    before = read_snapshot(ROOT / "laws_data.json", registry, exact=False)
     after = read_snapshot(batch_file, registry)
     events = compare_snapshots(before, after)
     with TemporaryDirectory(dir=package.parent) as temp:
@@ -47,7 +48,8 @@ def verify_sources(batch, package, ref):
         for item in batch_json["data"]:
             require(json.loads(source.read("laws_txt/" + item["title"] + ".txt")) == item["raw_data"],
                     "ZIP 내부 개별 법령 내용 불일치")
-        covered = bundle_members(source, {name: bundled.read(name) for name in bundled.namelist()})
+        covered = bundle_members(source, {name: bundled.read(name) for name in bundled.namelist()},
+                                 {row["title"] for row in batch_json["data"]})
     for archive, info in archives.items():
         inspect_zip(package / archive, info["members"])
 
