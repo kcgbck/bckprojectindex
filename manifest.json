@@ -5,9 +5,9 @@
     "snapshot_id": "c4f85db2b572fb3b8097dfc4a6a8ec11808a6a2b0ce34027cc95cdd5d0236087"
   },
   "base_commit": "a13c72269987309474b556c9b3870568519c5a9f",
-  "batch_sha256": "fd96580afe6f28b6cfea43add94a9f50e6ec0f999d276de5de666195983ce882",
-  "captured_at": "2026-12-11T18:59:05.914000+00:00",
-  "collection_commit": "cea7205cfd78122e36ed35305ec2632a941270b1",
+  "batch_sha256": "095ae1c4a99a4507b9bd9255c7542f0f175d548f2234cab36d698841c127a731",
+  "captured_at": "2026-12-11T19:10:33.995000+00:00",
+  "collection_commit": "572c6c4bd3c2d9cd959f89c1751cd901058b42d6",
   "coverage": {
     "annexes": 2777,
     "attachment_kind_counts": {
@@ -37,8 +37,8 @@
       "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
     },
     "attachments.json": {
-      "bytes": 5869356,
-      "sha256": "93e5dba17b5f5e8ff3e9e1f4666c3ec8888e123330d8e7b2d56511f9d5c6eb6b"
+      "bytes": 5929251,
+      "sha256": "c43a2cbdd2e6775a15eda67e75b3c59f2f87322e7fb8859a2f4349877972b843"
     },
     "catalog.json": {
       "bytes": 4916887,
@@ -46,11 +46,11 @@
     },
     "change-events.json": {
       "bytes": 513,
-      "sha256": "cca303738063a073ee425652903dc84a144ea646aab08545e13f697fe9a4f028"
+      "sha256": "ea0afb6266a814e916a83a09eb096716f38135d69cfba1d0d95ec12e0567e60f"
     },
     "events.json": {
       "bytes": 245,
-      "sha256": "35070c7e0ca5dc1f944d3d3db443a820da6c645e7664fb93a1a5230911c724e9"
+      "sha256": "cd2417ae66060ac5401556b0f860b4995ded2641cf539918a43d4a6b27123028"
     },
     "index.html": {
       "bytes": 814455,
@@ -102,7 +102,7 @@
     },
     "laws_data.json": {
       "bytes": 57765217,
-      "sha256": "fd96580afe6f28b6cfea43add94a9f50e6ec0f999d276de5de666195983ce882"
+      "sha256": "095ae1c4a99a4507b9bd9255c7542f0f175d548f2234cab36d698841c127a731"
     },
     "laws_history/admrul/71484/2100000261918.json": {
       "bytes": 30580,
@@ -837,20 +837,20 @@
       "sha256": "a2a1e274f2eeee1d07148f4e8a5251f419b0d7f79f6ea4392056f4ab6bf4361a"
     },
     "revision-impact.json": {
-      "bytes": 831,
-      "sha256": "534f40f7ed939581f4b799aa1ee225685100c0ccce66b0534766f89475ee851f"
+      "bytes": 830,
+      "sha256": "a603ef45f1e69803ce29ca9d392bee9d7219d39ffff115fe07afb61245efa5a3"
     },
     "run-status.json": {
-      "bytes": 427911,
-      "sha256": "6f919399b837aa683a6439c4a93689bb0630384b46edc661bfdd5784a91dcb48"
+      "bytes": 485512,
+      "sha256": "9f91310b926ee83814026e8123966f521d6b9ae8cac4f2ffe410fbed4b986657"
     },
     "styles.css": {
       "bytes": 1467,
       "sha256": "7390862315247150758c3ed2146a9f89bdff9006d4eaf43eefd244740bc52673"
     },
     "summary.json": {
-      "bytes": 2645,
-      "sha256": "77b76a665138f47a6433d6d96a64cf7181f79885a030c891b2b1d9390c733d1f"
+      "bytes": 2643,
+      "sha256": "09e4dfa12c6d7e11f81f0bb2121c2500ec85ff3e70d8bd3f882f3597b477e9d2"
     },
     "tables/0e88120d8a3118446a8d/cards.html": {
       "bytes": 4321,
@@ -1982,16 +1982,16 @@
     },
     "version-manifest.json": {
       "bytes": 165812,
-      "sha256": "272a79d25d15867e969223d80c281251d369708446d69cca5210e77ec6bf0f76"
+      "sha256": "10e522d12d4e9e297b96a53d079e64a6de8f33d56a0c79e644d24689b2741aca"
     },
     "versions.json": {
-      "bytes": 251,
-      "sha256": "7f0326e48c501d1f795064a085ae4c81a7dfaa300b913befaec2e5fd6d6dc66d"
+      "bytes": 283,
+      "sha256": "dc0a31947e7490f197bd3f4f063d910589e679ae22e2e0db0308afdee54b8b52"
     }
   },
-  "previous_publication_commit": "3f06288401ae3b49e96e666e320ef2ace725df5e",
+  "previous_publication_commit": "702a4d59002e7e772c77dad81ee7805930e0d709",
   "schema_version": 1,
-  "semantic_sha256": "231b3b1287f3650f1a2cb0308ab5d5aa6906191e1ceb59719425a519bd803165",
-  "snapshot_id": "d5bdacc48a7731d5a89f4389c356905e473a377165387345374493c7f314bd05",
-  "source_manifest_sha256": "be7e55fc54ce2a7d05641689830879aa57d034f5361be7a347316239a5427384"
+  "semantic_sha256": "f59f20769150292fe0258c028da12fefcf6cfe51c74507dd64cdafaa9c522463",
+  "snapshot_id": "fe7abf8f7693724c8eaf456965eae607af28fdf13ad5c8a058bf5930334746c9",
+  "source_manifest_sha256": "0ccc701ae5700ee61741c37d0b6f9a4f4153d93b39109c54f57ad05a806352b1"
 }

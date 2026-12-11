@@ -2,6 +2,7 @@
   "coverage": "NATIONAL_LAW_ONLY",
   "query": {
     "from": "2026-12-13",
+    "official_results_read": 0,
     "source_types": [
       "law"
     ],
