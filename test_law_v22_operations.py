@@ -9,6 +9,7 @@ import unittest
 from zipfile import ZipFile
 
 from law_publication_checks import report_age, verify_no_secret
+from law_publication_state import stable_attachments
 from law_release_package import BUNDLE_MAX, bundle_members, encoded
 
 
@@ -52,6 +53,17 @@ class OperationsTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "Confidential value") as caught:
                     verify_no_secret(folder, key)
                 self.assertNotIn(key, str(caught.exception))
+
+    def test_repeat_observation_of_known_bytes_does_not_change_content_identity(self):
+        url = "https://www.law.go.kr/LSW/flDownload.do?flSeq=1"
+        row = {"url": url, "kind": "pdf", "owners": [], "delivery": "OFFICIAL_LINK"}
+        catalog = [{"sources": [{"status": "COLLECTED", "url": url, "sha": "a" * 64, "size": 10, "format": "PDF"}]}]
+        proof = {"status": "COLLECTED", "sha256": "a" * 64, "observed_at": "2026-12-12T23:00:00+09:00"}
+        initial = stable_attachments({"1": row}, catalog)
+        self.assertEqual(initial, stable_attachments({"1": row | {"verification": proof}}, catalog))
+        for diff in ({"sha256": "b" * 64}, {"status": "DOWNLOAD_FAILED"}):
+            renewed = stable_attachments({"1": row | {"verification": proof | diff}}, catalog)
+            self.assertNotEqual(initial, renewed)
 
     def test_freshness_uses_latest_unchanged_run(self):
         with TemporaryDirectory() as directory:

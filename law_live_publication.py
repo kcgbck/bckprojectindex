@@ -143,6 +143,9 @@ def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifes
     })
     coverage = coverage | {"upcoming": len(upcoming), "laws": len(rows), "originals_verified_in_release": len(retained)}
     observation_state = capture_status(output, after["docs"], versions, coverage, revalidation, after)
+    future_health = {"coverage": future_state["coverage"], "query": future_state["query"],
+                     "upcoming": len(upcoming)}
+    observation_state["future"] = future_health
     replace_json(output, CANDIDATE_STATUS, observation_state)
     public = {"schema_version": SCHEMA, "semantic_sha256": observation_state["semantic_sha256"], "source_manifest_sha256": verified["hashes"]["manifest.json"],
               "base_commit": base, "batch_sha256": verified["source_sha256"], "collection_commit": ref,
@@ -158,7 +161,7 @@ def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifes
             "manifest_sha256": public_sha, "previous_publication_commit": prior_commit,
             "ancillary_provenance": origin, "files": len(public["files"]), "attachment_routes": deliveries,
             "law_changes": changes["totals"], "revalidation": revalidation, "live": verified,
-            "future": {"coverage": future_state["coverage"], "query": future_state["query"], "upcoming": len(upcoming)},
+            "future": future_health,
             "material": {k: v for k, v in material.items() if k != "materials"}}
 
 

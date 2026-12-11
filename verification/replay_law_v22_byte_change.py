@@ -67,6 +67,7 @@ with TemporaryDirectory() as folder:
                           file_record(prior / "manifest.json")["sha256"], observations=event, fetch=fetch_first, hwp_tools=hwp)
     assert not report["law_changes"]
     assert report["future"] == {"coverage": "NOT_RUN", "query": None, "upcoming": 0}
+    assert read_json(first / "run-status.json")["future"] == report["future"]
     observed = read_json(first / "events.json")["events"]
     assert any(row["change_type"] == "ATTACHMENT_CHANGED" and row["after"]["sha256"] == digest(replacement) for row in observed)
     changed = next(row for row in read_json(first / "catalog.json")["items"]

@@ -18,11 +18,27 @@ def stable(value):
     return value
 
 
+def stable_attachments(attachments, catalog):
+    from law_revision_refresh import previous_checks
+
+    known = previous_checks(attachments, catalog)
+    result = {}
+    for seq, row in attachments.items():
+        record = row.get("verification", {})
+        fallback = known.get(seq, {})
+        status = record.get("status") or fallback.get("status") or "REFERENCE_ONLY"
+        checksum = record.get("sha256") or record.get("last_verified_sha256") or fallback.get("sha256")
+        result[seq] = {key: val for key, val in row.items() if key != "verification"} | {
+            "byte_evidence": {"status": status, "sha256": checksum},
+        }
+    return result
+
+
 def capture_status(payload, documents, versions, coverage, revalidation, batch):
     attachments = read_json(payload / "attachments.json")["attachments"]
     catalog = read_json(payload / "catalog.json")["items"]
     material = {"documents": {key: value["version"]["normalized_source_sha256"] for key, value in documents.items()},
-                "versions": stable(versions["sources"]), "coverage": coverage, "attachments": stable(attachments),
+                "versions": stable(versions["sources"]), "coverage": coverage, "attachments": stable_attachments(attachments, catalog),
                 "catalog": stable(catalog),
                 "tables": {item["outputs"]["json"]: read_json(payload / item["outputs"]["json"])["table"]
                            for item in catalog if item["status"] == "PASS"}}
