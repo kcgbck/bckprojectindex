@@ -227,9 +227,9 @@ jobs:
           printf '%s\n' 'Live V2 validation failed. No production publication was attempted.' >> "$GITHUB_STEP_SUMMARY"
 
   prepare-publication-artifact:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/codex/law-v2-publication' && (inputs.phase == 'publish-v2' || inputs.phase == 'publish-live-v2')
+    if: github.event_name == 'workflow_dispatch' && (github.ref == 'refs/heads/codex/law-v2-publication' || github.ref == 'refs/heads/codex/law-v2-remediation') && (inputs.phase == 'publish-v2' || inputs.phase == 'publish-live-v2')
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 60
     outputs:
       batch_sha256: ${{ steps.verify-public.outputs.batch_sha256 }}
       manifest_sha256: ${{ steps.verify-public.outputs.manifest_sha256 }}
@@ -269,6 +269,12 @@ jobs:
           node "$GITHUB_WORKSPACE/update_laws.js"
           node "$GITHUB_WORKSPACE/validate_batch_publication.cjs" "$batch"
           node "$GITHUB_WORKSPACE/validate_laws.js" "$batch"
+      - name: Install the pinned annex validators
+        if: inputs.phase == 'publish-live-v2'
+        run: |
+          python3 -m pip install --target "$RUNNER_TEMP/law-parsers" pdfplumber==0.11.10 pdfminer.six==20260107 \
+            PyMuPDF==1.28.2 pypdfium2==5.13.0 Pillow==12.2.0
+          python3 -m pip install --target "$RUNNER_TEMP/hwp-tools" pyhwp==0.1b15 olefile==0.47 six==1.17.0
       - name: Build the public payload from the live batch
         if: inputs.phase == 'publish-live-v2'
         env:
@@ -276,15 +282,26 @@ jobs:
           EXPECTED_BASE: ${{ inputs.publication_base }}
           PREVIOUS_MANIFEST: ${{ inputs.publication_previous_manifest }}
         run: |
-          python3 -B law_live_publication.py \
+          PYTHONPATH="$RUNNER_TEMP/law-parsers" python3 -B law_live_publication.py \
+            --hwp-tools "$RUNNER_TEMP/hwp-tools" \
             --batch "$RUNNER_TEMP/law-live-v2" \
             --previous "$RUNNER_TEMP/law-v2-previous" \
             --output "$RUNNER_TEMP/law-v2-public" \
             --report "$RUNNER_TEMP/law-v2-public-report.json" \
+            --impact-report "$RUNNER_TEMP/law-v2-revision-impact.json" \
             --ref "$GITHUB_SHA" --base "$EXPECTED_BASE" \
             --previous-commit "$EXPECTED_CURRENT" --previous-manifest "$PREVIOUS_MANIFEST"
           python3 -c 'import json, pathlib, sys; print("V2_LIVE_PUBLICATION " + json.dumps(json.loads(pathlib.Path(sys.argv[1]).read_bytes()), ensure_ascii=False, separators=(",", ":")))' "$RUNNER_TEMP/law-v2-public-report.json"
           cat "$RUNNER_TEMP/law-v2-public-report.json" >> "$GITHUB_STEP_SUMMARY"
+      - name: Keep revision impact if the live publication is blocked
+        if: failure() && inputs.phase == 'publish-live-v2'
+        uses: actions/upload-artifact@v4
+        with:
+          name: law-v2-revision-impact-${{ github.run_id }}
+          path: ${{ runner.temp }}/law-v2-revision-impact.json
+          if-no-files-found: ignore
+          retention-days: 1
+
       - name: Require an exact artifact selection
         if: inputs.phase == 'publish-v2' && inputs.publication_source_run != ''
         env:
@@ -340,7 +357,7 @@ jobs:
 
   publish-v2:
     needs: prepare-publication-artifact
-    if: github.ref == 'refs/heads/codex/law-v2-publication' && (inputs.phase == 'publish-v2' || inputs.phase == 'publish-live-v2')
+    if: (github.ref == 'refs/heads/codex/law-v2-publication' || github.ref == 'refs/heads/codex/law-v2-remediation') && (inputs.phase == 'publish-v2' || inputs.phase == 'publish-live-v2')
     runs-on: ubuntu-latest
     timeout-minutes: 25
     permissions:

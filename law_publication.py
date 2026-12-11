@@ -97,7 +97,7 @@ def verify_public(payload, expected_base, expected_batch, expected_manifest, pub
             "공개 본문 배치 불일치")
     require((payload / ".gitattributes").read_bytes() == GIT_ATTRIBUTES, "공개 파일 줄바꿈 속성 불일치")
     for name, record in files.items():
-        require(safe_member(name) in ROOT_ASSETS or ASSET_PATH.fullmatch(name), f"공개 허용 경로가 아닙니다: {name}")
+        require(safe_member(name) in ROOT_ASSETS | {"revision-impact.json"} or ASSET_PATH.fullmatch(name), f"공개 허용 경로가 아닙니다: {name}")
         require(file_record(payload / name) == record, f"공개 파일 해시 불일치: {name}")
     return manifest
 
