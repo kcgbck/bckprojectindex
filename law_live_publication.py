@@ -117,10 +117,10 @@ def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifes
             if not path.exists():
                 path.parent.mkdir(parents=True, exist_ok=True)
                 replace_json(path.parent, path.name, prior_rows[key]["raw_data"])
-    observed, state = prepare_future(previous, output, future_input, registry, after["docs"], after["as_of"])
+    observed, future_state = prepare_future(previous, output, future_input, registry, after["docs"], after["as_of"])
     versions = manifest(after, registry, output / "laws_history", future_records=observed)
     upcoming = [item for row in versions["sources"] for item in row["versions"] if item["status"] == "UPCOMING"]
-    replace_json(output, "versions.json", state | {"versions": upcoming})
+    replace_json(output, "versions.json", future_state | {"versions": upcoming})
     attachments = read_json(output / "attachments.json")["attachments"]
     retained = (retained_links(read_json(ROOT / "config/law_attachment_releases.json"), attachments, release_directory)
                 if release_directory else {})
@@ -142,9 +142,9 @@ def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifes
         "batch_sha256": previous_manifest["batch_sha256"],
     })
     coverage = coverage | {"upcoming": len(upcoming), "laws": len(rows), "originals_verified_in_release": len(retained)}
-    state = capture_status(output, after["docs"], versions, coverage, revalidation, after)
-    replace_json(output, CANDIDATE_STATUS, state)
-    public = {"schema_version": SCHEMA, "semantic_sha256": state["semantic_sha256"], "source_manifest_sha256": verified["hashes"]["manifest.json"],
+    observation_state = capture_status(output, after["docs"], versions, coverage, revalidation, after)
+    replace_json(output, CANDIDATE_STATUS, observation_state)
+    public = {"schema_version": SCHEMA, "semantic_sha256": observation_state["semantic_sha256"], "source_manifest_sha256": verified["hashes"]["manifest.json"],
               "base_commit": base, "batch_sha256": verified["source_sha256"], "collection_commit": ref,
               "captured_at": verified["captured_at"], "previous_publication_commit": prior_commit,
               "ancillary_provenance": origin, "coverage": coverage,
@@ -158,7 +158,7 @@ def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifes
             "manifest_sha256": public_sha, "previous_publication_commit": prior_commit,
             "ancillary_provenance": origin, "files": len(public["files"]), "attachment_routes": deliveries,
             "law_changes": changes["totals"], "revalidation": revalidation, "live": verified,
-            "future": {"coverage": state["coverage"], "upcoming": len(upcoming)},
+            "future": {"coverage": future_state["coverage"], "query": future_state["query"], "upcoming": len(upcoming)},
             "material": {k: v for k, v in material.items() if k != "materials"}}
 
 

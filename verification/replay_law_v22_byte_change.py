@@ -4,7 +4,6 @@ import argparse
 from pathlib import Path
 import shutil
 import sqlite3
-import sys
 from tempfile import TemporaryDirectory
 
 import pymupdf
@@ -67,6 +66,7 @@ with TemporaryDirectory() as folder:
     report = prepare_live(batch, prior, first, manifest["collection_commit"], commit, manifest["base_commit"],
                           file_record(prior / "manifest.json")["sha256"], observations=event, fetch=fetch_first, hwp_tools=hwp)
     assert not report["law_changes"]
+    assert report["future"] == {"coverage": "NOT_RUN", "query": None, "upcoming": 0}
     observed = read_json(first / "events.json")["events"]
     assert any(row["change_type"] == "ATTACHMENT_CHANGED" and row["after"]["sha256"] == digest(replacement) for row in observed)
     changed = next(row for row in read_json(first / "catalog.json")["items"]

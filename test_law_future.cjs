@@ -20,6 +20,7 @@ test('future detail uses the official serial and exact registered source', async
     });
     assert.deepEqual(found.candidates, [{raw_data: law}]);
     assert.deepEqual(found.query.unsupported, ['admrul', 'ordin']);
+    assert.equal(found.query.official_results_read, 1);
 });
 
 test('HTTP 200 with an API error, missing page or bad detail cannot report an empty verified list', async () => {
