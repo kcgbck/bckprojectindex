@@ -1,6 +1,6 @@
 {
   "total": 2777,
-  "batch_sha256": "03e0f21f1d8a31cea79bf7a0a942e0ce43267d0a90bea8bb26e1f16dbcb1bce2",
+  "batch_sha256": "de499f7087f112302df86b5742741967706e83f4c2c7b56d631aaa87089f7899",
   "status": {
     "PASS": 94,
     "REVIEW": 2655,
@@ -124,7 +124,7 @@
     "COLLECTED": 5532,
     "PDF_ALTERNATIVE": 780
   },
-  "received_bytes": 65917408,
-  "unique_cached_bytes": 65438373,
+  "received_bytes": 3521741,
+  "unique_cached_bytes": 3521741,
   "cache_scope": "CURRENT_INCREMENTAL_DOWNLOADS"
 }

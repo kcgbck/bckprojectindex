@@ -5,22 +5,22 @@
     "snapshot_id": "c4f85db2b572fb3b8097dfc4a6a8ec11808a6a2b0ce34027cc95cdd5d0236087"
   },
   "base_commit": "a13c72269987309474b556c9b3870568519c5a9f",
-  "batch_sha256": "03e0f21f1d8a31cea79bf7a0a942e0ce43267d0a90bea8bb26e1f16dbcb1bce2",
-  "captured_at": "2026-12-11T14:47:35.098000+00:00",
-  "collection_commit": "6d5fc139fd6b66242d2a4090f95d1c7c67784fe9",
+  "batch_sha256": "de499f7087f112302df86b5742741967706e83f4c2c7b56d631aaa87089f7899",
+  "captured_at": "2026-12-11T18:23:22.296000+00:00",
+  "collection_commit": "e095f00f78e4b31bb3f5479ecaf6a023e538f179",
   "coverage": {
     "annexes": 2777,
     "attachment_kind_counts": {
-      "image:COLLECTED": 78,
-      "image:REFERENCE_ONLY": 4881,
+      "image:COLLECTED": 82,
+      "image:REFERENCE_ONLY": 4877,
       "office:COLLECTED": 2777,
       "other:COLLECTED": 15,
       "other:REFERENCE_ONLY": 107,
       "pdf:COLLECTED": 2755
     },
     "attachment_status": {
-      "COLLECTED": 5625,
-      "REFERENCE_ONLY": 4988
+      "COLLECTED": 5629,
+      "REFERENCE_ONLY": 4984
     },
     "laws": 178,
     "table_status": {
@@ -36,16 +36,20 @@
       "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
     },
     "attachments.json": {
-      "bytes": 5630045,
-      "sha256": "71ec574bf8c14f557226970e1d90ae3e314d48f19854a71c0db558051843e898"
+      "bytes": 5689543,
+      "sha256": "5f827c7b76f4c859b56af30b359c5e9fc05c1d4ddee3f4490e40a708aa3a1543"
     },
     "catalog.json": {
       "bytes": 4916887,
       "sha256": "44cfadb006c77474ba17b96b4ac1e9e2e04b1be32f6e9cc31b0a55e5fc051843"
     },
     "change-events.json": {
-      "bytes": 8989,
-      "sha256": "f02069245d7564803970172073685059d5bc8c0d9e61df14efb79c371a60685d"
+      "bytes": 513,
+      "sha256": "47d8b007bf599d7bfc1a861ae8d655b10efa2b1f3b8d8909c9a8aad7acb09a26"
+    },
+    "events.json": {
+      "bytes": 245,
+      "sha256": "990795ba1721afd1eece206d19aec50ebb6a3324129bfac357eac27c2eef3fa9"
     },
     "index.html": {
       "bytes": 814455,
@@ -97,7 +101,7 @@
     },
     "laws_data.json": {
       "bytes": 57765217,
-      "sha256": "03e0f21f1d8a31cea79bf7a0a942e0ce43267d0a90bea8bb26e1f16dbcb1bce2"
+      "sha256": "de499f7087f112302df86b5742741967706e83f4c2c7b56d631aaa87089f7899"
     },
     "laws_history/admrul/71484/2100000261918.json": {
       "bytes": 30580,
@@ -824,16 +828,16 @@
       "sha256": "ce8d0f8ac932bb75c8727eb10e7040751240f20d091dcd66cfc92bff59d91f44"
     },
     "revision-impact.json": {
-      "bytes": 1263687,
-      "sha256": "b8d7d4f453769bf17c5ad6bd3598a8bbad30dc3edb3686d3a4c4e7cf8cd1a0a7"
+      "bytes": 769,
+      "sha256": "e4e6e581f4e9ab1282d120d7f2e76ad565ebceb51f9f5bf223beaa503f702458"
     },
     "styles.css": {
       "bytes": 1467,
       "sha256": "7390862315247150758c3ed2146a9f89bdff9006d4eaf43eefd244740bc52673"
     },
     "summary.json": {
-      "bytes": 2645,
-      "sha256": "d469b7bfa6d05bba6f792911be6c6c237b05063754eccdaa0243d4b4ed6ebc95"
+      "bytes": 2643,
+      "sha256": "057b64106e0f754a5ff3180505c3100d67f407ee7738de2d2dd83b54c90a2821"
     },
     "tables/0e88120d8a3118446a8d/cards.html": {
       "bytes": 4321,
@@ -1965,15 +1969,15 @@
     },
     "version-manifest.json": {
       "bytes": 159048,
-      "sha256": "ae37d3414d5ea00e156bd0cb7b8690a05b5ec8daf3bc404a0e9194cdeef45282"
+      "sha256": "e57b5709558204d6c0c7f052edf26dc05e049a259661745e7981a29df871b903"
     },
     "versions.json": {
       "bytes": 58,
       "sha256": "7d1259adfb8307e107f29676e08934d6e5c001900a37e70b264f7adde65c9a2f"
     }
   },
-  "previous_publication_commit": "18858f17ffccc2e646298f1c900328125773279f",
+  "previous_publication_commit": "b63ee3f0d0f26b19c2ec42a06872e7ea7f157ac4",
   "schema_version": 1,
-  "snapshot_id": "4a8c339f794131bb6ba8f7533ac6800e86a6dcf2b4d5a3755a23ad73beb28d58",
-  "source_manifest_sha256": "367290819e50886af6a8b186a80acc85bcabaf17beb7348f0c1745ccadf3037d"
+  "snapshot_id": "148de6441b3c741c9d465c43faa930f6b3680e53c5ab27f0b1e1ec57fb4c0b3a",
+  "source_manifest_sha256": "8219b3bb0b49208177bb201a22d0b92575cde0e396d92d7b55fe5d9efc45d1be"
 }
