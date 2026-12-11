@@ -1,0 +1,342 @@
+{
+  "impact": {
+    "affected_laws": [
+      {
+        "after_version": {
+          "effective_date": "2026-12-11",
+          "source_key": "admrul:87086",
+          "version": "2100000289380"
+        },
+        "annexes": [
+          {
+            "action": "REMOVE",
+            "annex_key": "000000",
+            "attachment_ids": [],
+            "kind": "별첨",
+            "reason": "REMOVED"
+          },
+          {
+            "action": "REVERIFY",
+            "annex_key": "000000",
+            "attachment_ids": [
+              "172416681",
+              "172416689"
+            ],
+            "kind": "별표",
+            "reason": "ADDED"
+          }
+        ],
+        "attachments": [
+          {
+            "action": "REMOVE",
+            "after": [],
+            "attachment_id": "134650387",
+            "before": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [],
+                "pointer": "/AdmRulService/첨부파일/첨부파일링크/0"
+              }
+            ],
+            "reasons": [
+              "REMOVED"
+            ]
+          },
+          {
+            "action": "REMOVE",
+            "after": [],
+            "attachment_id": "134650453",
+            "before": [
+              {
+                "kind": "image",
+                "occurrence": 0,
+                "owners": [],
+                "pointer": "/AdmRulService/조문내용"
+              }
+            ],
+            "reasons": [
+              "REMOVED"
+            ]
+          },
+          {
+            "action": "REMOVE",
+            "after": [],
+            "attachment_id": "134650471",
+            "before": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [],
+                "pointer": "/AdmRulService/첨부파일/첨부파일링크/1"
+              }
+            ],
+            "reasons": [
+              "REMOVED"
+            ]
+          },
+          {
+            "action": "REMOVE",
+            "after": [],
+            "attachment_id": "134650475",
+            "before": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [],
+                "pointer": "/AdmRulService/첨부파일/첨부파일링크/2"
+              }
+            ],
+            "reasons": [
+              "REMOVED"
+            ]
+          },
+          {
+            "action": "REMOVE",
+            "after": [],
+            "attachment_id": "134650479",
+            "before": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [],
+                "pointer": "/AdmRulService/첨부파일/첨부파일링크/3"
+              }
+            ],
+            "reasons": [
+              "REMOVED"
+            ]
+          },
+          {
+            "action": "REMOVE",
+            "after": [],
+            "attachment_id": "134650515",
+            "before": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별첨"
+                  ],
+                  [
+                    "별표키",
+                    "000000"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/별표서식파일링크"
+              }
+            ],
+            "reasons": [
+              "REMOVED"
+            ]
+          },
+          {
+            "action": "REMOVE",
+            "after": [],
+            "attachment_id": "134650527",
+            "before": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별첨"
+                  ],
+                  [
+                    "별표키",
+                    "000000"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/별표서식PDF파일링크"
+              }
+            ],
+            "reasons": [
+              "REMOVED"
+            ]
+          },
+          {
+            "action": "REVERIFY",
+            "after": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [],
+                "pointer": "/AdmRulService/첨부파일/첨부파일링크/0"
+              }
+            ],
+            "attachment_id": "172416239",
+            "before": [],
+            "reasons": [
+              "ADDED",
+              "SOURCE_VERSION_CHANGED"
+            ]
+          },
+          {
+            "action": "REVERIFY",
+            "after": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [],
+                "pointer": "/AdmRulService/첨부파일/첨부파일링크/1"
+              }
+            ],
+            "attachment_id": "172416243",
+            "before": [],
+            "reasons": [
+              "ADDED",
+              "SOURCE_VERSION_CHANGED"
+            ]
+          },
+          {
+            "action": "REVERIFY",
+            "after": [
+              {
+                "kind": "image",
+                "occurrence": 0,
+                "owners": [],
+                "pointer": "/AdmRulService/개정문/개정문내용/0/9"
+              }
+            ],
+            "attachment_id": "172416303",
+            "before": [],
+            "reasons": [
+              "ADDED",
+              "SOURCE_VERSION_CHANGED"
+            ]
+          },
+          {
+            "action": "REVERIFY",
+            "after": [
+              {
+                "kind": "image",
+                "occurrence": 0,
+                "owners": [],
+                "pointer": "/AdmRulService/조문내용"
+              }
+            ],
+            "attachment_id": "172416309",
+            "before": [],
+            "reasons": [
+              "ADDED",
+              "SOURCE_VERSION_CHANGED"
+            ]
+          },
+          {
+            "action": "REVERIFY",
+            "after": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별표"
+                  ],
+                  [
+                    "별표키",
+                    "000000"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/별표서식파일링크"
+              }
+            ],
+            "attachment_id": "172416681",
+            "before": [],
+            "reasons": [
+              "ADDED",
+              "SOURCE_VERSION_CHANGED"
+            ]
+          },
+          {
+            "action": "REVERIFY",
+            "after": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별표"
+                  ],
+                  [
+                    "별표키",
+                    "000000"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/별표서식PDF파일링크"
+              }
+            ],
+            "attachment_id": "172416689",
+            "before": [],
+            "reasons": [
+              "ADDED",
+              "SOURCE_VERSION_CHANGED"
+            ]
+          }
+        ],
+        "before_version": {
+          "effective_date": "2023-11-16",
+          "source_key": "admrul:87086",
+          "version": "2100000231428"
+        },
+        "legacy_id": "2100000231428"
+      }
+    ],
+    "byte_check": {
+      "observations": 0,
+      "scope": "NOT_CHECKED"
+    },
+    "current_batch_sha256": "1b21cd8ee0feb814804be698aaac60348f433112a6642ac67a16cde508d8806b",
+    "laws_checked": 167,
+    "previous_batch_sha256": "e37aed2bcb5da7b00c16d38949db2317e898f6c233ae2e1d57b741ad2e46b8ba",
+    "requires_revalidation": true,
+    "revalidate_attachment_ids": [
+      "172416239",
+      "172416243",
+      "172416303",
+      "172416309",
+      "172416681",
+      "172416689"
+    ],
+    "schema_version": 1,
+    "unreferenced_attachment_ids": [
+      "134650387",
+      "134650453",
+      "134650471",
+      "134650475",
+      "134650479",
+      "134650515",
+      "134650527"
+    ]
+  },
+  "verification": {
+    "annexes_revalidated": 1,
+    "checked": 6,
+    "received_bytes": 2459683,
+    "removed": [
+      "134650387",
+      "134650453",
+      "134650471",
+      "134650475",
+      "134650479",
+      "134650515",
+      "134650527"
+    ],
+    "results": {
+      "COLLECTED": 6
+    },
+    "retried": [
+      "172416239",
+      "172416243",
+      "172416303",
+      "172416309",
+      "172416681",
+      "172416689"
+    ],
+    "same_url_changes": []
+  }
+}

@@ -1,14 +1,603 @@
 {
   "comparisons": [
     {
-      "after_captured_at": "2026-12-10T15:26:50.295000+00:00",
-      "after_sha256": "e37aed2bcb5da7b00c16d38949db2317e898f6c233ae2e1d57b741ad2e46b8ba",
-      "before_captured_at": "2026-12-10T14:07:36.833000+00:00",
-      "before_sha256": "664f7fd3411a2f757d4f9ede35115b57881aba2b3cc3e51ecde65c95bfe819a8",
-      "events": [],
+      "after_captured_at": "2026-12-11T14:37:10.856000+00:00",
+      "after_sha256": "1b21cd8ee0feb814804be698aaac60348f433112a6642ac67a16cde508d8806b",
+      "before_captured_at": "2026-12-10T15:26:50.295000+00:00",
+      "before_sha256": "e37aed2bcb5da7b00c16d38949db2317e898f6c233ae2e1d57b741ad2e46b8ba",
+      "events": [
+        {
+          "after": "(서귀포해양경찰서) 수상레저활동 금지구역 지정 고시",
+          "after_version": {
+            "effective_date": "2026-12-11",
+            "normalized_source_sha256": "cf2e8bb1d351e7df6509cad387aeed73c4555bb7f720aae916414bd33bd7b806",
+            "source_key": "admrul:87086",
+            "version": "2100000289380"
+          },
+          "before": "서귀포해양경찰서 수상레저활동 금지구역 지정 고시",
+          "before_version": {
+            "effective_date": "2023-11-16",
+            "normalized_source_sha256": "8a277b085cb280d92b7308e46bb4504effc888e01d60f49057f7f87a1cc363d6",
+            "source_key": "admrul:87086",
+            "version": "2100000231428"
+          },
+          "change_type": "LAW_TITLE_CHANGED",
+          "law_name": "(서귀포해양경찰서) 수상레저활동 금지구역 지정 고시",
+          "legacy_id": "2100000231428",
+          "location": {
+            "field": "title"
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%84%9C%EA%B7%80%ED%8F%AC%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%20%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "source_key": "admrul:87086"
+        },
+        {
+          "after": "CURRENT",
+          "after_version": {
+            "effective_date": "2026-12-11",
+            "normalized_source_sha256": "cf2e8bb1d351e7df6509cad387aeed73c4555bb7f720aae916414bd33bd7b806",
+            "source_key": "admrul:87086",
+            "version": "2100000289380"
+          },
+          "before": "CURRENT",
+          "before_version": {
+            "effective_date": "2023-11-16",
+            "normalized_source_sha256": "8a277b085cb280d92b7308e46bb4504effc888e01d60f49057f7f87a1cc363d6",
+            "source_key": "admrul:87086",
+            "version": "2100000231428"
+          },
+          "change_type": "EFFECTIVE_VERSION_CHANGED",
+          "law_name": "(서귀포해양경찰서) 수상레저활동 금지구역 지정 고시",
+          "legacy_id": "2100000231428",
+          "location": {},
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%84%9C%EA%B7%80%ED%8F%AC%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%20%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "source_key": "admrul:87086"
+        },
+        {
+          "after": "권경은",
+          "after_version": {
+            "effective_date": "2026-12-11",
+            "normalized_source_sha256": "cf2e8bb1d351e7df6509cad387aeed73c4555bb7f720aae916414bd33bd7b806",
+            "source_key": "admrul:87086",
+            "version": "2100000289380"
+          },
+          "before": "임종철",
+          "before_version": {
+            "effective_date": "2023-11-16",
+            "normalized_source_sha256": "8a277b085cb280d92b7308e46bb4504effc888e01d60f49057f7f87a1cc363d6",
+            "source_key": "admrul:87086",
+            "version": "2100000231428"
+          },
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "law_name": "(서귀포해양경찰서) 수상레저활동 금지구역 지정 고시",
+          "legacy_id": "2100000231428",
+          "location": {
+            "field": "담당자명"
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%84%9C%EA%B7%80%ED%8F%AC%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%20%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "source_key": "admrul:87086"
+        },
+        {
+          "after": "2026-2",
+          "after_version": {
+            "effective_date": "2026-12-11",
+            "normalized_source_sha256": "cf2e8bb1d351e7df6509cad387aeed73c4555bb7f720aae916414bd33bd7b806",
+            "source_key": "admrul:87086",
+            "version": "2100000289380"
+          },
+          "before": "2023-2",
+          "before_version": {
+            "effective_date": "2023-11-16",
+            "normalized_source_sha256": "8a277b085cb280d92b7308e46bb4504effc888e01d60f49057f7f87a1cc363d6",
+            "source_key": "admrul:87086",
+            "version": "2100000231428"
+          },
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "law_name": "(서귀포해양경찰서) 수상레저활동 금지구역 지정 고시",
+          "legacy_id": "2100000231428",
+          "location": {
+            "field": "발령번호"
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%84%9C%EA%B7%80%ED%8F%AC%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%20%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "source_key": "admrul:87086"
+        },
+        {
+          "after": "20261211",
+          "after_version": {
+            "effective_date": "2026-12-11",
+            "normalized_source_sha256": "cf2e8bb1d351e7df6509cad387aeed73c4555bb7f720aae916414bd33bd7b806",
+            "source_key": "admrul:87086",
+            "version": "2100000289380"
+          },
+          "before": "20231116",
+          "before_version": {
+            "effective_date": "2023-11-16",
+            "normalized_source_sha256": "8a277b085cb280d92b7308e46bb4504effc888e01d60f49057f7f87a1cc363d6",
+            "source_key": "admrul:87086",
+            "version": "2100000231428"
+          },
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "law_name": "(서귀포해양경찰서) 수상레저활동 금지구역 지정 고시",
+          "legacy_id": "2100000231428",
+          "location": {
+            "field": "발령일자"
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%84%9C%EA%B7%80%ED%8F%AC%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%20%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "source_key": "admrul:87086"
+        },
+        {
+          "after": "폐지제정",
+          "after_version": {
+            "effective_date": "2026-12-11",
+            "normalized_source_sha256": "cf2e8bb1d351e7df6509cad387aeed73c4555bb7f720aae916414bd33bd7b806",
+            "source_key": "admrul:87086",
+            "version": "2100000289380"
+          },
+          "before": "제정",
+          "before_version": {
+            "effective_date": "2023-11-16",
+            "normalized_source_sha256": "8a277b085cb280d92b7308e46bb4504effc888e01d60f49057f7f87a1cc363d6",
+            "source_key": "admrul:87086",
+            "version": "2100000231428"
+          },
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "law_name": "(서귀포해양경찰서) 수상레저활동 금지구역 지정 고시",
+          "legacy_id": "2100000231428",
+          "location": {
+            "field": "제개정구분명"
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%84%9C%EA%B7%80%ED%8F%AC%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%20%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "source_key": "admrul:87086"
+        },
+        {
+          "after": "200407",
+          "after_version": {
+            "effective_date": "2026-12-11",
+            "normalized_source_sha256": "cf2e8bb1d351e7df6509cad387aeed73c4555bb7f720aae916414bd33bd7b806",
+            "source_key": "admrul:87086",
+            "version": "2100000289380"
+          },
+          "before": "200401",
+          "before_version": {
+            "effective_date": "2023-11-16",
+            "normalized_source_sha256": "8a277b085cb280d92b7308e46bb4504effc888e01d60f49057f7f87a1cc363d6",
+            "source_key": "admrul:87086",
+            "version": "2100000231428"
+          },
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "law_name": "(서귀포해양경찰서) 수상레저활동 금지구역 지정 고시",
+          "legacy_id": "2100000231428",
+          "location": {
+            "field": "제개정구분코드"
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%84%9C%EA%B7%80%ED%8F%AC%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%20%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "source_key": "admrul:87086"
+        },
+        {
+          "after": {
+            "sha256": "0f3ef73f36ff1042d0b6a62f4a004f4157d3622bf2a65ddff61e52a8716da7a0"
+          },
+          "after_version": {
+            "effective_date": "2026-12-11",
+            "normalized_source_sha256": "cf2e8bb1d351e7df6509cad387aeed73c4555bb7f720aae916414bd33bd7b806",
+            "source_key": "admrul:87086",
+            "version": "2100000289380"
+          },
+          "before": {
+            "sha256": "e0416556c489b20bd3461a72e0e7291c1a3bf6938b121673b06e07029b727b60"
+          },
+          "before_version": {
+            "effective_date": "2023-11-16",
+            "normalized_source_sha256": "8a277b085cb280d92b7308e46bb4504effc888e01d60f49057f7f87a1cc363d6",
+            "source_key": "admrul:87086",
+            "version": "2100000231428"
+          },
+          "change_type": "TRANSITION_RULE_CHANGED",
+          "law_name": "(서귀포해양경찰서) 수상레저활동 금지구역 지정 고시",
+          "legacy_id": "2100000231428",
+          "location": {
+            "field": "transitions"
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%84%9C%EA%B7%80%ED%8F%AC%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%20%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "source_key": "admrul:87086"
+        },
+        {
+          "after": {
+            "sha256": "6dcd0fa6d48d957fb7029033d543888d7231d53978bf1b572101b5f1b22ba01e"
+          },
+          "after_version": {
+            "effective_date": "2026-12-11",
+            "normalized_source_sha256": "cf2e8bb1d351e7df6509cad387aeed73c4555bb7f720aae916414bd33bd7b806",
+            "source_key": "admrul:87086",
+            "version": "2100000289380"
+          },
+          "before": {
+            "sha256": "8a60fde93ee5c81e5f186b5f5d3b3906329d266e382158cb27ea82820d291db9"
+          },
+          "before_version": {
+            "effective_date": "2023-11-16",
+            "normalized_source_sha256": "8a277b085cb280d92b7308e46bb4504effc888e01d60f49057f7f87a1cc363d6",
+            "source_key": "admrul:87086",
+            "version": "2100000231428"
+          },
+          "change_type": "ATTACHMENT_REFERENCES_CHANGED",
+          "law_name": "(서귀포해양경찰서) 수상레저활동 금지구역 지정 고시",
+          "legacy_id": "2100000231428",
+          "location": {
+            "field": "other_attachments"
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%84%9C%EA%B7%80%ED%8F%AC%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%20%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "source_key": "admrul:87086"
+        },
+        {
+          "after": {
+            "sha256": "2672a5849e00d25d2071f4510f9be7b6299634d9cc5fe518f3c0bfa45c76b8fc"
+          },
+          "after_version": {
+            "effective_date": "2026-12-11",
+            "normalized_source_sha256": "cf2e8bb1d351e7df6509cad387aeed73c4555bb7f720aae916414bd33bd7b806",
+            "source_key": "admrul:87086",
+            "version": "2100000289380"
+          },
+          "before": {
+            "sha256": "e46d4332194d4daa1d5689b08ae95de19b3dc670dfc71bc682b0347218a08984"
+          },
+          "before_version": {
+            "effective_date": "2023-11-16",
+            "normalized_source_sha256": "8a277b085cb280d92b7308e46bb4504effc888e01d60f49057f7f87a1cc363d6",
+            "source_key": "admrul:87086",
+            "version": "2100000231428"
+          },
+          "change_type": "BODY_CHANGED",
+          "law_name": "(서귀포해양경찰서) 수상레저활동 금지구역 지정 고시",
+          "legacy_id": "2100000231428",
+          "location": {
+            "path": [
+              "body"
+            ]
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%84%9C%EA%B7%80%ED%8F%AC%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%20%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "source_key": "admrul:87086"
+        },
+        {
+          "after": null,
+          "after_links": null,
+          "after_title": null,
+          "after_version": {
+            "effective_date": "2026-12-11",
+            "normalized_source_sha256": "cf2e8bb1d351e7df6509cad387aeed73c4555bb7f720aae916414bd33bd7b806",
+            "source_key": "admrul:87086",
+            "version": "2100000289380"
+          },
+          "before": {
+            "sha256": "0d54d0f01ff1091af67f2f877f08bdf9e1078413289c84278b470a0b6e5fed42"
+          },
+          "before_links": {
+            "별표서식PDF파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=134650527"
+            ],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=134650515"
+            ]
+          },
+          "before_title": "서귀포해양경찰서 수상레저활동 금지구역도(제1호 관련)",
+          "before_version": {
+            "effective_date": "2023-11-16",
+            "normalized_source_sha256": "8a277b085cb280d92b7308e46bb4504effc888e01d60f49057f7f87a1cc363d6",
+            "source_key": "admrul:87086",
+            "version": "2100000231428"
+          },
+          "change_type": "APPENDIX_REMOVED",
+          "detail_level": "OFFICIAL_APPENDIX",
+          "law_name": "(서귀포해양경찰서) 수상레저활동 금지구역 지정 고시",
+          "legacy_id": "2100000231428",
+          "location": {
+            "appendix_key": "000000",
+            "kind": "별첨"
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%84%9C%EA%B7%80%ED%8F%AC%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%20%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "source_key": "admrul:87086"
+        },
+        {
+          "after": {
+            "sha256": "c862bb7826a5dd9a8fcb1b48b89df174dcff5f62c69c39376f2f53822a0d451d"
+          },
+          "after_links": {
+            "별표서식PDF파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=172416689"
+            ],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=172416681"
+            ]
+          },
+          "after_title": "수상레저활동 금지구역도",
+          "after_version": {
+            "effective_date": "2026-12-11",
+            "normalized_source_sha256": "cf2e8bb1d351e7df6509cad387aeed73c4555bb7f720aae916414bd33bd7b806",
+            "source_key": "admrul:87086",
+            "version": "2100000289380"
+          },
+          "before": null,
+          "before_links": null,
+          "before_title": null,
+          "before_version": {
+            "effective_date": "2023-11-16",
+            "normalized_source_sha256": "8a277b085cb280d92b7308e46bb4504effc888e01d60f49057f7f87a1cc363d6",
+            "source_key": "admrul:87086",
+            "version": "2100000231428"
+          },
+          "change_type": "APPENDIX_ADDED",
+          "detail_level": "OFFICIAL_APPENDIX",
+          "law_name": "(서귀포해양경찰서) 수상레저활동 금지구역 지정 고시",
+          "legacy_id": "2100000231428",
+          "location": {
+            "appendix_key": "000000",
+            "kind": "별표"
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%28%EC%84%9C%EA%B7%80%ED%8F%AC%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%84%9C%29%20%EC%88%98%EC%83%81%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%20%EA%B8%88%EC%A7%80%EA%B5%AC%EC%97%AD%20%EC%A7%80%EC%A0%95%20%EA%B3%A0%EC%8B%9C",
+          "source_key": "admrul:87086"
+        },
+        {
+          "after": {
+            "부서단위": [
+              {
+                "부서명": "어촌어항과-어촌·어항발전기본계획",
+                "부서연락처": "051-773-5651, 5652",
+                "부서키": "416313",
+                "소관부처명": "해양수산부",
+                "소관부처코드": "1192000"
+              },
+              {
+                "부서명": "어촌어항재생과-어촌종합개발,어촌재생",
+                "부서연락처": "051-773-6048, 6171",
+                "부서키": "256758",
+                "소관부처명": "해양수산부",
+                "소관부처코드": "1192000"
+              },
+              {
+                "부서명": "어촌어항과-어항 지정,어항개발계획,어항시설 관리",
+                "부서연락처": "051-773-5653, 5654, 5657",
+                "부서키": "416315",
+                "소관부처명": "해양수산부",
+                "소관부처코드": "1192000"
+              }
+            ]
+          },
+          "after_version": {
+            "effective_date": "2026-07-01",
+            "normalized_source_sha256": "6011302ed5a05042466c19176513777fb62813c958e834614860bbf51e44b523",
+            "source_key": "law:009943",
+            "version": "0099432026030521447"
+          },
+          "before": {
+            "부서단위": [
+              {
+                "부서명": "어촌어항과",
+                "부서연락처": "051-773-5651, 5652",
+                "부서키": "416313",
+                "소관부처명": "해양수산부",
+                "소관부처코드": "1192000"
+              },
+              {
+                "부서명": "어촌어항재생과",
+                "부서연락처": "051-773-6048, 6171",
+                "부서키": "416315",
+                "소관부처명": "해양수산부",
+                "소관부처코드": "1192000"
+              }
+            ]
+          },
+          "before_version": {
+            "effective_date": "2026-07-01",
+            "normalized_source_sha256": "a2fc1c928842e7ef2801e079795e6949108b81e48c8e75a9401c27c14976e0d0",
+            "source_key": "law:009943",
+            "version": "0099432026030521447"
+          },
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "law_name": "어촌ㆍ어항법",
+          "legacy_id": "law_35",
+          "location": {
+            "field": "연락부서"
+          },
+          "official_url": "https://www.law.go.kr/법령/%EC%96%B4%EC%B4%8C%E3%86%8D%EC%96%B4%ED%95%AD%EB%B2%95",
+          "source_key": "law:009943"
+        },
+        {
+          "after": {
+            "부서단위": [
+              {
+                "부서명": "어촌어항과-어촌·어항발전기본계획",
+                "부서연락처": "051-773-5651, 5652",
+                "부서키": "375165",
+                "소관부처명": "해양수산부",
+                "소관부처코드": "1192000"
+              },
+              {
+                "부서명": "어촌어항재생과-어촌종합개발,어촌재생",
+                "부서연락처": "051-773-6048, 6171",
+                "부서키": "256762",
+                "소관부처명": "해양수산부",
+                "소관부처코드": "1192000"
+              },
+              {
+                "부서명": "어촌어항과-어항 지정,어항개발계획,어항시설 관리",
+                "부서연락처": "051-773-5653, 5654, 5657",
+                "부서키": "408527",
+                "소관부처명": "해양수산부",
+                "소관부처코드": "1192000"
+              }
+            ]
+          },
+          "after_version": {
+            "effective_date": "2025-03-11",
+            "normalized_source_sha256": "4a49fabac29ecdfa0b307b6e90b0bd3b82de75efc72de1f0735260ad7cff628e",
+            "source_key": "law:010070",
+            "version": "0100702025031100726"
+          },
+          "before": {
+            "부서단위": [
+              {
+                "부서명": "어촌어항과",
+                "부서연락처": "051-773-5651, 5652",
+                "부서키": "375165",
+                "소관부처명": "해양수산부",
+                "소관부처코드": "1192000"
+              },
+              {
+                "부서명": "어촌어항재생과",
+                "부서연락처": "051-773-6048, 6171",
+                "부서키": "408527",
+                "소관부처명": "해양수산부",
+                "소관부처코드": "1192000"
+              }
+            ]
+          },
+          "before_version": {
+            "effective_date": "2025-03-11",
+            "normalized_source_sha256": "04b2077d478776bdff679efd4e8b30bd68fd72a1ce7d2bc6dfa4c9d628641bdc",
+            "source_key": "law:010070",
+            "version": "0100702025031100726"
+          },
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "law_name": "어촌ㆍ어항법 시행규칙",
+          "legacy_id": "law_36",
+          "location": {
+            "field": "연락부서"
+          },
+          "official_url": "https://www.law.go.kr/법령/%EC%96%B4%EC%B4%8C%E3%86%8D%EC%96%B4%ED%95%AD%EB%B2%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "source_key": "law:010070"
+        },
+        {
+          "after": {
+            "부서단위": [
+              {
+                "부서명": "어촌어항재생과-어촌종합개발,어촌재생",
+                "부서연락처": "051-773-6048, 6171",
+                "부서키": "256760",
+                "소관부처명": "해양수산부",
+                "소관부처코드": "1192000"
+              },
+              {
+                "부서명": "어촌어항과-어항 지정,어항개발계획,어항시설 관리",
+                "부서연락처": "051-773-5653, 5654, 5657",
+                "부서키": "422175",
+                "소관부처명": "해양수산부",
+                "소관부처코드": "1192000"
+              },
+              {
+                "부서명": "어촌어항과-어촌·어항발전기본계획",
+                "부서연락처": "051-773-5651, 5652",
+                "부서키": "422171",
+                "소관부처명": "해양수산부",
+                "소관부처코드": "1192000"
+              }
+            ]
+          },
+          "after_version": {
+            "effective_date": "2026-07-01",
+            "normalized_source_sha256": "92f312a20b33656b8569255436e62b57584d797f6e8d499453c518dfb60a7d0d",
+            "source_key": "law:010083",
+            "version": "0100832026062336424"
+          },
+          "before": {
+            "부서단위": [
+              {
+                "부서명": "어촌어항과",
+                "부서연락처": "051-773-5651, 5652",
+                "부서키": "422171",
+                "소관부처명": "해양수산부",
+                "소관부처코드": "1192000"
+              },
+              {
+                "부서명": "어촌어항재생과",
+                "부서연락처": "051-773-6048, 6171",
+                "부서키": "422175",
+                "소관부처명": "해양수산부",
+                "소관부처코드": "1192000"
+              }
+            ]
+          },
+          "before_version": {
+            "effective_date": "2026-07-01",
+            "normalized_source_sha256": "2e632f81330d4058981b253b545c36293fad623ff034c8141f4c5d0b9a2587e4",
+            "source_key": "law:010083",
+            "version": "0100832026062336424"
+          },
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "law_name": "어촌ㆍ어항법 시행령",
+          "legacy_id": "law_37",
+          "location": {
+            "field": "연락부서"
+          },
+          "official_url": "https://www.law.go.kr/법령/%EC%96%B4%EC%B4%8C%E3%86%8D%EC%96%B4%ED%95%AD%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "source_key": "law:010083"
+        },
+        {
+          "after": "051-773-6048, 6171",
+          "after_version": {
+            "effective_date": "2026-07-01",
+            "normalized_source_sha256": "92f312a20b33656b8569255436e62b57584d797f6e8d499453c518dfb60a7d0d",
+            "source_key": "law:010083",
+            "version": "0100832026062336424"
+          },
+          "before": "051-773-5651, 5652",
+          "before_version": {
+            "effective_date": "2026-07-01",
+            "normalized_source_sha256": "2e632f81330d4058981b253b545c36293fad623ff034c8141f4c5d0b9a2587e4",
+            "source_key": "law:010083",
+            "version": "0100832026062336424"
+          },
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "law_name": "어촌ㆍ어항법 시행령",
+          "legacy_id": "law_37",
+          "location": {
+            "field": "전화번호"
+          },
+          "official_url": "https://www.law.go.kr/법령/%EC%96%B4%EC%B4%8C%E3%86%8D%EC%96%B4%ED%95%AD%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "source_key": "law:010083"
+        },
+        {
+          "after": {
+            "sha256": "6ea90dbc052df1354be921318beddae62b266b60bdca448f06cb0e2ca7ebf623"
+          },
+          "after_version": {
+            "effective_date": "2026-07-01",
+            "normalized_source_sha256": "92f312a20b33656b8569255436e62b57584d797f6e8d499453c518dfb60a7d0d",
+            "source_key": "law:010083",
+            "version": "0100832026062336424"
+          },
+          "before": {
+            "sha256": "222c1d41d118bd356bf8581aef1dfe33c6397718f2e064c21dacd7298fe1cef6"
+          },
+          "before_version": {
+            "effective_date": "2026-07-01",
+            "normalized_source_sha256": "2e632f81330d4058981b253b545c36293fad623ff034c8141f4c5d0b9a2587e4",
+            "source_key": "law:010083",
+            "version": "0100832026062336424"
+          },
+          "change_type": "TRANSITION_RULE_CHANGED",
+          "law_name": "어촌ㆍ어항법 시행령",
+          "legacy_id": "law_37",
+          "location": {
+            "field": "transitions"
+          },
+          "official_url": "https://www.law.go.kr/법령/%EC%96%B4%EC%B4%8C%E3%86%8D%EC%96%B4%ED%95%AD%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "source_key": "law:010083"
+        }
+      ],
       "purpose": "LIVE_PUBLICATION",
       "sources_compared": 167,
-      "totals": {}
+      "totals": {
+        "APPENDIX_ADDED": 1,
+        "APPENDIX_REMOVED": 1,
+        "ATTACHMENT_REFERENCES_CHANGED": 1,
+        "BODY_CHANGED": 1,
+        "EFFECTIVE_VERSION_CHANGED": 1,
+        "LAW_TITLE_CHANGED": 1,
+        "SOURCE_METADATA_CHANGED": 9,
+        "TRANSITION_RULE_CHANGED": 2
+      }
     }
   ],
   "normalization_version": "1",

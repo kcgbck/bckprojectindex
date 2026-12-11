@@ -1,6 +1,6 @@
 {
   "total": 2374,
-  "batch_sha256": "6a5380bbb9b54378b572a0db927b97538ac8f23fb362eaea50c19683515be77d",
+  "batch_sha256": "1b21cd8ee0feb814804be698aaac60348f433112a6642ac67a16cde508d8806b",
   "status": {
     "PASS": 81,
     "REVIEW": 2266,
@@ -15,11 +15,11 @@
       "FAIL": 1
     },
     "별첨": {
-      "REVIEW": 7
+      "REVIEW": 6
     },
     "별표": {
       "PASS": 75,
-      "REVIEW": 549,
+      "REVIEW": 550,
       "FAIL": 10
     },
     "부록": {
@@ -94,11 +94,11 @@
   },
   "traits": {
     "MULTIPAGE": 695,
-    "VECTOR_GRAPHIC": 869,
+    "VECTOR_GRAPHIC": 868,
     "GRAPHIC": 142
   },
   "annex_only_reasons": {
-    "GRAPHIC_RELATION_UNPROVEN": 88,
+    "GRAPHIC_RELATION_UNPROVEN": 89,
     "PAGE_CONTINUITY_UNPROVEN": 225,
     "DELETED_APPENDIX": 4,
     "NO_VERIFIED_PDF": 3,
@@ -119,8 +119,10 @@
     "office": 22
   },
   "files": {
+    "REFERENCE_ONLY": 3904,
     "COLLECTED": 4726
   },
-  "received_bytes": 305731941,
-  "unique_cached_bytes": 312309815
+  "received_bytes": 2459683,
+  "unique_cached_bytes": 1182478,
+  "cache_scope": "CURRENT_INCREMENTAL_DOWNLOADS"
 }

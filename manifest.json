@@ -5,22 +5,22 @@
     "snapshot_id": "c4f85db2b572fb3b8097dfc4a6a8ec11808a6a2b0ce34027cc95cdd5d0236087"
   },
   "base_commit": "a13c72269987309474b556c9b3870568519c5a9f",
-  "batch_sha256": "e37aed2bcb5da7b00c16d38949db2317e898f6c233ae2e1d57b741ad2e46b8ba",
-  "captured_at": "2026-12-10T15:26:50.295000+00:00",
-  "collection_commit": "0964e89504a313794c8f27d34e92a07a6cfef780",
+  "batch_sha256": "1b21cd8ee0feb814804be698aaac60348f433112a6642ac67a16cde508d8806b",
+  "captured_at": "2026-12-11T14:37:10.856000+00:00",
+  "collection_commit": "350704804d1c3532e1dd7b2f11a708787d915006",
   "coverage": {
     "annexes": 2374,
     "attachment_kind_counts": {
-      "image:COLLECTED": 41,
-      "image:REFERENCE_ONLY": 4136,
+      "image:COLLECTED": 77,
+      "image:REFERENCE_ONLY": 4101,
       "office:COLLECTED": 2374,
-      "other:COLLECTED": 21,
-      "other:REFERENCE_ONLY": 90,
+      "other:COLLECTED": 2,
+      "other:REFERENCE_ONLY": 107,
       "pdf:COLLECTED": 2352
     },
     "attachment_status": {
-      "COLLECTED": 4788,
-      "REFERENCE_ONLY": 4226
+      "COLLECTED": 4805,
+      "REFERENCE_ONLY": 4208
     },
     "laws": 167,
     "table_status": {
@@ -36,32 +36,32 @@
       "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
     },
     "attachments.json": {
-      "bytes": 4590168,
-      "sha256": "71a951366ab01121785aa888604ac266a37d8c189c32f57e54f44b990bf13cfe"
+      "bytes": 4590434,
+      "sha256": "8cdf199fc703ca8a938ff53be0aae5907f06cf9068c022b30f5fd454f5ad55d4"
     },
     "catalog.json": {
-      "bytes": 4184177,
-      "sha256": "71f0ec34eeb9813d5854ea0aef1ffd813ea2d2c48df3dd2d5bf5f8f3ca0e5c92"
+      "bytes": 4184109,
+      "sha256": "100f89a9aca9f307f95442f7d6b5adbcbfd68a6fe7869c70e309e07ba1cb7383"
     },
     "change-events.json": {
-      "bytes": 513,
-      "sha256": "300e738c32966bf461161e064b9bd393f929410d4e30a5aaa632072a96bbbca2"
+      "bytes": 27601,
+      "sha256": "9e6a0cbc443f3086862a32cb0d9af642a2b15a9bf4234193a0147a7bc7459b8c"
     },
     "index.html": {
-      "bytes": 695060,
-      "sha256": "26a279e93c340d6cace41e1ca884a8e578bc59fe4ca58931888745ec9bc96153"
+      "bytes": 695019,
+      "sha256": "b2b233ea0f35972c47e6357f20bbbccca75a6c3d39092388d212476be560f3be"
     },
     "laws_consolidated/01_법률_통합본_01.txt": {
-      "bytes": 6512000,
-      "sha256": "0fd71694a13868f83efc657cf12fd3e96827f2a13994da2f50282784fbd08b2d"
+      "bytes": 6512382,
+      "sha256": "9135900e0642eac56fa6a4c39a952141b92a5f41e7de07550f745cea8bdf42c0"
     },
     "laws_consolidated/01_법률_통합본_02.txt": {
       "bytes": 595307,
       "sha256": "366ffc4b24690937e94022f7b139efc5f27e60546c61a27e0648bc105375dc78"
     },
     "laws_consolidated/02_시행령_통합본_01.txt": {
-      "bytes": 6587917,
-      "sha256": "9d384d497cd119409b240607a5ac83c0ae495e4be67b2323d30ff248c42f4da5"
+      "bytes": 6588284,
+      "sha256": "2420a8d85d6135ac4999e576ab47439315d8cf43c419ea52a11e81052081bb12"
     },
     "laws_consolidated/02_시행령_통합본_02.txt": {
       "bytes": 1736599,
@@ -72,8 +72,8 @@
       "sha256": "f681a45f27def9728487f8acf854c1e1de242818d0471cace92c7eb7b9e2f639"
     },
     "laws_consolidated/03_시행규칙_통합본_02.txt": {
-      "bytes": 6598970,
-      "sha256": "42717c090fd3398aa979e385d53f5e86f8de9aa294a4290ee48eb253021827c1"
+      "bytes": 6599352,
+      "sha256": "9d56baf31f8571e7e53047a7506f5a770bee1440c32653b466675981fe80f0c3"
     },
     "laws_consolidated/03_시행규칙_통합본_03.txt": {
       "bytes": 6506035,
@@ -84,16 +84,16 @@
       "sha256": "4224133cbe966d1fb6300f5196477fcfe82f756da2a5398a06081903268a974f"
     },
     "laws_consolidated/04_행정규칙_고시_훈령_통합본.txt": {
-      "bytes": 182248,
-      "sha256": "a8d97e0351f8f6df5d58e30e39cae65f2b7603b828fc507e249ce8ef18bfa1b4"
+      "bytes": 182215,
+      "sha256": "0efe56d17da9eff49f5cb369be4d3ebeff27f6271e66c23fc51beaca14a74f9c"
     },
     "laws_consolidated/05_기타규정_자치법규_통합본.txt": {
       "bytes": 4838063,
       "sha256": "c9984f273ce8530566b8a273725125edf3aed7846dcaf66e04e7086e183469af"
     },
     "laws_data.json": {
-      "bytes": 48406751,
-      "sha256": "e37aed2bcb5da7b00c16d38949db2317e898f6c233ae2e1d57b741ad2e46b8ba"
+      "bytes": 48407904,
+      "sha256": "1b21cd8ee0feb814804be698aaac60348f433112a6642ac67a16cde508d8806b"
     },
     "laws_history/admrul/71484/2100000261918.json": {
       "bytes": 30580,
@@ -102,6 +102,10 @@
     "laws_history/admrul/84556/2100000219500.json": {
       "bytes": 5680,
       "sha256": "de7f8151c8d4a25bb578da34f6d43becb2e2d8769ce355840b931f0d3aa91a22"
+    },
+    "laws_history/admrul/87086/2100000231428.json": {
+      "bytes": 6262,
+      "sha256": "01858a551eda8c0e6e515bb7d305a9e91e177b43e48e2dfbabe201e8b0db7b72"
     },
     "laws_txt/(강릉해양경찰서) 수상레저활동 금지구역 지정 고시.txt": {
       "bytes": 11759,
@@ -288,8 +292,8 @@
       "sha256": "c808fcea0fb64636922acb05d3a2560a2430a121ea21c6ee82fbb34ca6ede49e"
     },
     "laws_txt/서귀포해양경찰서 수상레저활동 금지구역 지정 고시.txt": {
-      "bytes": 6261,
-      "sha256": "cf0c93dd784668fc5eb73810ce774cb4f5cc55a16857c650e44b38e30a40c357"
+      "bytes": 6238,
+      "sha256": "7a725b8c76381ed61d6601f237605004486b5048734acbc832ea460bd2e39931"
     },
     "laws_txt/선박교통관제에 관한 법률 시행규칙.txt": {
       "bytes": 67373,
@@ -500,16 +504,16 @@
       "sha256": "7efec7e917be44dae54aa1350310b75c1e55a950dcad9d12be91af0af4f63b36"
     },
     "laws_txt/어촌·어항법 시행규칙.txt": {
-      "bytes": 328778,
-      "sha256": "f362abe4824ee8f23d46444d965541a340aad5f6fce5e1b45290a3eb3badf9a8"
+      "bytes": 329153,
+      "sha256": "c327b7ca3be3653c133baaa138e8a3c3b9a5e0cd3ae32c73df7ce2ddc66d8f90"
     },
     "laws_txt/어촌·어항법 시행령.txt": {
-      "bytes": 171856,
-      "sha256": "a7c24783d9247fcb47d55c35fb98553909ace51f0b26f18c7e5b6c62de0bc827"
+      "bytes": 172216,
+      "sha256": "91f845b735207fa198606e657695c6e1eb23f39faf2a435f26726a41359c8b86"
     },
     "laws_txt/어촌·어항법.txt": {
-      "bytes": 226259,
-      "sha256": "c172d569e4208f9246c1ca39b406f85dadaaff24242db5a6bbf19c6591bdd635"
+      "bytes": 226634,
+      "sha256": "2f1d9319089037827266a9b5fe9c6187abd19541f422cab56c626008f2a2f9ac"
     },
     "laws_txt/연안사고 안전관리규정.txt": {
       "bytes": 95187,
@@ -771,13 +775,17 @@
       "bytes": 440528,
       "sha256": "7638871a2efdf405924eb8a0e18052f42698ade4cdc280a0374f03aab2b697cc"
     },
+    "revision-impact.json": {
+      "bytes": 8876,
+      "sha256": "bced1d1984aaa7b75e0577bca648f7bc085920fc9f24e5ec688587dc1468e2f4"
+    },
     "styles.css": {
       "bytes": 1467,
       "sha256": "7390862315247150758c3ed2146a9f89bdff9006d4eaf43eefd244740bc52673"
     },
     "summary.json": {
-      "bytes": 2503,
-      "sha256": "589a1df461c9f86b08cbd351cef366aca372de269df8dbeb14db8e5299ab29d4"
+      "bytes": 2577,
+      "sha256": "7cf5892a9a734974c7192e6840d99e28cd4bd99a31e01e793b8b3f173f07adef"
     },
     "tables/0e88120d8a3118446a8d/cards.html": {
       "bytes": 4321,
@@ -1752,16 +1760,16 @@
       "sha256": "6af13d5bb2b11e93b495fdf0c0815c1b963d0560dd46360dd96453a8f8d4b176"
     },
     "version-manifest.json": {
-      "bytes": 148645,
-      "sha256": "52c359eea94badcbbda15d50e117505fc6b9a72708648d534631a33a1fff6568"
+      "bytes": 149684,
+      "sha256": "aaab7617db6e7af323c871f268553d11d74c1308380315181df7f1096641c886"
     },
     "versions.json": {
       "bytes": 58,
       "sha256": "7d1259adfb8307e107f29676e08934d6e5c001900a37e70b264f7adde65c9a2f"
     }
   },
-  "previous_publication_commit": "a47fceb9e41bd41b60f7c91781b7344f08c15782",
+  "previous_publication_commit": "5759b89796a919738a0ebf501998b593cd7e909d",
   "schema_version": 1,
-  "snapshot_id": "f60197ce8fb1ad2e150fb7af3636e56a6d34ebaaed73a9b99212923da6445f96",
-  "source_manifest_sha256": "faabfa551f11b3484905c4d0cbfd951de71e2a68d56ef986172f7519a96b9f9e"
+  "snapshot_id": "95c39195a1baf847c7774a8d02b1fbfb1ed9582d555a8741a390ea7aefa732f1",
+  "source_manifest_sha256": "5d51ff345a2aa3b1f9ffa893b48f03501888ae238ce784385eac1afac37d5f69"
 }

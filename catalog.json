@@ -2019,6 +2019,53 @@
       "reason": "GRAPHIC_RELATION_UNPROVEN"
     },
     {
+      "source_key": "admrul:87086",
+      "source_version": "2100000289380",
+      "effective_date": "2026-12-11",
+      "kind": "별표",
+      "annex_key": "000000",
+      "name": "수상레저활동 금지구역도",
+      "law": "서귀포해양경찰서 수상레저활동 금지구역 지정 고시",
+      "pointer": "/AdmRulService/별표/별표단위",
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172416689",
+          "kind": "pdf",
+          "status": "COLLECTED",
+          "detail": "",
+          "format": "PDF",
+          "sha": "3e38c4523ae9f03e2ca679051d2122efc419d89219b91e8f17f3ba5c78377aee",
+          "size": 227112
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172416681",
+          "kind": "office",
+          "status": "COLLECTED",
+          "detail": "",
+          "format": "HWPX",
+          "sha": "4d59964fffec9c75999222cdf282505fab2b644d2476bf30aef7796058ffd6a9",
+          "size": 912252
+        }
+      ],
+      "original": {
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172416689",
+        "kind": "pdf",
+        "status": "COLLECTED",
+        "detail": "",
+        "format": "PDF",
+        "sha": "3e38c4523ae9f03e2ca679051d2122efc419d89219b91e8f17f3ba5c78377aee",
+        "size": 227112
+      },
+      "pages": 3,
+      "traits": [
+        "GRAPHIC",
+        "MULTIPAGE"
+      ],
+      "status": "REVIEW",
+      "type": "GRAPHIC",
+      "reason": "GRAPHIC_RELATION_UNPROVEN"
+    },
+    {
       "source_key": "admrul:88292",
       "source_version": "2100000237324",
       "effective_date": "2024-03-12",
@@ -40029,54 +40076,6 @@
       },
       "pages": 1,
       "traits": [
-        "VECTOR_GRAPHIC"
-      ],
-      "status": "REVIEW",
-      "type": "GRAPHIC",
-      "reason": "GRAPHIC_RELATION_UNPROVEN"
-    },
-    {
-      "source_key": "admrul:87086",
-      "source_version": "2100000231428",
-      "effective_date": "2023-11-16",
-      "kind": "별첨",
-      "annex_key": "000000",
-      "name": "서귀포해양경찰서 수상레저활동 금지구역도(제1호 관련)",
-      "law": "서귀포해양경찰서 수상레저활동 금지구역 지정 고시",
-      "pointer": "/AdmRulService/별표/별표단위",
-      "sources": [
-        {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=134650527",
-          "kind": "pdf",
-          "status": "COLLECTED",
-          "detail": "",
-          "format": "PDF",
-          "sha": "ea4268a275e3c4de425daa7e192e56931aef111c984a9ce77bf5ef086216e1f6",
-          "size": 401058
-        },
-        {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=134650515",
-          "kind": "office",
-          "status": "COLLECTED",
-          "detail": "",
-          "format": "HWPX",
-          "sha": "ce1bcc0b4c12ea8e07ecc948cf0dfaa388fe91f1ecf6d5a6657d9048a6743d8e",
-          "size": 5280146
-        }
-      ],
-      "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=134650527",
-        "kind": "pdf",
-        "status": "COLLECTED",
-        "detail": "",
-        "format": "PDF",
-        "sha": "ea4268a275e3c4de425daa7e192e56931aef111c984a9ce77bf5ef086216e1f6",
-        "size": 401058
-      },
-      "pages": 5,
-      "traits": [
-        "GRAPHIC",
-        "MULTIPAGE",
         "VECTOR_GRAPHIC"
       ],
       "status": "REVIEW",
