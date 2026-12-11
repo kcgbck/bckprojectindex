@@ -14,6 +14,7 @@ on:
           - live-v2
           - publish-v2
           - publish-live-v2
+          - audit-revision
       audit_id:
         description: Optional verification identifier
         type: string
@@ -59,6 +60,122 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  audit-revision:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/codex/law-v2-source-audit' && inputs.phase == 'audit-revision'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Compare the official amendment and eleven requested sources
+        env:
+          LAW_API_KEY: ${{ secrets.LAW_API_KEY }}
+        run: |
+          mkdir "$RUNNER_TEMP/law-source-audit"
+          export AUDIT_DIR="$RUNNER_TEMP/law-source-audit"
+          node <<'NODE'
+          const { writeFileSync } = require('node:fs');
+          const { join } = require('node:path');
+          const { setTimeout: pause } = require('node:timers/promises');
+          const { registry, fetchCurrentSource, sourceFields } = require('./law_source.cjs');
+          const key = process.env.LAW_API_KEY;
+          const asOf = new Date();
+          const dir = process.env.AUDIT_DIR;
+          const candidates = [
+            ['형법', '001692'],
+            ['형사소송법', '001671'],
+            ['도로교통법', '001638'],
+            ['도로교통법 시행령', '003395'],
+            ['도로교통법 시행규칙', '007079'],
+            ['스토킹범죄의 처벌 등에 관한 법률', '014070'],
+            ['스토킹범죄의 처벌 등에 관한 법률 시행령', '014109'],
+            ['폭력행위 등 처벌에 관한 법률', '001135'],
+            ['총포·도검·화약류 등의 안전관리에 관한 법률', '001642'],
+            ['총포·도검·화약류 등의 안전관리에 관한 법률 시행령', '005245'],
+            ['총포·도검·화약류 등의 안전관리에 관한 법률 시행규칙', '008478'],
+          ];
+
+          async function fetchJson(item) {
+            const url = new URL(item.api);
+            if (!key || url.origin !== 'https://www.law.go.kr') throw new Error('Invalid official endpoint');
+            url.searchParams.set('OC', key);
+            for (let attempt = 0; attempt < 3; attempt++) {
+              try {
+                const response = await fetch(url, { redirect: 'error', signal: AbortSignal.timeout(25000) });
+                if (response.ok) return { data: await response.json() };
+              } catch {}
+              if (attempt < 2) await pause(2000);
+            }
+            throw new Error('Official API did not return JSON for ' + item.name);
+          }
+
+          function save(name, payload) {
+            const body = JSON.stringify(payload, null, 2);
+            if (body.includes('OC=' + key) || body.includes('"OC": "' + key + '"')) {
+              throw new Error('Credential found in the response');
+            }
+            writeFileSync(join(dir, name), body + '\n', { flag: 'wx' });
+          }
+
+          const normalized = s => String(s || '').replace(/[()[\]{}\s·ㆍ]/g, '');
+          const service = 'https://www.law.go.kr/DRF/lawService.do?target=eflaw&type=JSON&ID=';
+          async function exactSearch(name) {
+            const url = new URL('https://www.law.go.kr/DRF/lawSearch.do?target=eflaw&type=JSON&display=100');
+            url.searchParams.set('query', '"' + name + '"');
+            const { data } = await fetchJson({ name, api: url.toString() });
+            let rows = data.LawSearch?.law ?? [];
+            if (!Array.isArray(rows)) rows = [rows];
+            return [...new Set(rows.filter(r => normalized(r.법령명한글) === normalized(name))
+              .map(r => String(r.법령ID).padStart(6, '0')).filter(id => /^\d{6}$/.test(id)))];
+          }
+
+          (async () => {
+            const notice = registry.find(r => r.legacy_id === '2100000231428');
+            const { data, fields } = await fetchCurrentSource(notice, fetchJson, asOf);
+            const allRefs = [...new Set([...JSON.stringify(data).matchAll(/flDownload\.do\?flSeq=(\d+)|<img\b[^>]*?\bid=\\?["'](\d+)\\?["']/gi)]
+              .map(m => m[1] || m[2]))].sort();
+            const legacyReferences = ['134650387', '134650471', '134650475', '134650479']
+              .map(id => ({ id, present_in_current_api: allRefs.includes(id) }));
+            save('seogwipo.json', { fields, raw: data, allRefs, legacyReferences });
+            const results = [];
+            for (const [name, requested] of candidates) {
+              const row = { name, requested };
+              try {
+                const { data: given } = await fetchJson({ name, api: service + requested });
+                row.reported = (given.법령 ?? given.Law)?.기본정보?.법령명_한글 ?? null;
+                let id = requested;
+                if (normalized(row.reported) !== normalized(name)) {
+                  const matches = await exactSearch(name);
+                  if (matches.length !== 1) throw new Error('No unique exact official match');
+                  [id] = matches;
+                }
+                const item = { name, api: service + id, source_key: 'law:' + id, legacy_id: 'audit' };
+                const raw = id === requested ? given : (await fetchJson(item)).data;
+                const fields = sourceFields(item, raw, asOf);
+                row.confirmed_id = id;
+                row.fields = fields;
+                save('law-' + id + '.json', raw);
+              } catch (error) {
+                row.error = error.message;
+              }
+              results.push(row);
+            }
+            save('sources.json', results);
+            console.log(JSON.stringify({ seogwipo: fields, legacyReferences, references: allRefs,
+              verified_additions: results.filter(x => x.confirmed_id).length }));
+          })().catch(error => { console.error(error.message); process.exitCode = 1; });
+          NODE
+      - name: Retain the official API responses for verification
+        uses: actions/upload-artifact@v4
+        with:
+          name: law-source-readback
+          path: ${{ runner.temp }}/law-source-audit/
+          retention-days: 1
+          if-no-files-found: error
+
   update-data:
     if: github.ref == 'refs/heads/codex/law-live-audit' && inputs.phase == 'stage2'
     runs-on: ubuntu-latest
