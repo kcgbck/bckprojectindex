@@ -3838,7 +3838,19 @@
         "zip_sha256": "8c168fe29a8b0d8c62d497a4c3b85c6e5608a806c40c21265a64a4ccfdab6dd2",
         "zip_url": "https://github.com/kcgbck/bckprojectindex/releases/download/law-priority-attachments-20261210-verify/laws-priority-attachments-20261210.zip"
       },
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130864773"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130864773",
+      "verification": {
+        "bytes": 15596,
+        "format": "GIF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "f5bbecae657014bc7db0079a3fd8153911ed240458a5ca7ee88d781f9e85d109",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "f5bbecae657014bc7db0079a3fd8153911ed240458a5ca7ee88d781f9e85d109",
+        "status": "COLLECTED"
+      }
     },
     "130867549": {
       "delivery": "OFFICIAL_LINK",
@@ -3852,7 +3864,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867549"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867549",
+      "verification": {
+        "bytes": 8919,
+        "format": "HWPX",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "1c6dd4b097fa35f9e7172973cf074aaa0ff2c39c19bde8e63e6e4580d5929a40",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "1c6dd4b097fa35f9e7172973cf074aaa0ff2c39c19bde8e63e6e4580d5929a40",
+        "status": "COLLECTED"
+      }
     },
     "130867593": {
       "delivery": "OFFICIAL_LINK",
@@ -3866,7 +3890,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867593"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867593",
+      "verification": {
+        "bytes": 58378,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "9d418fa3ce9b7136c3bdb50bfce628021c939f04a517352de172b00a8ce3256a",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "9d418fa3ce9b7136c3bdb50bfce628021c939f04a517352de172b00a8ce3256a",
+        "status": "COLLECTED"
+      }
     },
     "130867595": {
       "delivery": "OFFICIAL_LINK",
@@ -3880,7 +3916,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867595"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867595",
+      "verification": {
+        "bytes": 14168,
+        "format": "HWPX",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "0cfb3485be2a24311c8220d7b683e8455a37cb607a5823af3de73a941c888e70",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "0cfb3485be2a24311c8220d7b683e8455a37cb607a5823af3de73a941c888e70",
+        "status": "COLLECTED"
+      }
     },
     "130867603": {
       "delivery": "OFFICIAL_LINK",
@@ -3894,7 +3942,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867603"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867603",
+      "verification": {
+        "bytes": 114574,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "b20feefe84445d4d14d36f83bae60ee5111be9748468f886a6764e198886b289",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "b20feefe84445d4d14d36f83bae60ee5111be9748468f886a6764e198886b289",
+        "status": "COLLECTED"
+      }
     },
     "130867605": {
       "delivery": "OFFICIAL_LINK",
@@ -3908,7 +3968,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867605"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867605",
+      "verification": {
+        "bytes": 15316,
+        "format": "HWPX",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "e59b1cd488e3a252781607ed565d9167d7101060dd2e4f2f4edd8ebcdad2da0b",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "e59b1cd488e3a252781607ed565d9167d7101060dd2e4f2f4edd8ebcdad2da0b",
+        "status": "COLLECTED"
+      }
     },
     "130867613": {
       "delivery": "OFFICIAL_LINK",
@@ -3922,7 +3994,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867613"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867613",
+      "verification": {
+        "bytes": 127307,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "01985fcc9af1fe64b5d8bebbed358592e9fc64bc4d53437a128fc162fc15a084",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "01985fcc9af1fe64b5d8bebbed358592e9fc64bc4d53437a128fc162fc15a084",
+        "status": "COLLECTED"
+      }
     },
     "130867615": {
       "delivery": "OFFICIAL_LINK",
@@ -3936,7 +4020,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867615"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867615",
+      "verification": {
+        "bytes": 11014,
+        "format": "HWPX",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "eb386c5737433109ccc12ebd674501f36039443ab933bfe13a0ee024baeeec87",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "eb386c5737433109ccc12ebd674501f36039443ab933bfe13a0ee024baeeec87",
+        "status": "COLLECTED"
+      }
     },
     "130867621": {
       "delivery": "OFFICIAL_LINK",
@@ -3950,7 +4046,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867621"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867621",
+      "verification": {
+        "bytes": 95449,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "38556e64ae581e73de48b92a49475a730091a4389662591628f6cb94ffefe44c",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "38556e64ae581e73de48b92a49475a730091a4389662591628f6cb94ffefe44c",
+        "status": "COLLECTED"
+      }
     },
     "130867623": {
       "delivery": "OFFICIAL_LINK",
@@ -3964,7 +4072,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867623"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867623",
+      "verification": {
+        "bytes": 12710,
+        "format": "HWPX",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "53443ddbd32778cac1452466eac9a19b9dcc25cd871e50deabeb9f24c78d0181",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "53443ddbd32778cac1452466eac9a19b9dcc25cd871e50deabeb9f24c78d0181",
+        "status": "COLLECTED"
+      }
     },
     "130867629": {
       "delivery": "OFFICIAL_LINK",
@@ -3978,7 +4098,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867629"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867629",
+      "verification": {
+        "bytes": 86174,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "d9c46f15d98cafc81d6ff9e6f51866fca90f99e63396ab9a2d97078d15aca1b9",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "d9c46f15d98cafc81d6ff9e6f51866fca90f99e63396ab9a2d97078d15aca1b9",
+        "status": "COLLECTED"
+      }
     },
     "130867631": {
       "delivery": "OFFICIAL_LINK",
@@ -3992,7 +4124,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867631"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867631",
+      "verification": {
+        "bytes": 496973,
+        "format": "HWPX",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "910874533fe20feb286b5a9c2b94ff86b251c13da25ea168ee6fbca3537a882f",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "910874533fe20feb286b5a9c2b94ff86b251c13da25ea168ee6fbca3537a882f",
+        "status": "COLLECTED"
+      }
     },
     "130867643": {
       "delivery": "OFFICIAL_LINK",
@@ -4006,7 +4150,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867643"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867643",
+      "verification": {
+        "bytes": 299789,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "3c544eb486436e3afbad5aa8013152b4c9cf4933f7ddd2106bd7e4c44acf5131",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "3c544eb486436e3afbad5aa8013152b4c9cf4933f7ddd2106bd7e4c44acf5131",
+        "status": "COLLECTED"
+      }
     },
     "130867645": {
       "delivery": "OFFICIAL_LINK",
@@ -4020,7 +4176,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867645"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867645",
+      "verification": {
+        "bytes": 9725,
+        "format": "HWPX",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "df88bd6705ae17803c1235a4f661f81649757af9cfa917853ed82b6173e163ce",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "df88bd6705ae17803c1235a4f661f81649757af9cfa917853ed82b6173e163ce",
+        "status": "COLLECTED"
+      }
     },
     "130867649": {
       "delivery": "OFFICIAL_LINK",
@@ -4034,7 +4202,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867649"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867649",
+      "verification": {
+        "bytes": 68221,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "3eac613551ba259bec350e1bfb0c8ec628f900dad7e55f26df32e1a05de9c3fb",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "3eac613551ba259bec350e1bfb0c8ec628f900dad7e55f26df32e1a05de9c3fb",
+        "status": "COLLECTED"
+      }
     },
     "130867651": {
       "delivery": "OFFICIAL_LINK",
@@ -4048,7 +4228,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867651"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867651",
+      "verification": {
+        "bytes": 106311,
+        "format": "HWPX",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "9ee45f919dc89ff10cb0d7719151b81cc509dfdfcca61313000014d904f8a9cc",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "9ee45f919dc89ff10cb0d7719151b81cc509dfdfcca61313000014d904f8a9cc",
+        "status": "COLLECTED"
+      }
     },
     "130867657": {
       "delivery": "OFFICIAL_LINK",
@@ -4062,7 +4254,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867657"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867657",
+      "verification": {
+        "bytes": 104363,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "86812766299ffc333591c5a3ec9a719b120da208b8d1eb8492ed3bf061932eb7",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "86812766299ffc333591c5a3ec9a719b120da208b8d1eb8492ed3bf061932eb7",
+        "status": "COLLECTED"
+      }
     },
     "130867659": {
       "delivery": "OFFICIAL_LINK",
@@ -4076,7 +4280,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867659"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867659",
+      "verification": {
+        "bytes": 247153,
+        "format": "HWPX",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "a9efd57cc46bb797aa053f3f3b7bdfe80b3920a9816533b1b40d43ae5af28ba9",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "a9efd57cc46bb797aa053f3f3b7bdfe80b3920a9816533b1b40d43ae5af28ba9",
+        "status": "COLLECTED"
+      }
     },
     "130867665": {
       "delivery": "OFFICIAL_LINK",
@@ -4090,7 +4306,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867665"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867665",
+      "verification": {
+        "bytes": 147746,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "7c1f071cae6b8c51d10d75b80f1a8f5c1396eb309c875857152582697c40461d",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "7c1f071cae6b8c51d10d75b80f1a8f5c1396eb309c875857152582697c40461d",
+        "status": "COLLECTED"
+      }
     },
     "130867667": {
       "delivery": "OFFICIAL_LINK",
@@ -4104,7 +4332,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867667"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867667",
+      "verification": {
+        "bytes": 36732,
+        "format": "HWPX",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "a39d50da74b214dc66ab5dc767c55f96e1c9d325c70d1d8118aa23cc844a62bb",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "a39d50da74b214dc66ab5dc767c55f96e1c9d325c70d1d8118aa23cc844a62bb",
+        "status": "COLLECTED"
+      }
     },
     "130867715": {
       "delivery": "OFFICIAL_LINK",
@@ -4118,7 +4358,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867715"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867715",
+      "verification": {
+        "bytes": 117376,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "77c128c83caff6b7b7dc84a889f55405ea4b1b63a87e2f3286b7ea04b216bdd7",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "77c128c83caff6b7b7dc84a889f55405ea4b1b63a87e2f3286b7ea04b216bdd7",
+        "status": "COLLECTED"
+      }
     },
     "130867717": {
       "delivery": "OFFICIAL_LINK",
@@ -4132,7 +4384,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867717"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867717",
+      "verification": {
+        "bytes": 31599,
+        "format": "HWPX",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "954e6a73ed5b3bcaf15533025caf6c14292735cd6d41ecf6e57ad8d524b8e118",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "954e6a73ed5b3bcaf15533025caf6c14292735cd6d41ecf6e57ad8d524b8e118",
+        "status": "COLLECTED"
+      }
     },
     "130867723": {
       "delivery": "OFFICIAL_LINK",
@@ -4146,7 +4410,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867723"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867723",
+      "verification": {
+        "bytes": 88504,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "4afd70670c65b5979a32914c11037c4416d796e3ab68fe1d489da25831edd1dc",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "4afd70670c65b5979a32914c11037c4416d796e3ab68fe1d489da25831edd1dc",
+        "status": "COLLECTED"
+      }
     },
     "130867725": {
       "delivery": "OFFICIAL_LINK",
@@ -4160,7 +4436,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867725"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867725",
+      "verification": {
+        "bytes": 12559,
+        "format": "HWPX",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "20aa1610b03dd477990f5064a9c886d30765e97a85608f2fe1cccdfcfdcae540",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "20aa1610b03dd477990f5064a9c886d30765e97a85608f2fe1cccdfcfdcae540",
+        "status": "COLLECTED"
+      }
     },
     "130867729": {
       "delivery": "OFFICIAL_LINK",
@@ -4174,7 +4462,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867729"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867729",
+      "verification": {
+        "bytes": 45185,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "f01174d7ead3ae23cab035251894beaced7c75f6c85b297cbf11edcdb5d2f77c",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "f01174d7ead3ae23cab035251894beaced7c75f6c85b297cbf11edcdb5d2f77c",
+        "status": "COLLECTED"
+      }
     },
     "130867731": {
       "delivery": "OFFICIAL_LINK",
@@ -4188,7 +4488,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867731"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867731",
+      "verification": {
+        "bytes": 32207,
+        "format": "HWPX",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "d7eae7ce85fe4965f2bb092e5e92143397e352e36f60cc414f460aeda66568b5",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "d7eae7ce85fe4965f2bb092e5e92143397e352e36f60cc414f460aeda66568b5",
+        "status": "COLLECTED"
+      }
     },
     "130867737": {
       "delivery": "OFFICIAL_LINK",
@@ -4202,7 +4514,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867737"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867737",
+      "verification": {
+        "bytes": 104621,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "8c46e06d9bc0dbbacb36a50682e2c5a13614abf6b18e543b9a69c5e8953477a1",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "8c46e06d9bc0dbbacb36a50682e2c5a13614abf6b18e543b9a69c5e8953477a1",
+        "status": "COLLECTED"
+      }
     },
     "130867739": {
       "delivery": "OFFICIAL_LINK",
@@ -4216,7 +4540,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867739"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867739",
+      "verification": {
+        "bytes": 98086,
+        "format": "HWPX",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "4f20266a0ed66ca2e33a26b2e802cdbe301b5a0e34a937994c026bf3ff98e3a2",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "4f20266a0ed66ca2e33a26b2e802cdbe301b5a0e34a937994c026bf3ff98e3a2",
+        "status": "COLLECTED"
+      }
     },
     "130867755": {
       "delivery": "OFFICIAL_LINK",
@@ -4230,7 +4566,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867755"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867755",
+      "verification": {
+        "bytes": 201543,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "7322865df7ef89ab05184bcded276ea1d650bdfe45984ea956219d482be9dfef",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "7322865df7ef89ab05184bcded276ea1d650bdfe45984ea956219d482be9dfef",
+        "status": "COLLECTED"
+      }
     },
     "130867757": {
       "delivery": "OFFICIAL_LINK",
@@ -4244,7 +4592,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867757"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867757",
+      "verification": {
+        "bytes": 13780,
+        "format": "HWPX",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "0e6205fe9503782ee3dc812aa6dad7703368e34a87742717f2e79bccd801c295",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "0e6205fe9503782ee3dc812aa6dad7703368e34a87742717f2e79bccd801c295",
+        "status": "COLLECTED"
+      }
     },
     "130867763": {
       "delivery": "OFFICIAL_LINK",
@@ -4258,7 +4618,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867763"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867763",
+      "verification": {
+        "bytes": 87283,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "e1abbd0c710d23bd066f1c90540e14c9d9340f8c3f26643c32f31403add2d0a1",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "e1abbd0c710d23bd066f1c90540e14c9d9340f8c3f26643c32f31403add2d0a1",
+        "status": "COLLECTED"
+      }
     },
     "130867765": {
       "delivery": "OFFICIAL_LINK",
@@ -4272,7 +4644,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867765"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867765",
+      "verification": {
+        "bytes": 110365,
+        "format": "HWPX",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "c0ccbca79b212ee55a821d7814f8e9c877e20ab5ab06e4fc2a4733a74697d867",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "c0ccbca79b212ee55a821d7814f8e9c877e20ab5ab06e4fc2a4733a74697d867",
+        "status": "COLLECTED"
+      }
     },
     "130867771": {
       "delivery": "OFFICIAL_LINK",
@@ -4286,7 +4670,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867771"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867771",
+      "verification": {
+        "bytes": 120039,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "c67b2e6e72d5408d82990d98c668083aaf1a15106c3b39299213b8546b091314",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "c67b2e6e72d5408d82990d98c668083aaf1a15106c3b39299213b8546b091314",
+        "status": "COLLECTED"
+      }
     },
     "130867773": {
       "delivery": "OFFICIAL_LINK",
@@ -4300,7 +4696,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867773"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867773",
+      "verification": {
+        "bytes": 40129,
+        "format": "HWPX",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "27fa9ee8e501d6228d1196e7862b4d041e3e0638510e3a4a4a26b829b79b6747",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "27fa9ee8e501d6228d1196e7862b4d041e3e0638510e3a4a4a26b829b79b6747",
+        "status": "COLLECTED"
+      }
     },
     "130867785": {
       "delivery": "OFFICIAL_LINK",
@@ -4314,7 +4722,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867785"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867785",
+      "verification": {
+        "bytes": 113911,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "f4c3955627b76ca7047ffd12562640f987daf23b8103079f778487ccb24621be",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "f4c3955627b76ca7047ffd12562640f987daf23b8103079f778487ccb24621be",
+        "status": "COLLECTED"
+      }
     },
     "130867787": {
       "delivery": "OFFICIAL_LINK",
@@ -4328,7 +4748,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867787"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867787",
+      "verification": {
+        "bytes": 36755,
+        "format": "HWPX",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "d2772728ced0ed6715b7657d22d51f318abd629d794d52a24c7872533a8e778d",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "d2772728ced0ed6715b7657d22d51f318abd629d794d52a24c7872533a8e778d",
+        "status": "COLLECTED"
+      }
     },
     "130867799": {
       "delivery": "OFFICIAL_LINK",
@@ -4342,7 +4774,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867799"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867799",
+      "verification": {
+        "bytes": 117302,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "60038a756f82f4d13c98c064d55f090f0021f1d864f1288ef4913955274a16f7",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "60038a756f82f4d13c98c064d55f090f0021f1d864f1288ef4913955274a16f7",
+        "status": "COLLECTED"
+      }
     },
     "130867801": {
       "delivery": "OFFICIAL_LINK",
@@ -4356,7 +4800,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867801"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867801",
+      "verification": {
+        "bytes": 11786,
+        "format": "HWPX",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "4bf95b8250ec0fc0a0a6a4d84785faeb7d7c64d16472c6cb505d7932d02b7e7c",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "4bf95b8250ec0fc0a0a6a4d84785faeb7d7c64d16472c6cb505d7932d02b7e7c",
+        "status": "COLLECTED"
+      }
     },
     "130867805": {
       "delivery": "OFFICIAL_LINK",
@@ -4370,7 +4826,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867805"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867805",
+      "verification": {
+        "bytes": 52993,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "eb94dfce722fc70741388339e9a6250927e3ecece05017f13e2bcb992069a44f",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "eb94dfce722fc70741388339e9a6250927e3ecece05017f13e2bcb992069a44f",
+        "status": "COLLECTED"
+      }
     },
     "130867807": {
       "delivery": "OFFICIAL_LINK",
@@ -4384,7 +4852,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867807"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867807",
+      "verification": {
+        "bytes": 13683,
+        "format": "HWPX",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "9c5c0d2415f796684f293de861e47226ec9290d4e31988bbb774d0ad05b0ee1e",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "9c5c0d2415f796684f293de861e47226ec9290d4e31988bbb774d0ad05b0ee1e",
+        "status": "COLLECTED"
+      }
     },
     "130867813": {
       "delivery": "OFFICIAL_LINK",
@@ -4398,7 +4878,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867813"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867813",
+      "verification": {
+        "bytes": 51687,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "3255413797f7d303705cd9b0ac78d50a75e7b642fcb39ecbd6f29738e6ad3c55",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "3255413797f7d303705cd9b0ac78d50a75e7b642fcb39ecbd6f29738e6ad3c55",
+        "status": "COLLECTED"
+      }
     },
     "130867815": {
       "delivery": "OFFICIAL_LINK",
@@ -4412,7 +4904,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867815"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867815",
+      "verification": {
+        "bytes": 22033,
+        "format": "HWPX",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "47dfc56b58d16e6ff0363679a42ebaa090747e2823cdd26539d276c82210d1dd",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "47dfc56b58d16e6ff0363679a42ebaa090747e2823cdd26539d276c82210d1dd",
+        "status": "COLLECTED"
+      }
     },
     "130867821": {
       "delivery": "OFFICIAL_LINK",
@@ -4426,7 +4930,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867821"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867821",
+      "verification": {
+        "bytes": 97562,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "c534446d0cf0670b3d76f3d74f2ba5a224941600cec0556d063ee9bb1ffe47ea",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "c534446d0cf0670b3d76f3d74f2ba5a224941600cec0556d063ee9bb1ffe47ea",
+        "status": "COLLECTED"
+      }
     },
     "130867823": {
       "delivery": "OFFICIAL_LINK",
@@ -4440,7 +4956,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867823"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867823",
+      "verification": {
+        "bytes": 14266,
+        "format": "HWPX",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "a02c61b85223181209ea10e9681f63c5b716902259ce335259f6b0ddb6a86bde",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "a02c61b85223181209ea10e9681f63c5b716902259ce335259f6b0ddb6a86bde",
+        "status": "COLLECTED"
+      }
     },
     "130867829": {
       "delivery": "OFFICIAL_LINK",
@@ -4454,7 +4982,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867829"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867829",
+      "verification": {
+        "bytes": 76918,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "d35f67210626fddf5130b97b7f889601168c986c3fc3b4482c7f7457c1324145",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "d35f67210626fddf5130b97b7f889601168c986c3fc3b4482c7f7457c1324145",
+        "status": "COLLECTED"
+      }
     },
     "130867833": {
       "delivery": "OFFICIAL_LINK",
@@ -4468,7 +5008,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867833"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867833",
+      "verification": {
+        "bytes": 16974,
+        "format": "HWPX",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "c3d28d2a88446f68110a6b6987662f099537b6f42d46b7793d277c4749bedf40",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "c3d28d2a88446f68110a6b6987662f099537b6f42d46b7793d277c4749bedf40",
+        "status": "COLLECTED"
+      }
     },
     "130867841": {
       "delivery": "OFFICIAL_LINK",
@@ -4482,7 +5034,19 @@
           "source_version": "2100000225688"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867841"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=130867841",
+      "verification": {
+        "bytes": 64175,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "569b0fa6c9eba6d143bfc47615682be3aef5cd16f9e564b38ca8e0efdab012b4",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "569b0fa6c9eba6d143bfc47615682be3aef5cd16f9e564b38ca8e0efdab012b4",
+        "status": "COLLECTED"
+      }
     },
     "131449965": {
       "delivery": "OFFICIAL_LINK",
@@ -4496,7 +5060,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131449965"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131449965",
+      "verification": {
+        "bytes": 62464,
+        "format": "HWP",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "87c5f8441e7b102f0891eb019b72578e8c80c397206943397a9fd6b6175cfc32",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "87c5f8441e7b102f0891eb019b72578e8c80c397206943397a9fd6b6175cfc32",
+        "status": "COLLECTED"
+      }
     },
     "131449967": {
       "delivery": "OFFICIAL_LINK",
@@ -4510,7 +5086,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131449967"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131449967",
+      "verification": {
+        "bytes": 115792,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "a04b20ae2ea0e405332f16f0cced608b213a1dbe913b86e036c8ab2aa04bbd3c",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "a04b20ae2ea0e405332f16f0cced608b213a1dbe913b86e036c8ab2aa04bbd3c",
+        "status": "COLLECTED"
+      }
     },
     "131449969": {
       "alternative_pdf": {
@@ -4560,7 +5148,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131449973"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131449973",
+      "verification": {
+        "bytes": 51200,
+        "format": "HWP",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "321fd6ec823512b09cdeb8c4b16d8894b285c1568731e61746874e790bace2a2",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "321fd6ec823512b09cdeb8c4b16d8894b285c1568731e61746874e790bace2a2",
+        "status": "COLLECTED"
+      }
     },
     "131449975": {
       "delivery": "OFFICIAL_LINK",
@@ -4574,7 +5174,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131449975"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131449975",
+      "verification": {
+        "bytes": 131840,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "dfaff4b1e521ad1efe47c63c4f4ecfb9ae1afaf6524fc99ce5ad633fdac96373",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "dfaff4b1e521ad1efe47c63c4f4ecfb9ae1afaf6524fc99ce5ad633fdac96373",
+        "status": "COLLECTED"
+      }
     },
     "131449977": {
       "alternative_pdf": {
@@ -4624,7 +5236,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131449981"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131449981",
+      "verification": {
+        "bytes": 43520,
+        "format": "HWP",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "c5372186c3340eef0c70efb71216ad199375dfdafb0e688addb6e0006c743692",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "c5372186c3340eef0c70efb71216ad199375dfdafb0e688addb6e0006c743692",
+        "status": "COLLECTED"
+      }
     },
     "131449983": {
       "delivery": "OFFICIAL_LINK",
@@ -4638,7 +5262,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131449983"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131449983",
+      "verification": {
+        "bytes": 86544,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "bb9f6001d2482100c8c316d2e43302a07341607f2210250b4aee50ce4bc4fa07",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "bb9f6001d2482100c8c316d2e43302a07341607f2210250b4aee50ce4bc4fa07",
+        "status": "COLLECTED"
+      }
     },
     "131449985": {
       "alternative_pdf": {
@@ -4670,7 +5306,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131449987"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131449987",
+      "verification": {
+        "bytes": 64512,
+        "format": "HWP",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "594ed26ac37966dba64287dc82ab453a2a5c0d76797daeab2dcb91a8a24c7d69",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "594ed26ac37966dba64287dc82ab453a2a5c0d76797daeab2dcb91a8a24c7d69",
+        "status": "COLLECTED"
+      }
     },
     "131449989": {
       "delivery": "OFFICIAL_LINK",
@@ -4684,7 +5332,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131449989"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131449989",
+      "verification": {
+        "bytes": 127308,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "4557c34e489934ab954f126e83079f734fe655ecdd21011483448da9dec0f2f3",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "4557c34e489934ab954f126e83079f734fe655ecdd21011483448da9dec0f2f3",
+        "status": "COLLECTED"
+      }
     },
     "131449991": {
       "alternative_pdf": {
@@ -4734,7 +5394,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131449995"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131449995",
+      "verification": {
+        "bytes": 109056,
+        "format": "HWP",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "ed0ec256811d9b113329bf385942e3313f7133eea1ff9ae8d894cd100ab5eec0",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "ed0ec256811d9b113329bf385942e3313f7133eea1ff9ae8d894cd100ab5eec0",
+        "status": "COLLECTED"
+      }
     },
     "131449997": {
       "delivery": "OFFICIAL_LINK",
@@ -4748,7 +5420,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131449997"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131449997",
+      "verification": {
+        "bytes": 127657,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "7ce58f0bee233822a8a50c38802af3a6e98a057b24c1b9b3be4c9ce79f5387b1",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "7ce58f0bee233822a8a50c38802af3a6e98a057b24c1b9b3be4c9ce79f5387b1",
+        "status": "COLLECTED"
+      }
     },
     "131449999": {
       "alternative_pdf": {
@@ -4780,7 +5464,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450001"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450001",
+      "verification": {
+        "bytes": 43008,
+        "format": "HWP",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "d99f1a743ed6ff4ec0be4f7b1c21b90e19945fdb6f666080336b65c72a358a30",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "d99f1a743ed6ff4ec0be4f7b1c21b90e19945fdb6f666080336b65c72a358a30",
+        "status": "COLLECTED"
+      }
     },
     "131450003": {
       "delivery": "OFFICIAL_LINK",
@@ -4794,7 +5490,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450003"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450003",
+      "verification": {
+        "bytes": 71568,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "3fefb0a800560c087eac18e95339721209793a9a20e292d5118c051d68737827",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "3fefb0a800560c087eac18e95339721209793a9a20e292d5118c051d68737827",
+        "status": "COLLECTED"
+      }
     },
     "131450005": {
       "alternative_pdf": {
@@ -4826,7 +5534,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450007"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450007",
+      "verification": {
+        "bytes": 80384,
+        "format": "HWP",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "f659dd8fb200b8686b4c7c6daf4f86819117b33717405c1175e3cde1842088fe",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "f659dd8fb200b8686b4c7c6daf4f86819117b33717405c1175e3cde1842088fe",
+        "status": "COLLECTED"
+      }
     },
     "131450009": {
       "delivery": "OFFICIAL_LINK",
@@ -4840,7 +5560,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450009"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450009",
+      "verification": {
+        "bytes": 76089,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "b245b3a106079847a66be06cab3aa9c61f22b2d79dadbdefa95a5d65ace24e44",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "b245b3a106079847a66be06cab3aa9c61f22b2d79dadbdefa95a5d65ace24e44",
+        "status": "COLLECTED"
+      }
     },
     "131450011": {
       "alternative_pdf": {
@@ -4890,7 +5622,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450015"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450015",
+      "verification": {
+        "bytes": 69120,
+        "format": "HWP",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "4492ea16d70618c40f9b668d84669323e3ca07a956c644efb90fd025496c7e3f",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "4492ea16d70618c40f9b668d84669323e3ca07a956c644efb90fd025496c7e3f",
+        "status": "COLLECTED"
+      }
     },
     "131450017": {
       "delivery": "OFFICIAL_LINK",
@@ -4904,7 +5648,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450017"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450017",
+      "verification": {
+        "bytes": 46520,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "638b3f157c18cf18d1398ebc7d3b7fedfac81f2004e8390971f33c123a6bd28b",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "638b3f157c18cf18d1398ebc7d3b7fedfac81f2004e8390971f33c123a6bd28b",
+        "status": "COLLECTED"
+      }
     },
     "131450019": {
       "alternative_pdf": {
@@ -4954,7 +5710,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450023"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450023",
+      "verification": {
+        "bytes": 101888,
+        "format": "HWP",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "9e11c93033f98d0fa25125461ca92f306bbad6f947f24e7437a10a461fef0ed8",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "9e11c93033f98d0fa25125461ca92f306bbad6f947f24e7437a10a461fef0ed8",
+        "status": "COLLECTED"
+      }
     },
     "131450025": {
       "delivery": "OFFICIAL_LINK",
@@ -4968,7 +5736,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450025"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450025",
+      "verification": {
+        "bytes": 55953,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "7cc794656b7fe3151cf7514e557f7b6252848d43b2226b82490e4dbd9f144381",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "7cc794656b7fe3151cf7514e557f7b6252848d43b2226b82490e4dbd9f144381",
+        "status": "COLLECTED"
+      }
     },
     "131450027": {
       "alternative_pdf": {
@@ -5000,7 +5780,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450029"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450029",
+      "verification": {
+        "bytes": 74240,
+        "format": "HWP",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "f031ec8a3683c87dc26a252a07453c6033b4ac85cfef59cc9864913f70b87f20",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "f031ec8a3683c87dc26a252a07453c6033b4ac85cfef59cc9864913f70b87f20",
+        "status": "COLLECTED"
+      }
     },
     "131450031": {
       "delivery": "OFFICIAL_LINK",
@@ -5014,7 +5806,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450031"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450031",
+      "verification": {
+        "bytes": 56017,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "d81a6c1626212d1ce6dd9d7a093c99e6095b25e1798f71745f8cbf10ae45e963",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "d81a6c1626212d1ce6dd9d7a093c99e6095b25e1798f71745f8cbf10ae45e963",
+        "status": "COLLECTED"
+      }
     },
     "131450033": {
       "alternative_pdf": {
@@ -5064,7 +5868,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450037"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450037",
+      "verification": {
+        "bytes": 142848,
+        "format": "HWP",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "fdd20d6ddc7ee2b7196c65bbad12f72bd91b0e17588386c7730f456bd76a1d3d",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "fdd20d6ddc7ee2b7196c65bbad12f72bd91b0e17588386c7730f456bd76a1d3d",
+        "status": "COLLECTED"
+      }
     },
     "131450039": {
       "delivery": "OFFICIAL_LINK",
@@ -5078,7 +5894,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450039"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450039",
+      "verification": {
+        "bytes": 58720,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "e0fbc7b9b9c9b5be068247205094193336dd619b6225ab4f2494d9b766c007bc",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "e0fbc7b9b9c9b5be068247205094193336dd619b6225ab4f2494d9b766c007bc",
+        "status": "COLLECTED"
+      }
     },
     "131450041": {
       "alternative_pdf": {
@@ -5128,7 +5956,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450045"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450045",
+      "verification": {
+        "bytes": 37376,
+        "format": "HWP",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "253dfa24d245b5682d45cb25cf59395d50f899f9339fd750761baea0e8ca4038",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "253dfa24d245b5682d45cb25cf59395d50f899f9339fd750761baea0e8ca4038",
+        "status": "COLLECTED"
+      }
     },
     "131450047": {
       "delivery": "OFFICIAL_LINK",
@@ -5142,7 +5982,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450047"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450047",
+      "verification": {
+        "bytes": 35349,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "93e193991cb469bc535af9054577084c4ea3f02ce6bcdc96819cd7d1d5711aba",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "93e193991cb469bc535af9054577084c4ea3f02ce6bcdc96819cd7d1d5711aba",
+        "status": "COLLECTED"
+      }
     },
     "131450049": {
       "alternative_pdf": {
@@ -5192,7 +6044,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450053"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450053",
+      "verification": {
+        "bytes": 107008,
+        "format": "HWP",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "45b05a8ae0750309041abd076dfe47934b3847f504f3bd2d0ecb61817fa2e84d",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "45b05a8ae0750309041abd076dfe47934b3847f504f3bd2d0ecb61817fa2e84d",
+        "status": "COLLECTED"
+      }
     },
     "131450055": {
       "delivery": "OFFICIAL_LINK",
@@ -5206,7 +6070,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450055"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450055",
+      "verification": {
+        "bytes": 64795,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "a4bcafb4371b5d47fcea622f423c5f7a23cbef290c24450c4f90d6aa871d6ffd",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "a4bcafb4371b5d47fcea622f423c5f7a23cbef290c24450c4f90d6aa871d6ffd",
+        "status": "COLLECTED"
+      }
     },
     "131450057": {
       "alternative_pdf": {
@@ -5238,7 +6114,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450059"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450059",
+      "verification": {
+        "bytes": 31744,
+        "format": "HWP",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "fbdbb4e14288181aeed3448ce118191ce8fa869ba938b5f415759ae2cad0305f",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "fbdbb4e14288181aeed3448ce118191ce8fa869ba938b5f415759ae2cad0305f",
+        "status": "COLLECTED"
+      }
     },
     "131450061": {
       "delivery": "OFFICIAL_LINK",
@@ -5252,7 +6140,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450061"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450061",
+      "verification": {
+        "bytes": 47314,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "e1ed7f3a975001134fe6886bd3f8c306c6341911b03c6370110f5e79f28c106e",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "e1ed7f3a975001134fe6886bd3f8c306c6341911b03c6370110f5e79f28c106e",
+        "status": "COLLECTED"
+      }
     },
     "131450063": {
       "alternative_pdf": {
@@ -5284,7 +6184,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450065"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450065",
+      "verification": {
+        "bytes": 95744,
+        "format": "HWP",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "89f7ab3e297d90b566f9db7aa1ac5b6feb95183e1d6efb621670d9947e70fa3a",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "89f7ab3e297d90b566f9db7aa1ac5b6feb95183e1d6efb621670d9947e70fa3a",
+        "status": "COLLECTED"
+      }
     },
     "131450067": {
       "delivery": "OFFICIAL_LINK",
@@ -5298,7 +6210,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450067"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450067",
+      "verification": {
+        "bytes": 72058,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "b01b83de84e9740e4d844d9237e12d5dbd393543bf238f3f2088ac09c4a7a874",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "b01b83de84e9740e4d844d9237e12d5dbd393543bf238f3f2088ac09c4a7a874",
+        "status": "COLLECTED"
+      }
     },
     "131450069": {
       "alternative_pdf": {
@@ -5348,7 +6272,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450073"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450073",
+      "verification": {
+        "bytes": 109056,
+        "format": "HWP",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "39367c7f9a28b64a47cc8fed7f2e1b50c34336f9169cd3dc33142ae1942d9cbc",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "39367c7f9a28b64a47cc8fed7f2e1b50c34336f9169cd3dc33142ae1942d9cbc",
+        "status": "COLLECTED"
+      }
     },
     "131450075": {
       "delivery": "OFFICIAL_LINK",
@@ -5362,7 +6298,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450075"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450075",
+      "verification": {
+        "bytes": 73943,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "0f0d7b3488ca03b7d3ae96875f06125d958e3869bc26876991023cb4561562cc",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "0f0d7b3488ca03b7d3ae96875f06125d958e3869bc26876991023cb4561562cc",
+        "status": "COLLECTED"
+      }
     },
     "131450077": {
       "alternative_pdf": {
@@ -5412,7 +6360,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450081"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450081",
+      "verification": {
+        "bytes": 72192,
+        "format": "HWP",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "6c3e7b3216e2aab92a2b74b96829378758f7cd1c38133a0dbc84208d2dba22f9",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "6c3e7b3216e2aab92a2b74b96829378758f7cd1c38133a0dbc84208d2dba22f9",
+        "status": "COLLECTED"
+      }
     },
     "131450083": {
       "delivery": "OFFICIAL_LINK",
@@ -5426,7 +6386,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450083"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450083",
+      "verification": {
+        "bytes": 48996,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "06a1a79ba6f3104b80339f8b99e4076405e8b0869a49bc0653809f45d92b9569",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "06a1a79ba6f3104b80339f8b99e4076405e8b0869a49bc0653809f45d92b9569",
+        "status": "COLLECTED"
+      }
     },
     "131450085": {
       "alternative_pdf": {
@@ -5458,7 +6430,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450087"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450087",
+      "verification": {
+        "bytes": 96768,
+        "format": "HWP",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "8fc2134c7255ecd023b6f9cdee5056a04ee5b472f19e0945584537cde8d488fb",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "8fc2134c7255ecd023b6f9cdee5056a04ee5b472f19e0945584537cde8d488fb",
+        "status": "COLLECTED"
+      }
     },
     "131450089": {
       "delivery": "OFFICIAL_LINK",
@@ -5472,7 +6456,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450089"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450089",
+      "verification": {
+        "bytes": 61823,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "508a93a67703a0ad454fe845353ecc282590d1e5b8256839bbb105f389b5277c",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "508a93a67703a0ad454fe845353ecc282590d1e5b8256839bbb105f389b5277c",
+        "status": "COLLECTED"
+      }
     },
     "131450091": {
       "alternative_pdf": {
@@ -5504,7 +6500,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450093"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450093",
+      "verification": {
+        "bytes": 78336,
+        "format": "HWP",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "32c7fa2cdbecbc2fffc30edfcf6adf3667010d70d58ffdd8c7b57d365834ab12",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "32c7fa2cdbecbc2fffc30edfcf6adf3667010d70d58ffdd8c7b57d365834ab12",
+        "status": "COLLECTED"
+      }
     },
     "131450095": {
       "delivery": "OFFICIAL_LINK",
@@ -5518,7 +6526,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450095"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450095",
+      "verification": {
+        "bytes": 41587,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "38f8298bb0286ff4c697687630c042a8d8125a3cbc9dee9195d41ddf9f84a84d",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "38f8298bb0286ff4c697687630c042a8d8125a3cbc9dee9195d41ddf9f84a84d",
+        "status": "COLLECTED"
+      }
     },
     "131450097": {
       "alternative_pdf": {
@@ -5568,7 +6588,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450103"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450103",
+      "verification": {
+        "bytes": 72192,
+        "format": "HWP",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "85ef26afb8b2fb7830c0265277a47ebe1a4346787730d768b6782cff8665fe3c",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "85ef26afb8b2fb7830c0265277a47ebe1a4346787730d768b6782cff8665fe3c",
+        "status": "COLLECTED"
+      }
     },
     "131450107": {
       "delivery": "OFFICIAL_LINK",
@@ -5582,7 +6614,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450107"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450107",
+      "verification": {
+        "bytes": 45009,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "c3b2456765655a758c16b74cfd94c96bf1df5169b5302cccf8b8802433d96bb2",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "c3b2456765655a758c16b74cfd94c96bf1df5169b5302cccf8b8802433d96bb2",
+        "status": "COLLECTED"
+      }
     },
     "131450113": {
       "alternative_pdf": {
@@ -5614,7 +6658,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450121"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450121",
+      "verification": {
+        "bytes": 93696,
+        "format": "HWP",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "3efa07776285ec0232b480af387e155662b24d46ff4b53c161bcd1d5eb706ef6",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "3efa07776285ec0232b480af387e155662b24d46ff4b53c161bcd1d5eb706ef6",
+        "status": "COLLECTED"
+      }
     },
     "131450123": {
       "delivery": "OFFICIAL_LINK",
@@ -5628,7 +6684,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450123"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450123",
+      "verification": {
+        "bytes": 80983,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "d9df6561987d19442c0c4a5f299bb67bb04816ace55da5277c7c27acec198b96",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "d9df6561987d19442c0c4a5f299bb67bb04816ace55da5277c7c27acec198b96",
+        "status": "COLLECTED"
+      }
     },
     "131450125": {
       "alternative_pdf": {
@@ -5678,7 +6746,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450129"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450129",
+      "verification": {
+        "bytes": 99840,
+        "format": "HWP",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "b71c6c6950dc4abb60739a765be6531f4a6f5445551bdf3bcbbb372b1b4f5230",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "b71c6c6950dc4abb60739a765be6531f4a6f5445551bdf3bcbbb372b1b4f5230",
+        "status": "COLLECTED"
+      }
     },
     "131450131": {
       "delivery": "OFFICIAL_LINK",
@@ -5692,7 +6772,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450131"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450131",
+      "verification": {
+        "bytes": 68313,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "116196365234a772fe05f0764745680c7c819db230c89bfb86cf0d4a9fe3ac26",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "116196365234a772fe05f0764745680c7c819db230c89bfb86cf0d4a9fe3ac26",
+        "status": "COLLECTED"
+      }
     },
     "131450133": {
       "alternative_pdf": {
@@ -5742,7 +6834,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450137"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450137",
+      "verification": {
+        "bytes": 46080,
+        "format": "HWP",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "0d5e64feb1550ffd1a4614e05d65232f7fc74402a6d28959ef578ffd67cf0378",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "0d5e64feb1550ffd1a4614e05d65232f7fc74402a6d28959ef578ffd67cf0378",
+        "status": "COLLECTED"
+      }
     },
     "131450139": {
       "delivery": "OFFICIAL_LINK",
@@ -5756,7 +6860,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450139"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450139",
+      "verification": {
+        "bytes": 60333,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "585103dd0d10dc54b1e4434aa3b1d0c286d8c1e5deb2840e32dbbcfbd9e9bd40",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "585103dd0d10dc54b1e4434aa3b1d0c286d8c1e5deb2840e32dbbcfbd9e9bd40",
+        "status": "COLLECTED"
+      }
     },
     "131450141": {
       "alternative_pdf": {
@@ -5788,7 +6904,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450143"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450143",
+      "verification": {
+        "bytes": 87552,
+        "format": "HWP",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "9ddb4ee2c64aa778c79e2a37d3a15fe3535ecb8d8bc16fb7ef1652ad395de6ef",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "9ddb4ee2c64aa778c79e2a37d3a15fe3535ecb8d8bc16fb7ef1652ad395de6ef",
+        "status": "COLLECTED"
+      }
     },
     "131450145": {
       "delivery": "OFFICIAL_LINK",
@@ -5802,7 +6930,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450145"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450145",
+      "verification": {
+        "bytes": 54429,
+        "format": "PDF",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "b357999d92e487098e31e173d7d44dcc44138c4b2610b412be9c96defff90bc2",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "b357999d92e487098e31e173d7d44dcc44138c4b2610b412be9c96defff90bc2",
+        "status": "COLLECTED"
+      }
     },
     "131450147": {
       "alternative_pdf": {
@@ -5834,7 +6974,19 @@
           "source_version": "0144702023070600612"
         }
       ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450149"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=131450149",
+      "verification": {
+        "bytes": 29184,
+        "format": "HWP",
+        "last_verified_at": "2026-12-11T18:35:06.187000+00:00",
+        "last_verified_sha256": "5dba4759a4e5ee096fec899d58cb24b99c2bb0bd857cdcd0753104a1991762c3",
+        "next_check_at": "2026-12-18T18:35:06.187000+00:00",
+        "observation_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+        "observed_at": "2026-12-11T18:35:06.187000+00:00",
+        "rules_version": "law-v22.1",
+        "sha256": "5dba4759a4e5ee096fec899d58cb24b99c2bb0bd857cdcd0753104a1991762c3",
+        "status": "COLLECTED"
+      }
     },
     "131450151": {
       "delivery": "OFFICIAL_LINK",
@@ -176283,6 +177435,6 @@
       "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=84570097"
     }
   },
-  "source_batch_sha256": "de499f7087f112302df86b5742741967706e83f4c2c7b56d631aaa87089f7899",
+  "source_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
   "source_snapshot_id": "c4f85db2b572fb3b8097dfc4a6a8ec11808a6a2b0ce34027cc95cdd5d0236087"
 }

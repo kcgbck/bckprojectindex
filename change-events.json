@@ -1,10 +1,10 @@
 {
   "comparisons": [
     {
-      "after_captured_at": "2026-12-11T18:23:22.296000+00:00",
-      "after_sha256": "de499f7087f112302df86b5742741967706e83f4c2c7b56d631aaa87089f7899",
-      "before_captured_at": "2026-12-11T14:47:35.098000+00:00",
-      "before_sha256": "03e0f21f1d8a31cea79bf7a0a942e0ce43267d0a90bea8bb26e1f16dbcb1bce2",
+      "after_captured_at": "2026-12-11T18:35:06.187000+00:00",
+      "after_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
+      "before_captured_at": "2026-12-11T18:23:22.296000+00:00",
+      "before_sha256": "de499f7087f112302df86b5742741967706e83f4c2c7b56d631aaa87089f7899",
       "events": [],
       "purpose": "LIVE_PUBLICATION",
       "sources_compared": 178,

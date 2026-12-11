@@ -5,9 +5,9 @@
       "observations": 96,
       "scope": "PERIODIC_OBSERVATIONS"
     },
-    "current_batch_sha256": "de499f7087f112302df86b5742741967706e83f4c2c7b56d631aaa87089f7899",
+    "current_batch_sha256": "e81c2deb46e007c2de6a09af17758c4f19c0beda24dc857306ec3bdc913be60c",
     "laws_checked": 178,
-    "previous_batch_sha256": "03e0f21f1d8a31cea79bf7a0a942e0ce43267d0a90bea8bb26e1f16dbcb1bce2",
+    "previous_batch_sha256": "de499f7087f112302df86b5742741967706e83f4c2c7b56d631aaa87089f7899",
     "requires_revalidation": false,
     "revalidate_attachment_ids": [],
     "schema_version": 1,
@@ -17,8 +17,8 @@
     "annexes_revalidated": 0,
     "checked": 96,
     "periodic_checked": 96,
-    "periodic_deferred": 10517,
-    "received_bytes": 3521741,
+    "periodic_deferred": 10421,
+    "received_bytes": 7477887,
     "removed": [],
     "results": {
       "COLLECTED": 96
