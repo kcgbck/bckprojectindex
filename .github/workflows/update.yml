@@ -26,7 +26,7 @@ jobs:
       GH_REPO: ${{ github.repository }}
       SCHEDULER_RUN_ID: ${{ github.run_id }}
       SCHEDULER_EVENT: ${{ github.event_name }}
-      V2_CODE: 0964e89504a313794c8f27d34e92a07a6cfef780
+      V2_CODE: 6d5fc139fd6b66242d2a4090f95d1c7c67784fe9
     steps:
       - name: Dispatch and verify the V2 publication
         run: |
