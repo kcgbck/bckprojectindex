@@ -1,0 +1,335 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:007079",
+  "source_version": "0070792026120300658",
+  "effective_date": "2026-12-03",
+  "kind": "별표",
+  "annex_key": "000500E",
+  "name": "신호등의 신호순서(제7조제2항 관련)",
+  "law": "도로교통법 시행규칙",
+  "pointer": "/법령/별표/별표단위/4",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172313513",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "f3af6e8566e86c968c01fe85c821ef57e9ecfde70cdba66739c5dba27f086870",
+      "size": 78590
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172313511",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "6aafecd73c397e694c73493ce5001a52e43a3889e4f719f73a0e9ebea0d2797a",
+      "size": 53248
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172313515",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172313513",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "f3af6e8566e86c968c01fe85c821ef57e9ecfde70cdba66739c5dba27f086870",
+    "size": 78590
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR_WITH_NOTES",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/20273451f5a085b6ff1f/table.json",
+    "html": "tables/20273451f5a085b6ff1f/table.html",
+    "cards": "tables/20273451f5a085b6ff1f/cards.html"
+  },
+  "table": {
+    "rows": 7,
+    "cols": 2,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "신호등",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            118.79,
+            283.288,
+            156.189
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "신호 순서",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            283.288,
+            118.79,
+            534.073,
+            156.189
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "적색ㆍ황색ㆍ녹색화살표ㆍ녹색의 사색 등화로 표시되는 신호등",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            156.189,
+            283.288,
+            217.802
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "녹색등화ㆍ황색등화ㆍ적색 및 녹색화살표등 화ㆍ적색 및 황색등화ㆍ적색등화의 순서로  한다.",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            283.288,
+            156.189,
+            534.073,
+            217.802
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "적색ㆍ황색ㆍ녹색(녹색화살표)의 삼색등 화로 표시되는 신호등",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            217.802,
+            283.288,
+            264.311
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "녹색(적색 및 녹색화살표)등화ㆍ황색등화ㆍ 적색등화의 순서로 한다.",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            283.288,
+            217.802,
+            534.073,
+            264.311
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "적색화살표ㆍ황색화살표ㆍ녹색화살표의  삼색등화로 표시되는 신호등",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            264.311,
+            283.288,
+            306.744
+          ],
+          "office_row": 5,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "녹색화살표등화ㆍ황색화살표등화ㆍ적색화살 표등화의 순서로 한다.",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            283.288,
+            264.311,
+            534.073,
+            306.744
+          ],
+          "office_row": 5,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "적색 및 녹색의 이색등화로 표시되는  신호등",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            306.744,
+            283.288,
+            356.13
+          ],
+          "office_row": 6,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "녹색등화ㆍ녹색등화의 점멸ㆍ적색등화의 순 서로 한다.",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            283.288,
+            306.744,
+            534.073,
+            356.13
+          ],
+          "office_row": 6,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 5,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "황색 T 자형 ㆍ 백색가로막대형 ㆍ 백색점형 ㆍ 백색세로막대형의 등화로 표시되는  신호등",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            356.13,
+            283.288,
+            456.101
+          ],
+          "office_row": 7,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "백색세로막대형등화 ㆍ 백색점형등화 ㆍ 백색가 로막대형등화 ㆍ 백색가로막대형등화 및 황색 T 자형등화 ㆍ 백색가로막대형등화 및 황색 T 자형등화의 점멸의 순서로 한다.",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            283.288,
+            356.13,
+            534.073,
+            456.101
+          ],
+          "office_row": 7,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 6,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "황색 T 자형 ㆍ 백색가로막대형 ㆍ 백색점형 ㆍ 백색세로막대형 ㆍ 백색사선막대형의 등 화로 표시되는 신호등",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            456.101,
+            283.288,
+            558.229
+          ],
+          "office_row": 8,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "백색세로막대형등화 또는 백색사선막대형등 화 ㆍ 백색점형등화 ㆍ 백색가로막대형등화 ㆍ 백 색가로막대형등화 및 황색 T 자형등화 ㆍ 백색 가로막대형등화 및 황색 T 자형등화의 점멸의  순서로 한다.",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            283.288,
+            456.101,
+            534.073,
+            558.229
+          ],
+          "office_row": 8,
+          "office_col": 1
+        }
+      }
+    ],
+    "context": "■ 도로교통법 시행규칙 [별표 5] <개정 2022. 1. 21.>\n신호등의 신호순서(제7조제2항 관련)",
+    "footnotes": [
+      {
+        "text_raw": "비고\n교차로와 교통 여건을 고려하여 특별히 필요하다고 인정되는 장소에서는 신호의 순\n서를 달리하거나 녹색화살표 및 녹색등화를 동시에 표시하거나, 적색 및 녹색화살표\n등화를 동시에 표시하지 않을 수 있다.",
+        "source_location": {
+          "page": 1,
+          "after_y": 558.229
+        },
+        "scope": "table"
+      }
+    ],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 2,
+    "inline_cells_checked": 14
+  }
+}

@@ -1,10 +1,10 @@
 {
-  "total": 2374,
-  "batch_sha256": "1b21cd8ee0feb814804be698aaac60348f433112a6642ac67a16cde508d8806b",
+  "total": 2777,
+  "batch_sha256": "03e0f21f1d8a31cea79bf7a0a942e0ce43267d0a90bea8bb26e1f16dbcb1bce2",
   "status": {
-    "PASS": 81,
-    "REVIEW": 2266,
-    "FAIL": 27
+    "PASS": 94,
+    "REVIEW": 2655,
+    "FAIL": 28
   },
   "kind": {
     "별도": {
@@ -18,17 +18,17 @@
       "REVIEW": 6
     },
     "별표": {
-      "PASS": 75,
-      "REVIEW": 550,
-      "FAIL": 10
+      "PASS": 87,
+      "REVIEW": 643,
+      "FAIL": 11
     },
     "부록": {
       "REVIEW": 3
     },
     "서식": {
-      "REVIEW": 1650,
-      "FAIL": 16,
-      "PASS": 6
+      "REVIEW": 1946,
+      "PASS": 7,
+      "FAIL": 16
     }
   },
   "type": {
@@ -36,93 +36,95 @@
       "REVIEW": 4
     },
     "GRAPHIC": {
-      "REVIEW": 968
+      "REVIEW": 1093
     },
     "IRREGULAR": {
-      "REVIEW": 124
+      "REVIEW": 137
     },
     "MERGED": {
-      "PASS": 13,
-      "REVIEW": 45,
+      "PASS": 16,
+      "REVIEW": 63,
       "FAIL": 18
     },
     "MULTILEVEL_HEADER": {
-      "REVIEW": 45
+      "REVIEW": 59
     },
     "MULTIPAGE": {
-      "REVIEW": 389,
-      "FAIL": 9
+      "REVIEW": 483,
+      "FAIL": 10
     },
     "MULTIPLE_TABLES": {
-      "REVIEW": 456
+      "REVIEW": 535
     },
     "NO_GRID": {
-      "REVIEW": 190
+      "REVIEW": 220
     },
     "OFFICE_ONLY": {
       "REVIEW": 22
     },
     "OFFICE_UNREADABLE": {
-      "REVIEW": 5
+      "REVIEW": 9
     },
     "REGULAR": {
-      "PASS": 52,
-      "REVIEW": 18
+      "PASS": 61,
+      "REVIEW": 30
     },
     "REGULAR_WITH_NOTES": {
-      "PASS": 16
+      "PASS": 17
     }
   },
   "reasons": {
-    "GRAPHIC_RELATION_UNPROVEN": 968,
-    "PAGE_CONTINUITY_UNPROVEN": 362,
+    "GRAPHIC_RELATION_UNPROVEN": 1093,
+    "PAGE_CONTINUITY_UNPROVEN": 448,
     "DELETED_APPENDIX": 4,
     "NO_VERIFIED_PDF": 22,
     "NOTE_REFERENCE_UNPROVEN": 3,
-    "TABLE_COUNT_UNPROVEN": 539,
-    "COLUMN_HEADERS_UNPROVEN": 45,
-    "NO_TABULAR_GRID": 190,
-    "PAGE_GRID_INCOMPLETE": 20,
-    "PDF_GRID_INCOMPLETE": 41,
-    "CELL_SPAN_MISMATCH": 9,
-    "PAGE_COLUMN_COUNT_CHANGED": 5,
-    "GRID_ALIGNMENT_UNPROVEN": 60,
-    "OUTSIDE_CONTEXT_UNPROVEN": 2,
+    "TABLE_COUNT_UNPROVEN": 623,
+    "COLUMN_HEADERS_UNPROVEN": 59,
+    "NO_TABULAR_GRID": 220,
+    "PAGE_GRID_INCOMPLETE": 26,
+    "PDF_GRID_INCOMPLETE": 49,
+    "CELL_SPAN_MISMATCH": 10,
+    "PAGE_COLUMN_COUNT_CHANGED": 6,
+    "OUTSIDE_CONTEXT_UNPROVEN": 3,
+    "OFFICE_PARSER_FAILURE": 9,
+    "GRID_ALIGNMENT_UNPROVEN": 90,
     "NUMBER_MISMATCH": 3,
-    "OFFICE_PARSER_FAILURE": 5,
     "CELL_TEXT_MISMATCH": 15
   },
   "traits": {
-    "MULTIPAGE": 695,
-    "VECTOR_GRAPHIC": 868,
-    "GRAPHIC": 142
+    "MULTIPAGE": 835,
+    "VECTOR_GRAPHIC": 970,
+    "GRAPHIC": 175
   },
   "annex_only_reasons": {
-    "GRAPHIC_RELATION_UNPROVEN": 89,
-    "PAGE_CONTINUITY_UNPROVEN": 225,
+    "GRAPHIC_RELATION_UNPROVEN": 118,
+    "PAGE_CONTINUITY_UNPROVEN": 263,
     "DELETED_APPENDIX": 4,
     "NO_VERIFIED_PDF": 3,
     "NOTE_REFERENCE_UNPROVEN": 1,
-    "TABLE_COUNT_UNPROVEN": 114,
-    "COLUMN_HEADERS_UNPROVEN": 26,
-    "NO_TABULAR_GRID": 48,
-    "PAGE_GRID_INCOMPLETE": 20,
+    "TABLE_COUNT_UNPROVEN": 121,
+    "COLUMN_HEADERS_UNPROVEN": 31,
+    "NO_TABULAR_GRID": 52,
+    "PAGE_GRID_INCOMPLETE": 26,
     "PDF_GRID_INCOMPLETE": 4,
-    "CELL_SPAN_MISMATCH": 8,
-    "PAGE_COLUMN_COUNT_CHANGED": 5,
-    "GRID_ALIGNMENT_UNPROVEN": 9,
-    "OUTSIDE_CONTEXT_UNPROVEN": 2,
+    "CELL_SPAN_MISMATCH": 9,
+    "PAGE_COLUMN_COUNT_CHANGED": 6,
+    "OUTSIDE_CONTEXT_UNPROVEN": 3,
+    "OFFICE_PARSER_FAILURE": 1,
+    "GRID_ALIGNMENT_UNPROVEN": 10,
     "NUMBER_MISMATCH": 2
   },
   "fallback": {
-    "pdf": 2271,
+    "pdf": 2661,
     "office": 22
   },
   "files": {
     "REFERENCE_ONLY": 3904,
-    "COLLECTED": 4726
+    "COLLECTED": 5532,
+    "PDF_ALTERNATIVE": 780
   },
-  "received_bytes": 2459683,
-  "unique_cached_bytes": 1182478,
+  "received_bytes": 65917408,
+  "unique_cached_bytes": 65438373,
   "cache_scope": "CURRENT_INCREMENTAL_DOWNLOADS"
 }

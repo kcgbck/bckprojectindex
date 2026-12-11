@@ -1,9 +1,9 @@
 {
   "as_of_kst": "2026-12-11",
-  "captured_at": "2026-12-11T14:37:10.856000+00:00",
+  "captured_at": "2026-12-11T14:47:35.098000+00:00",
   "normalization_version": "1",
   "schema_version": "2.0",
-  "snapshot_sha256": "1b21cd8ee0feb814804be698aaac60348f433112a6642ac67a16cde508d8806b",
+  "snapshot_sha256": "03e0f21f1d8a31cea79bf7a0a942e0ce43267d0a90bea8bb26e1f16dbcb1bce2",
   "sources": [
     {
       "appendix_count": 9,
@@ -2104,6 +2104,50 @@
     },
     {
       "appendix_count": 0,
+      "legacy_id": "law_168",
+      "node_count": 837,
+      "versions": [
+        {
+          "change_label": "일부개정",
+          "current_flag": null,
+          "domain": "law",
+          "effective_date": "2026-10-02",
+          "evidence": "CURRENT_SNAPSHOT",
+          "legacy_id": "law_168",
+          "normalized_source_sha256": "43e8a22079352b632bab564e73f110ffb598969cf365dea7ad68b52c19e816e4",
+          "official_url": "https://www.law.go.kr/법령/%ED%98%95%EB%B2%95",
+          "repeal": false,
+          "source_key": "law:001692",
+          "status": "CURRENT",
+          "title": "형법",
+          "version": "0016922026092922007"
+        }
+      ]
+    },
+    {
+      "appendix_count": 0,
+      "legacy_id": "law_169",
+      "node_count": 1834,
+      "versions": [
+        {
+          "change_label": "일부개정",
+          "current_flag": null,
+          "domain": "law",
+          "effective_date": "2026-10-02",
+          "evidence": "CURRENT_SNAPSHOT",
+          "legacy_id": "law_169",
+          "normalized_source_sha256": "6bbe9199a0937b746db1253d4425017ccac4b034d19e01701204d5813011852f",
+          "official_url": "https://www.law.go.kr/법령/%ED%98%95%EC%82%AC%EC%86%8C%EC%86%A1%EB%B2%95",
+          "repeal": false,
+          "source_key": "law:001671",
+          "status": "CURRENT",
+          "title": "형사소송법",
+          "version": "0016712026092922009"
+        }
+      ]
+    },
+    {
+      "appendix_count": 0,
       "legacy_id": "law_17",
       "node_count": 677,
       "versions": [
@@ -2121,6 +2165,204 @@
           "status": "CURRENT",
           "title": "수산업법",
           "version": "0014862026042121570"
+        }
+      ]
+    },
+    {
+      "appendix_count": 0,
+      "legacy_id": "law_170",
+      "node_count": 1402,
+      "versions": [
+        {
+          "change_label": "일부개정",
+          "current_flag": null,
+          "domain": "law",
+          "effective_date": "2026-12-03",
+          "evidence": "CURRENT_SNAPSHOT",
+          "legacy_id": "law_170",
+          "normalized_source_sha256": "6635671240a608913aa8ab350e76ca0469fff2b36938316fbb2b6c80d75c0644",
+          "official_url": "https://www.law.go.kr/법령/%EB%8F%84%EB%A1%9C%EA%B5%90%ED%86%B5%EB%B2%95",
+          "repeal": false,
+          "source_key": "law:001638",
+          "status": "CURRENT",
+          "title": "도로교통법",
+          "version": "0016382026060221728"
+        }
+      ]
+    },
+    {
+      "appendix_count": 13,
+      "legacy_id": "law_171",
+      "node_count": 846,
+      "versions": [
+        {
+          "change_label": "일부개정",
+          "current_flag": null,
+          "domain": "law",
+          "effective_date": "2026-12-03",
+          "evidence": "CURRENT_SNAPSHOT",
+          "legacy_id": "law_171",
+          "normalized_source_sha256": "ebd3303f8d3d44bfedd4594de20d4be9c2abe3bdb05ccd5a925f6cee0427fc8e",
+          "official_url": "https://www.law.go.kr/법령/%EB%8F%84%EB%A1%9C%EA%B5%90%ED%86%B5%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "repeal": false,
+          "source_key": "law:003395",
+          "status": "CURRENT",
+          "title": "도로교통법 시행령",
+          "version": "0033952026120136881"
+        }
+      ]
+    },
+    {
+      "appendix_count": 266,
+      "legacy_id": "law_172",
+      "node_count": 1109,
+      "versions": [
+        {
+          "change_label": "일부개정",
+          "current_flag": null,
+          "domain": "law",
+          "effective_date": "2026-12-03",
+          "evidence": "CURRENT_SNAPSHOT",
+          "legacy_id": "law_172",
+          "normalized_source_sha256": "16ea25afef7ebf45a87a4441a9f7aefd80ffaf27ee7570f61405a073ef9117f0",
+          "official_url": "https://www.law.go.kr/법령/%EB%8F%84%EB%A1%9C%EA%B5%90%ED%86%B5%EB%B2%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "repeal": false,
+          "source_key": "law:007079",
+          "status": "CURRENT",
+          "title": "도로교통법 시행규칙",
+          "version": "0070792026120300658"
+        }
+      ]
+    },
+    {
+      "appendix_count": 0,
+      "legacy_id": "law_173",
+      "node_count": 152,
+      "versions": [
+        {
+          "change_label": "일부개정",
+          "current_flag": null,
+          "domain": "law",
+          "effective_date": "2026-10-02",
+          "evidence": "CURRENT_SNAPSHOT",
+          "legacy_id": "law_173",
+          "normalized_source_sha256": "48bce2225b04b0c2377db86e465c764bfa8eae68073fd8e397f60fac500a5088",
+          "official_url": "https://www.law.go.kr/법령/%EC%8A%A4%ED%86%A0%ED%82%B9%EB%B2%94%EC%A3%84%EC%9D%98%20%EC%B2%98%EB%B2%8C%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0",
+          "repeal": false,
+          "source_key": "law:014070",
+          "status": "CURRENT",
+          "title": "스토킹범죄의 처벌 등에 관한 법률",
+          "version": "0140702026092921998"
+        }
+      ]
+    },
+    {
+      "appendix_count": 1,
+      "legacy_id": "law_174",
+      "node_count": 14,
+      "versions": [
+        {
+          "change_label": "제정",
+          "current_flag": null,
+          "domain": "law",
+          "effective_date": "2021-10-21",
+          "evidence": "CURRENT_SNAPSHOT",
+          "legacy_id": "law_174",
+          "normalized_source_sha256": "2b97532cdb8d568091df830e4a827815e870e4cdc5acbabd01d6b08d5c30cc88",
+          "official_url": "https://www.law.go.kr/법령/%EC%8A%A4%ED%86%A0%ED%82%B9%EB%B2%94%EC%A3%84%EC%9D%98%20%EC%B2%98%EB%B2%8C%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "repeal": false,
+          "source_key": "law:014109",
+          "status": "CURRENT",
+          "title": "스토킹범죄의 처벌 등에 관한 법률 시행령",
+          "version": "0141092021070631866"
+        }
+      ]
+    },
+    {
+      "appendix_count": 0,
+      "legacy_id": "law_175",
+      "node_count": 49,
+      "versions": [
+        {
+          "change_label": "일부개정",
+          "current_flag": null,
+          "domain": "law",
+          "effective_date": "2026-10-02",
+          "evidence": "CURRENT_SNAPSHOT",
+          "legacy_id": "law_175",
+          "normalized_source_sha256": "8b2148016a37abf3e7b40ce7e78556a96537b9301365f37095e639500308f8bb",
+          "official_url": "https://www.law.go.kr/법령/%ED%8F%AD%EB%A0%A5%ED%96%89%EC%9C%84%20%EB%93%B1%20%EC%B2%98%EB%B2%8C%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0",
+          "repeal": false,
+          "source_key": "law:001135",
+          "status": "CURRENT",
+          "title": "폭력행위 등 처벌에 관한 법률",
+          "version": "0011352026092922005"
+        }
+      ]
+    },
+    {
+      "appendix_count": 0,
+      "legacy_id": "law_176",
+      "node_count": 497,
+      "versions": [
+        {
+          "change_label": "일부개정",
+          "current_flag": null,
+          "domain": "law",
+          "effective_date": "2026-01-08",
+          "evidence": "CURRENT_SNAPSHOT",
+          "legacy_id": "law_176",
+          "normalized_source_sha256": "14f085449b4a0c6b7fc7a9599ad8d80b80111170c4c988a991ee7be6cd289db9",
+          "official_url": "https://www.law.go.kr/법령/%EC%B4%9D%ED%8F%AC%E3%86%8D%EB%8F%84%EA%B2%80%E3%86%8D%ED%99%94%EC%95%BD%EB%A5%98%20%EB%93%B1%EC%9D%98%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0",
+          "repeal": false,
+          "source_key": "law:001642",
+          "status": "CURRENT",
+          "title": "총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률",
+          "version": "0016422025010720656"
+        }
+      ]
+    },
+    {
+      "appendix_count": 19,
+      "legacy_id": "law_177",
+      "node_count": 775,
+      "versions": [
+        {
+          "change_label": "타법개정",
+          "current_flag": null,
+          "domain": "law",
+          "effective_date": "2026-03-24",
+          "evidence": "CURRENT_SNAPSHOT",
+          "legacy_id": "law_177",
+          "normalized_source_sha256": "5d375a9ef12e9da633e9de8a73c5bfd8ca9de8b2785394fb0904ccf3747ca2c7",
+          "official_url": "https://www.law.go.kr/법령/%EC%B4%9D%ED%8F%AC%E3%86%8D%EB%8F%84%EA%B2%80%E3%86%8D%ED%99%94%EC%95%BD%EB%A5%98%20%EB%93%B1%EC%9D%98%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "repeal": false,
+          "source_key": "law:005245",
+          "status": "CURRENT",
+          "title": "총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행령",
+          "version": "0052452026032436221"
+        }
+      ]
+    },
+    {
+      "appendix_count": 104,
+      "legacy_id": "law_178",
+      "node_count": 733,
+      "versions": [
+        {
+          "change_label": "일부개정",
+          "current_flag": null,
+          "domain": "law",
+          "effective_date": "2026-01-08",
+          "evidence": "CURRENT_SNAPSHOT",
+          "legacy_id": "law_178",
+          "normalized_source_sha256": "7cdcd04ee103764dde44a7c4be7ae02ba020ec918294ac2fcc1119cde0effb2e",
+          "official_url": "https://www.law.go.kr/법령/%EC%B4%9D%ED%8F%AC%E3%86%8D%EB%8F%84%EA%B2%80%E3%86%8D%ED%99%94%EC%95%BD%EB%A5%98%20%EB%93%B1%EC%9D%98%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "repeal": false,
+          "source_key": "law:008478",
+          "status": "CURRENT",
+          "title": "총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙",
+          "version": "0084782026010800602"
         }
       ]
     },

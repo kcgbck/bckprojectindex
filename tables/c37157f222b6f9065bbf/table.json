@@ -1,0 +1,434 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:005245",
+  "source_version": "0052452026032436221",
+  "effective_date": "2026-03-24",
+  "kind": "별표",
+  "annex_key": "000200E",
+  "name": "화약류의 환산기준[제6조관련]",
+  "law": "총포·도검·화약류 등의 안전관리에 관한 법률 시행령",
+  "pointer": "/법령/별표/별표단위/1",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162484909",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "41c8518fa8166e5ce6882b93299ff2caa7c70182ba135c7c2f057c5274f135cf",
+      "size": 37158
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162484907",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "3b45552084c17bec8a175f2be2d7e6933033e6aab0989f3b40dfd013681707b7",
+      "size": 10752
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162484911",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162484909",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "41c8518fa8166e5ce6882b93299ff2caa7c70182ba135c7c2f057c5274f135cf",
+    "size": 37158
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/c37157f222b6f9065bbf/table.json",
+    "html": "tables/c37157f222b6f9065bbf/table.html",
+    "cards": "tables/c37157f222b6f9065bbf/cards.html"
+  },
+  "table": {
+    "rows": 10,
+    "cols": 2,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "화약 및 화공품의 종류",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            129.099,
+            296.121,
+            155.23
+          ],
+          "office_row": 1,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "폭약 1톤으로 환산하는 수량",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            296.121,
+            129.099,
+            519.92,
+            155.23
+          ],
+          "office_row": 1,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "  화약",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            155.23,
+            296.121,
+            181.362
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2톤",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            296.121,
+            155.23,
+            519.92,
+            181.362
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 실탄 또는 공포탄",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            181.362,
+            296.121,
+            207.493
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "200만개",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            296.121,
+            181.362,
+            519.92,
+            207.493
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 신관 또는 화관",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            207.493,
+            296.121,
+            233.624
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "5만개",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            296.121,
+            207.493,
+            519.92,
+            233.624
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 총용뇌관",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            233.624,
+            296.121,
+            259.756
+          ],
+          "office_row": 5,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "250만개",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            296.121,
+            233.624,
+            519.92,
+            259.756
+          ],
+          "office_row": 5,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 5,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 공업용뇌관 또는 전기뇌관",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            259.756,
+            296.121,
+            285.767
+          ],
+          "office_row": 6,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "100만개",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            296.121,
+            259.756,
+            519.92,
+            285.767
+          ],
+          "office_row": 6,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 6,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 신호뇌관",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            285.767,
+            296.121,
+            311.899
+          ],
+          "office_row": 7,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "25만개",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            296.121,
+            285.767,
+            519.92,
+            311.899
+          ],
+          "office_row": 7,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 7,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 도폭선",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            311.899,
+            296.121,
+            338.03
+          ],
+          "office_row": 8,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 7,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "50킬로미터",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            296.121,
+            311.899,
+            519.92,
+            338.03
+          ],
+          "office_row": 8,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 8,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 미진동파쇄기",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            338.03,
+            296.121,
+            364.162
+          ],
+          "office_row": 9,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 8,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "5만개",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            296.121,
+            338.03,
+            519.92,
+            364.162
+          ],
+          "office_row": 9,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 9,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 그 밖의 화공품",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            364.162,
+            296.121,
+            409.472
+          ],
+          "office_row": 10,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 9,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 당해 화공품의 원료가 되는 화약 2톤  또는 폭약 1톤",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            296.121,
+            364.162,
+            519.92,
+            409.472
+          ],
+          "office_row": 10,
+          "office_col": 1
+        }
+      }
+    ],
+    "context": "■ 총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행령 [별표 2] <개정 1996.6.20>\n화약류의 환산기준(제6조관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 19,
+    "inline_cells_checked": 20
+  }
+}

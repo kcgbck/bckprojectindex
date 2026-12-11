@@ -1,0 +1,188 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:008478",
+  "source_version": "0084782026010800602",
+  "effective_date": "2026-01-08",
+  "kind": "별표",
+  "annex_key": "001500E",
+  "name": "화약류저장소설치자의 자체안전점검계획의 기준(제49조제1항관련)",
+  "law": "총포·도검·화약류 등의 안전관리에 관한 법률 시행규칙",
+  "pointer": "/법령/별표/별표단위/19",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126829",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "b0c29c9fb8c996d0b572d32f8add22532bef4ebfc762ff02f36ca17b52770348",
+      "size": 66696
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126827",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "cb8ee8bbb202a474e06d95135877973526bc9b9e8d779b32bc027960b74f0e80",
+      "size": 14848
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126831",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126829",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "b0c29c9fb8c996d0b572d32f8add22532bef4ebfc762ff02f36ca17b52770348",
+    "size": 66696
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_TEXT_ROW_MATCH",
+  "outputs": {
+    "json": "tables/86eb69037e365774488b/table.json",
+    "html": "tables/86eb69037e365774488b/table.html",
+    "cards": "tables/86eb69037e365774488b/cards.html"
+  },
+  "table": {
+    "rows": 3,
+    "cols": 2,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "항목",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            148.278,
+            168.869,
+            166.738
+          ],
+          "office_row": 1,
+          "office_col": 0,
+          "layout": "PDF_RULED_CELL"
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "내용",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            168.869,
+            148.278,
+            522.799,
+            166.738
+          ],
+          "office_row": 1,
+          "office_col": 1,
+          "layout": "PDF_RULED_CELL"
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1.   정기점검 실 시",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            166.738,
+            168.869,
+            529.533
+          ],
+          "office_row": 2,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 가. 정기점검을 실시하여야 할 제조시설은 다음과 같다.   (1) 화약류 제조소의 제조시설     (가) 위험공실     (나) 화약류 적체장     (다) 위험공실에 부속한 동력실 및 경비실     (라) 니트로셀룰로오스의 초화공실 등     (마) 붕산고형건조공실     (바) 폐산분리 및 폐산치장 등  나. 정기점검은 다음의 기준에 의하여 실시할 것   (1) 연 2회 이상 정기적으로 실시하되 제조 또는 저장에 있 어 성수기가 있는 제조시설 또는 저장소는 성수기 직전 에 1회 이상 실시할 것   (2) 제조시설 또는 저장소는 대청소를 한 후 그 구조 · 위치 · 설비가 영 제8조 및 제9조 · 제28조 내지 제47조의 규정의  기술기준에 적합한지의 여부 등을 점검할 것   (3) 피뢰장치  ·  경보장치 및 소화설비 등이 기술상의 설비기 준에 적합한지의 여부 등을 점검할 것   (4) 흙둑은 영 제42조 및 영 제43조의 규정에 의한 기술설 비기준에 적합한지의 여부 등을 점검할 것",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            168.869,
+            166.738,
+            522.799,
+            529.533
+          ],
+          "office_row": 2,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2. 정기점검계획",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            529.533,
+            168.869,
+            719.813
+          ],
+          "office_row": 3,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 가. 제조업자 또는 저장소의 소유자는 점검규정을 제정하여  제조업자는 경찰청장, 저장소의 소유 자는 시ㆍ도경찰청장  또는 경찰서장에게 제출할 것. 이 규정을 변경할 때도 또 한 같다.  나. 제조업자 및 저장소의 소유자나 점유자가 점검을 실시한  때에는 지체없이 제조시설 및 저장소의 설치 허가관청에  보고하여야 한다. 이 보고서에는 제조시설 또는 저장소의  소재지 및 명칭, 점검실시기간, 점검결과와 시정 및 보수  사항을 기재하고, 점검을 지휘 · 감독한 안전책임자가 기명  날인한다.",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            168.869,
+            529.533,
+            522.799,
+            719.813
+          ],
+          "office_row": 3,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      }
+    ],
+    "context": "■ 총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙 [별표 15] <개정 2020. 12. 31.>\n화약류저장소설치자의 자체안전점검계획의 기준(제49조제1항관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 3,
+    "inline_cells_checked": 6
+  }
+}

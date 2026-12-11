@@ -1,0 +1,290 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:007079",
+  "source_version": "0070792026120300658",
+  "effective_date": "2026-12-03",
+  "kind": "별표",
+  "annex_key": "001100E",
+  "name": "단속담당공무원의교육내용과교육방법[제21조제2항관련]",
+  "law": "도로교통법 시행규칙",
+  "pointer": "/법령/별표/별표단위/12",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172313685",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "dce473f38b54220c373e3b2c1f4c76f8a8fc2223d5447dddcf6b8cb791c089e3",
+      "size": 37590
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172313683",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "59d9c8c10a35aa0866ce0a29c1c4f3f6716da57e24b77e172048628a02ceed13",
+      "size": 12800
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172313687",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172313685",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "dce473f38b54220c373e3b2c1f4c76f8a8fc2223d5447dddcf6b8cb791c089e3",
+    "size": 37590
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/d7f4bbfd2d2ff5cbfdfd/table.json",
+    "html": "tables/d7f4bbfd2d2ff5cbfdfd/table.html",
+    "cards": "tables/d7f4bbfd2d2ff5cbfdfd/cards.html"
+  },
+  "table": {
+    "rows": 4,
+    "cols": 3,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "교육과목",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.76,
+            118.071,
+            178.464,
+            144.202
+          ],
+          "office_row": 1,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "교육내용",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            178.464,
+            118.071,
+            436.445,
+            144.202
+          ],
+          "office_row": 1,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "교육방법",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            436.445,
+            118.071,
+            521.36,
+            144.202
+          ],
+          "office_row": 1,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1. 교통관계법령",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.76,
+            144.202,
+            178.464,
+            285.408
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " (1) 도로교통법    · 제1장 : 총칙    · 제3장 : 제32조 내지 제36조    · 제4장 : 제56조    · 제12장 : 제143조    · 제13장 : 제160조 및 제161조  (2) 기타 교통관계 법령",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            178.464,
+            144.202,
+            436.445,
+            285.408
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "강의, 시청각  및 분임토의",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            436.445,
+            144.202,
+            521.36,
+            285.408
+          ],
+          "office_row": 2,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2. 주 · 정차위반    단속실무",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.76,
+            285.408,
+            178.464,
+            369.076
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " (1) 주 · 정차위반 운전자의 단속요령  (2) 과태료 부과 및 징수절차  (3) 대행법인의 업무대행  (4) 주 · 정차 위반차의 조치",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            178.464,
+            285.408,
+            436.445,
+            369.076
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "강의, 시청각  및 분임토의",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            436.445,
+            285.408,
+            521.36,
+            369.076
+          ],
+          "office_row": 3,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3. 기타 필요한    사항",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            73.76,
+            369.076,
+            178.464,
+            433.566
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " (1) 자동차에 관한 지식  (2) 안전수칙  (3) 기타 업무수행에 필요한 지식",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            178.464,
+            369.076,
+            436.445,
+            433.566
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "강의, 시청각  및 분임토의",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            436.445,
+            369.076,
+            521.36,
+            433.566
+          ],
+          "office_row": 4,
+          "office_col": 2
+        }
+      }
+    ],
+    "context": "■ 도로교통법 시행규칙 [별표 11]\n단속담당공무원의 교육내용과 교육방법(제21조제2항관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 4,
+    "inline_cells_checked": 12
+  }
+}

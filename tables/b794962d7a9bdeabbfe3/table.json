@@ -1,0 +1,701 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:007079",
+  "source_version": "0070792026120300658",
+  "effective_date": "2026-12-03",
+  "kind": "별표",
+  "annex_key": "003600E",
+  "name": "수수료 금액표(제131조제1항 관련)",
+  "law": "도로교통법 시행규칙",
+  "pointer": "/법령/별표/별표단위/40",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314017",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "c35992dc6729c03eaff8f44cdc769a6b8110781af38703abd8be777d47b180d3",
+      "size": 33687
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314015",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "65baf5e75e86f663189ff28970434f986eddda3e6f456aefe34ea3170ac840c3",
+      "size": 39936
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314019",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314017",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "c35992dc6729c03eaff8f44cdc769a6b8110781af38703abd8be777d47b180d3",
+    "size": 33687
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_TEXT_ROW_MATCH",
+  "outputs": {
+    "json": "tables/b794962d7a9bdeabbfe3/table.json",
+    "html": "tables/b794962d7a9bdeabbfe3/table.html",
+    "cards": "tables/b794962d7a9bdeabbfe3/cards.html"
+  },
+  "table": {
+    "rows": 11,
+    "cols": 3,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "항목",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            121.068,
+            351.531,
+            151.874
+          ],
+          "office_row": 1,
+          "office_col": 0,
+          "layout": "PDF_RULED_CELL"
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "해당 법조문 (도로교통법)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            351.531,
+            121.068,
+            435.606,
+            151.874
+          ],
+          "office_row": 1,
+          "office_col": 1,
+          "layout": "PDF_RULED_CELL"
+        }
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "금  액 (단위  :  원)",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            435.606,
+            121.068,
+            505.648,
+            151.874
+          ],
+          "office_row": 1,
+          "office_col": 2,
+          "layout": "PDF_RULED_CELL"
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 1. 긴급자동차의 지정 신청",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            151.874,
+            351.531,
+            171.23
+          ],
+          "office_row": 2,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "제139조제1호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            351.531,
+            151.874,
+            435.606,
+            171.23
+          ],
+          "office_row": 2,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "5,000",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            435.606,
+            151.874,
+            505.648,
+            171.23
+          ],
+          "office_row": 2,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 2. 차로의 너비를 초과하는 차의 통행허가 신청",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            171.23,
+            351.531,
+            190.708
+          ],
+          "office_row": 3,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "제139조제2호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            351.531,
+            171.23,
+            435.606,
+            190.708
+          ],
+          "office_row": 3,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3,000",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            435.606,
+            171.23,
+            505.648,
+            190.708
+          ],
+          "office_row": 3,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 3. 안전기준을 초과하는 승차 또는 적재허가의 신청",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            190.708,
+            351.531,
+            210.127
+          ],
+          "office_row": 4,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "제139조제3호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            351.531,
+            190.708,
+            435.606,
+            210.127
+          ],
+          "office_row": 4,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3,000",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            435.606,
+            190.708,
+            505.648,
+            210.127
+          ],
+          "office_row": 4,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 4. 교통안전 교육기관의 지정 신청",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            210.127,
+            351.531,
+            229.314
+          ],
+          "office_row": 5,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "제139조제4호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            351.531,
+            210.127,
+            435.606,
+            229.314
+          ],
+          "office_row": 5,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "50,000",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            435.606,
+            210.127,
+            505.648,
+            229.314
+          ],
+          "office_row": 5,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 5,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 5.  삭제 <2018. 9. 28.>",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            229.314,
+            351.531,
+            249.04
+          ],
+          "office_row": 6,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            351.531,
+            229.314,
+            435.606,
+            249.04
+          ],
+          "office_row": 6,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 5,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            435.606,
+            229.314,
+            505.648,
+            249.04
+          ],
+          "office_row": 6,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 6,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 6.  삭제 <2018. 9. 28.>",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            249.04,
+            351.531,
+            268.751
+          ],
+          "office_row": 7,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            351.531,
+            249.04,
+            435.606,
+            268.751
+          ],
+          "office_row": 7,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 6,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            435.606,
+            249.04,
+            505.648,
+            268.751
+          ],
+          "office_row": 7,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 7,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 7. 국제운전면허증 발급",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            268.751,
+            351.531,
+            287.982
+          ],
+          "office_row": 8,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 7,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "제139조제7호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            351.531,
+            268.751,
+            435.606,
+            287.982
+          ],
+          "office_row": 8,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 7,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "9,000",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            435.606,
+            268.751,
+            505.648,
+            287.982
+          ],
+          "office_row": 8,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 8,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 8. 전문학원의 지정 신청",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            287.982,
+            351.531,
+            307.229
+          ],
+          "office_row": 9,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 8,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "제139조제8호",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            351.531,
+            287.982,
+            435.606,
+            307.229
+          ],
+          "office_row": 9,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 8,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "50,000",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            435.606,
+            287.982,
+            505.648,
+            307.229
+          ],
+          "office_row": 9,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 9,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 9.  삭제 <2018. 9. 28.>",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            307.229,
+            351.531,
+            326.895
+          ],
+          "office_row": 10,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 9,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            351.531,
+            307.229,
+            435.606,
+            326.895
+          ],
+          "office_row": 10,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 9,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            435.606,
+            307.229,
+            505.648,
+            326.895
+          ],
+          "office_row": 10,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 10,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": " 10.  삭제 <2018. 9. 28.>",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            326.895,
+            351.531,
+            346.421
+          ],
+          "office_row": 11,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 10,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            351.531,
+            326.895,
+            435.606,
+            346.421
+          ],
+          "office_row": 11,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 10,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            435.606,
+            326.895,
+            505.648,
+            346.421
+          ],
+          "office_row": 11,
+          "office_col": 2,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      }
+    ],
+    "context": "■ 도로교통법 시행규칙 [별표 36] <개정 2024. 11. 14.>\n수수료 금액표(제131조제1항 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 23,
+    "inline_cells_checked": 25
+  }
+}

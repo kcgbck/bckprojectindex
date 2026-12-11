@@ -1,0 +1,1100 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:008478",
+  "source_version": "0084782026010800602",
+  "effective_date": "2026-01-08",
+  "kind": "별표",
+  "annex_key": "001800E",
+  "name": "검사ㆍ시험 및 교육 등의 수수료(제62조제1항 관련)",
+  "law": "총포·도검·화약류 등의 안전관리에 관한 법률 시행규칙",
+  "pointer": "/법령/별표/별표단위/27",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126921",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "c21a2945a2c9a79a83aac3051e54538760aa0d3558d06e0592c289d954dd97fe",
+      "size": 77633
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126919",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "79764796c13bbb4fc2bdaecf6923f14fa676840ea3b4443a29a59d3b3e5a4b58",
+      "size": 45568
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126923",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126921",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "c21a2945a2c9a79a83aac3051e54538760aa0d3558d06e0592c289d954dd97fe",
+    "size": 77633
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_TEXT_ROW_MATCH",
+  "outputs": {
+    "json": "tables/5462bd4e1c4cf0a2089f/table.json",
+    "html": "tables/5462bd4e1c4cf0a2089f/table.html",
+    "cards": "tables/5462bd4e1c4cf0a2089f/cards.html"
+  },
+  "table": {
+    "rows": 27,
+    "cols": 2,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "구분",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            109.32,
+            365.563,
+            129.818
+          ],
+          "office_row": 1,
+          "office_col": 0,
+          "layout": "PDF_RULED_CELL"
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "수수료",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            365.563,
+            109.32,
+            508.527,
+            129.818
+          ],
+          "office_row": 1,
+          "office_col": 1,
+          "layout": "PDF_RULED_CELL"
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1. 총포의 검사",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            129.818,
+            365.563,
+            147.978
+          ],
+          "office_row": 2,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            365.563,
+            129.818,
+            508.527,
+            147.978
+          ],
+          "office_row": 2,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "  가. 제조시험제품 종합검사",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            147.978,
+            365.563,
+            168.476
+          ],
+          "office_row": 3,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            365.563,
+            147.978,
+            508.527,
+            168.476
+          ],
+          "office_row": 3,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "    1) 장약총",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            168.476,
+            365.563,
+            188.914
+          ],
+          "office_row": 4,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "10만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            365.563,
+            168.476,
+            508.527,
+            188.914
+          ],
+          "office_row": 4,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "    2) 공기총",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            188.914,
+            365.563,
+            209.351
+          ],
+          "office_row": 5,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "5만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            365.563,
+            188.914,
+            508.527,
+            209.351
+          ],
+          "office_row": 5,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 5,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "  나. 제조품 안전검사",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            209.351,
+            365.563,
+            229.849
+          ],
+          "office_row": 6,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            365.563,
+            209.351,
+            508.527,
+            229.849
+          ],
+          "office_row": 6,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 6,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "    1) 장약총",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            229.849,
+            365.563,
+            250.286
+          ],
+          "office_row": 7,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3천원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            365.563,
+            229.849,
+            508.527,
+            250.286
+          ],
+          "office_row": 7,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 7,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "    2) 공기총",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            250.286,
+            365.563,
+            270.724
+          ],
+          "office_row": 8,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 7,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2천원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            365.563,
+            250.286,
+            508.527,
+            270.724
+          ],
+          "office_row": 8,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 8,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "  다. 수입품 안전검사",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            270.724,
+            365.563,
+            291.222
+          ],
+          "office_row": 9,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 8,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            365.563,
+            270.724,
+            508.527,
+            291.222
+          ],
+          "office_row": 9,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 9,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "    1) 장약총",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            291.222,
+            365.563,
+            311.659
+          ],
+          "office_row": 10,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 9,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3천원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            365.563,
+            291.222,
+            508.527,
+            311.659
+          ],
+          "office_row": 10,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 10,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "    2) 공기총",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            311.659,
+            365.563,
+            332.097
+          ],
+          "office_row": 11,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 10,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2천원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            365.563,
+            311.659,
+            508.527,
+            332.097
+          ],
+          "office_row": 11,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 11,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2. 분사기 · 전자충격기 · 석궁의 검사",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            332.097,
+            365.563,
+            352.595
+          ],
+          "office_row": 12,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 11,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            365.563,
+            332.097,
+            508.527,
+            352.595
+          ],
+          "office_row": 12,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 12,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "  가.  제조시험제품  종합검사",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            352.595,
+            365.563,
+            373.032
+          ],
+          "office_row": 13,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 12,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "5만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            365.563,
+            352.595,
+            508.527,
+            373.032
+          ],
+          "office_row": 13,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 13,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "  나. 제조품 안전검사",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            373.032,
+            365.563,
+            393.47
+          ],
+          "office_row": 14,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 13,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "생산자 공급가격의 2%",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            365.563,
+            373.032,
+            508.527,
+            393.47
+          ],
+          "office_row": 14,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 14,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "  다. 수입품 안전검사",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            393.47,
+            365.563,
+            413.968
+          ],
+          "office_row": 15,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 14,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "수입원가의 2%",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            365.563,
+            393.47,
+            508.527,
+            413.968
+          ],
+          "office_row": 15,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 15,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3. 총포(엽총 및 공기총만 해당한다)의 소지허가 전  안전교육",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            413.968,
+            365.563,
+            455.982
+          ],
+          "office_row": 16,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 15,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            365.563,
+            413.968,
+            508.527,
+            455.982
+          ],
+          "office_row": 16,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 16,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "4. 화약류 면허 전 안전교육",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            455.982,
+            365.563,
+            476.419
+          ],
+          "office_row": 17,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 16,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            365.563,
+            455.982,
+            508.527,
+            476.419
+          ],
+          "office_row": 17,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 17,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "5. 총포(엽총 및 공기총만 해당한다) · 석궁의 소지허가 를 받은 자에 대한 수렵 전 안전교육",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            476.419,
+            365.563,
+            518.493
+          ],
+          "office_row": 18,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 17,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            365.563,
+            476.419,
+            508.527,
+            518.493
+          ],
+          "office_row": 18,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 18,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "6. 화약류 안정도시험",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            518.493,
+            365.563,
+            538.931
+          ],
+          "office_row": 19,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 18,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            365.563,
+            518.493,
+            508.527,
+            538.931
+          ],
+          "office_row": 19,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 19,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "  가. 화약의 유리산 · 내열시험",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            538.931,
+            365.563,
+            559.369
+          ],
+          "office_row": 20,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 19,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "4만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            365.563,
+            538.931,
+            508.527,
+            559.369
+          ],
+          "office_row": 20,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 20,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "  나. 폭약의 유리산 · 내열 · 가열시험",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            559.369,
+            365.563,
+            579.866
+          ],
+          "office_row": 21,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 20,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "5만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            365.563,
+            559.369,
+            508.527,
+            579.866
+          ],
+          "office_row": 21,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 21,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "  다. 화공품",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            579.866,
+            365.563,
+            600.304
+          ],
+          "office_row": 22,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 21,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            365.563,
+            579.866,
+            508.527,
+            600.304
+          ],
+          "office_row": 22,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 22,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "    1) 뇌관류",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            600.304,
+            365.563,
+            620.742
+          ],
+          "office_row": 23,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 22,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3천원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            365.563,
+            600.304,
+            508.527,
+            620.742
+          ],
+          "office_row": 23,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 23,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "    2) 실탄(산탄 포함) 및 공포탄류",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            620.742,
+            365.563,
+            641.239
+          ],
+          "office_row": 24,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 23,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3천원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            365.563,
+            620.742,
+            508.527,
+            641.239
+          ],
+          "office_row": 24,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 24,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "    3) 신호용 화공품류",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            641.239,
+            365.563,
+            661.677
+          ],
+          "office_row": 25,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 24,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1만5천원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            365.563,
+            641.239,
+            508.527,
+            661.677
+          ],
+          "office_row": 25,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 25,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "    4) 꽃불류",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            661.677,
+            365.563,
+            682.115
+          ],
+          "office_row": 26,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 25,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1만7천원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            365.563,
+            661.677,
+            508.527,
+            682.115
+          ],
+          "office_row": 26,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 26,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "    5) 장난감용 꽃불류",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            682.115,
+            365.563,
+            704.829
+          ],
+          "office_row": 27,
+          "office_col": 0,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      },
+      {
+        "row": 26,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1만원",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            365.563,
+            682.115,
+            508.527,
+            704.829
+          ],
+          "office_row": 27,
+          "office_col": 1,
+          "layout": "PDF_TEXT_WITHIN_RULED_COLUMNS"
+        }
+      }
+    ],
+    "context": "■ 총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙 [별표 18] <개정 2021. 12. 31.>\n검사·시험 및 교육 등의 수수료(제62조제1항 관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 45,
+    "inline_cells_checked": 47
+  }
+}

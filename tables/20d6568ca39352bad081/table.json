@@ -1,0 +1,254 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:008478",
+  "source_version": "0084782026010800602",
+  "effective_date": "2026-01-08",
+  "kind": "별표",
+  "annex_key": "000203E",
+  "name": "전자충격기의 성능기준(제2조의3제2항관련)",
+  "law": "총포·도검·화약류 등의 안전관리에 관한 법률 시행규칙",
+  "pointer": "/법령/별표/별표단위/3",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126651",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "03f35f18774d3681fbc1d9cd2280dbc0bdb9bd8e4fd2b1292662c49aaa3fb4d8",
+      "size": 32296
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126649",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "1d1c1585303700eceee87d5d78840173be66df17b9c2f8dda376909bdf798aad",
+      "size": 10240
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126653",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126651",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "03f35f18774d3681fbc1d9cd2280dbc0bdb9bd8e4fd2b1292662c49aaa3fb4d8",
+    "size": 32296
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "REGULAR",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/20d6568ca39352bad081/table.json",
+    "html": "tables/20d6568ca39352bad081/table.html",
+    "cards": "tables/20d6568ca39352bad081/cards.html"
+  },
+  "table": {
+    "rows": 5,
+    "cols": 2,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "구분",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            134.013,
+            296.121,
+            157.268
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "성능",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            296.121,
+            134.013,
+            519.92,
+            157.268
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "실효전력",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            157.268,
+            296.121,
+            180.642
+          ],
+          "office_row": 3,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "    10W  이내일 것",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            296.121,
+            157.268,
+            519.92,
+            180.642
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "절연상태",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            180.642,
+            296.121,
+            203.897
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "    AC 5,000V 에서 0.5 mA  이내일 것",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            296.121,
+            180.642,
+            519.92,
+            203.897
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "실효전류",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            203.897,
+            296.121,
+            227.151
+          ],
+          "office_row": 5,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "    0.05A  이내일 것",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            296.121,
+            203.897,
+            519.92,
+            227.151
+          ],
+          "office_row": 5,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "최대전압",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            72.321,
+            227.151,
+            296.121,
+            250.526
+          ],
+          "office_row": 6,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "    60,000V  이내일 것",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            296.121,
+            227.151,
+            519.92,
+            250.526
+          ],
+          "office_row": 6,
+          "office_col": 1
+        }
+      }
+    ],
+    "context": "■ 총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙 [별표 2의3] <개정 1996.7.29>\n전자충격기의 성능기준(제2조의3제2항관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 10,
+    "inline_cells_checked": 10
+  }
+}

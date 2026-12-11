@@ -1,0 +1,416 @@
+{
+  "schema_version": "2.0",
+  "source_key": "law:005245",
+  "source_version": "0052452026032436221",
+  "effective_date": "2026-03-24",
+  "kind": "별표",
+  "annex_key": "001600E",
+  "name": "화약류관리보안책임자의 선임기준[제55조관련]",
+  "law": "총포·도검·화약류 등의 안전관리에 관한 법률 시행령",
+  "pointer": "/법령/별표/별표단위/16",
+  "sources": [
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162485029",
+      "kind": "pdf",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "PDF",
+      "sha": "580f38ab936f1f1bc77fc9305664e0721a7efb2547792660536d9c414dddc11e",
+      "size": 50603
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162485027",
+      "kind": "office",
+      "status": "COLLECTED",
+      "detail": "",
+      "format": "HWP",
+      "sha": "6e0ca5bfb26ce091b8c11bf8d76de499e991f32f07a8b9133d5a2dbe77dd9bab",
+      "size": 13824
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162485031",
+      "kind": "image",
+      "status": "NOT_FETCHED"
+    }
+  ],
+  "original": {
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162485029",
+    "kind": "pdf",
+    "status": "COLLECTED",
+    "detail": "",
+    "format": "PDF",
+    "sha": "580f38ab936f1f1bc77fc9305664e0721a7efb2547792660536d9c414dddc11e",
+    "size": 50603
+  },
+  "pages": 1,
+  "traits": [],
+  "status": "PASS",
+  "type": "MERGED",
+  "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
+  "outputs": {
+    "json": "tables/e486bd8bd5c7734c0b22/table.json",
+    "html": "tables/e486bd8bd5c7734c0b22/table.html",
+    "cards": "tables/e486bd8bd5c7734c0b22/cards.html"
+  },
+  "table": {
+    "rows": 8,
+    "cols": 3,
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "구분",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            133.894,
+            198.733,
+            170.693
+          ],
+          "office_row": 1,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "저장또는사용합계량",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            198.733,
+            133.894,
+            299.839,
+            170.693
+          ],
+          "office_row": 1,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "관리보안책임자의 자격",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            299.839,
+            133.894,
+            531.194,
+            170.693
+          ],
+          "office_row": 1,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "row_span": 2,
+        "col_span": 1,
+        "text_raw": "화약류저장소(꽃불류저 장소 · 장난감용꽃불류저 장소 및 도화선 저장소 를 제외)의 설치자",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            170.693,
+            198.733,
+            245.851
+          ],
+          "office_row": 2,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "연중 40톤 이상 의 폭약",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            198.733,
+            170.693,
+            299.839,
+            207.493
+          ],
+          "office_row": 2,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1급화약류관리보안책임자 면허취득자",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            299.839,
+            170.693,
+            531.194,
+            207.493
+          ],
+          "office_row": 2,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "연중 40톤 미만 의 폭약",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            198.733,
+            207.493,
+            299.839,
+            245.851
+          ],
+          "office_row": 3,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2급 또는 1급화약류관리보안책임자 면허 취득자",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            299.839,
+            207.493,
+            531.194,
+            245.851
+          ],
+          "office_row": 3,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "꽃불류저장소 · 장난감용  꽃불류저장소 또는 도화 선 저장소의 설치자",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            245.851,
+            198.733,
+            301.83
+          ],
+          "office_row": 4,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            198.733,
+            245.851,
+            299.839,
+            301.83
+          ],
+          "office_row": 4,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2급 또는 1급화약류관리보안책임자 면허 취득자",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            299.839,
+            245.851,
+            531.194,
+            301.83
+          ],
+          "office_row": 4,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 4,
+        "col": 0,
+        "row_span": 3,
+        "col_span": 1,
+        "text_raw": "사용자",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            301.83,
+            198.733,
+            450.707
+          ],
+          "office_row": 5,
+          "office_col": 0
+        }
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "월중 2톤이상의  화약 또는 폭약",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            198.733,
+            301.83,
+            299.839,
+            338.749
+          ],
+          "office_row": 5,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "1급화약류관리보안책임자 면허취득자",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            299.839,
+            301.83,
+            531.194,
+            338.749
+          ],
+          "office_row": 5,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "월중 50킬로그램 이상 2톤미만의  화약 또는 폭약",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            198.733,
+            338.749,
+            299.839,
+            394.728
+          ],
+          "office_row": 6,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 5,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "2급 또는 1급화약류관리보안책임자 면허 취득자",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            299.839,
+            338.749,
+            531.194,
+            394.728
+          ],
+          "office_row": 6,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "월중 50킬로그램 미만이나 6월이 상 장기 사용시",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            198.733,
+            394.728,
+            299.839,
+            450.707
+          ],
+          "office_row": 7,
+          "office_col": 1
+        }
+      },
+      {
+        "row": 6,
+        "col": 2,
+        "row_span": 1,
+        "col_span": 1,
+        "text_raw": "3급 ·2 급 또는 1급화약류관리보안책임자  면허취득자",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            299.839,
+            394.728,
+            531.194,
+            450.707
+          ],
+          "office_row": 7,
+          "office_col": 2
+        }
+      },
+      {
+        "row": 7,
+        "col": 0,
+        "row_span": 1,
+        "col_span": 3,
+        "text_raw": " 비고 : 사용자는 화약류사용장소마다 관리보안책임자를 선임하여야 한다. 다만, 화 약류사용장소가 2개소 이상인 경우에 있어 그 화약류사용장소의 상호간의  거리 및 화약류의 사용량으로 보아 1인으로 가능하거나 그 화약류사용장소 의 수보다 적은 수의 관리책임자로서 관리할 수 있을 경우에는 예외로 하 되, 밤낮을 계속하여 작업하는 사용장소에는 2인이상의 관리보안책임자를  선임하여야 한다.",
+        "source_location": {
+          "page": 1,
+          "bbox": [
+            58.049,
+            450.707,
+            531.194,
+            564.223
+          ],
+          "office_row": 8,
+          "office_col": 0
+        }
+      }
+    ],
+    "context": "■ 총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행령 [별표 16] <개정 1996.6.20>\n화약류관리보안책임자의 선임기준(제55조관련)",
+    "footnotes": [],
+    "repeated_headers": [],
+    "checks": [
+      "SOURCE_ID",
+      "ATTACHMENT_SHA256",
+      "OFFICE_PDF_CELL",
+      "NUMBER_UNIT",
+      "SPAN",
+      "FOOTNOTE"
+    ],
+    "inline_cell_matches": 6,
+    "inline_cells_checked": 18
+  }
+}
