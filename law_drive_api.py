@@ -1,5 +1,6 @@
 """Access only the approved project paths using the existing rclone Drive OAuth session."""
 import configparser
+from datetime import datetime, timedelta, timezone
 import json
 from pathlib import Path
 import re
@@ -17,10 +18,11 @@ API_ROOT = "https://www.googleapis.com"
 
 
 class DriveError(RuntimeError):
-    def __init__(self, category, http=None):
+    def __init__(self, category, http=None, stage=None):
         super().__init__(category)
         self.category = category
         self.http = http
+        self.stage = stage
 
 
 class RejectRedirect(HTTPRedirectHandler):
@@ -36,29 +38,59 @@ def id_path(value):
 
 class Drive:
     def __init__(self, config: Path):
+        self._config = config
+        token = self._config_token()
+        try:
+            expires = datetime.fromisoformat(token["expiry"])
+        except (KeyError, TypeError, ValueError):
+            expires = None
+        if expires is None or expires.tzinfo is None or expires <= datetime.now(timezone.utc) + timedelta(minutes=2):
+            token = self._refresh_token()
+        self._token = token["access_token"]
+        self._token_expiry = datetime.fromisoformat(token["expiry"]) if token.get("expiry") else None
+        self._open = build_opener(RejectRedirect()).open
+
+    def _config_token(self):
         parser = configparser.ConfigParser(interpolation=None)
         try:
-            parser.read(config, encoding="utf-8")
+            parser.read(self._config, encoding="utf-8")
             if parser.get("gdrive", "type") != "drive":
-                raise DriveError("AUTH_REQUIRED")
-            # rclone refreshes the existing OAuth session in the protected config.
-            probe = subprocess.run(["rclone", "--config", str(config), "--contimeout", "10s", "--timeout", "30s",
-                                    "--retries", "1", "about", "gdrive:", "--json"],
-                                   capture_output=True, timeout=45, check=False)
+                raise DriveError("AUTH_REQUIRED", stage="CONFIG")
+            config = parser["gdrive"]
+            self._scope = config.get("scope", "drive")
+            if config.get("team_drive") or self._scope not in {"drive", "drive.readonly"}:
+                raise DriveError("AUTH_REQUIRED", stage="UNSUPPORTED_RCLONE_SCOPE")
+            self.root = id_path(config.get("root_folder_id") or "root")
+            token = json.loads(parser["gdrive"]["token"])
+            if not isinstance(token["access_token"], str) or not token["access_token"]:
+                raise DriveError("AUTH_REQUIRED", stage="CONFIG")
+            return token
+        except (OSError, configparser.Error, TypeError, KeyError, json.JSONDecodeError) as exc:
+            raise DriveError("AUTH_REQUIRED", stage="CONFIG") from exc
+
+    def _refresh_token(self):
+        # rclone refreshes the existing OAuth session in the protected config.
+        try:
+            probe = subprocess.run(["rclone", "--config", str(self._config), "--contimeout", "10s", "--timeout", "20s",
+                                    "--low-level-retries", "1", "--retries", "1", "about", "gdrive:", "--json"],
+                                   capture_output=True, timeout=85, check=False)
             if probe.returncode:
                 details = probe.stderr.lower()
                 auth = any(term in details for term in
                            (b"invalid_grant", b"unauthorized", b"expired", b"config section", b"no token"))
-                raise DriveError("AUTH_REQUIRED" if auth else "RETRY_PENDING")
-            parser.read(config, encoding="utf-8")
-            self._token = json.loads(parser["gdrive"]["token"])["access_token"]
-            if not self._token or not isinstance(self._token, str):
-                raise DriveError("AUTH_REQUIRED")
-        except (OSError, configparser.Error, KeyError, json.JSONDecodeError) as exc:
-            raise DriveError("AUTH_REQUIRED") from exc
+                timed_out = any(term in details for term in (b"timeout", b"deadline exceeded", b"timed out"))
+                stage = "RCLONE_AUTH_REJECTED" if auth else "RCLONE_NETWORK_TIMEOUT" if timed_out else "RCLONE_FAILED"
+                raise DriveError("AUTH_REQUIRED" if auth else "RETRY_PENDING", stage=stage)
+            return self._config_token()
+        except OSError as exc:
+            raise DriveError("RETRY_PENDING", stage="RCLONE_UNAVAILABLE") from exc
         except subprocess.TimeoutExpired as exc:
-            raise DriveError("RETRY_PENDING") from exc
-        self._open = build_opener(RejectRedirect()).open
+            raise DriveError("RETRY_PENDING", stage="RCLONE_TIMEOUT") from exc
+
+    def verify_write_session(self):
+        if (self._scope != "drive" or not self._token_expiry or not self._token_expiry.tzinfo
+                or self._token_expiry < datetime.now(timezone.utc) + timedelta(minutes=25)):
+            raise DriveError("AUTH_REQUIRED", stage="INSUFFICIENT_WRITE_SESSION")
 
     def call(self, path, params=None, *, method="GET", data=None, content_type=None, media_limit=None):
         url = API_ROOT + path + ("?" + urlencode(params) if params else "")
@@ -87,9 +119,10 @@ class Drive:
                 category = "RETRY_PENDING"
             else:
                 category = "DRIVE_API_REJECTED"
-            raise DriveError(category, exc.code) from None
+            raise DriveError(category, exc.code, "DRIVE_API") from None
         except (URLError, TimeoutError, OSError, ValueError):
-            raise DriveError("RETRY_PENDING") from None
+            stage = "DRIVE_QUOTA_REQUEST" if path.endswith("/about") else "DRIVE_INVENTORY_REQUEST"
+            raise DriveError("RETRY_PENDING", stage=stage) from None
 
     def quota(self):
         return self.call("/drive/v3/about", {"fields": "storageQuota"})["storageQuota"]
@@ -136,12 +169,12 @@ class Drive:
     def metadata(self, file_id):
         return self.call(f"/drive/v3/files/{id_path(file_id)}", {"fields": FILE_FIELDS})
 
-    def private_state(self, file_id):
+    def private_state(self, file_id, project):
         item = self.metadata(file_id)
         response = self.call(f"/drive/v3/files/{id_path(file_id)}/permissions",
                              {"fields": "nextPageToken,permissions(type,role)", "pageSize": 100})
         if (response.get("nextPageToken") or response.get("permissions") != [{"type": "user", "role": "owner"}]
-                or item["id"] != file_id or item["name"] != "drive-sync-status.json"
+                or item["id"] != file_id or item.get("parents") != [project] or item["name"] != "drive-sync-status.json"
                 or item["mimeType"] != "application/json" or item.get("trashed")
                 or not item.get("capabilities", {}).get("canEdit")):
             raise DriveError("PRIVATE_CHECKPOINT_REQUIRED")

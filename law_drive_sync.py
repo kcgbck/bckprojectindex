@@ -111,11 +111,11 @@ def audit(drive, policy, root):
             "folder_id": file_id, "files": len(entries), "blob_bytes": sum(map(size, blobs)),
             "duplicate_names": sum(count - 1 for count in by_label.values()),
             "duplicate_hashes": sum(count - 1 for count in by_hash.values()),
-            "same_content_candidate_bytes": sum(size(next(row for row in blobs if row["sha256Checksum"] == digest))
+            "same_content_candidate_bytes": sum(size(next(row for row in blobs if row.get("sha256Checksum") == digest))
                                                 * (count - 1) for digest, count in by_hash.items() if count > 1),
             "visible_project_trash_bytes": sum(size(row) for row in trashed if "size" in row),
             "versions_pinned_bytes": sum(pinned), "revision_errors": revision_errors,
-            "backup_or_temp_count": sum(bool(re.search(r"(?i)backup|\\.bak$|\\.tmp$|백업|임시", row["name"]))
+            "backup_or_temp_count": sum(bool(re.search(r"(?i)backup|\.bak$|\.tmp$|백업|임시", row["name"]))
                                         for row in entries),
         }
     return {"state": "AUDITED", "at": utc_now(), "project_id": project["id"], "folders": paths,
@@ -123,8 +123,8 @@ def audit(drive, policy, root):
             "trash_bytes": int(quota["usageInDriveTrash"]) if "usageInDriveTrash" in quota else None}
 
 
-def sync(drive, folder, target, proofs, destination, state_id, policy, still_latest, restore_anchor=None):
-    drive.private_state(state_id)
+def sync(drive, folder, target, proofs, destination, state_id, project, policy, still_latest, restore_anchor=None):
+    drive.private_state(state_id, project)
     previous = json.loads(drive.read(state_id, CHECKPOINT_MAX))
     checked(isinstance(previous, dict), "DRIVE_CHECKPOINT_CONFLICT")
     if previous:
@@ -263,7 +263,7 @@ def verify_restore_anchor(repo, anchor, commit):
 
 
 def public_status(status):
-    fields = ("state", "last_error", "target_commit", "snapshot_id", "manifest_sha256", "attempted_at",
+    fields = ("state", "last_error", "stage", "http_status", "target_commit", "snapshot_id", "manifest_sha256", "attempted_at",
               "files", "changed_files", "unchanged_files", "uploaded_files", "failed_files", "uploaded_bytes", "retry")
     safe = {key: status[key] for key in fields if key in status}
     if status["state"] == "AUDITED":
@@ -309,19 +309,23 @@ def main():
             target, proofs = snapshot(args.folder, args.commit)
         drive = Drive(args.rclone_config)
         if args.mode == "audit":
-            status = audit(drive, policy, "root")
+            status = audit(drive, policy, drive.root)
         else:
+            drive.verify_write_session()
             path = policy["test_project_path"] if args.source_ref.endswith("t25-data") else policy["project_path"]
-            project = scoped_folder(drive, "root", args.project_id, path)
+            project = scoped_folder(drive, drive.root, args.project_id, path)
             destination = scoped_folder(drive, project, args.destination_id, policy["notebook_folder"])
-            status = sync(drive, args.folder, target, proofs, destination, id_path(args.state_id), policy, head,
+            status = sync(drive, args.folder, target, proofs, destination, id_path(args.state_id), project, policy, head,
                           args.restore_anchor)
     except (DriveError, KeyError, ValueError, TypeError, OSError, subprocess.SubprocessError) as exc:
         detail = exc.category if isinstance(exc, DriveError) else "VERIFICATION_FAILED"
-        state = {"PROJECT_QUOTA_BLOCKED": "QUOTA_BLOCKED", "SYNC_DISABLED": "DISABLED"}.get(detail, detail)
-        if state not in {"QUOTA_BLOCKED", "AUTH_REQUIRED", "RETRY_PENDING", "DISABLED"}:
+        state = {"PROJECT_QUOTA_BLOCKED": "QUOTA_BLOCKED", "SYNC_DISABLED": "DISABLED",
+                 "DRIVE_STALE_TXT_PRESENT": "STALE_FILES_REVIEW"}.get(detail, detail)
+        if state not in {"QUOTA_BLOCKED", "AUTH_REQUIRED", "RETRY_PENDING", "DISABLED", "STALE_FILES_REVIEW"}:
             state = "FAILED"
         status = {"state": state, "last_error": detail}
+        if isinstance(exc, DriveError):
+            status.update(stage=exc.stage, http_status=exc.http)
     if args.report:
         # Caller must supply a restricted path. Nothing sensitive is printed or uploaded.
         with open(args.report, "xb", opener=lambda path, flags: os.open(path, flags, 0o600)) as file:

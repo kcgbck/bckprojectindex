@@ -15,6 +15,7 @@ COMMIT = "a" * 40
 PREVIOUS = "b" * 40
 DESTINATION = "managed-notebook"
 PRIVATE = "private-status"
+PROJECT = "managed-project"
 POLICY = {"active_bytes": 128 * 1024 * 1024, "project_path": "lawproject_txt",
           "legacy_folder": "laws_txt", "notebook_folder": "laws_consolidated"}
 
@@ -32,8 +33,8 @@ class FakeDrive:
     def quota(self):
         return {"limit": str(self.limit), "usage": "0", "usageInDriveTrash": "0"}
 
-    def private_state(self, identifier):
-        if identifier != PRIVATE:
+    def private_state(self, identifier, project):
+        if identifier != PRIVATE or project != PROJECT:
             raise DriveError("PRIVATE_CHECKPOINT_REQUIRED")
 
     def children(self, parent, *, trash=False):
@@ -103,7 +104,7 @@ class DriveSyncTests(unittest.TestCase):
 
     def synchronize(self, latest=COMMIT):
         target, files = snapshot(self.folder, COMMIT)
-        return sync(self.drive, self.folder, target, files, DESTINATION, PRIVATE, POLICY,
+        return sync(self.drive, self.folder, target, files, DESTINATION, PRIVATE, PROJECT, POLICY,
                     lambda candidate: candidate == latest)
 
     def test_only_changed_content_is_uploaded_and_file_ids_survive_response_loss(self):
@@ -141,9 +142,9 @@ class DriveSyncTests(unittest.TestCase):
         self.drive.bytes[PRIVATE] = encoded({"destination": DESTINATION, "target_commit": COMMIT,
                                             "state": "PARTIAL", "previous_success": target | {"at": "test"}})
         with self.assertRaisesRegex(DriveError, "DRIVE_RESTORE_NOT_PROVEN"):
-            sync(self.drive, self.folder, target, files, DESTINATION, PRIVATE, POLICY,
+            sync(self.drive, self.folder, target, files, DESTINATION, PRIVATE, PROJECT, POLICY,
                  lambda _candidate: True, "c" * 40)
-        restored = sync(self.drive, self.folder, target, files, DESTINATION, PRIVATE, POLICY,
+        restored = sync(self.drive, self.folder, target, files, DESTINATION, PRIVATE, PROJECT, POLICY,
                         lambda _candidate: True, COMMIT)
         self.assertEqual(restored["state"], "RESTORED")
         self.assertEqual(restored["last_success"]["target_commit"], PREVIOUS)
@@ -179,9 +180,12 @@ class DriveSyncTests(unittest.TestCase):
         self.drive.add("project", "root", "lawproject_txt", b"", FOLDER)
         self.drive.add(DESTINATION, "project", "laws_consolidated", b"", FOLDER)
         self.drive.add("second", DESTINATION, "copy.txt", self.drive.bytes["existing"])
+        self.drive.add("backup", DESTINATION, "notes.bak", b"evidence")
+        del self.drive.files["backup"]["sha256Checksum"]
         inventory = audit(self.drive, POLICY, "root")
         self.assertEqual(inventory["folders"]["laws_consolidated"]["duplicate_hashes"], 1)
-        self.assertEqual(inventory["folders"]["laws_consolidated"]["versions_pinned_bytes"], 20)
+        self.assertEqual(inventory["folders"]["laws_consolidated"]["versions_pinned_bytes"], 30)
+        self.assertEqual(inventory["folders"]["laws_consolidated"]["backup_or_temp_count"], 1)
         serialized = json.dumps(public_status(inventory))
         self.assertNotIn(DESTINATION, serialized)
         self.assertNotIn("quota_bytes", serialized)
@@ -195,13 +199,15 @@ class DriveSyncTests(unittest.TestCase):
         args, kwargs = drive.call.call_args
         self.assertEqual((args[0], kwargs["method"]), ("/upload/drive/v3/files/sample", "PATCH"))
         self.assertEqual(args[1]["keepRevisionForever"], "false")
-        drive.metadata = Mock(return_value={"id": PRIVATE, "name": "drive-sync-status.json",
+        drive.metadata = Mock(return_value={"id": PRIVATE, "name": "drive-sync-status.json", "parents": [PROJECT],
                                            "mimeType": "application/json", "capabilities": {"canEdit": True}})
         drive.call.return_value = {"permissions": [{"type": "user", "role": "owner"}, {"type": "anyone", "role": "reader"}]}
         with self.assertRaisesRegex(DriveError, "PRIVATE_CHECKPOINT_REQUIRED"):
-            drive.private_state(PRIVATE)
+            drive.private_state(PRIVATE, PROJECT)
         drive.call.return_value = {"permissions": [{"type": "user", "role": "owner"}]}
-        drive.private_state(PRIVATE)
+        drive.private_state(PRIVATE, PROJECT)
+        with self.assertRaisesRegex(DriveError, "PRIVATE_CHECKPOINT_REQUIRED"):
+            drive.private_state(PRIVATE, "different-project")
 
 
 if __name__ == "__main__":
