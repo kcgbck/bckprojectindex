@@ -7,6 +7,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from law_future import prepare_future
+from law_attachment_priority import check_owners
 from law_live_validation import verify_sources
 from law_material_status import classify
 from law_publication import SCHEMA, unpack_text, verify_public
@@ -14,7 +15,8 @@ from law_publication_state import CANDIDATE_STATUS, CURRENT_STATUS, capture_stat
 from law_release_package import COMMIT, SHA256, digest, encoded, file_record, manifest_identity, read_json, require
 from law_retained_originals import retained_links
 from law_revision_impact import revision_impact
-from law_revision_refresh import LINK, extractor_sha256, observe_due, previous_checks, refresh, stale_validator_items
+from law_revision_refresh import (LINK, extractor_sha256, observe_due, previous_checks,
+                                  refresh, stale_validator_items)
 from law_version_events import (NORMALIZATION_VERSION, SCHEMA_VERSION, comparison, integrated_events,
                                 manifest, material_events, read_registry, read_snapshot, same_version_events)
 
@@ -45,6 +47,7 @@ def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifes
     impact, ids = revision_impact(prior_rows, rows, before, after, observations)
     index = read_json(previous / "attachments.json")["attachments"]
     index = previous_observations(previous, previous_manifest, index)
+    check_owners(index, prior_rows.values())
     if (previous / CURRENT_STATUS).is_file():
         last_check = read_json(previous / CURRENT_STATUS)["checked_at"]
         require(datetime.fromisoformat(after["captured_at"]) > datetime.fromisoformat(last_check),
@@ -71,7 +74,7 @@ def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifes
             mandatory = set(impact["revalidate_attachment_ids"]) | retry
             periodic, received, deferred = observe_due(Path(directory) / "attachments.sqlite3", index, ids,
                                                          mandatory, after["captured_at"],
-                                                         limit=observation_limit, **extra)
+                                                         limit=observation_limit, validate=True, **extra)
         if periodic:
             checked = previous_checks(index, prior_catalog)
             impact, _ = revision_impact(prior_rows, rows, before, after, {
@@ -94,9 +97,12 @@ def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifes
                                                          hwp_tools, Path(directory), periodic=periodic,
                                                          periodic_bytes=received, periodic_deferred=deferred, prior_index=index,
                                                          stale=stale, extractor=extractor, **extra)
-            require(set(read_json(output / "attachments.json")["attachments"]) == ids, "갱신 후 공식 첨부 참조 누락")
+            current_index = read_json(output / "attachments.json")["attachments"]
+            require(set(current_index) == ids, "갱신 후 공식 첨부 참조 누락")
+            check_owners(current_index, rows.values())
         else:
             coverage = previous_manifest["coverage"]
+            check_owners(index, rows.values())
             deliveries = dict(Counter(row["delivery"] for row in index.values()))
             revalidation = {"checked": 0, "annexes_revalidated": 0, "results": {}, "same_url_changes": []}
     for name in previous_manifest["files"]:
@@ -192,13 +198,22 @@ def main():
     observations = read_json(args.attachment_observations) if args.attachment_observations else None
     from contextlib import nullcontext
     from law_attachment_daily import daily_ledger
-    with daily_ledger(args.daily_ledger) if args.daily_ledger else nullcontext() as daily:
-        report = prepare_live(args.batch, args.previous, args.output, args.ref, args.previous_commit,
-                              args.base, args.previous_manifest, args.impact_report, observations, args.hwp_tools,
-                              observation_limit=args.observation_limit, future_input=args.future_input,
-                              release_directory=args.release_directory, daily=daily)
-        if daily:
-            report["daily_checks"] = daily.report()
+    try:
+        with daily_ledger(args.daily_ledger) if args.daily_ledger else nullcontext() as daily:
+            report = prepare_live(args.batch, args.previous, args.output, args.ref, args.previous_commit,
+                                  args.base, args.previous_manifest, args.impact_report, observations, args.hwp_tools,
+                                  observation_limit=args.observation_limit, future_input=args.future_input,
+                                  release_directory=args.release_directory, daily=daily)
+            if daily:
+                report["daily_checks"] = daily.report()
+    except (ValueError, KeyError) as exc:
+        # A blocked candidate is never a publication receipt.
+        blocked = {"result": "BLOCKED", "reason": str(exc), "previous_commit": args.previous_commit}
+        prior = args.previous / "manifest.json"
+        if prior.is_file() and file_record(prior)["sha256"] == args.previous_manifest:
+            blocked["previous_captured_at"] = read_json(prior)["captured_at"]
+        replace_json(args.report.parent, args.report.name, blocked)
+        raise
     with args.report.open("xb") as output:
         output.write(encoded(report))
 

@@ -18,6 +18,45 @@ env:
   SEED_SHA256: 649b6c7d90a46b887a2dc564a6a6d9a2534bb6c3a3ed8b0b3a13b94d11d496c4
 
 jobs:
+  attachment-c04:
+    if: github.repository == 'kcgbck/bckprojectindex' && contains(github.event.head_commit.message, '[attachment-c04-only]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.13.11'
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '20.20.2'
+      - name: Pin the verified 178-source fixture and parsers
+        run: |
+          set -eo pipefail
+          pin=65c6c3dd435f76a0fd5cb7a17877e2642a712ae5
+          git fetch --no-tags --depth=1 origin "$pin"
+          mkdir "$RUNNER_TEMP/input"
+          git archive "$pin" | tar -xf - -C "$RUNNER_TEMP/input"
+          python3 -m pip install --no-deps --target "$RUNNER_TEMP/law-parsers" -r requirements-law-parsers.txt
+          echo "PYTHONPATH=$RUNNER_TEMP/law-parsers" >> "$GITHUB_ENV"
+      - name: Check shared owners, corrupt responses, deferred evidence and recovery
+        run: |
+          python3 -B -m unittest -v test_law_c04 test_law_attachment_daily test_law_attachment_priority test_law_revision_impact test_law_revision_refresh test_law_v22 test_law_publication
+      - name: Replay replacement, reject local push and verify recovery
+        run: |
+          python3 -B verify_law_c04.py "$RUNNER_TEMP/input" "$GITHUB_SHA" "$RUNNER_TEMP/c04.json"
+          cat "$RUNNER_TEMP/c04.json" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: c04-isolated-proof
+          path: ${{ runner.temp }}/c04.json
+          if-no-files-found: error
+          retention-days: 5
+
   attachment-rotation:
     if: github.repository == 'kcgbck/bckprojectindex' && contains(github.event.head_commit.message, '[attachment-rotation-only]')
     runs-on: ubuntu-24.04
@@ -55,7 +94,7 @@ jobs:
           if-no-files-found: error
 
   prepare:
-    if: github.repository == 'kcgbck/bckprojectindex' && !contains(github.event.head_commit.message, '[attachment-rotation-only]') && !contains(github.event.head_commit.message, '[attachment-c03-only]')
+    if: github.repository == 'kcgbck/bckprojectindex' && !contains(github.event.head_commit.message, '[attachment-rotation-only]') && !contains(github.event.head_commit.message, '[attachment-c03-only]') && !contains(github.event.head_commit.message, '[attachment-c04-only]')
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     permissions:

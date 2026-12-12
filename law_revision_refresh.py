@@ -6,6 +6,7 @@ from datetime import datetime, timedelta
 from hashlib import sha256
 from pathlib import Path
 import sqlite3
+from threading import Lock
 import time
 
 from collect_law_attachments import FILE_LIMIT, IMAGE_FORMATS, MIB, detect_format, download, official_sequence
@@ -27,6 +28,7 @@ TRANSFER_SECONDS = 35 * 60
 RULES_VERSION = "law-v22.1"
 
 GROUPS = ("pdf", "office", "other", "image")
+PDF_LOCK = Lock()
 
 
 def extractor_sha256():
@@ -135,6 +137,39 @@ def allowed_type(payload, role):
     return fmt
 
 
+def readable_transfer(transfer):
+    """Reject damaged containers before recording successful live observations."""
+    from io import BytesIO
+    from zipfile import BadZipFile, ZipFile
+    from collect_law_attachments import Transfer
+
+    if not transfer.payload:
+        return transfer
+    fmt = detect_format(transfer.payload)
+    try:
+        if fmt == "PDF":
+            import pymupdf
+            # Downloads run on multiple threads, but the PDF parser cannot.
+            with PDF_LOCK, pymupdf.open(stream=transfer.payload, filetype="pdf") as pdf:
+                if not len(pdf) or pdf.needs_pass or pdf.is_repaired:
+                    raise ValueError("Unreadable PDF")
+        elif fmt == "HWP":
+            header = transfer.payload[28:32]
+            if header not in (b"\xfe\xff\x09\x00", b"\xfe\xff\x0c\x00") or len(transfer.payload) % (1 << header[2]):
+                raise ValueError("Invalid HWP sector layout")
+        elif fmt == "HWPX":
+            with ZipFile(BytesIO(transfer.payload)) as package:
+                if "Contents/section0.xml" not in package.namelist() or package.testzip():
+                    raise ValueError("Unreadable HWPX")
+        elif fmt in IMAGE_FORMATS:
+            from PIL import Image
+            with Image.open(BytesIO(transfer.payload)) as image:
+                image.verify()
+    except (BadZipFile, OSError, RuntimeError, ValueError, SyntaxError):
+        return Transfer("INVALID_FILE", None, transfer.received, transfer.requests, "damaged container")
+    return transfer
+
+
 def receive_changed(db_path, index, ids, fetch, *, budget=BATCH_BYTES, seconds=TRANSFER_SECONDS,
                     workers=WORKERS, ordered=False):
     observations = {}
@@ -197,17 +232,19 @@ def previous_checks(index, catalog):
     return result
 
 
-def observe_due(cache, index, current_ids, mandatory, captured_at, fetch=None, limit=OBSERVATION_LIMIT):
+def observe_due(cache, index, current_ids, mandatory, captured_at, fetch=None, limit=OBSERVATION_LIMIT, validate=False):
     now = datetime.fromisoformat(captured_at)
     selected, stats = targets(index, index.keys() & current_ids - mandatory, now, limit)
     meter = RequestBudget(limit, seconds=OBSERVATION_SECONDS) if fetch is None else None
-    observed, received = receive_changed(cache, index, selected, meter.fetch if meter else fetch,
+    source = meter.fetch if meter else fetch
+    transfer = (lambda url, size: readable_transfer(source(url, size))) if validate else source
+    observed, received = receive_changed(cache, index, selected, transfer,
                                          budget=OBSERVATION_BYTES, seconds=OBSERVATION_SECONDS,
                                          workers=ROTATION_WORKERS, ordered=True)
     if meter and meter.stop_status is not None:
         raise ValueError(f"Official attachment service paused the rotation (HTTP {meter.stop_status})")
     attempted = {seq: row for seq, row in observed.items() if row["status"] != "BUDGET_DEFERRED"}
-    return attempted, received, sum(row["due"] for row in stats.values()) - len(attempted)
+    return (observed if validate else attempted), received, sum(row["due"] for row in stats.values()) - len(attempted)
 
 
 def stamp_observation(row, record, batch_sha, captured_at, prior):
@@ -223,6 +260,9 @@ def stamp_observation(row, record, batch_sha, captured_at, prior):
     elif prior.get("sha256") or prior.get("last_verified_sha256"):
         stamp["last_verified_sha256"] = prior.get("last_verified_sha256") or prior["sha256"]
         stamp["last_verified_at"] = prior.get("last_verified_at")
+    if status == "BUDGET_DEFERRED":
+        stamp["next_check_at"] = prior.get("next_check_at") or captured_at
+        stamp["observed_at"] = prior.get("observed_at")
     return stamp
 
 
@@ -308,7 +348,11 @@ def refresh(previous, output, current, before, after, impact, hwp_tools, scratch
     alternatives = image_alternatives(index, check_ids - broken_aliases - periodic.keys())
     cache = scratch / "attachments.sqlite3"
     started = time.monotonic()
-    observed, received = receive_changed(cache, index, check_ids - alternatives.keys() - periodic.keys(), fetch,
+
+    def fetch_source(url, maximum):
+        return readable_transfer(fetch(url, maximum)) if not daily else fetch(url, maximum)
+
+    observed, received = receive_changed(cache, index, check_ids - alternatives.keys() - periodic.keys(), fetch_source,
                                          budget=BATCH_BYTES - periodic_bytes, workers=1 if daily else WORKERS)
     observed = periodic | observed
     fallback = set()
@@ -322,7 +366,7 @@ def refresh(previous, output, current, before, after, impact, hwp_tools, scratch
         else:
             fallback.add(seq)
     if fallback:
-        direct, extra_bytes = receive_changed(cache, index, fallback, fetch,
+        direct, extra_bytes = receive_changed(cache, index, fallback, fetch_source,
                                               budget=BATCH_BYTES - periodic_bytes - received,
                                               seconds=TRANSFER_SECONDS - (time.monotonic() - started),
                                               workers=1 if daily else WORKERS)
@@ -330,9 +374,19 @@ def refresh(previous, output, current, before, after, impact, hwp_tools, scratch
         received += extra_bytes
     received += periodic_bytes
 
-    if daily is not None:
-        require(all(record["status"] != "BUDGET_DEFERRED" for record in observed.values()),
-                "C03 pending mandatory checks, keep the previous snapshot")
+    # An incomplete transfer invalidates the affected tables, never the entire source batch.
+    # Do not let a stale cache entry supply evidence for an unattempted attachment.
+    with closing(sqlite3.connect(cache)) as db:
+        records = record_map(db)
+    for seq, record in observed.items():
+        if record["status"] != "COLLECTED":
+            records[seq] = {"status": record["status"]}
+        elif index[seq]["kind"] in ("pdf", "office", "image"):
+            require(records.get(seq, {}).get("sha") == record["sha256"],
+                    f"관측 해시와 표 검증 파일 불일치: {seq}")
+    updated = [inspect_annex(cache, row, records, hwp_tools, None) for row in drafts]
+    prior_pass = {(item["source_key"], item["kind"], item["annex_key"]) for item in catalog
+                  if item["status"] == "PASS" or item.get("verification_evidence", {}).get("previous_pass")}
     approvals = read_json(RELEASE_REGISTRY)
     for seq, record in observed.items():
         row = index[seq]
@@ -352,15 +406,16 @@ def refresh(previous, output, current, before, after, impact, hwp_tools, scratch
             row.update(delivery="APPROVED_RELEASE", release=previous_row["release"])
 
 
-    with closing(sqlite3.connect(cache)) as db:
-        records = record_map(db)
-    updated = [inspect_annex(cache, row, records, hwp_tools, None) for row in drafts]
     for item in updated:
         sources = [{"url": ref["url"], "sha256": ref.get("sha"), "status": ref["status"]}
                    for ref in item["sources"]]
         identity = [item["source_key"], item["source_version"], item["kind"], item["annex_key"], item["pointer"],
                     extractor, RULES_VERSION, sources]
-        valid_key = sha256(encoded(identity)).hexdigest() if all(ref["status"] == "COLLECTED" for ref in sources) and sources else None
+        complete = bool(sources) and all(ref["status"] == "COLLECTED" and ref["sha256"] for ref in sources)
+        if item["status"] == "PASS" and not complete:
+            item.update(status="REVIEW", reason="INCOMPLETE_ATTACHMENT_EVIDENCE")
+            item.pop("table", None)
+        valid_key = sha256(encoded(identity)).hexdigest() if complete else None
         item["verification_evidence"] = {"source_version": item["source_version"],
             "extractor_sha256": extractor, "evidence_key": valid_key,
             "source_location": item["pointer"], "observed_at": after["captured_at"],
@@ -369,6 +424,12 @@ def refresh(previous, output, current, before, after, impact, hwp_tools, scratch
         if item["status"] == "SOURCE_MISSING" and (item["original"] or {}).get("status") == "COLLECTED":
             item.update(status="REVIEW", type="GRAPHIC", reason="VERIFIED_IMAGE_ONLY")
             item["verification_evidence"]["result"] = "REVIEW"
+        if item["status"] != "PASS":
+            if (item["source_key"], item["kind"], item["annex_key"]) in prior_pass and sources:
+                item["verification_evidence"]["previous_pass"] = True
+            if sources and not item["original"]:
+                item["original"] = {"url": sources[0]["url"], "kind": item["sources"][0]["kind"],
+                                    "status": "REFERENCE_ONLY"}
     untouched = [item for item in catalog
                  if (item["source_key"], item["kind"], item["annex_key"]) not in affected_annexes]
     for item in untouched:
@@ -405,6 +466,7 @@ def refresh(previous, output, current, before, after, impact, hwp_tools, scratch
               "results": dict(Counter(row["status"] for row in observed.values())),
               "removed": sorted(old_index.keys() - index.keys()), "annexes_revalidated": len(updated),
               "same_url_changes": byte_events,
-              "periodic_checked": sum(row["status"] != "BUDGET_DEFERRED" for row in periodic.values()),
+              "periodic_checked": sum(row["status"] != "BUDGET_DEFERRED" and (not daily or seq not in daily.restored)
+                                      for seq, row in periodic.items()),
               "periodic_deferred": periodic_deferred, "stale_validator_items": len(stale or [])}
     return coverage, dict(Counter(row["delivery"] for row in index.values())), report

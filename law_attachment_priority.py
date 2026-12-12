@@ -17,7 +17,7 @@ from law_version_events import read_registry, read_snapshot
 ROOT = Path(__file__).resolve().parent
 TOPIC = re.compile("과태료|범칙금|벌칙|행정처분|금어기|금지체장|금지구역")
 SAFETY = re.compile("안전장비|안전검사|승무기준|승무정원")
-WEEKLY_REASONS = {"STRUCTURED_PASS", "PRIORITY_SAMPLE"}
+WEEKLY_REASONS = {"STRUCTURED_PASS", "PRIORITY_SAMPLE", "PREVIOUS_PASS"}
 
 
 def unique_fields(pairs):
@@ -36,8 +36,11 @@ def check_owners(index, sources):
     expected = set()
     for law in sources:
         for seq, places in reference_locations(law["raw_data"]).items():
-            for pointer, *_ in places:
-                expected.add((seq, law["source_key"], law["source_version"], pointer))
+            for pointer, context, *_ in places:
+                owner = dict(context)
+                key = owner.get("별표키")
+                expected.add((seq, law["source_key"], law["source_version"], pointer,
+                              key, owner.get("별표구분") if key else None))
     actual = set()
     for seq, item in index.items():
         require(official_sequence(item["url"]) == seq and item["owners"], f"Invalid attachment: {seq}")
@@ -46,7 +49,9 @@ def check_owners(index, sources):
             identity = (owner["source_key"], owner["source_version"], owner["pointer"], owner.get("occurrence"))
             require(identity not in recorded, f"Duplicate attachment owner: {seq}")
             recorded.add(identity)
-            actual.add((seq, owner["source_key"], owner["source_version"], owner["pointer"]))
+            key = owner.get("annex_key")
+            actual.add((seq, owner["source_key"], owner["source_version"], owner["pointer"],
+                        key, owner.get("kind") if key else None))
         alt = item.get("alternative_pdf")
         if alt:
             target = index.get(alt["attachment_id"])
@@ -77,6 +82,8 @@ def classify(index, catalog, priority_keys):
         flags = set()
         if item["status"] == "PASS":
             flags.add("STRUCTURED_PASS")
+        elif item.get("verification_evidence", {}).get("previous_pass"):
+            flags.add("PREVIOUS_PASS")
         if key in priority_keys:
             flags.add("PRIORITY_SAMPLE")
         if flags:

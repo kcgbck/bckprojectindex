@@ -13,7 +13,7 @@ from collect_law_attachments import Transfer, download, official_sequence
 from law_attachment_priority import ROOT, annex_key, classify
 from law_attachment_rotation import IdentityRedirect, KST, RequestBudget, RequestDeferred, SLOT_LIMIT
 from law_release_package import encoded, read_json, require
-from law_revision_refresh import (OBSERVATION_BYTES, OBSERVATION_SECONDS, allowed_type,
+from law_revision_refresh import (OBSERVATION_BYTES, OBSERVATION_SECONDS, allowed_type, readable_transfer,
                                   receive_changed, refresh_plan)
 
 SCHEMA = """
@@ -54,6 +54,8 @@ class DailyChecks(RequestBudget):
         self.attempted = set()
         self.index = {}
         self.restored = set()
+        self.held = set()
+        self.live = False
         self.sent = 0
         self.transfer_lock = Lock()
 
@@ -119,6 +121,7 @@ class DailyChecks(RequestBudget):
                     key = self.identity(seq)
                     old, state, attempt, verified = previous.get(seq, (None,) * 4)
                     if state == "RESERVED" and attempt[:10] == self.day:
+                        self.held.add(seq)
                         continue  # Unknown wire outcome. Never replay this reservation on its KST day.
                     if old != key and old is not None:
                         if seq in changed:
@@ -176,10 +179,17 @@ class DailyChecks(RequestBudget):
                                VALUES(?,?,'fallback','PENDING')""", (seq, self.identity(seq)))
         state, attempt, digest, body = self.db.execute(
             "SELECT state,attempted,digest,body FROM work WHERE seq=?", (seq,)).fetchone()
-        if state == "DONE":
+        if state == "DONE" and (seq in self.rehydrate or seq in self.attempted):
             require(body and sha256(body).hexdigest() == digest, "C03 cache digest mismatch")
             self.restored.add(seq)
-            return Transfer("RECEIVED", body, 0, 0)
+            transfer = Transfer("RECEIVED", body, 0, 0)
+            if self.live:
+                require(readable_transfer(transfer).payload, "Unreadable C03 cached attachment")
+            return transfer
+        if state == "DONE":
+            # A newly changed sibling requires fresh proof, even when this file was not due.
+            with self.db:
+                self.db.execute("UPDATE work SET state='PENDING',category='fallback' WHERE seq=?", (seq,))
         if seq in self.attempted or state == "RESERVED" and attempt[:10] == self.day:
             return Transfer("BUDGET_DEFERRED", None, 0, 0)
         if self.used() >= SLOT_LIMIT or self.stop_status:
@@ -192,6 +202,8 @@ class DailyChecks(RequestBudget):
             transfer = download(url, maximum, opener=build_opener(*handlers), attempts=1)
         except RequestDeferred:
             return Transfer("BUDGET_DEFERRED", None, 0, 0)
+        if self.live:
+            transfer = readable_transfer(transfer)
         payload = transfer.payload
         with self.db:
             if payload and allowed_type(payload, self.index[seq]["kind"]):
@@ -207,8 +219,10 @@ class DailyChecks(RequestBudget):
         restore = sorted(self.rehydrate)
         observed, received = receive_changed(cache, index, restore + selected, self.fetch,
             budget=OBSERVATION_BYTES, seconds=OBSERVATION_SECONDS, workers=1, ordered=True)
-        completed = {s: row for s, row in observed.items() if row["status"] != "BUDGET_DEFERRED"}
-        return completed, received, len(observed) - len(completed)
+        # A missed deadline must invalidate an affected PASS even without a new HTTP attempt.
+        for seq in self.held:
+            observed[seq] = {"status": "BUDGET_DEFERRED", "failure_detail": "RESERVED"}
+        return observed, received, sum(row["status"] == "BUDGET_DEFERRED" for row in observed.values())
 
     def verified_at(self, seq):
         row = self.db.execute("SELECT verified FROM work WHERE seq=? AND state='DONE'", (seq,)).fetchone()
@@ -224,6 +238,7 @@ class DailyChecks(RequestBudget):
 
 
 def collect_current(daily, cache, old_index, catalog, rows, before, after, impact, stale):
+    daily.live = True
     samples = read_json(ROOT / "verification/law-v22-material-audit.json")["priority"]
     groups, _ = classify(old_index, catalog, {annex_key(item) for item in samples})
     index, mandatory, _, _ = refresh_plan(old_index, rows, before, after, impact, stale)
