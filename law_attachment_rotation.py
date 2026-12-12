@@ -14,6 +14,7 @@ from collect_law_attachments import OfficialRedirect, Transfer, download, offici
 
 
 SLOT_LIMIT = 96
+ROTATION_WORKERS = 4
 DAYS = (7, 30)
 KST = timezone(timedelta(hours=9))
 
@@ -61,7 +62,11 @@ def targets(index, candidates, now, limit):
     weekly = min(reserved, len(due[7]))
     monthly = min(limit - weekly, len(due[30]))
     weekly = min(limit - monthly, len(due[7]))
-    selected = [seq for _, seq in due[7][:weekly]] + [seq for _, seq in due[30][:monthly]]
+    weekly_files = iter(seq for _, seq in due[7][:weekly])
+    monthly_files = iter(seq for _, seq in due[30][:monthly])
+    total = weekly + monthly
+    selected = [next(monthly_files if (i + 1) * monthly // total > i * monthly // total else weekly_files)
+                for i in range(total)]
     stats = {days: {"total": counts[days], "due": len(due[days]) + waiting[days],
                     "eligible_now": len(due[days]), "cohort_waiting": waiting[days], "unknown_age": unknown[days],
                     "overdue_verified": overdue[days], "selected": amount}
@@ -96,7 +101,7 @@ class RequestBudget(BaseHandler):
 
     handler_order = 100
 
-    def __init__(self, limit=SLOT_LIMIT, spacing=1.0):
+    def __init__(self, limit=SLOT_LIMIT, spacing=1.0, seconds=180):
         if not 0 <= limit <= SLOT_LIMIT or spacing < 0:
             raise ValueError("Invalid attachment request budget")
         self.limit = limit
@@ -104,18 +109,23 @@ class RequestBudget(BaseHandler):
         self.requests = Counter()
         self.lock = Lock()
         self.next_request = 0.0
+        self.deadline = monotonic() + seconds
         self.stop_status = None
         self.retry_after = None
 
     def https_request(self, request):
         seq = official_sequence(request.full_url)
-        with self.lock:
-            if self.stop_status or sum(self.requests.values()) >= self.limit:
-                raise RequestDeferred()
-            sleep(max(0, self.next_request - monotonic()))
-            self.next_request = monotonic() + self.spacing
-            self.requests[seq] += 1
-        return request
+        while True:
+            with self.lock:
+                now = monotonic()
+                if self.stop_status or sum(self.requests.values()) >= self.limit or now >= self.deadline:
+                    raise RequestDeferred()
+                wait = self.next_request - now
+                if wait <= 0:
+                    self.next_request = now + self.spacing
+                    self.requests[seq] += 1
+                    return request
+            sleep(min(wait, self.deadline - now))
 
     def https_response(self, request, response):
         if response.code in (403, 429, 503):
@@ -137,11 +147,11 @@ def audit(index, now, limit=SLOT_LIMIT):
     from law_revision_refresh import OBSERVATION_BYTES, OBSERVATION_SECONDS, receive_changed
 
     selected, stats = targets(index, set(index), now, limit)
-    meter = RequestBudget(limit)
+    meter = RequestBudget(limit, seconds=OBSERVATION_SECONDS)
     started = monotonic()
     with TemporaryDirectory() as scratch:
         evidence, received = receive_changed(Path(scratch) / "rotation.sqlite3", index, selected, meter.fetch,
-                                             budget=OBSERVATION_BYTES, seconds=OBSERVATION_SECONDS, workers=1)
+                                             budget=OBSERVATION_BYTES, seconds=OBSERVATION_SECONDS, workers=ROTATION_WORKERS, ordered=True)
     for days in DAYS:
         keys = [seq for seq in selected if interval(index[seq]) == days]
         verified = sum(evidence[seq]["status"] == "COLLECTED" for seq in keys)
@@ -149,10 +159,13 @@ def audit(index, now, limit=SLOT_LIMIT):
         stats[days].update(attempted=attempted, verified=verified,
                            failed=attempted - verified, unresolved_due=stats[days]["due"] - verified)
     return {"as_of": now.isoformat(), "request_cap": meter.limit, "http_requests": sum(meter.requests.values()),
-            "min_request_spacing_seconds": meter.spacing, "throttle_status": meter.stop_status,
+            "min_request_spacing_seconds": meter.spacing, "max_in_flight": ROTATION_WORKERS,
+            "throttle_status": meter.stop_status,
             "retry_after_seconds": meter.retry_after, "received_bytes": received,
             "elapsed_seconds": round(monotonic() - started, 3), "tiers": stats,
             "statuses": dict(Counter(row["status"] for row in evidence.values())),
+            "failure_reasons": dict(Counter(row["failure_detail"] for row in evidence.values()
+                                            if row.get("failure_detail"))),
             "observations": evidence,
             "capacity": capacity({days: stats[days]["total"] for days in DAYS})}
 

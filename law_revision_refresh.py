@@ -9,7 +9,7 @@ import sqlite3
 import time
 
 from collect_law_attachments import FILE_LIMIT, IMAGE_FORMATS, MIB, detect_format, download, official_sequence
-from law_attachment_rotation import RequestBudget, interval, targets
+from law_attachment_rotation import ROTATION_WORKERS, RequestBudget, interval, targets
 from law_release_package import encoded, read_json, release_link, require
 from law_revision_impact import reference_locations
 from law_table_sources import EXPECTED, FIELDS, SCHEMA, cache_file
@@ -135,16 +135,18 @@ def allowed_type(payload, role):
     return fmt
 
 
-def receive_changed(db_path, index, ids, fetch, *, budget=BATCH_BYTES, seconds=TRANSFER_SECONDS, workers=WORKERS):
+def receive_changed(db_path, index, ids, fetch, *, budget=BATCH_BYTES, seconds=TRANSFER_SECONDS,
+                    workers=WORKERS, ordered=False):
     observations = {}
     received = 0
     started = time.monotonic()
     with closing(sqlite3.connect(db_path)) as db, ThreadPoolExecutor(max_workers=workers) as executor:
         db.executescript(SCHEMA)
-        for role in GROUPS:
-            ordered = sorted(seq for seq in ids if index[seq]["kind"] == role)
-            for start in range(0, len(ordered), workers):
-                group = ordered[start:start + workers]
+        queues = ([list(ids)] if ordered else
+                  [sorted(seq for seq in ids if index[seq]["kind"] == role) for role in GROUPS])
+        for queue in queues:
+            for start in range(0, len(queue), workers):
+                group = queue[start:start + workers]
                 limit = min(FILE_LIMIT, (budget - received) // len(group))
                 if limit <= 0 or time.monotonic() - started >= seconds:
                     for seq in group:
@@ -152,6 +154,7 @@ def receive_changed(db_path, index, ids, fetch, *, budget=BATCH_BYTES, seconds=T
                     continue
                 chunks = executor.map(lambda seq: fetch(index[seq]["url"], limit), group)
                 for seq, transfer in zip(group, chunks, strict=True):
+                    role = index[seq]["kind"]
                     received += transfer.received
                     body = transfer.payload
                     fmt = allowed_type(body, role) if body is not None else None
@@ -159,6 +162,8 @@ def receive_changed(db_path, index, ids, fetch, *, budget=BATCH_BYTES, seconds=T
                     current = {"status": status}
                     if fmt:
                         current.update(format=fmt, bytes=len(body), sha256=sha256(body).hexdigest())
+                    if ordered and not fmt and transfer.detail:
+                        current["failure_detail"] = transfer.detail
                     observations[seq] = current
                     if role in ("pdf", "office"):
                         cache_file(db, role, LINK + seq, body if fmt else None, status,
@@ -195,14 +200,14 @@ def previous_checks(index, catalog):
 def observe_due(cache, index, current_ids, mandatory, captured_at, fetch=None, limit=OBSERVATION_LIMIT):
     now = datetime.fromisoformat(captured_at)
     selected, stats = targets(index, index.keys() & current_ids - mandatory, now, limit)
-    meter = RequestBudget(limit) if fetch is None else None
+    meter = RequestBudget(limit, seconds=OBSERVATION_SECONDS) if fetch is None else None
     observed, received = receive_changed(cache, index, selected, meter.fetch if meter else fetch,
                                          budget=OBSERVATION_BYTES, seconds=OBSERVATION_SECONDS,
-                                         workers=1 if meter else WORKERS)
+                                         workers=ROTATION_WORKERS, ordered=True)
     if meter and meter.stop_status is not None:
         raise ValueError(f"Official attachment service paused the rotation (HTTP {meter.stop_status})")
-    deferred = sum(record["status"] == "BUDGET_DEFERRED" for record in observed.values())
-    return observed, received, sum(row["due"] for row in stats.values()) - len(observed) + deferred
+    attempted = {seq: row for seq, row in observed.items() if row["status"] != "BUDGET_DEFERRED"}
+    return attempted, received, sum(row["due"] for row in stats.values()) - len(attempted)
 
 
 def stamp_observation(row, record, batch_sha, captured_at, prior):
