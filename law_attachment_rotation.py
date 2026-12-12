@@ -15,6 +15,7 @@ from collect_law_attachments import OfficialRedirect, Transfer, download, offici
 
 SLOT_LIMIT = 96
 DAYS = (7, 30)
+KST = timezone(timedelta(hours=9))
 
 
 def interval(row):
@@ -23,24 +24,34 @@ def interval(row):
 
 
 def targets(index, candidates, now, limit):
-    counts = Counter(interval(index[seq]) for seq in candidates)
+    groups = {days: [] for days in DAYS}
+    for seq in sorted(candidates):
+        groups[interval(index[seq])].append(seq)
+    counts = {days: len(groups[days]) for days in DAYS}
     due = {days: [] for days in DAYS}
+    waiting = Counter()
     unknown = Counter()
     overdue = Counter()
-    for seq in candidates:
-        row = index[seq]
-        days = interval(row)
-        record = row.get("verification", {})
-        verified = record.get("last_verified_at")
-        if not verified:
-            unknown[days] += 1
-        elif datetime.fromisoformat(verified) + timedelta(days=days) < now:
-            overdue[days] += 1
-        # Retry scheduling never certifies an unsuccessful check as fresh.
-        value = record.get("next_check_at")
-        when = datetime.fromisoformat(value) if value else None
-        if when is None or when <= now:
-            due[days].append((when or datetime.min.replace(tzinfo=timezone.utc), seq))
+    day = now.astimezone(KST).date().toordinal()
+    never_checked = datetime.min.replace(tzinfo=timezone.utc)
+    for days, group in groups.items():
+        for position, seq in enumerate(group):
+            record = index[seq].get("verification", {})
+            verified = record.get("last_verified_at")
+            if not verified:
+                unknown[days] += 1
+            elif datetime.fromisoformat(verified) + timedelta(days=days) < now:
+                overdue[days] += 1
+            value = record.get("next_check_at")
+            when = datetime.fromisoformat(value) if value else None
+            if when is not None and when <= now:
+                due[days].append((when, seq))
+            elif when is None:
+                # Stagger first checks so starting today does not create a future deadline spike.
+                if counts[days] <= SLOT_LIMIT or position % days == day % days:
+                    due[days].append((never_checked, seq))
+                else:
+                    waiting[days] += 1
     for queue in due.values():
         queue.sort()
     demand = {days: counts[days] * (210 // days) for days in DAYS}
@@ -51,7 +62,8 @@ def targets(index, candidates, now, limit):
     monthly = min(limit - weekly, len(due[30]))
     weekly = min(limit - monthly, len(due[7]))
     selected = [seq for _, seq in due[7][:weekly]] + [seq for _, seq in due[30][:monthly]]
-    stats = {days: {"total": counts[days], "due": len(due[days]), "unknown_age": unknown[days],
+    stats = {days: {"total": counts[days], "due": len(due[days]) + waiting[days],
+                    "eligible_now": len(due[days]), "cohort_waiting": waiting[days], "unknown_age": unknown[days],
                     "overdue_verified": overdue[days], "selected": amount}
              for days, amount in ((7, weekly), (30, monthly))}
     return selected, stats

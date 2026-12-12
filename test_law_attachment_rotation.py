@@ -26,6 +26,8 @@ class RotationTests(TestCase):
         self.assertEqual((stats[7]["selected"], stats[30]["selected"]), (79, 17))
         self.assertEqual(len(first), len(set(first)))
         self.assertEqual(stats[30]["unknown_age"], 5019)
+        self.assertIn(stats[30]["eligible_now"], (167, 168))
+        self.assertIn(stats[7]["eligible_now"], (799, 800))
         for seq in index:
             index[seq]["verification"] = {"next_check_at": (NOW + timedelta(days=2)).isoformat(),
                                             "last_verified_at": (NOW - timedelta(days=40)).isoformat()}
@@ -37,7 +39,8 @@ class RotationTests(TestCase):
 
     def test_idle_tier_lends_its_slots(self):
         index = {"0": {"kind": "pdf", "owners": [], "verification": {"next_check_at": (NOW + timedelta(days=1)).isoformat()}}}
-        index.update({str(i): {"kind": "other", "owners": []} for i in range(1, 101)})
+        index.update({str(i): {"kind": "other", "owners": [], "verification": {
+            "next_check_at": (NOW - timedelta(days=1)).isoformat()}} for i in range(1, 101)})
         chosen, stats = targets(index, set(index), NOW, 96)
         self.assertEqual((len(chosen), stats[7]["selected"], stats[30]["selected"]), (96, 0, 96))
 
