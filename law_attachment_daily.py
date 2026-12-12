@@ -27,7 +27,7 @@ URGENT_HEADROOM = 9  # Balanced targets of 59 weekly and 28 monthly leave 9 of 9
 
 
 @contextmanager
-def daily_ledger(path, *, initialize=False, clock=lambda: datetime.now(KST), transport=None):
+def daily_ledger(path, *, initialize=False, clock=lambda: datetime.now(KST), transport=None, durable=None):
     """Explicit bootstrap only. Missing, corrupt or concurrently owned ledgers stop the run."""
     path = Path(path).resolve()
     with closing(sqlite3.connect(str(path) + ".lock", timeout=0)) as lock:
@@ -41,13 +41,14 @@ def daily_ledger(path, *, initialize=False, clock=lambda: datetime.now(KST), tra
                     db.execute("INSERT INTO control VALUES(1,?,NULL,NULL)", (clock().astimezone(KST).date().isoformat(),))
             require(db.execute("PRAGMA integrity_check").fetchall() == [("ok",)], "Damaged request ledger")
             first, = db.execute("SELECT first_day FROM control WHERE version=1").fetchall()
-            yield DailyChecks(db, clock, first[0], transport)
+            yield DailyChecks(db, clock, first[0], transport, durable)
 
 
 class DailyChecks(RequestBudget):
-    def __init__(self, db, clock, first, transport):
+    def __init__(self, db, clock, first, transport, durable=None):
         super().__init__(spacing=1 if transport is None else 0, seconds=35 * 60)
         self.db, self.clock, self.transport = db, clock, transport
+        self.durable = durable
         self.first = datetime.fromisoformat(first).replace(tzinfo=KST)
         self.day = self.now().date().isoformat()
         latest = self.db.execute("SELECT max(day) FROM requests").fetchone()[0]
@@ -78,6 +79,11 @@ class DailyChecks(RequestBudget):
         if (now.date().isoformat() != self.day or slot > SLOT_LIMIT
                 or pause and now < datetime.fromisoformat(pause)):
             raise RequestDeferred()
+        if self.durable:
+            self.durable.reserve(self, seq)
+            now = self.now()
+            if now.date().isoformat() != self.day:
+                raise RequestDeferred()
         with self.db:
             category, = self.db.execute("SELECT category FROM work WHERE seq=?", (seq,)).fetchone()
             self.db.execute("INSERT INTO requests VALUES(?,?,?,?,?)", (self.day, slot, seq, category, now.isoformat()))
@@ -99,6 +105,8 @@ class DailyChecks(RequestBudget):
                 self.db.execute("UPDATE control SET pause_until=?, reason=?",
                                 (max(until, now + timedelta(seconds=1)).isoformat(), str(response.code)))
             self.stop_status = response.code
+            if self.durable:
+                self.durable.save(self)
         return response
 
     def plan(self, index, groups, changed):
@@ -111,8 +119,8 @@ class DailyChecks(RequestBudget):
         critical = []
         regular = []
         urgent = []
-        previous = {s: (key, state, attempt, verified) for s, key, state, attempt, verified in
-                    self.db.execute("SELECT seq,identity,state,attempted,verified FROM work")}
+        previous = {s: (key, state, attempt, verified, cached) for s, key, state, attempt, verified, cached in
+                    self.db.execute("SELECT seq,identity,state,attempted,verified,body IS NOT NULL FROM work")}
         self.periods = {}
         self.rehydrate = []
         with self.db:
@@ -126,7 +134,7 @@ class DailyChecks(RequestBudget):
                     row = index[seq]
                     proof = row.get("verification", {})
                     key = self.identity(seq)
-                    old, state, attempt, verified = previous.get(seq, (None,) * 4)
+                    old, state, attempt, verified, cached = previous.get(seq, (None,) * 5)
                     if state == "RESERVED" and attempt[:10] == self.day:
                         self.held.add(seq)
                         continue  # Unknown wire outcome. Never replay this reservation on its KST day.
@@ -154,7 +162,8 @@ class DailyChecks(RequestBudget):
                     if state == "DONE" and not ready:
                         # Recover a completed regular check lost before candidate assembly as well.
                         previous_at = proof.get("last_verified_at")
-                        if seq in changed or not previous_at or datetime.fromisoformat(previous_at) < datetime.fromisoformat(verified):
+                        if (not self.durable or cached) and (seq in changed or not previous_at
+                                or datetime.fromisoformat(previous_at) < datetime.fromisoformat(verified)):
                             self.rehydrate.append(seq)
                         continue
                     if state and state not in ("DONE", "PENDING"):
@@ -209,6 +218,8 @@ class DailyChecks(RequestBudget):
                                VALUES(?,?,'fallback','PENDING')""", (seq, self.identity(seq)))
         state, attempt, digest, body = self.db.execute(
             "SELECT state,attempted,digest,body FROM work WHERE seq=?", (seq,)).fetchone()
+        if self.durable and state == "DONE" and body is None and attempt and attempt[:10] == self.day:
+            return Transfer("BUDGET_DEFERRED", None, 0, 0, "Verified body unavailable")
         if state == "DONE" and (seq in self.rehydrate or seq in self.attempted):
             require(body and sha256(body).hexdigest() == digest, "C03 cache digest mismatch")
             self.restored.add(seq)
@@ -245,6 +256,8 @@ class DailyChecks(RequestBudget):
 
     def collect(self, cache, index, groups, changed):
         selected = self.plan(index, groups, changed)
+        if self.durable:
+            self.durable.order = selected
         # Use durable, hash-checked bytes for downstream checks without HTTP.
         restore = sorted(self.rehydrate)
         observed, received = receive_changed(cache, index, restore + selected, self.fetch,
