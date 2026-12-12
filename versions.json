@@ -1,6 +1,7 @@
 {
   "coverage": "NATIONAL_LAW_ONLY",
   "query": {
+    "checked_at": "2026-12-12T08:36:30.987Z",
     "from": "2026-12-13",
     "official_results_read": 0,
     "source_types": [

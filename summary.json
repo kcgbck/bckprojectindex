@@ -1,14 +1,16 @@
 {
   "total": 2777,
-  "batch_sha256": "095ae1c4a99a4507b9bd9255c7542f0f175d548f2234cab36d698841c127a731",
+  "batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
   "status": {
-    "PASS": 94,
-    "REVIEW": 2655,
+    "PASS": 44,
+    "REVIEW": 2624,
+    "SOURCE_MISSING": 81,
     "FAIL": 28
   },
   "kind": {
     "별도": {
-      "REVIEW": 3
+      "SOURCE_MISSING": 1,
+      "REVIEW": 2
     },
     "별지": {
       "REVIEW": 54,
@@ -18,17 +20,19 @@
       "REVIEW": 6
     },
     "별표": {
-      "PASS": 87,
-      "REVIEW": 643,
+      "PASS": 41,
+      "REVIEW": 620,
+      "SOURCE_MISSING": 69,
       "FAIL": 11
     },
     "부록": {
       "REVIEW": 3
     },
     "서식": {
-      "REVIEW": 1946,
-      "PASS": 7,
-      "FAIL": 16
+      "REVIEW": 1939,
+      "SOURCE_MISSING": 11,
+      "FAIL": 16,
+      "PASS": 3
     }
   },
   "type": {
@@ -36,95 +40,110 @@
       "REVIEW": 4
     },
     "GRAPHIC": {
-      "REVIEW": 1093
+      "REVIEW": 1085
     },
     "IRREGULAR": {
       "REVIEW": 137
     },
     "MERGED": {
-      "PASS": 16,
-      "REVIEW": 63,
+      "PASS": 5,
+      "REVIEW": 62,
       "FAIL": 18
     },
     "MULTILEVEL_HEADER": {
       "REVIEW": 59
     },
     "MULTIPAGE": {
-      "REVIEW": 483,
+      "REVIEW": 458,
       "FAIL": 10
     },
     "MULTIPLE_TABLES": {
-      "REVIEW": 535
+      "REVIEW": 533
     },
     "NO_GRID": {
       "REVIEW": 220
     },
     "OFFICE_ONLY": {
-      "REVIEW": 22
+      "REVIEW": 24
     },
     "OFFICE_UNREADABLE": {
       "REVIEW": 9
     },
+    "PDF_ONLY": {
+      "REVIEW": 3
+    },
     "REGULAR": {
-      "PASS": 61,
+      "PASS": 30,
       "REVIEW": 30
     },
     "REGULAR_WITH_NOTES": {
-      "PASS": 17
+      "PASS": 9
+    },
+    "SOURCE_UNAVAILABLE": {
+      "SOURCE_MISSING": 81
     }
   },
   "reasons": {
-    "GRAPHIC_RELATION_UNPROVEN": 1093,
-    "PAGE_CONTINUITY_UNPROVEN": 448,
+    "GRAPHIC_RELATION_UNPROVEN": 1083,
+    "PAGE_CONTINUITY_UNPROVEN": 427,
     "DELETED_APPENDIX": 4,
-    "NO_VERIFIED_PDF": 22,
+    "NO_VERIFIED_PDF": 24,
+    "NO_VERIFIED_OFFICIAL_BYTES": 81,
     "NOTE_REFERENCE_UNPROVEN": 3,
-    "TABLE_COUNT_UNPROVEN": 623,
+    "TABLE_COUNT_UNPROVEN": 621,
     "COLUMN_HEADERS_UNPROVEN": 59,
     "NO_TABULAR_GRID": 220,
-    "PAGE_GRID_INCOMPLETE": 26,
+    "PAGE_GRID_INCOMPLETE": 23,
     "PDF_GRID_INCOMPLETE": 49,
+    "NO_VERIFIED_OFFICE": 3,
     "CELL_SPAN_MISMATCH": 10,
-    "PAGE_COLUMN_COUNT_CHANGED": 6,
+    "VERIFIED_IMAGE_ONLY": 2,
+    "PAGE_COLUMN_COUNT_CHANGED": 5,
     "OUTSIDE_CONTEXT_UNPROVEN": 3,
     "OFFICE_PARSER_FAILURE": 9,
-    "GRID_ALIGNMENT_UNPROVEN": 90,
+    "GRID_ALIGNMENT_UNPROVEN": 89,
     "NUMBER_MISMATCH": 3,
     "CELL_TEXT_MISMATCH": 15
   },
   "traits": {
-    "MULTIPAGE": 835,
-    "VECTOR_GRAPHIC": 970,
-    "GRAPHIC": 175
+    "MULTIPAGE": 804,
+    "VECTOR_GRAPHIC": 964,
+    "GRAPHIC": 167
   },
   "annex_only_reasons": {
-    "GRAPHIC_RELATION_UNPROVEN": 118,
-    "PAGE_CONTINUITY_UNPROVEN": 263,
+    "GRAPHIC_RELATION_UNPROVEN": 111,
+    "PAGE_CONTINUITY_UNPROVEN": 244,
     "DELETED_APPENDIX": 4,
-    "NO_VERIFIED_PDF": 3,
+    "NO_VERIFIED_PDF": 5,
+    "NO_VERIFIED_OFFICIAL_BYTES": 69,
     "NOTE_REFERENCE_UNPROVEN": 1,
     "TABLE_COUNT_UNPROVEN": 121,
     "COLUMN_HEADERS_UNPROVEN": 31,
     "NO_TABULAR_GRID": 52,
-    "PAGE_GRID_INCOMPLETE": 26,
+    "PAGE_GRID_INCOMPLETE": 23,
     "PDF_GRID_INCOMPLETE": 4,
+    "NO_VERIFIED_OFFICE": 3,
     "CELL_SPAN_MISMATCH": 9,
-    "PAGE_COLUMN_COUNT_CHANGED": 6,
+    "VERIFIED_IMAGE_ONLY": 2,
+    "PAGE_COLUMN_COUNT_CHANGED": 5,
     "OUTSIDE_CONTEXT_UNPROVEN": 3,
     "OFFICE_PARSER_FAILURE": 1,
     "GRID_ALIGNMENT_UNPROVEN": 10,
     "NUMBER_MISMATCH": 2
   },
   "fallback": {
-    "pdf": 2661,
-    "office": 22
+    "pdf": 2626,
+    "office": 24,
+    "official_link_only": 81,
+    "image": 2
   },
   "files": {
-    "COLLECTED": 5532,
-    "REFERENCE_ONLY": 3904,
-    "PDF_ALTERNATIVE": 780
+    "COLLECTED": 5364,
+    "REFERENCE_ONLY": 3669,
+    "BUDGET_DEFERRED": 447,
+    "PDF_ALTERNATIVE": 736
   },
-  "received_bytes": 3280436,
-  "unique_cached_bytes": 3280436,
+  "received_bytes": 1464132,
+  "unique_cached_bytes": 1464132,
   "cache_scope": "CURRENT_INCREMENTAL_DOWNLOADS"
 }

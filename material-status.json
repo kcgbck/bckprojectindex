@@ -1,7 +1,7 @@
 {
   "attachment_retention": {
     "total": 10613,
-    "verified_release": 75
+    "verified_release": 68
   },
   "materials": [
     {
@@ -255,18 +255,40 @@
         "160987957",
         "160987961"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "교육강사ㆍ평가관의 자격기준(제12조제1항 관련)",
       "pointer": "/AdmRulService/별표/별표단위/0",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "admrul:37673",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "2100000272918",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.879717+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/AdmRulService/별표/별표단위/0",
+        "source_version": "2100000272918",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160987961"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160987957"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000200",
@@ -892,7 +914,28 @@
       "source_status": "COLLECTED",
       "source_version": "2100000260854",
       "structure_status": "ORIGINAL",
-      "verification_evidence": null
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.879664+09:00",
+        "result": "REVIEW",
+        "rules_version": "law-v22.1",
+        "source_location": "/AdmRulService/별표/별표단위",
+        "source_version": "2100000260854",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=153594863"
+          },
+          {
+            "sha256": "9789ec72e52a9057b8a2944bd21acc07d6eb46ab20e30b9abe4728b8d5a0d239",
+            "status": "COLLECTED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=153594853"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000100",
@@ -924,18 +967,64 @@
         "169573807",
         "169573809"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "범칙행위 및 범칙금액(제2조 관련)",
       "pointer": "/법령/별표/별표단위",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:002144",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0021442026092936728",
-      "structure_status": "REVIEW",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.968375+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위",
+        "source_version": "0021442026092936728",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169573799"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169573797"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169573801"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169573803"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169573805"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169573807"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169573809"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000000E",
@@ -1188,18 +1277,69 @@
         "171766239",
         "171766241"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "범칙행위 및 범칙금액(운전자)(제93조제1항 관련)",
       "pointer": "/법령/별표/별표단위/10",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:003395",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0033952026120136881",
-      "structure_status": "REVIEW",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.942937+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/10",
+        "source_version": "0033952026120136881",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171766229"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171766227"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171766231"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171766233"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171766235"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171766237"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171766239"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171766241"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000900E",
@@ -1537,18 +1677,45 @@
         "172289441",
         "172289443"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "안전보건진단의 종류 및 내용(제46조제1항 관련)",
       "pointer": "/법령/별표/별표단위/13",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:003786",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0037862026120736905",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.976623+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/13",
+        "source_version": "0037862026120736905",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289441"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289439"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289443"
+          }
+        ]
+      }
     },
     {
       "annex_key": "001500E",
@@ -1577,18 +1744,45 @@
         "172289453",
         "172289455"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "안전진단기관의 인력ㆍ시설 및 장비 등의 기준(제47조 관련)",
       "pointer": "/법령/별표/별표단위/15",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:003786",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0037862026120736905",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.976658+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/15",
+        "source_version": "0037862026120736905",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289453"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289451"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289455"
+          }
+        ]
+      }
     },
     {
       "annex_key": "001700E",
@@ -1772,18 +1966,54 @@
         "172289537",
         "172289539"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "자율안전검사기관의 인력ㆍ시설 및 장비 기준(제81조 관련)",
       "pointer": "/법령/별표/별표단위/24",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:003786",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0037862026120736905",
-      "structure_status": "REVIEW",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.976711+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/24",
+        "source_version": "0037862026120736905",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289533"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289531"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289535"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289537"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289539"
+          }
+        ]
+      }
     },
     {
       "annex_key": "002600E",
@@ -2003,18 +2233,159 @@
         "172289659",
         "172289661"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "과태료의 부과기준(제119조 관련)",
       "pointer": "/법령/별표/별표단위/34",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:003786",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0037862026120736905",
-      "structure_status": "REVIEW",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.976954+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/34",
+        "source_version": "0037862026120736905",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289613"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289611"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289615"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289617"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289619"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289621"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289623"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289625"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289627"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289629"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289631"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289633"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289635"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289637"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289639"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289641"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289643"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289645"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289647"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289649"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289651"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289653"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289655"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289657"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289659"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172289661"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000000E",
@@ -2224,7 +2595,7 @@
         "156940449",
         "156940451"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
       "legacy_status": "REVIEW",
       "name": "선박직원의 최저승무기준(제22조제1항관련)",
@@ -2235,7 +2606,98 @@
       "source_status": "COLLECTED",
       "source_version": "0039162025100135811",
       "structure_status": "REVIEW",
-      "verification_evidence": null
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.942295+09:00",
+        "result": "REVIEW",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/4",
+        "source_version": "0039162025100135811",
+        "sources": [
+          {
+            "sha256": "6db463f2f2b80616814436a3e503b79dd724b6e877dd04a9f32a225b1883bab3",
+            "status": "COLLECTED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156940423"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156940421"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156940425"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156940427"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156940429"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156940431"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156940433"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156940435"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156940437"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156940439"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156940441"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156940443"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156940445"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156940447"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156940449"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=156940451"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000302E",
@@ -2432,18 +2894,49 @@
         "168555113",
         "168555115"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "과태료의 부과기준(제41조 관련)",
       "pointer": "/법령/별표/별표단위/3",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:003997",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0039972026082536625",
-      "structure_status": "REVIEW",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.967754+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/3",
+        "source_version": "0039972026082536625",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168555111"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168555109"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168555113"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168555115"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000100E",
@@ -2452,18 +2945,45 @@
         "170503769",
         "170503771"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "관리선으로 사용할 수 있는 어선(제14조제2항 관련)",
       "pointer": "/법령/별표/별표단위/0",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:004019",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0040192026102036781",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.943824+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/0",
+        "source_version": "0040192026102036781",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170503769"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170503767"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170503771"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000200E",
@@ -2681,18 +3201,139 @@
         "170504223",
         "170504225"
       ],
-      "document_type": "MIXED",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "어업의 종류별 어구사용의 금지구역 및 금지기간(제38조제2항 관련)",
       "pointer": "/법령/별표/별표단위/6",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:004019",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0040192026102036781",
-      "structure_status": "REVIEW",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.944044+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/6",
+        "source_version": "0040192026102036781",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170504185"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170504183"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170504187"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170504189"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170504191"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170504193"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170504195"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170504197"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170504199"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170504201"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170504203"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170504205"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170504207"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170504209"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170504211"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170504213"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170504215"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170504217"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170504219"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170504221"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170504223"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170504225"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000800E",
@@ -2817,9 +3458,9 @@
         "158938363",
         "158938365"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "REVIEW",
       "name": "조종면허의 결격사유와 관련하여 해양경찰청장에게 통보해야 하는 개인정보의 내용(제6조제2항 관련)",
       "pointer": "/법령/별표/별표단위/0",
       "retained_attachment_ids": [],
@@ -2827,8 +3468,35 @@
       "source_key": "law:004026",
       "source_status": "COLLECTED",
       "source_version": "0040262025121635916",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "REVIEW",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.944814+09:00",
+        "previous_pass": true,
+        "result": "REVIEW",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/0",
+        "source_version": "0040262025121635916",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=158938363"
+          },
+          {
+            "sha256": "f891bf7ceb189bdef63441e18823c63b416ec991422f811b2e8629cf547605cd",
+            "status": "COLLECTED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=158938361"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=158938365"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000200E",
@@ -3087,7 +3755,7 @@
         "158938461",
         "158938463"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
       "legacy_status": "REVIEW",
       "name": "과태료의 부과기준(제39조 관련)",
@@ -3098,7 +3766,48 @@
       "source_status": "COLLECTED",
       "source_version": "0040262025121635916",
       "structure_status": "REVIEW",
-      "verification_evidence": null
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.967234+09:00",
+        "result": "REVIEW",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/13",
+        "source_version": "0040262025121635916",
+        "sources": [
+          {
+            "sha256": "3c1c60ab96f03f93c308ba878a9fa2e50cb036da3ee7e65c41e170ee01241cce",
+            "status": "COLLECTED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=158938455"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=158938453"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=158938457"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=158938459"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=158938461"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=158938463"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000100E",
@@ -3172,7 +3881,7 @@
         "159218615",
         "159218617"
       ],
-      "document_type": "TABLE",
+      "document_type": "IMAGE",
       "kind": "별표",
       "legacy_status": "REVIEW",
       "name": "과태료의 부과기준(제19조 관련)",
@@ -3182,8 +3891,49 @@
       "source_key": "law:004157",
       "source_status": "COLLECTED",
       "source_version": "0041572025121635915",
-      "structure_status": "REVIEW",
-      "verification_evidence": null
+      "structure_status": "ORIGINAL",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.967477+09:00",
+        "result": "REVIEW",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/3",
+        "source_version": "0041572025121635915",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159218609"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159218607"
+          },
+          {
+            "sha256": "e803053d9ed1e83f19639bc4562c329af8b02ee2d64bf667dac725d280194a5e",
+            "status": "COLLECTED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159218611"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159218613"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159218615"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159218617"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000100E",
@@ -3493,18 +4243,45 @@
         "162484999",
         "162485001"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "2급저장소의 상호간의 거리기준[제34조제4호관련]",
       "pointer": "/법령/별표/별표단위/11",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:005245",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0052452026032436221",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.943353+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/11",
+        "source_version": "0052452026032436221",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162484999"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162484997"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162485001"
+          }
+        ]
+      }
     },
     {
       "annex_key": "001200E",
@@ -3593,18 +4370,45 @@
         "162485029",
         "162485031"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "화약류관리보안책임자의 선임기준[제55조관련]",
       "pointer": "/법령/별표/별표단위/16",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:005245",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0052452026032436221",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.943393+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/16",
+        "source_version": "0052452026032436221",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162485029"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162485027"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162485031"
+          }
+        ]
+      }
     },
     {
       "annex_key": "001602E",
@@ -3636,18 +4440,54 @@
         "162485047",
         "162485049"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "과태료의 부과기준(제84조제1항 관련)",
       "pointer": "/법령/별표/별표단위/18",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:005245",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0052452026032436221",
-      "structure_status": "REVIEW",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.943451+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/18",
+        "source_version": "0052452026032436221",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162485043"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162485041"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162485045"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162485047"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162485049"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000100E",
@@ -3811,18 +4651,45 @@
         "165030183",
         "165030185"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "국가관리연안항과 지방관리연안항의 구분(제3조제3항 관련)",
       "pointer": "/법령/별표/별표단위/2",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:005528",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0055282026062336439",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.968249+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/2",
+        "source_version": "0055282026062336439",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030183"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030181"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030185"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000400E",
@@ -3895,18 +4762,54 @@
         "165030215",
         "165030217"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "과태료의 부과기준(제96조 관련)",
       "pointer": "/법령/별표/별표단위/6",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:005528",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0055282026062336439",
-      "structure_status": "REVIEW",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.968301+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/6",
+        "source_version": "0055282026062336439",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030211"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030209"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030213"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030215"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030217"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000100E",
@@ -4114,18 +5017,45 @@
         "172313513",
         "172313515"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "신호등의 신호순서(제7조제2항 관련)",
       "pointer": "/법령/별표/별표단위/4",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007079",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0070792026120300658",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.942978+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/4",
+        "source_version": "0070792026120300658",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172313513"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172313511"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172313515"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000600E",
@@ -4523,18 +5453,54 @@
         "172313753",
         "172313755"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "교통안전교육기관에 대한 행정처분 기준(제51조제1항 관련)",
       "pointer": "/법령/별표/별표단위/21",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007079",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0070792026120300658",
-      "structure_status": "REVIEW",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.943026+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/21",
+        "source_version": "0070792026120300658",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172313749"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172313747"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172313751"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172313753"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172313755"
+          }
+        ]
+      }
     },
     {
       "annex_key": "001800E",
@@ -4628,18 +5594,45 @@
         "172313793",
         "172313795"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "운동능력평가기기에의한판정기준[제60조제2항관련]",
       "pointer": "/법령/별표/별표단위/26",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007079",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0070792026120300658",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.943063+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/26",
+        "source_version": "0070792026120300658",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172313793"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172313791"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172313795"
+          }
+        ]
+      }
     },
     {
       "annex_key": "002300E",
@@ -5211,18 +6204,45 @@
         "164209699",
         "164209701"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "안전거리(제271조 관련)",
       "pointer": "/법령/별표/별표단위/7",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007363",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0073632025090100450",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.976515+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/7",
+        "source_version": "0073632025090100450",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164209699"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164209697"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164209701"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000900E",
@@ -5274,18 +6294,45 @@
         "164209723",
         "164209725"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "굴착면의 기울기 기준(제339조제1항 관련)",
       "pointer": "/법령/별표/별표단위/10",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007363",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0073632025090100450",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.976551+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/10",
+        "source_version": "0073632025090100450",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164209723"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164209721"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164209725"
+          }
+        ]
+      }
     },
     {
       "annex_key": "001200E",
@@ -5381,18 +6428,45 @@
         "164209767",
         "164209769"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "혈액노출후 추적관리(제598조제2항 관련)",
       "pointer": "/법령/별표/별표단위/15",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007363",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0073632025090100450",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.976586+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/15",
+        "source_version": "0073632025090100450",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164209767"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164209765"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164209769"
+          }
+        ]
+      }
     },
     {
       "annex_key": "001600E",
@@ -5627,18 +6701,45 @@
         "172344561",
         "172344563"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "안전보건표지의 색도기준 및 용도(제38조제3항 관련)",
       "pointer": "/법령/별표/별표단위/7",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007364",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0073642026120800490",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.976993+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/7",
+        "source_version": "0073642026120800490",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344561"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344559"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344563"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000900E",
@@ -5974,18 +7075,45 @@
         "172344711",
         "172344713"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "특수건강진단의 시기 및 주기(제202조제1항 관련)",
       "pointer": "/법령/별표/별표단위/23",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007364",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0073642026120800490",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.977031+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/23",
+        "source_version": "0073642026120800490",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344711"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344709"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344713"
+          }
+        ]
+      }
     },
     {
       "annex_key": "002400E",
@@ -6102,18 +7230,119 @@
         "172344867",
         "172344869"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "행정처분기준(제240조 관련)",
       "pointer": "/법령/별표/별표단위/26",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007364",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0073642026120800490",
-      "structure_status": "REVIEW",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.977193+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/26",
+        "source_version": "0073642026120800490",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344837"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344835"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344839"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344841"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344843"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344845"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344847"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344849"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344851"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344853"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344855"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344857"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344859"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344861"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344863"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344865"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344867"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172344869"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000100E",
@@ -6186,18 +7415,45 @@
         "168568797",
         "168568799"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "만재흘수선의 종류별로 적용되는 대역 또는 구역, 계절기간 또는 기간 및 이에 대응하는 건현(제14조제1항제1호 관련)",
       "pointer": "/법령/별표/별표단위/1",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007456",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0074562026082500813",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.967928+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/1",
+        "source_version": "0074562026082500813",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168568797"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168568795"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168568799"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000300E",
@@ -6522,18 +7778,45 @@
         "168568959",
         "168568961"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "두께측정지정업체의 지정 취소 또는 측정 업무정지 처분의 기준(제31조의3제7항 관련)",
       "pointer": "/법령/별표/별표단위/16",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007456",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0074562026082500813",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.967966+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/16",
+        "source_version": "0074562026082500813",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168568959"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168568957"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168568961"
+          }
+        ]
+      }
     },
     {
       "annex_key": "001504E",
@@ -6725,18 +8008,45 @@
         "168569025",
         "168569027"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "지정사업장의 지정취소 및 효력정지 처분의 기준(제53조제1항 관련)",
       "pointer": "/법령/별표/별표단위/26",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007456",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0074562026082500813",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.968005+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/26",
+        "source_version": "0074562026082500813",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569025"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569023"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569027"
+          }
+        ]
+      }
     },
     {
       "annex_key": "002400E",
@@ -6982,18 +8292,45 @@
         "168569131",
         "168569133"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "공단 및 선급법인의 대행취소 및 업무정지 처분기준(제85조제1항 관련)",
       "pointer": "/법령/별표/별표단위/38",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007456",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0074562026082500813",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.968041+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/38",
+        "source_version": "0074562026082500813",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569131"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569129"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569133"
+          }
+        ]
+      }
     },
     {
       "annex_key": "003400E",
@@ -7022,18 +8359,45 @@
         "168569143",
         "168569145"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "컨테이너검정등대행기관의 대행취소 및 업무정지 처분의 기준(제88조제1항 관련)",
       "pointer": "/법령/별표/별표단위/40",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007456",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0074562026082500813",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.968077+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/40",
+        "source_version": "0074562026082500813",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569143"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569141"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168569145"
+          }
+        ]
+      }
     },
     {
       "annex_key": "003600E",
@@ -7108,18 +8472,49 @@
         "168831691",
         "168831693"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "행정처분의 기준(제20조제1항 관련)",
       "pointer": "/법령/별표/별표단위/1",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007464",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0074642026090100817",
-      "structure_status": "REVIEW",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.879929+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/1",
+        "source_version": "0074642026090100817",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168831689"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168831687"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168831691"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168831693"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000300E",
@@ -7397,18 +8792,45 @@
         "166914887",
         "166914889"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "인증검사 수수료(제58조의10 관련)",
       "pointer": "/법령/별표/별표단위/12",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007473",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0074732026071300807",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.942512+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/12",
+        "source_version": "0074732026071300807",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166914887"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166914885"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166914889"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000100E",
@@ -7461,18 +8883,54 @@
         "171339145",
         "171339147"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "실기시험 채점 기준(제12조의3제1항 관련)",
       "pointer": "/법령/별표/별표단위/2",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007528",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0075282026111100139",
-      "structure_status": "REVIEW",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.967809+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/2",
+        "source_version": "0075282026111100139",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339141"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339139"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339143"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339145"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339147"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000400E",
@@ -7588,18 +9046,144 @@
         "170725653",
         "170725655"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "어업등행정처분의 기준과 해기사행정처분의 요구기준(제4조 관련)",
       "pointer": "/법령/별표/별표단위/0",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007545",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0075452026102000832",
-      "structure_status": "REVIEW",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.976404+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/0",
+        "source_version": "0075452026102000832",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170725597"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170725595"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170725601"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170725603"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170725605"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170725609"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170725611"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170725613"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170725617"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170725619"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170725621"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170725625"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170725627"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170725631"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170725633"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170725635"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170725639"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170725641"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170725643"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170725647"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170725649"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170725653"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170725655"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000100E",
@@ -7624,18 +9208,124 @@
         "171335315",
         "171335317"
       ],
-      "document_type": "MIXED",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "실기시험의 채점기준과 운항코스(제7조제1항 관련)",
       "pointer": "/법령/별표/별표단위/0",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007562",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0075622026111100139",
-      "structure_status": "REVIEW",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.944690+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/0",
+        "source_version": "0075622026111100139",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335243"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335241"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335245"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335247"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335249"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335251"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335253"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335255"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335257"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335299"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335301"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335303"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335305"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335307"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335309"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335311"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335313"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335315"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335317"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000200E",
@@ -7751,18 +9441,49 @@
         "171335365",
         "171335367"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "야간 운항장비의 세부 기준(제29조제1항 관련)",
       "pointer": "/법령/별표/별표단위/6",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007562",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0075622026111100139",
-      "structure_status": "REVIEW",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.944737+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/6",
+        "source_version": "0075622026111100139",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335363"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335361"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335365"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335367"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000800E",
@@ -7855,18 +9576,45 @@
         "171335403",
         "171335405"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "수수료(제40조제1항 관련)",
       "pointer": "/법령/별표/별표단위/11",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007562",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0075622026111100139",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.944774+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/11",
+        "source_version": "0075622026111100139",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335403"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335401"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171335405"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000100E",
@@ -8791,18 +10539,45 @@
         "167126765",
         "167126767"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "총포 소지허가를 받으려는 사람 등에 대한 교육의 강사자격(제32조제2항 관련)",
       "pointer": "/법령/별표/별표단위/12",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:008478",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0084782026010800602",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.943490+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/12",
+        "source_version": "0084782026010800602",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126765"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126763"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126767"
+          }
+        ]
+      }
     },
     {
       "annex_key": "001002E",
@@ -8900,18 +10675,45 @@
         "167126813",
         "167126815"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "총포도검·화약류·분사기·전자충격기·석궁 제조업자의 위해예방규정의 기준(제47조관련)",
       "pointer": "/법령/별표/별표단위/17",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:008478",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0084782026010800602",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.943530+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/17",
+        "source_version": "0084782026010800602",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126813"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126811"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126815"
+          }
+        ]
+      }
     },
     {
       "annex_key": "001400E",
@@ -9084,18 +10886,114 @@
         "167126909",
         "167126911"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "행정처분기준(제52조 관련)",
       "pointer": "/법령/별표/별표단위/25",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:008478",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0084782026010800602",
-      "structure_status": "REVIEW",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.943700+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/25",
+        "source_version": "0084782026010800602",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126881"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126879"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126883"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126885"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126887"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126889"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126891"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126893"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126895"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126897"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126899"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126901"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126903"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126905"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126907"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126909"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126911"
+          }
+        ]
+      }
     },
     {
       "annex_key": "001702E",
@@ -9124,18 +11022,45 @@
         "167126921",
         "167126923"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "검사ㆍ시험 및 교육 등의 수수료(제62조제1항 관련)",
       "pointer": "/법령/별표/별표단위/27",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:008478",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0084782026010800602",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.943742+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/27",
+        "source_version": "0084782026010800602",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126921"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126919"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167126923"
+          }
+        ]
+      }
     },
     {
       "annex_key": "001900E",
@@ -9451,18 +11376,64 @@
         "170813059",
         "170813061"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "범칙금의 양정기준 (제86조제1항 관련)",
       "pointer": "/법령/별표/별표단위/11",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:008494",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0084942026102301172",
-      "structure_status": "REVIEW",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.879793+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/11",
+        "source_version": "0084942026102301172",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170813051"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170813049"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170813053"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170813055"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170813057"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170813059"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170813061"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000100E",
@@ -9713,18 +11684,45 @@
         "171187629",
         "171187631"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "안전기준의 분야 및 범위(제2조의2 관련)",
       "pointer": "/법령/별표/별표단위/0",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:009708",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0097082026111036826",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.942468+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/0",
+        "source_version": "0097082026111036826",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171187629"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171187627"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171187631"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000102E",
@@ -10361,18 +12359,45 @@
         "166116587",
         "166116589"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "선박 또는 해양시설에서 배출되는 오염물질(제25조의2제1항 관련)",
       "pointer": "/법령/별표/별표단위/3",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:010632",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0106322026063036478",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.967667+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/3",
+        "source_version": "0106322026063036478",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166116587"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166116585"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166116589"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000303E",
@@ -10401,18 +12426,45 @@
         "166116599",
         "166116601"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "해양공간의 범위(제34조 관련)",
       "pointer": "/법령/별표/별표단위/5",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:010632",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0106322026063036478",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.967706+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/5",
+        "source_version": "0106322026063036478",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166116599"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166116597"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166116601"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000500E",
@@ -11143,18 +13195,54 @@
         "170014045",
         "170014047"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "해양환경관리업자에 대한 행정처분의 기준(제44조 관련)",
       "pointer": "/법령/별표/별표단위/19",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:010636",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0106362026100600829",
-      "structure_status": "REVIEW",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.967586+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/19",
+        "source_version": "0106362026100600829",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170014041"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170014039"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170014043"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170014045"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170014047"
+          }
+        ]
+      }
     },
     {
       "annex_key": "001600E",
@@ -11548,18 +13636,45 @@
         "170014175",
         "170014177"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "위임업무 자료제출(제84조제1항 관련)",
       "pointer": "/법령/별표/별표단위/39",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:010636",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0106362026100600829",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.967627+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/39",
+        "source_version": "0106362026100600829",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170014175"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170014173"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170014177"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000100E",
@@ -11714,18 +13829,54 @@
         "171171681",
         "171171683"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "과태료의 부과기준(제36조 관련)",
       "pointer": "/법령/별표/별표단위/3",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:011115",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0111152026111036804",
-      "structure_status": "REVIEW",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.968211+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/3",
+        "source_version": "0111152026111036804",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171171677"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171171675"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171171679"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171171681"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171171683"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000100E",
@@ -11739,18 +13890,69 @@
         "165059801",
         "165059803"
       ],
-      "document_type": "MIXED",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "수산자원의 포획ㆍ채취 금지 기간ㆍ구역 및 수심(제6조제1항 관련)",
       "pointer": "/법령/별표/별표단위/0",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:011189",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0111892026062336423",
-      "structure_status": "REVIEW",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.944164+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/0",
+        "source_version": "0111892026062336423",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059791"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059789"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059793"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059795"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059797"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059799"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059801"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059803"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000200E",
@@ -11762,18 +13964,59 @@
         "165059813",
         "165059815"
       ],
-      "document_type": "MIXED",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "수산자원의 포획ㆍ채취금지 체장 또는 체중(제6조제2항 관련), 수산동물의 종류별 체장 계측도",
       "pointer": "/법령/별표/별표단위/1",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:011189",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0111892026062336423",
-      "structure_status": "REVIEW",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.944230+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/1",
+        "source_version": "0111892026062336423",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059807"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059805"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059809"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059811"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059813"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165059815"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000300E",
@@ -11892,18 +14135,89 @@
         "165060109",
         "165060111"
       ],
-      "document_type": "MIXED",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "삼치포획을 목적으로 하는 대형선망어업ㆍ소형선망어업ㆍ근해자망어업 및 연안자망어업의 조업금지구역(제7조제1항제5호 관련)",
       "pointer": "/법령/별표/별표단위/7",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:011189",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0111892026062336423",
-      "structure_status": "REVIEW",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.944343+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/7",
+        "source_version": "0111892026062336423",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060091"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060089"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060093"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060095"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060097"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060099"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060101"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060103"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060105"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060107"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060109"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060111"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000800E",
@@ -11995,18 +14309,74 @@
         "165060179",
         "165060181"
       ],
-      "document_type": "MIXED",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "근해장어통발어업 및 근해통발어업의 조업금지구역(제7조제1항제9호 관련)",
       "pointer": "/법령/별표/별표단위/11",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:011189",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0111892026062336423",
-      "structure_status": "REVIEW",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.944434+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/11",
+        "source_version": "0111892026062336423",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060167"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060165"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060169"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060171"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060173"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060175"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060177"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060179"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060181"
+          }
+        ]
+      }
     },
     {
       "annex_key": "001200E",
@@ -12075,18 +14445,45 @@
         "165060203",
         "165060205"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "조성금의 감액기준(제27조 관련)",
       "pointer": "/법령/별표/별표단위/15",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:011189",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0111892026062336423",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.944470+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/15",
+        "source_version": "0111892026062336423",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060203"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060201"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060205"
+          }
+        ]
+      }
     },
     {
       "annex_key": "001600E",
@@ -12119,18 +14516,49 @@
         "165060223",
         "165060225"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "과태료의 부과기준(제53조 관련)",
       "pointer": "/법령/별표/별표단위/17",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:011189",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0111892026062336423",
-      "structure_status": "REVIEW",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.944514+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/17",
+        "source_version": "0111892026062336423",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060221"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060219"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060223"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165060225"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000100E",
@@ -12205,18 +14633,45 @@
         "169080327",
         "169080329"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "점용료ㆍ사용료의 조정산식(제17조 관련)",
       "pointer": "/법령/별표/별표단위/0",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:011293",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0112932026091536686",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.968113+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/0",
+        "source_version": "0112932026091536686",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169080327"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169080325"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169080329"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000200E",
@@ -12245,18 +14700,45 @@
         "169080619",
         "169080621"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "이행강제금의 부과 기준(제68조의2제1항 관련)",
       "pointer": "/법령/별표/별표단위/2",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:011293",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0112932026091536686",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.968152+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/2",
+        "source_version": "0112932026091536686",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169080619"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169080337"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=169080621"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000400E",
@@ -12348,18 +14830,45 @@
         "162137973",
         "162137975"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "특수기술부문(제16조제3항제1호 관련)",
       "pointer": "/법령/별표/별표단위/0",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:011449",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0114492026031036174",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.942749+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/0",
+        "source_version": "0114492026031036174",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162137973"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162137971"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162137975"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000200E",
@@ -12388,18 +14897,45 @@
         "162138105",
         "162138107"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "해양경찰청 소속 경찰공무원 신규채용시험 응시연령(제29조 관련)",
       "pointer": "/법령/별표/별표단위/2",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:011449",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0114492026031036174",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.942788+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/2",
+        "source_version": "0114492026031036174",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162138105"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162138103"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162138107"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000400E",
@@ -12670,18 +15206,45 @@
         "162421795",
         "162421797"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "검정기관의 지정기준(제21조의2 관련)",
       "pointer": "/법령/별표/별표단위/5",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:011692",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0116922025032535396",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.967397+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/5",
+        "source_version": "0116922025032535396",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162421795"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162421793"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162421797"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000600E",
@@ -13069,18 +15632,45 @@
         "171416519",
         "171416521"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "무역항별 예선보유기준(제10조제5항 관련)",
       "pointer": "/법령/별표/별표단위/0",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:012344",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0123442026111300835",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.976150+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/0",
+        "source_version": "0123442026111300835",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171416519"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171416517"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171416521"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000200E",
@@ -13257,18 +15847,45 @@
         "168557281",
         "168557283"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "중앙해양특수구조단 및 해양특수구조대의 위치(제23조제2항 관련)",
       "pointer": "/법령/별표/별표단위/0",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:012916",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0129162026082836631",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.942596+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/0",
+        "source_version": "0129162026082836631",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168557281"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168557279"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168557283"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000200E",
@@ -13397,18 +16014,45 @@
         "168557563",
         "168557565"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "해양경찰청 소속기관에 두는 평가대상 정원(제37조제1항 관련)",
       "pointer": "/법령/별표/별표단위/7",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:012916",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0129162026082836631",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.942636+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/7",
+        "source_version": "0129162026082836631",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168557563"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168557561"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168557565"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000700E",
@@ -13437,18 +16081,45 @@
         "171338769",
         "171338771"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "중앙해양특수구조단 및 해양특수구조대의 위치 및 관할구역(제18조제1항 관련)",
       "pointer": "/법령/별표/별표단위/0",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:012948",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0129482026111100139",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.942676+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/0",
+        "source_version": "0129482026111100139",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171338769"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171338767"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171338771"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000200E",
@@ -13488,18 +16159,45 @@
         "171338923",
         "171338925"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "해상교통관제센터의 명칭 및 위치(제32조제1항 관련)",
       "pointer": "/법령/별표/별표단위/2",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:012948",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0129482026111100139",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.942711+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/2",
+        "source_version": "0129482026111100139",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171338923"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171338921"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171338925"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000400E",
@@ -13821,18 +16519,45 @@
         "171348937",
         "171349179"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "운항자 교육ㆍ훈련의 내용(제2조제1항 관련)",
       "pointer": "/법령/별표/별표단위/0",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:013767",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0137672026111736842",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.942418+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/0",
+        "source_version": "0137672026111736842",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171348937"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171348935"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171349179"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000200E",
@@ -14421,18 +17146,45 @@
         "166346549",
         "166346551"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "어선안전보건표지의 색도기준 및 용도(제15조제3항 관련)",
       "pointer": "/법령/별표/별표단위/6",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:013852",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0138522026063000802",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.967521+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/6",
+        "source_version": "0138522026063000802",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166346549"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166346547"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166346551"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000800E",
@@ -14563,18 +17315,45 @@
         "163875387",
         "163875389"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "감독관의 자격기준(제12조 관련)",
       "pointer": "/법령/별표/별표단위/4",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:014265",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0142652026050636311",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.942555+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/4",
+        "source_version": "0142652026050636311",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163875387"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163875385"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163875389"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000600E",
@@ -14829,18 +17608,45 @@
         "171491557",
         "171491559"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "어업허가가 취소된 자와 그 어선 또는 어구에 대한 어업허가의 제한기간(제42조제6항 각 호 외의 부분 본문 및 제43조제1항 관련)",
       "pointer": "/법령/별표/별표단위/9",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:014396",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0143962026102000832",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.943784+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/9",
+        "source_version": "0143962026102000832",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171491557"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171491555"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171491559"
+          }
+        ]
+      }
     },
     {
       "annex_key": "001100E",
@@ -15077,18 +17883,54 @@
         "159462629",
         "159462631"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "과태료의 부과기준(제19조 관련)",
       "pointer": "/법령/별표/별표단위/4",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:014451",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0144512025122335939",
-      "structure_status": "REVIEW",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.967886+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/4",
+        "source_version": "0144512025122335939",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159462625"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159462623"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159462627"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159462629"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=159462631"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000100E",
@@ -15349,9 +18191,9 @@
         "151749071",
         "151749073"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "REVIEW",
       "name": "선박안전관리사 등급별 자격시험 응시자격(제23조제2항 관련)",
       "pointer": "/법령/별표/별표단위/6",
       "retained_attachment_ids": [],
@@ -15359,8 +18201,35 @@
       "source_key": "law:014593",
       "source_status": "COLLECTED",
       "source_version": "0145932025052035531",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "REVIEW",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.975902+09:00",
+        "previous_pass": true,
+        "result": "REVIEW",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/6",
+        "source_version": "0145932025052035531",
+        "sources": [
+          {
+            "sha256": "626cc5b694eaccaa406c4b8b76cf2367d2bcca39fe2eaff604038a4d88ed777c",
+            "status": "COLLECTED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=151749071"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=151749069"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=151749073"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000800E",
@@ -15526,7 +18395,7 @@
         "152213083",
         "152213085"
       ],
-      "document_type": "TABLE",
+      "document_type": "IMAGE",
       "kind": "별표",
       "legacy_status": "REVIEW",
       "name": "행정처분의 세부 기준(제9조, 제22조, 제48조, 제56조 및 제65조 관련)",
@@ -15536,8 +18405,64 @@
       "source_key": "law:014619",
       "source_status": "COLLECTED",
       "source_version": "0146192025052600734",
-      "structure_status": "REVIEW",
-      "verification_evidence": null
+      "structure_status": "ORIGINAL",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.976060+09:00",
+        "result": "REVIEW",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/4",
+        "source_version": "0146192025052600734",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152213071"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152213069"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152213073"
+          },
+          {
+            "sha256": "3bbe55e38b798649b2bb35753450f6e3082315e0586f8146e3703432be4d887e",
+            "status": "COLLECTED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152213075"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152213077"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152213079"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152213081"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152213083"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152213085"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000600E",
@@ -15546,18 +18471,45 @@
         "152213089",
         "152213091"
       ],
-      "document_type": "TABLE",
+      "document_type": "UNCLASSIFIED",
       "kind": "별표",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "해상교통안전진단기준(제12조제1항 관련)",
       "pointer": "/법령/별표/별표단위/5",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:014619",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0146192025052600734",
-      "structure_status": "PASS",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.976108+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/5",
+        "source_version": "0146192025052600734",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152213089"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152213087"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=152213091"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000700E",
@@ -17361,18 +20313,44 @@
         "170504297",
         "170504299"
       ],
-      "document_type": "MIXED",
+      "document_type": "UNCLASSIFIED",
       "kind": "별도",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "어업의 종류별 어구사용의 금지구역(제38조제2항 및 별표 7 관련)",
       "pointer": "/법령/별표/별표단위/13",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:004019",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0040192026102036781",
-      "structure_status": "REVIEW",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.944085+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/13",
+        "source_version": "0040192026102036781",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170504297"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170504295"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170504299"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000100F",
@@ -18822,16 +21800,43 @@
       ],
       "document_type": "FORM",
       "kind": "서식",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "교육확인증 발급대장",
       "pointer": "/법령/별표/별표단위/100",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007079",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0070792026120300658",
-      "structure_status": "ORIGINAL",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.943102+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/100",
+        "source_version": "0070792026120300658",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314417"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314415"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314419"
+          }
+        ]
+      }
     },
     {
       "annex_key": "003600F",
@@ -18902,16 +21907,42 @@
       ],
       "document_type": "FORM",
       "kind": "서식",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "교통안전교육기관 행정처분 결정통지서",
       "pointer": "/법령/별표/별표단위/104",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007079",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0070792026120300658",
-      "structure_status": "ORIGINAL",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.943142+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/104",
+        "source_version": "0070792026120300658",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314441"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314439"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314443"
+          }
+        ]
+      }
     },
     {
       "annex_key": "004000F",
@@ -18922,16 +21953,42 @@
       ],
       "document_type": "FORM",
       "kind": "서식",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "교통안전교육기관 행정처분대장",
       "pointer": "/법령/별표/별표단위/105",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007079",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0070792026120300658",
-      "structure_status": "ORIGINAL",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.943179+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/105",
+        "source_version": "0070792026120300658",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314447"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314445"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172314449"
+          }
+        ]
+      }
     },
     {
       "annex_key": "004002F",
@@ -21747,16 +24804,47 @@
       ],
       "document_type": "FORM",
       "kind": "서식",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "위반사실 통지 및 과태료부과 사전통지서",
       "pointer": "/법령/별표/별표단위/244",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007079",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0070792026120300658",
-      "structure_status": "ORIGINAL",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.943225+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/244",
+        "source_version": "0070792026120300658",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172315369"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172315367"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172315371"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172315373"
+          }
+        ]
+      }
     },
     {
       "annex_key": "015500F",
@@ -21769,16 +24857,52 @@
       ],
       "document_type": "FORM",
       "kind": "서식",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "과태료부과 사전통지 보고서",
       "pointer": "/법령/별표/별표단위/245",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007079",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0070792026120300658",
-      "structure_status": "ORIGINAL",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.943272+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/245",
+        "source_version": "0070792026120300658",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172315377"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172315375"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172315379"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172315381"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172315383"
+          }
+        ]
+      }
     },
     {
       "annex_key": "015502F",
@@ -21953,16 +25077,47 @@
       ],
       "document_type": "FORM",
       "kind": "서식",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "범칙금 영수증서(보행자 등)",
       "pointer": "/법령/별표/별표단위/254",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007079",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0070792026120300658",
-      "structure_status": "ORIGINAL",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.943313+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/254",
+        "source_version": "0070792026120300658",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172315441"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172315439"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172315443"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172315445"
+          }
+        ]
+      }
     },
     {
       "annex_key": "016200F",
@@ -29966,16 +33121,42 @@
       ],
       "document_type": "FORM",
       "kind": "서식",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "해기사행정처분 요구서",
       "pointer": "/법령/별표/별표단위/6",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007545",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0075452026102000832",
-      "structure_status": "ORIGINAL",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.976442+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/6",
+        "source_version": "0075452026102000832",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170725737"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170725735"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170725739"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000700F",
@@ -30026,16 +33207,42 @@
       ],
       "document_type": "FORM",
       "kind": "서식",
-      "legacy_status": "REVIEW",
+      "legacy_status": "SOURCE_MISSING",
       "name": "어업등행정처분과 해기사행정처분 요구 실적 보고",
       "pointer": "/법령/별표/별표단위/9",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007545",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0075452026102000832",
-      "structure_status": "ORIGINAL",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.976478+09:00",
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/9",
+        "source_version": "0075452026102000832",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170725767"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170725765"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170725771"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000100F",
@@ -32710,16 +35917,43 @@
       ],
       "document_type": "FORM",
       "kind": "서식",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "행정처분 기록대장",
       "pointer": "/법령/별표/별표단위/15",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:007831",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0078312026100800646",
-      "structure_status": "ORIGINAL",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.976193+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/15",
+        "source_version": "0078312026100800646",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170465459"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170465457"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170465461"
+          }
+        ]
+      }
     },
     {
       "annex_key": "001300F",
@@ -37473,16 +40707,43 @@
       ],
       "document_type": "FORM",
       "kind": "서식",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "외국인등록대장",
       "pointer": "/법령/별표/별표단위/152",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:008494",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0084942026102301172",
-      "structure_status": "ORIGINAL",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.879838+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/152",
+        "source_version": "0084942026102301172",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170813973"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170813971"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170813975"
+          }
+        ]
+      }
     },
     {
       "annex_key": "007100F",
@@ -49291,16 +52552,43 @@
       ],
       "document_type": "FORM",
       "kind": "서식",
-      "legacy_status": "PASS",
+      "legacy_status": "SOURCE_MISSING",
       "name": "발령대장",
       "pointer": "/법령/별표/별표단위/20",
       "retained_attachment_ids": [],
       "retention_status": "OFFICIAL_ONLY",
       "source_key": "law:013803",
-      "source_status": "COLLECTED",
+      "source_status": "MISSING",
       "source_version": "0138032026033000791",
-      "structure_status": "ORIGINAL",
-      "verification_evidence": null
+      "structure_status": "MISSING",
+      "verification_evidence": {
+        "evidence_batch_sha256": "463cbcccd9a54d2ad048a1e2d99f0ad5d03bba734ccd9763342b1325ae75e641",
+        "evidence_key": null,
+        "extractor_sha256": "96cf7e16db13ddd01c3899c9f56cdf9b7ef656a861ab3e32200dd5db032a9927",
+        "observed_at": "2026-12-12T17:37:27.942828+09:00",
+        "previous_pass": true,
+        "result": "SOURCE_MISSING",
+        "rules_version": "law-v22.1",
+        "source_location": "/법령/별표/별표단위/20",
+        "source_version": "0138032026033000791",
+        "sources": [
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162882729"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162882727"
+          },
+          {
+            "sha256": null,
+            "status": "BUDGET_DEFERRED",
+            "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162882731"
+          }
+        ]
+      }
     },
     {
       "annex_key": "000800F",
@@ -57432,8 +60720,8 @@
   ],
   "schema_version": 1,
   "table_validation": {
-    "denominator": 582,
-    "pass": 87
+    "denominator": 513,
+    "pass": 41
   },
   "types": {
     "DELETED": {
@@ -57453,12 +60741,26 @@
         "OFFICIAL_ONLY": 1969
       },
       "source": {
-        "COLLECTED": 1969
+        "COLLECTED": 1958,
+        "MISSING": 11
       },
       "structure": {
-        "ORIGINAL": 1969
+        "MISSING": 11,
+        "ORIGINAL": 1958
       },
       "total": 1969
+    },
+    "IMAGE": {
+      "retention": {
+        "OFFICIAL_ONLY": 2
+      },
+      "source": {
+        "COLLECTED": 2
+      },
+      "structure": {
+        "ORIGINAL": 2
+      },
+      "total": 2
     },
     "MAP": {
       "retention": {
@@ -57474,29 +60776,29 @@
     },
     "MIXED": {
       "retention": {
-        "OFFICIAL_ONLY": 136
+        "OFFICIAL_ONLY": 129
       },
       "source": {
-        "COLLECTED": 136
+        "COLLECTED": 129
       },
       "structure": {
-        "REVIEW": 136
+        "REVIEW": 129
       },
-      "total": 136
+      "total": 129
     },
     "TABLE": {
       "retention": {
-        "OFFICIAL_ONLY": 582
+        "OFFICIAL_ONLY": 513
       },
       "source": {
-        "COLLECTED": 582
+        "COLLECTED": 513
       },
       "structure": {
         "FAIL": 12,
-        "PASS": 87,
-        "REVIEW": 483
+        "PASS": 41,
+        "REVIEW": 460
       },
-      "total": 582
+      "total": 513
     },
     "TEXT": {
       "retention": {
@@ -57512,15 +60814,17 @@
     },
     "UNCLASSIFIED": {
       "retention": {
-        "OFFICIAL_ONLY": 23
+        "OFFICIAL_ONLY": 97
       },
       "source": {
-        "COLLECTED": 23
+        "COLLECTED": 27,
+        "MISSING": 70
       },
       "structure": {
-        "REVIEW": 23
+        "MISSING": 70,
+        "REVIEW": 27
       },
-      "total": 23
+      "total": 97
     }
   }
 }

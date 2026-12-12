@@ -594,50 +594,6 @@
       "zip_sha256": "8c168fe29a8b0d8c62d497a4c3b85c6e5608a806c40c21265a64a4ccfdab6dd2",
       "zip_url": "https://github.com/kcgbck/bckprojectindex/releases/download/law-priority-attachments-20261210-verify/laws-priority-attachments-20261210.zip"
     },
-    "23019731": {
-      "archive_status": "VERIFIED_RELEASE",
-      "format": "GIF",
-      "member": "attachments/23019731.gif",
-      "member_bytes": 5201,
-      "member_sha256": "099c803f321c37ef1d78fd90754ebc3f52231879b0c9ed59cd6613699928162f",
-      "offline": true,
-      "sha256_url": "https://github.com/kcgbck/bckprojectindex/releases/download/law-priority-attachments-20261210-verify/laws-priority-attachments-20261210.zip.sha256",
-      "zip_sha256": "8c168fe29a8b0d8c62d497a4c3b85c6e5608a806c40c21265a64a4ccfdab6dd2",
-      "zip_url": "https://github.com/kcgbck/bckprojectindex/releases/download/law-priority-attachments-20261210-verify/laws-priority-attachments-20261210.zip"
-    },
-    "23019844": {
-      "archive_status": "VERIFIED_RELEASE",
-      "format": "GIF",
-      "member": "attachments/23019844.gif",
-      "member_bytes": 5402,
-      "member_sha256": "0aae213b36099a20ef287a98db13282111e42f13c6caee0dce1e2e6f786bcc61",
-      "offline": true,
-      "sha256_url": "https://github.com/kcgbck/bckprojectindex/releases/download/law-priority-attachments-20261210-verify/laws-priority-attachments-20261210.zip.sha256",
-      "zip_sha256": "8c168fe29a8b0d8c62d497a4c3b85c6e5608a806c40c21265a64a4ccfdab6dd2",
-      "zip_url": "https://github.com/kcgbck/bckprojectindex/releases/download/law-priority-attachments-20261210-verify/laws-priority-attachments-20261210.zip"
-    },
-    "28245057": {
-      "archive_status": "VERIFIED_RELEASE",
-      "format": "GIF",
-      "member": "attachments/28245057.gif",
-      "member_bytes": 2509,
-      "member_sha256": "31ebf31a9826bab531ef45d0f87a2edc7accfbf73b44dc3d8d1eac44c4a0e373",
-      "offline": true,
-      "sha256_url": "https://github.com/kcgbck/bckprojectindex/releases/download/law-priority-attachments-20261210-verify/laws-priority-attachments-20261210.zip.sha256",
-      "zip_sha256": "8c168fe29a8b0d8c62d497a4c3b85c6e5608a806c40c21265a64a4ccfdab6dd2",
-      "zip_url": "https://github.com/kcgbck/bckprojectindex/releases/download/law-priority-attachments-20261210-verify/laws-priority-attachments-20261210.zip"
-    },
-    "28245996": {
-      "archive_status": "VERIFIED_RELEASE",
-      "format": "GIF",
-      "member": "attachments/28245996.gif",
-      "member_bytes": 10478,
-      "member_sha256": "070e65545878896c2f865b6104f3f84699d6a56ab4b9da5db22cb2609e9465e7",
-      "offline": true,
-      "sha256_url": "https://github.com/kcgbck/bckprojectindex/releases/download/law-priority-attachments-20261210-verify/laws-priority-attachments-20261210.zip.sha256",
-      "zip_sha256": "8c168fe29a8b0d8c62d497a4c3b85c6e5608a806c40c21265a64a4ccfdab6dd2",
-      "zip_url": "https://github.com/kcgbck/bckprojectindex/releases/download/law-priority-attachments-20261210-verify/laws-priority-attachments-20261210.zip"
-    },
     "30588890": {
       "archive_status": "VERIFIED_RELEASE",
       "format": "GIF",
@@ -715,45 +671,12 @@
       "zip_sha256": "8c168fe29a8b0d8c62d497a4c3b85c6e5608a806c40c21265a64a4ccfdab6dd2",
       "zip_url": "https://github.com/kcgbck/bckprojectindex/releases/download/law-priority-attachments-20261210-verify/laws-priority-attachments-20261210.zip"
     },
-    "32707170": {
-      "archive_status": "VERIFIED_RELEASE",
-      "format": "GIF",
-      "member": "attachments/32707170.gif",
-      "member_bytes": 2821,
-      "member_sha256": "e2fa92478adf0dabd9f85824b2d4d861723d971d78d17e3870a702ce1dd5bedd",
-      "offline": true,
-      "sha256_url": "https://github.com/kcgbck/bckprojectindex/releases/download/law-priority-attachments-20261210-verify/laws-priority-attachments-20261210.zip.sha256",
-      "zip_sha256": "8c168fe29a8b0d8c62d497a4c3b85c6e5608a806c40c21265a64a4ccfdab6dd2",
-      "zip_url": "https://github.com/kcgbck/bckprojectindex/releases/download/law-priority-attachments-20261210-verify/laws-priority-attachments-20261210.zip"
-    },
     "45094747": {
       "archive_status": "VERIFIED_RELEASE",
       "format": "BMP",
       "member": "attachments/45094747.bmp",
       "member_bytes": 106,
       "member_sha256": "e982fc1df749d9472a1143f226c493e753affbfe3b66a07d897377e16f566eda",
-      "offline": true,
-      "sha256_url": "https://github.com/kcgbck/bckprojectindex/releases/download/law-priority-attachments-20261210-verify/laws-priority-attachments-20261210.zip.sha256",
-      "zip_sha256": "8c168fe29a8b0d8c62d497a4c3b85c6e5608a806c40c21265a64a4ccfdab6dd2",
-      "zip_url": "https://github.com/kcgbck/bckprojectindex/releases/download/law-priority-attachments-20261210-verify/laws-priority-attachments-20261210.zip"
-    },
-    "68058013": {
-      "archive_status": "VERIFIED_RELEASE",
-      "format": "BMP",
-      "member": "attachments/68058013.bmp",
-      "member_bytes": 3582,
-      "member_sha256": "7251cb5a07f105dfbac4651e69b55f97206e43bdf531b473fa443719753d40c4",
-      "offline": true,
-      "sha256_url": "https://github.com/kcgbck/bckprojectindex/releases/download/law-priority-attachments-20261210-verify/laws-priority-attachments-20261210.zip.sha256",
-      "zip_sha256": "8c168fe29a8b0d8c62d497a4c3b85c6e5608a806c40c21265a64a4ccfdab6dd2",
-      "zip_url": "https://github.com/kcgbck/bckprojectindex/releases/download/law-priority-attachments-20261210-verify/laws-priority-attachments-20261210.zip"
-    },
-    "68090903": {
-      "archive_status": "VERIFIED_RELEASE",
-      "format": "GIF",
-      "member": "attachments/68090903.gif",
-      "member_bytes": 3275,
-      "member_sha256": "fb6db70cfe8b9fb0479f67fd74ae2868259c8f6ae5ae10fdb780e4bc452aa5da",
       "offline": true,
       "sha256_url": "https://github.com/kcgbck/bckprojectindex/releases/download/law-priority-attachments-20261210-verify/laws-priority-attachments-20261210.zip.sha256",
       "zip_sha256": "8c168fe29a8b0d8c62d497a4c3b85c6e5608a806c40c21265a64a4ccfdab6dd2",
