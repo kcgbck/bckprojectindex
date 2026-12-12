@@ -1,0 +1,165 @@
+name: Law schedule recovery probe 2026-12-13
+
+# The event text identifies the nominal slot even when GitHub starts it late.
+run-name: Law schedule probe 2026-12-13 / ${{ github.event.schedule }}
+
+on:
+  schedule:
+    - cron: '20 15 12 12 *'
+    - cron: '30 15 12 12 *'
+    - cron: '40 15 12 12 *'
+    - cron: '50 15 12 12 *'
+    - cron: '0 16 12 12 *'
+    - cron: '10 16 12 12 *'
+    - cron: '20 16 12 12 *'
+    - cron: '30 16 12 12 *'
+    - cron: '40 16 12 12 *'
+    - cron: '50 16 12 12 *'
+
+permissions:
+  actions: read
+
+concurrency:
+  group: law-schedule-probe-20261213
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    if: github.event_name == 'schedule' && github.ref == 'refs/heads/main' && github.run_attempt == 1
+    name: Schedule recovery probe
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Decide synthetic recovery
+        id: decide
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROBE_CRON: ${{ github.event.schedule }}
+        run: |
+          python3 - <<'PYTHON'
+          from datetime import datetime, timedelta, timezone
+          import json
+          import os
+          import subprocess
+
+          ROOT = "repos/" + os.environ["GITHUB_REPOSITORY"]
+          WORKFLOW = "law-schedule-probe-20261213.yml"
+          START = datetime(2026, 12, 12, 15, 20, tzinfo=timezone.utc)
+          MINIMUM = timedelta(minutes=15)
+          MAXIMUM = timedelta(minutes=30)
+          TITLE = "Law schedule probe 2026-12-13 / "
+          FAILURE = "Inject synthetic primary failure"
+          RECOVER_FAILURE = "Recover failed synthetic batch"
+          RECOVER_OMISSION = "Recover omitted synthetic batch"
+
+
+          def api(resource, *args):
+              return json.loads(subprocess.check_output(["gh", "api", f"{ROOT}/{resource}", *args], timeout=20))
+
+
+          def slot_cron(slot):
+              return f"{slot.minute} {slot.hour} {slot.day} {slot.month} *"
+
+
+          def decisions(offset, now, previous):
+              primary = START + timedelta(minutes=(offset // 5) * 50)
+              if offset % 5 == 0:
+                  result = "DUPLICATE_PRIMARY" if FAILURE in previous else "INJECT_FAILURE"
+                  return result, "OMIT_PRIMARY"
+
+              def recovery(success, reference):
+                  if success in previous:
+                      return "BLOCK_DUPLICATE"
+                  if reference is None:
+                      return "PRIMARY_FAILURE_UNOBSERVED"
+                  elapsed = now - reference
+                  if elapsed < MINIMUM:
+                      return "WAIT_FOR_RECOVERY_WINDOW"
+                  if elapsed > MAXIMUM:
+                      return "RECOVERY_WINDOW_EXPIRED"
+                  return "RECOVER"
+
+              return (recovery(RECOVER_FAILURE, previous.get(FAILURE)),
+                      recovery(RECOVER_OMISSION, primary))
+
+
+          def read_receipts(offset, commit, current_run):
+              runs = api(f"actions/workflows/{WORKFLOW}/runs", "--method", "GET",
+                         "-f", "branch=main", "-f", "event=schedule",
+                         "-f", "created=>=2026-12-12T15:20:00Z", "-F", "per_page=100")
+              if runs["total_count"] > 100:
+                  raise RuntimeError("Trial result would require pagination")
+              group = offset // 5
+              titles = {TITLE + slot_cron(START + timedelta(minutes=i * 10)) for i in range(5 * group, 5 * group + 5)}
+              results = {}
+              for run in runs["workflow_runs"]:
+                  if str(run["id"]) == current_run or run["display_title"] not in titles:
+                      continue
+                  if run["head_sha"] != commit:
+                      raise RuntimeError("Trial commit changed between slots")
+                  jobs = api(f"actions/runs/{run['id']}/jobs")["jobs"]
+                  for job in jobs:
+                      if job["name"] != "Schedule recovery probe":
+                          continue
+                      for step in job["steps"]:
+                          name = step["name"]
+                          expected = {FAILURE: "failure", RECOVER_FAILURE: "success", RECOVER_OMISSION: "success"}
+                          if name not in expected or step["conclusion"] != expected[name]:
+                              continue
+                          completion = datetime.fromisoformat(step["completed_at"])
+                          results[name] = min(completion, results.get(name, completion))
+              return results
+
+
+          def main():
+              slots = {slot_cron(START + timedelta(minutes=i * 10)): i for i in range(10)}
+              cron = os.environ["PROBE_CRON"]
+              offset = slots[cron]
+              scheduled = START + timedelta(minutes=10 * offset)
+              now = datetime.now(timezone.utc)
+              if not scheduled <= now < START + timedelta(minutes=120):
+                  print(f"Probe slot outside authorized window: {scheduled.isoformat()}")
+                  return
+              previous = read_receipts(offset, os.environ["GITHUB_SHA"], os.environ["GITHUB_RUN_ID"])
+              now = datetime.now(timezone.utc)
+              if now >= START + timedelta(minutes=120):
+                  return
+              failed, omitted = decisions(offset, now, previous)
+              report = {
+                  "event": os.environ["GITHUB_EVENT_NAME"], "cron": cron, "trial": offset // 5 + 1,
+                  "run_id": os.environ["GITHUB_RUN_ID"], "scheduled_at": scheduled.isoformat(),
+                  "evaluated_at": now.isoformat(), "failed_batch": failed, "omitted_batch": omitted,
+                  "receipts": {name: time.isoformat() for name, time in previous.items()},
+              }
+              print(json.dumps(report))
+              with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as out:
+                  out.write("## Synthetic schedule probe\n\n```json\n" + json.dumps(report, indent=2) + "\n```\n")
+              with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
+                  out.write(f"failed={failed}\nomitted={omitted}\n")
+
+
+          if __name__ == "__main__":
+              main()
+          PYTHON
+
+      - name: Confirm primary omission
+        if: steps.decide.outputs.omitted == 'OMIT_PRIMARY'
+        run: echo 'Synthetic primary batch deliberately not started.'
+
+      - name: Recover failed synthetic batch
+        if: steps.decide.outputs.failed == 'RECOVER'
+        run: echo 'Synthetic failed batch recovered.'
+
+      - name: Recover omitted synthetic batch
+        if: steps.decide.outputs.omitted == 'RECOVER'
+        run: echo 'Synthetic omitted batch recovered.'
+
+      - name: Confirm duplicate rejection
+        if: steps.decide.outputs.failed == 'BLOCK_DUPLICATE' || steps.decide.outputs.omitted == 'BLOCK_DUPLICATE'
+        run: echo 'Existing successful recovery receipt blocked another execution.'
+
+      - name: Inject synthetic primary failure
+        if: steps.decide.outputs.failed == 'INJECT_FAILURE'
+        run: |
+          echo 'Intentional test failure.'
+          exit 1
