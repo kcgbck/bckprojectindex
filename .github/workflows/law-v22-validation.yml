@@ -18,6 +18,25 @@ env:
   SEED_SHA256: 649b6c7d90a46b887a2dc564a6a6d9a2534bb6c3a3ed8b0b3a13b94d11d496c4
 
 jobs:
+  drive-audit:
+    if: github.repository == 'kcgbck/bckprojectindex' && contains(github.event.head_commit.message, '[law-drive-audit-only]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify Drive protections with simulated responses
+        run: python3 -B -m unittest test_law_drive_sync -v
+      - name: Read project inventory and quota status
+        env:
+          RCLONE_CONFIG_DATA: ${{ secrets.RCLONE_CONFIG }}
+        run: |
+          set -eo pipefail
+          bash scripts/law_drive_runner.sh audit | tee -a "$GITHUB_STEP_SUMMARY"
+
   attachment-ledger-start:
     if: github.repository == 'kcgbck/bckprojectindex' && contains(github.event.head_commit.message, '[attachment-ledger-only]')
     runs-on: ubuntu-24.04
@@ -205,7 +224,7 @@ jobs:
           if-no-files-found: error
 
   prepare:
-    if: github.repository == 'kcgbck/bckprojectindex' && !contains(github.event.head_commit.message, '[attachment-rotation-only]') && !contains(github.event.head_commit.message, '[attachment-c03-only]') && !contains(github.event.head_commit.message, '[attachment-c04-only]') && !contains(github.event.head_commit.message, '[attachment-c05-only]') && !contains(github.event.head_commit.message, '[attachment-c06-only]') && !contains(github.event.head_commit.message, '[attachment-ledger-only]') && !contains(github.event.head_commit.message, '[t25-cutover-only]')
+    if: github.repository == 'kcgbck/bckprojectindex' && !contains(github.event.head_commit.message, '[attachment-rotation-only]') && !contains(github.event.head_commit.message, '[attachment-c03-only]') && !contains(github.event.head_commit.message, '[attachment-c04-only]') && !contains(github.event.head_commit.message, '[attachment-c05-only]') && !contains(github.event.head_commit.message, '[attachment-c06-only]') && !contains(github.event.head_commit.message, '[attachment-ledger-only]') && !contains(github.event.head_commit.message, '[t25-cutover-only]') && !contains(github.event.head_commit.message, '[law-drive-audit-only]')
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     permissions:
