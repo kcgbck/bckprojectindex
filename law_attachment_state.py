@@ -14,6 +14,7 @@ from law_release_package import COMMIT, digest, encoded, require
 
 
 REF = "refs/heads/codex/law-v22-validation-ledger"
+T25_LEDGER_REF = "refs/heads/codex/law-v22-t25-ledger"
 GRANT_SIZE = 8
 FILES = {
     "control": ("version,first_day,pause_until,reason", "version"),
@@ -23,19 +24,22 @@ FILES = {
 
 
 class LedgerState:
-    def __init__(self, repository, stream, *, initialize=False):
+    def __init__(self, repository, stream, *, initialize=False, target=REF):
         require(COMMIT.fullmatch(stream), "Expected the validation code commit")
+        require(target in (REF, T25_LEDGER_REF), "Unapproved ledger branch")
         self.repository = repository
+        self.target = target
         self.stream = stream
         self.owner = uuid4().hex
         self.last_push = 0.0
         self.on_github = git(repository, "remote", "get-url", "origin").strip().startswith(b"https://github.com/")
-        self.commit = remote_commit(repository, REF)
+        self.commit = remote_commit(repository, target)
         self.grant = None
         self.order = ()
         self.phase = "ready"
         self.restored_grant = 0
         self.inherited_charge = 0
+        self.receipts = []
         self.loaded = None
         if initialize:
             require(self.commit is None, "Validation state already exists")
@@ -52,9 +56,12 @@ class LedgerState:
                     "Durable ledger stream, parent or digest mismatch")
             self.loaded = json.loads(payload)
             self.phase = self.loaded["phase"]
+            self.receipts = self.loaded.get("receipts", [])
 
     def save(self, daily):
         state = {"day": daily.day, "phase": self.phase, "grant": self.grant, "rows": {}}
+        if self.receipts:
+            state["receipts"] = self.receipts
         for table, (columns, order) in FILES.items():
             if table == "requests":
                 # Older daily totals stay in the branch history.
@@ -77,12 +84,12 @@ class LedgerState:
             commit = git(self.repository, "-c", "user.name=law-v2[bot]", "-c",
                          "user.email=law-v2@users.noreply.github.com", "commit-tree", tree, *parent,
                          "-m", f"Checkpoint attachment ledger {daily.day} {self.owner}").decode().strip()
-            require(remote_commit(self.repository, REF) == self.commit, "Durable ledger advanced in another run")
+            require(remote_commit(self.repository, self.target) == self.commit, "Durable ledger advanced in another run")
             if self.on_github:
                 sleep(max(0, 11 - (monotonic() - self.last_push)))
-            git(self.repository, "push", "--no-follow-tags", "origin", f"{commit}:{REF}")
+            git(self.repository, "push", "--no-follow-tags", "origin", f"{commit}:{self.target}")
             self.last_push = monotonic()
-            require(remote_commit(self.repository, REF) == commit, "Durable ledger push could not be verified")
+            require(remote_commit(self.repository, self.target) == commit, "Durable ledger push could not be verified")
             self.commit = commit
 
     def restore(self, daily):
@@ -119,7 +126,7 @@ class LedgerState:
     def reserve(self, daily, seq):
         if self.grant and seq in self.grant["ids"] and daily.used() < self.grant["through"]:
             return
-        capacity = min(GRANT_SIZE, SLOT_LIMIT - daily.used())
+        capacity = min(GRANT_SIZE, daily.ceiling - daily.used())
         require(capacity > 0, "No slots left for a durable reservation")
         if seq in self.order:
             start = self.order.index(seq)
@@ -137,8 +144,9 @@ class LedgerState:
 
 
 @contextmanager
-def durable_daily(repository, stream, *, initialize=False, clock=lambda: datetime.now(KST), transport=None):
-    state = LedgerState(repository, stream, initialize=initialize)
+def durable_daily(repository, stream, *, initialize=False, clock=lambda: datetime.now(KST), transport=None,
+                  target=REF):
+    state = LedgerState(repository, stream, initialize=initialize, target=target)
     first = state.loaded["rows"]["control"][0][1] if state.loaded else None
     with tempfile.TemporaryDirectory() as folder:
         with daily_ledger(Path(folder) / "daily.sqlite3", initialize=True, clock=clock,

@@ -1,0 +1,62 @@
+name: Isolated 178-source T25 trial
+
+on:
+  workflow_call:
+    inputs:
+      code:
+        type: string
+        required: true
+      day:
+        type: string
+        required: true
+    secrets:
+      LAW_API_KEY:
+        required: true
+
+permissions: {}
+
+jobs:
+  live-t25:
+    if: github.repository == 'kcgbck/bckprojectindex' && github.ref == 'refs/heads/main' && startsWith(github.workflow_ref, 'kcgbck/bckprojectindex/.github/workflows/law-t25-schedule.yml@')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 54
+    permissions:
+      contents: write
+    env:
+      T25_CODE: ${{ inputs.code }}
+      T25_DAY: ${{ inputs.day }}
+      T25_CRON: ${{ github.event.schedule }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ inputs.code }}
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.13.11'
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '20.20.2'
+      - name: Verify trial date and prepare pinned validators
+        run: |
+          [[ "$(TZ=Asia/Seoul date +%F)" == "$T25_DAY" ]]
+          [[ "$GITHUB_RUN_ATTEMPT" == 1 ]]
+          [[ "$(git rev-parse HEAD)" == "$T25_CODE" ]]
+          python3 -m pip install --no-deps --target "$RUNNER_TEMP/law-parsers" -r requirements-law-parsers.txt
+          python3 -m pip install --no-deps --target "$RUNNER_TEMP/hwp-tools" -r requirements-law-hwp.txt
+          python3 -B fetch_law_release_assets.py --output "$RUNNER_TEMP/releases"
+      - name: Collect 178 laws and verify the isolated publication and ledger
+        env:
+          LAW_API_KEY: ${{ secrets.LAW_API_KEY }}
+          PYTHONPATH: ${{ runner.temp }}/law-parsers
+        run: |
+          set -euo pipefail
+          python3 -B law_t25_live.py --code "$T25_CODE" --day "$T25_DAY" --cron "$T25_CRON" \
+            --workspace "$RUNNER_TEMP/t25" --hwp-tools "$RUNNER_TEMP/hwp-tools" \
+            --releases "$RUNNER_TEMP/releases" --report "$RUNNER_TEMP/t25-proof.json"
+          cat "$RUNNER_TEMP/t25-proof.json" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: t25-verification-receipt
+          path: ${{ runner.temp }}/t25-proof.json
+          if-no-files-found: error
+          retention-days: 5

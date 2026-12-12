@@ -49,6 +49,7 @@ class DailyChecks(RequestBudget):
         super().__init__(spacing=1 if transport is None else 0, seconds=35 * 60)
         self.db, self.clock, self.transport = db, clock, transport
         self.durable = durable
+        self.ceiling = SLOT_LIMIT
         self.first = datetime.fromisoformat(first).replace(tzinfo=KST)
         self.day = self.now().date().isoformat()
         latest = self.db.execute("SELECT max(day) FROM requests").fetchone()[0]
@@ -76,7 +77,7 @@ class DailyChecks(RequestBudget):
         now = self.now()
         pause, = self.db.execute("SELECT pause_until FROM control").fetchone()
         slot = self.used() + 1
-        if (now.date().isoformat() != self.day or slot > SLOT_LIMIT
+        if (now.date().isoformat() != self.day or slot > self.ceiling
                 or pause and now < datetime.fromisoformat(pause)):
             raise RequestDeferred()
         if self.durable:
@@ -233,7 +234,7 @@ class DailyChecks(RequestBudget):
                 self.db.execute("UPDATE work SET state='PENDING',category='fallback' WHERE seq=?", (seq,))
         if seq in self.attempted or state == "RESERVED" and attempt[:10] == self.day:
             return Transfer("BUDGET_DEFERRED", None, 0, 0)
-        if self.used() >= SLOT_LIMIT or self.stop_status:
+        if self.used() >= self.ceiling or self.stop_status:
             return Transfer("BUDGET_DEFERRED", None, 0, 0)
         self.attempted.add(seq)
         handlers = [IdentityRedirect(), self]
