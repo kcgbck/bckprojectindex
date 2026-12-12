@@ -18,8 +18,44 @@ env:
   SEED_SHA256: 649b6c7d90a46b887a2dc564a6a6d9a2534bb6c3a3ed8b0b3a13b94d11d496c4
 
 jobs:
+  attachment-rotation:
+    if: github.repository == 'kcgbck/bckprojectindex' && contains(github.event.head_commit.message, '[attachment-rotation-only]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.13.11'
+      - name: Run attachment regressions
+        run: python3 -B -m unittest -v test_law_attachment_rotation test_collect_law_attachments test_law_revision_refresh test_law_v22
+      - name: Measure one bounded slot on the pinned validation data
+        run: |
+          pin=$(git ls-remote --refs origin "$VALIDATION_REF" | cut -f1)
+          [[ "$pin" =~ ^[a-f0-9]{40}$ ]]
+          git fetch --no-tags --depth=1 origin "$pin"
+          mkdir "$RUNNER_TEMP/rotation-input"
+          for file in latest.json manifest.json attachments.json; do
+            git show "$pin:$file" > "$RUNNER_TEMP/rotation-input/$file"
+          done
+          if git cat-file -e "$pin:status.json" 2>/dev/null; then
+            git show "$pin:status.json" > "$RUNNER_TEMP/rotation-input/status.json"
+          fi
+          python3 -B law_attachment_rotation.py --snapshot "$RUNNER_TEMP/rotation-input" --report "$RUNNER_TEMP/rotation.json"
+          jq --arg commit "$pin" '. + {validation_snapshot_commit: $commit}' "$RUNNER_TEMP/rotation.json" > "$RUNNER_TEMP/rotation-proof.json"
+          jq 'del(.observations)' "$RUNNER_TEMP/rotation-proof.json" | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: law-attachment-rotation-measurement
+          path: ${{ runner.temp }}/rotation-proof.json
+          if-no-files-found: error
+
   prepare:
-    if: github.repository == 'kcgbck/bckprojectindex'
+    if: github.repository == 'kcgbck/bckprojectindex' && !contains(github.event.head_commit.message, '[attachment-rotation-only]')
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     permissions:

@@ -165,11 +165,11 @@ class Transfer:
     detail: str = ""
 
 
-def download(url, limit):
+def download(url, limit, *, opener=None, attempts=2):
     official_sequence(url)
-    opener = build_opener(OfficialRedirect())
+    opener = opener or build_opener(OfficialRedirect())
     received = 0
-    for attempt in range(1, 3):
+    for attempt in range(1, attempts + 1):
         count = 0
         deadline = time.monotonic() + 35
         transient = False
@@ -216,7 +216,7 @@ def download(url, limit):
             if isinstance(error, IncompleteRead):
                 count += len(error.partial)
         received += count
-        if not transient or attempt == 2 or received >= limit:
+        if not transient or attempt == attempts or received >= limit:
             return Transfer("DOWNLOAD_FAILED", None, received, attempt, detail)
         time.sleep(delay)
 

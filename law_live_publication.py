@@ -179,8 +179,8 @@ def main():
     parser.add_argument("--release-directory", type=Path, help="Downloaded pinned archive and checksum")
     parser.add_argument("--hwp-tools", type=Path, default=ROOT / ".hwp-tools")
     args = parser.parse_args()
-    if not 0 <= args.observation_limit <= 512:
-        parser.error("--observation-limit must be between 0 and 512")
+    if not 0 <= args.observation_limit <= 96:
+        parser.error("--observation-limit must be between 0 and 96")
     observations = read_json(args.attachment_observations) if args.attachment_observations else None
     report = prepare_live(args.batch, args.previous, args.output, args.ref, args.previous_commit,
                           args.base, args.previous_manifest, args.impact_report, observations, args.hwp_tools,
