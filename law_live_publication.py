@@ -1,13 +1,14 @@
 """Prepare a public snapshot from a newly collected law batch and a pinned published baseline."""
 import argparse
 from collections import Counter
-from datetime import datetime
+from datetime import datetime, timezone
 import shutil
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from law_future import prepare_future
 from law_attachment_priority import check_owners
+from law_check_status import build_checks, latest_state
 from law_live_validation import verify_sources
 from law_material_status import classify
 from law_publication import SCHEMA, unpack_text, verify_public
@@ -63,7 +64,10 @@ def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifes
         verified = verify_sources(batch, package, ref)
         periodic = {}
         received = deferred = 0
-        extra = {"fetch": fetch} if fetch else {}
+        metrics = {}
+        extra = {"metrics": metrics}
+        if fetch:
+            extra["fetch"] = fetch
         if daily is not None:
             from law_attachment_daily import collect_current
             require(fetch is None and observations is None and observation_limit == 96, "Conflicting C03 options")
@@ -159,6 +163,11 @@ def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifes
     future_health = {"coverage": future_state["coverage"], "query": future_state["query"],
                      "upcoming": len(upcoming)}
     observation_state["future"] = future_health
+    checks = build_checks(observation_state, attachments, read_json(output / "catalog.json")["items"],
+                          daily.now() if daily else datetime.now(timezone.utc),
+                          previous=latest_state(previous), metrics=daily.metrics if daily else metrics,
+                          first_due=daily.first_due if daily else None, restored=daily.restored if daily else ())
+    observation_state["checks"] = checks
     replace_json(output, CANDIDATE_STATUS, observation_state)
     public = {"schema_version": SCHEMA, "semantic_sha256": observation_state["semantic_sha256"], "source_manifest_sha256": verified["hashes"]["manifest.json"],
               "base_commit": base, "batch_sha256": verified["source_sha256"], "collection_commit": ref,
@@ -174,7 +183,7 @@ def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifes
             "manifest_sha256": public_sha, "previous_publication_commit": prior_commit,
             "ancillary_provenance": origin, "files": len(public["files"]), "attachment_routes": deliveries,
             "law_changes": changes["totals"], "revalidation": revalidation, "live": verified,
-            "future": future_health,
+            "future": future_health, "check_groups": checks["groups"],
             "material": {k: v for k, v in material.items() if k != "materials"}}
 
 

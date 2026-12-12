@@ -6,6 +6,7 @@ from hashlib import sha256
 from itertools import zip_longest
 from pathlib import Path
 from threading import Lock
+from time import monotonic
 import sqlite3
 from urllib.request import build_opener
 
@@ -57,6 +58,8 @@ class DailyChecks(RequestBudget):
         self.held = set()
         self.live = False
         self.sent = 0
+        self.metrics = {}
+        self.first_due = {}
         self.transfer_lock = Lock()
 
     def now(self):
@@ -80,6 +83,7 @@ class DailyChecks(RequestBudget):
             self.db.execute("INSERT INTO requests VALUES(?,?,?,?,?)", (self.day, slot, seq, category, now.isoformat()))
             self.db.execute("UPDATE work SET state='RESERVED',attempted=? WHERE seq=?", (now.isoformat(), seq))
         self.sent += 1
+        self.metrics.setdefault(seq, {"requests": 0, "received_bytes": 0, "elapsed_ms": 0})["requests"] += 1
         return request
 
     def https_response(self, request, response):
@@ -116,6 +120,8 @@ class DailyChecks(RequestBudget):
                     if seq not in index:
                         continue
                     self.periods[seq] = days
+                    if days:
+                        self.first_due[seq] = self.first + timedelta(days=pos % days)
                     row = index[seq]
                     proof = row.get("verification", {})
                     key = self.identity(seq)
@@ -133,7 +139,7 @@ class DailyChecks(RequestBudget):
                     due = None
                     if days:
                         due = (datetime.fromisoformat(last) + timedelta(days=days) if last else
-                               self.first + timedelta(days=pos % days))
+                               self.first_due[seq])
                     failed = proof.get("status") not in (None, "COLLECTED", "PDF_ALTERNATIVE")
                     if state == "DONE" and (not due or due > now):
                         # Recover a completed regular check lost before candidate assembly as well.
@@ -169,7 +175,14 @@ class DailyChecks(RequestBudget):
 
     def fetch(self, url, maximum):
         with self.transfer_lock:
-            return self._fetch(url, maximum)
+            seq = official_sequence(url)
+            counters = self.metrics.setdefault(seq, {"requests": 0, "received_bytes": 0, "elapsed_ms": 0})
+            start = monotonic()
+            result = self._fetch(url, maximum)
+            counters["completed_at"] = self.now().isoformat()
+            counters["received_bytes"] += result.received
+            counters["elapsed_ms"] += round((monotonic() - start) * 1000)
+            return result
 
     def _fetch(self, url, maximum):
         seq = official_sequence(url)

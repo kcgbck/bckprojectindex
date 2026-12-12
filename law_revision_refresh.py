@@ -2,15 +2,16 @@
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import closing
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from hashlib import sha256
 from pathlib import Path
 import sqlite3
 from threading import Lock
 import time
+from urllib.request import BaseHandler, build_opener
 
 from collect_law_attachments import FILE_LIMIT, IMAGE_FORMATS, MIB, detect_format, download, official_sequence
-from law_attachment_rotation import ROTATION_WORKERS, RequestBudget, interval, targets
+from law_attachment_rotation import IdentityRedirect, ROTATION_WORKERS, RequestBudget, interval, targets
 from law_release_package import encoded, read_json, release_link, require
 from law_revision_impact import reference_locations
 from law_table_sources import EXPECTED, FIELDS, SCHEMA, cache_file
@@ -29,6 +30,16 @@ RULES_VERSION = "law-v22.1"
 
 GROUPS = ("pdf", "office", "other", "image")
 PDF_LOCK = Lock()
+
+
+class CountRequests(BaseHandler):
+    """Observe each redirect and retry in the non-ledger download path."""
+    def __init__(self):
+        self.count = 0
+
+    def https_request(self, request):
+        self.count += 1
+        return request
 
 
 def extractor_sha256():
@@ -171,7 +182,7 @@ def readable_transfer(transfer):
 
 
 def receive_changed(db_path, index, ids, fetch, *, budget=BATCH_BYTES, seconds=TRANSFER_SECONDS,
-                    workers=WORKERS, ordered=False):
+                    workers=WORKERS, ordered=False, metrics=None):
     observations = {}
     received = 0
     started = time.monotonic()
@@ -187,7 +198,17 @@ def receive_changed(db_path, index, ids, fetch, *, budget=BATCH_BYTES, seconds=T
                     for seq in group:
                         observations[seq] = {"status": "BUDGET_DEFERRED"}
                     continue
-                chunks = executor.map(lambda seq: fetch(index[seq]["url"], limit), group)
+                def timed_fetch(seq):
+                    start_time = time.monotonic()
+                    result = fetch(index[seq]["url"], limit)
+                    if metrics is not None:
+                        metrics[seq] = {"requests": getattr(result, "physical_requests", None),
+                                        "received_bytes": result.received,
+                                        "elapsed_ms": round((time.monotonic() - start_time) * 1000),
+                                        "cached": bool(result.payload) and not result.requests and not result.received,
+                                        "completed_at": datetime.now(timezone.utc).isoformat()}
+                    return result
+                chunks = executor.map(timed_fetch, group)
                 for seq, transfer in zip(group, chunks, strict=True):
                     role = index[seq]["kind"]
                     received += transfer.received
@@ -232,7 +253,8 @@ def previous_checks(index, catalog):
     return result
 
 
-def observe_due(cache, index, current_ids, mandatory, captured_at, fetch=None, limit=OBSERVATION_LIMIT, validate=False):
+def observe_due(cache, index, current_ids, mandatory, captured_at, fetch=None, limit=OBSERVATION_LIMIT,
+                validate=False, metrics=None):
     now = datetime.fromisoformat(captured_at)
     selected, stats = targets(index, index.keys() & current_ids - mandatory, now, limit)
     meter = RequestBudget(limit, seconds=OBSERVATION_SECONDS) if fetch is None else None
@@ -240,10 +262,19 @@ def observe_due(cache, index, current_ids, mandatory, captured_at, fetch=None, l
     transfer = (lambda url, size: readable_transfer(source(url, size))) if validate else source
     observed, received = receive_changed(cache, index, selected, transfer,
                                          budget=OBSERVATION_BYTES, seconds=OBSERVATION_SECONDS,
-                                         workers=ROTATION_WORKERS, ordered=True)
+                                         workers=ROTATION_WORKERS, ordered=True, metrics=metrics)
+    if meter and metrics is not None:
+        for seq in metrics:
+            metrics[seq]["requests"] = meter.requests[seq]
     if meter and meter.stop_status is not None:
         raise ValueError(f"Official attachment service paused the rotation (HTTP {meter.stop_status})")
     attempted = {seq: row for seq, row in observed.items() if row["status"] != "BUDGET_DEFERRED"}
+    if metrics is not None:
+        # This path includes cold cohorts waiting for their slot in periodic_deferred.
+        for seq in (index.keys() & current_ids) - mandatory - observed.keys():
+            value = index[seq].get("verification", {}).get("next_check_at")
+            if not value or datetime.fromisoformat(value) <= now:
+                metrics[seq] = {"rotation_waiting": True}
     return (observed if validate else attempted), received, sum(row["due"] for row in stats.values()) - len(attempted)
 
 
@@ -322,7 +353,8 @@ def refresh_plan(old_index, current, before, after, impact, stale):
 
 
 def refresh(previous, output, current, before, after, impact, hwp_tools, scratch, fetch=download,
-            periodic=None, periodic_bytes=0, periodic_deferred=0, prior_index=None, stale=None, extractor=None, daily=None):
+            periodic=None, periodic_bytes=0, periodic_deferred=0, prior_index=None, stale=None, extractor=None,
+            daily=None, metrics=None):
     from verify_law_tables import inspect_annex, record_map, render_output, summarize
 
     previous_list = read_json(previous / "attachments.json")
@@ -350,10 +382,16 @@ def refresh(previous, output, current, before, after, impact, hwp_tools, scratch
     started = time.monotonic()
 
     def fetch_source(url, maximum):
+        if fetch is download and metrics is not None:
+            counter = CountRequests()
+            response = readable_transfer(download(url, maximum, opener=build_opener(IdentityRedirect(), counter)))
+            response.physical_requests = counter.count
+            return response
         return readable_transfer(fetch(url, maximum)) if not daily else fetch(url, maximum)
 
     observed, received = receive_changed(cache, index, check_ids - alternatives.keys() - periodic.keys(), fetch_source,
-                                         budget=BATCH_BYTES - periodic_bytes, workers=1 if daily else WORKERS)
+                                         budget=BATCH_BYTES - periodic_bytes, workers=1 if daily else WORKERS,
+                                         metrics=metrics)
     observed = periodic | observed
     fallback = set()
     for seq, target in alternatives.items():
@@ -369,7 +407,7 @@ def refresh(previous, output, current, before, after, impact, hwp_tools, scratch
         direct, extra_bytes = receive_changed(cache, index, fallback, fetch_source,
                                               budget=BATCH_BYTES - periodic_bytes - received,
                                               seconds=TRANSFER_SECONDS - (time.monotonic() - started),
-                                              workers=1 if daily else WORKERS)
+                                              workers=1 if daily else WORKERS, metrics=metrics)
         observed.update(direct)
         received += extra_bytes
     received += periodic_bytes
@@ -384,7 +422,11 @@ def refresh(previous, output, current, before, after, impact, hwp_tools, scratch
         elif index[seq]["kind"] in ("pdf", "office", "image"):
             require(records.get(seq, {}).get("sha") == record["sha256"],
                     f"관측 해시와 표 검증 파일 불일치: {seq}")
-    updated = [inspect_annex(cache, row, records, hwp_tools, None) for row in drafts]
+    updated = []
+    for row in drafts:
+        item = inspect_annex(cache, row, records, hwp_tools, None)
+        item["verification_evidence"] = {"observed_at": (daily.now() if daily else datetime.now(timezone.utc)).isoformat()}
+        updated.append(item)
     prior_pass = {(item["source_key"], item["kind"], item["annex_key"]) for item in catalog
                   if item["status"] == "PASS" or item.get("verification_evidence", {}).get("previous_pass")}
     approvals = read_json(RELEASE_REGISTRY)
@@ -392,7 +434,13 @@ def refresh(previous, output, current, before, after, impact, hwp_tools, scratch
         row = index[seq]
         previous_row = old_index.get(seq, {})
         prior = checks.get(seq, {}) | previous_row.get("verification", {})
-        row["verification"] = stamp_observation(row, record, after["file_sha256"], after["captured_at"], prior)
+        sample = (daily.metrics if daily else metrics or {}).get(seq, {})
+        completed = sample.get("completed_at", after["captured_at"])
+        row["verification"] = stamp_observation(row, record, after["file_sha256"], completed, prior)
+        if sample.get("cached") and record["status"] == "COLLECTED":
+            require(record["sha256"] == checks.get(seq, {}).get("sha256"), "Unbound cached bytes")
+            for field in ("last_verified_at", "observed_at", "next_check_at"):
+                row["verification"][field] = prior.get(field)
         if daily is not None and record["status"] == "COLLECTED":
             checked_at = daily.verified_at(seq)
             require(checked_at, "C03 missing verification time")
@@ -416,11 +464,11 @@ def refresh(previous, output, current, before, after, impact, hwp_tools, scratch
             item.update(status="REVIEW", reason="INCOMPLETE_ATTACHMENT_EVIDENCE")
             item.pop("table", None)
         valid_key = sha256(encoded(identity)).hexdigest() if complete else None
-        item["verification_evidence"] = {"source_version": item["source_version"],
+        item["verification_evidence"].update({"source_version": item["source_version"],
             "extractor_sha256": extractor, "evidence_key": valid_key,
-            "source_location": item["pointer"], "observed_at": after["captured_at"],
+            "source_location": item["pointer"],
             "evidence_batch_sha256": after["file_sha256"], "rules_version": RULES_VERSION,
-            "result": item["status"], "sources": sources}
+            "result": item["status"], "sources": sources})
         if item["status"] == "SOURCE_MISSING" and (item["original"] or {}).get("status") == "COLLECTED":
             item.update(status="REVIEW", type="GRAPHIC", reason="VERIFIED_IMAGE_ONLY")
             item["verification_evidence"]["result"] = "REVIEW"

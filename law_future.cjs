@@ -79,7 +79,8 @@ async function discover(from, until, registered, readJson) {
         }
         confirmed.push({raw_data: raw});
     }
-    return {coverage: 'NATIONAL_LAW_ONLY', query: {...query, official_results_read: read}, candidates: confirmed};
+    return {coverage: 'NATIONAL_LAW_ONLY',
+        query: {...query, official_results_read: read, checked_at: new Date().toISOString()}, candidates: confirmed};
 }
 
 async function readOfficial(endpoint, params) {
