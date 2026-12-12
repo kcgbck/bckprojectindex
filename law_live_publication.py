@@ -30,7 +30,7 @@ def replace_json(output, name, value):
 
 def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifest_sha,
                  impact_report=None, observations=None, hwp_tools=None, fetch=None, observation_limit=96,
-                 future_input=None, release_directory=None):
+                 future_input=None, release_directory=None, daily=None):
     require(COMMIT.fullmatch(ref) and COMMIT.fullmatch(prior_commit) and COMMIT.fullmatch(base)
             and SHA256.fullmatch(prior_manifest_sha), "실수집 발행 기준 SHA 형식 오류")
     previous_manifest = verify_public(previous, base, file_record(previous / "laws_data.json")["sha256"],
@@ -61,19 +61,26 @@ def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifes
         periodic = {}
         received = deferred = 0
         extra = {"fetch": fetch} if fetch else {}
-        if observations is None and observation_limit:
+        if daily is not None:
+            from law_attachment_daily import collect_current
+            require(fetch is None and observations is None and observation_limit == 96, "Conflicting C03 options")
+            extra = {"fetch": daily.fetch, "daily": daily}
+            periodic, received, deferred = collect_current(daily, Path(directory) / "attachments.sqlite3",
+                index, prior_catalog, rows, before, after, impact, stale)
+        elif observations is None and observation_limit:
             mandatory = set(impact["revalidate_attachment_ids"]) | retry
             periodic, received, deferred = observe_due(Path(directory) / "attachments.sqlite3", index, ids,
                                                          mandatory, after["captured_at"],
                                                          limit=observation_limit, **extra)
-            if periodic:
-                checked = previous_checks(index, prior_catalog)
-                impact, _ = revision_impact(prior_rows, rows, before, after, {
-                    "before": {LINK + seq: checked[seq] for seq in periodic.keys() & checked.keys()},
-                    "after": {LINK + seq: record for seq, record in periodic.items()},
-                })
-                impact["byte_check"].update(scope="PERIODIC_OBSERVATIONS", actual_attempts=sum(
-                    record["status"] != "BUDGET_DEFERRED" for record in periodic.values()))
+        if periodic:
+            checked = previous_checks(index, prior_catalog)
+            impact, _ = revision_impact(prior_rows, rows, before, after, {
+                "before": {LINK + seq: checked[seq] for seq in periodic.keys() & checked.keys()},
+                "after": {LINK + seq: record for seq, record in periodic.items()},
+            })
+            impact["byte_check"].update(scope="C03" if daily else "PERIODIC_OBSERVATIONS", actual_attempts=sum(
+                record["status"] != "BUDGET_DEFERRED" and (not daily or seq not in daily.restored)
+                for seq, record in periodic.items()))
         if impact_report is not None:
             replace_json(impact_report.parent, impact_report.name, impact)
         refresh_needed = impact["requires_revalidation"] or retry or periodic or stale
@@ -175,6 +182,7 @@ def main():
     parser.add_argument("--attachment-observations", type=Path,
                         help="공식 URL을 키로 하는 before/after 수신 상태 및 SHA-256 JSON")
     parser.add_argument("--observation-limit", type=int, default=96, help="Maximum due attachments per batch")
+    parser.add_argument("--daily-ledger", type=Path, help="Existing isolated C03 SQLite ledger")
     parser.add_argument("--future-input", type=Path, help="Authenticated official future source candidates")
     parser.add_argument("--release-directory", type=Path, help="Downloaded pinned archive and checksum")
     parser.add_argument("--hwp-tools", type=Path, default=ROOT / ".hwp-tools")
@@ -182,10 +190,15 @@ def main():
     if not 0 <= args.observation_limit <= 96:
         parser.error("--observation-limit must be between 0 and 96")
     observations = read_json(args.attachment_observations) if args.attachment_observations else None
-    report = prepare_live(args.batch, args.previous, args.output, args.ref, args.previous_commit,
-                          args.base, args.previous_manifest, args.impact_report, observations, args.hwp_tools,
-                          observation_limit=args.observation_limit, future_input=args.future_input,
-                          release_directory=args.release_directory)
+    from contextlib import nullcontext
+    from law_attachment_daily import daily_ledger
+    with daily_ledger(args.daily_ledger) if args.daily_ledger else nullcontext() as daily:
+        report = prepare_live(args.batch, args.previous, args.output, args.ref, args.previous_commit,
+                              args.base, args.previous_manifest, args.impact_report, observations, args.hwp_tools,
+                              observation_limit=args.observation_limit, future_input=args.future_input,
+                              release_directory=args.release_directory, daily=daily)
+        if daily:
+            report["daily_checks"] = daily.report()
     with args.report.open("xb") as output:
         output.write(encoded(report))
 

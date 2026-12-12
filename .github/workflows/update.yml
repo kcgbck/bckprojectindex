@@ -11,6 +11,7 @@ on:
         default: live-v2
         options:
           - stage2
+          - attachment-c03
           - live-v2
           - publish-v2
           - publish-live-v2
@@ -59,6 +60,65 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  attachment-c03:
+    if: github.repository == 'kcgbck/bckprojectindex' && github.ref == 'refs/heads/codex/law-v22' && inputs.phase == 'attachment-c03'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: read
+      actions: read
+    env:
+      SOURCE_RUN: ${{ inputs.audit_id }}
+      PIN: 65c6c3dd435f76a0fd5cb7a17877e2642a712ae5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.13.11'
+      - name: Verify pinned classification and request guards
+        run: |
+          [[ "$GITHUB_RUN_ATTEMPT" == 1 ]]
+          python3 -B -m unittest -v test_law_attachment_priority test_law_attachment_daily test_law_attachment_rotation test_law_revision_refresh
+          git fetch --no-tags --depth=1 origin "$PIN"
+          mkdir "$RUNNER_TEMP/input" "$RUNNER_TEMP/checkpoint"
+          git archive "$PIN" | tar -xf - -C "$RUNNER_TEMP/input"
+      - name: Stop the mock worker after reservation 19
+        if: inputs.audit_id == 'interrupt'
+        run: |
+          code=0
+          python3 -B test_law_attachment_daily.py "$RUNNER_TEMP/checkpoint" "$RUNNER_TEMP/input" interrupt || code=$?
+          [[ "$code" == 73 ]]
+          python3 -B test_law_attachment_daily.py "$RUNNER_TEMP/checkpoint" "$RUNNER_TEMP/input" inspect | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash
+      - name: Require the matching interruption from this commit
+        if: inputs.audit_id != 'interrupt'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [[ "$SOURCE_RUN" =~ ^[0-9]+$ ]]
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$SOURCE_RUN" |
+            jq -e --arg sha "$GITHUB_SHA" '.head_sha == $sha and .head_branch == "codex/law-v22" and
+              .event == "workflow_dispatch" and .path == ".github/workflows/update.yml" and
+              .conclusion == "success" and .display_title == "V2 validation / attachment-c03 / interrupt"'
+          gh run download "$SOURCE_RUN" -n c03-interrupted -D "$RUNNER_TEMP/checkpoint"
+        shell: bash
+      - name: Resume using only the original daily balance
+        if: inputs.audit_id != 'interrupt'
+        run: |
+          python3 -B test_law_attachment_daily.py "$RUNNER_TEMP/checkpoint" "$RUNNER_TEMP/input" resume | tee "$RUNNER_TEMP/checkpoint/resume.json" | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: ${{ inputs.audit_id == 'interrupt' && 'c03-interrupted' || 'c03-resumed' }}
+          path: |
+            ${{ runner.temp }}/checkpoint/daily.sqlite3
+            ${{ runner.temp }}/checkpoint/proof.json
+            ${{ runner.temp }}/checkpoint/resume.json
+          if-no-files-found: error
+          retention-days: 3
+
   update-data:
     if: github.ref == 'refs/heads/codex/law-live-audit' && inputs.phase == 'stage2'
     runs-on: ubuntu-24.04

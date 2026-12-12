@@ -55,7 +55,7 @@ jobs:
           if-no-files-found: error
 
   prepare:
-    if: github.repository == 'kcgbck/bckprojectindex' && !contains(github.event.head_commit.message, '[attachment-rotation-only]')
+    if: github.repository == 'kcgbck/bckprojectindex' && !contains(github.event.head_commit.message, '[attachment-rotation-only]') && !contains(github.event.head_commit.message, '[attachment-c03-only]')
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     permissions:

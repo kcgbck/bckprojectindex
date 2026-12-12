@@ -259,13 +259,7 @@ def revalidation_closure(index, current_keys, docs, selected, check_ids, aliases
     return broken
 
 
-def refresh(previous, output, current, before, after, impact, hwp_tools, scratch, fetch=download,
-            periodic=None, periodic_bytes=0, periodic_deferred=0, prior_index=None, stale=None, extractor=None):
-    from verify_law_tables import inspect_annex, record_map, render_output, summarize
-
-    previous_list = read_json(previous / "attachments.json")
-    old_index = previous_list["attachments"] if prior_index is None else prior_index
-    catalog = read_json(previous / "catalog.json")["items"]
+def refresh_plan(old_index, current, before, after, impact, stale):
     affected = {item["legacy_id"]: item for item in impact["affected_laws"]}
     check_ids = set(impact["revalidate_attachment_ids"])
     # Retry unfinished verified references, even if the law's next API response is byte-identical.
@@ -273,8 +267,6 @@ def refresh(previous, output, current, before, after, impact, hwp_tools, scratch
                      if row.get("verification", {}).get("status") not in (None, "COLLECTED", "PDF_ALTERNATIVE"))
     index = current_attachments(old_index, current, affected, before["docs"], after["docs"], check_ids)
     check_ids.intersection_update(index)
-    checks = previous_checks(old_index, catalog)
-    periodic = periodic or {}
     aliases = {seq: row["alternative_pdf"]["attachment_id"] for seq, row in old_index.items()
                if seq in index and row.get("alternative_pdf")}
 
@@ -286,6 +278,19 @@ def refresh(previous, output, current, before, after, impact, hwp_tools, scratch
         if key and after["docs"][key]["version"]["version"] == version and (kind, annex) in after["docs"][key]["appendices"]:
             selected.setdefault(key, set()).add((kind, annex))
     broken_aliases = revalidation_closure(index, current_keys, after["docs"], selected, check_ids, aliases)
+    return index, check_ids, selected, broken_aliases
+
+
+def refresh(previous, output, current, before, after, impact, hwp_tools, scratch, fetch=download,
+            periodic=None, periodic_bytes=0, periodic_deferred=0, prior_index=None, stale=None, extractor=None, daily=None):
+    from verify_law_tables import inspect_annex, record_map, render_output, summarize
+
+    previous_list = read_json(previous / "attachments.json")
+    old_index = previous_list["attachments"] if prior_index is None else prior_index
+    catalog = read_json(previous / "catalog.json")["items"]
+    index, check_ids, selected, broken_aliases = refresh_plan(old_index, current, before, after, impact, stale)
+    checks = previous_checks(old_index, catalog)
+    periodic = periodic or {}
     affected_annexes = {(after["docs"][key]["version"]["source_key"], *annex)
                         for key, entries in selected.items() for annex in entries}
     affected_annexes.update((before["docs"][key]["version"]["source_key"], *annex)
@@ -304,7 +309,7 @@ def refresh(previous, output, current, before, after, impact, hwp_tools, scratch
     cache = scratch / "attachments.sqlite3"
     started = time.monotonic()
     observed, received = receive_changed(cache, index, check_ids - alternatives.keys() - periodic.keys(), fetch,
-                                         budget=BATCH_BYTES - periodic_bytes)
+                                         budget=BATCH_BYTES - periodic_bytes, workers=1 if daily else WORKERS)
     observed = periodic | observed
     fallback = set()
     for seq, target in alternatives.items():
@@ -319,17 +324,28 @@ def refresh(previous, output, current, before, after, impact, hwp_tools, scratch
     if fallback:
         direct, extra_bytes = receive_changed(cache, index, fallback, fetch,
                                               budget=BATCH_BYTES - periodic_bytes - received,
-                                              seconds=TRANSFER_SECONDS - (time.monotonic() - started))
+                                              seconds=TRANSFER_SECONDS - (time.monotonic() - started),
+                                              workers=1 if daily else WORKERS)
         observed.update(direct)
         received += extra_bytes
     received += periodic_bytes
 
+    if daily is not None:
+        require(all(record["status"] != "BUDGET_DEFERRED" for record in observed.values()),
+                "C03 pending mandatory checks, keep the previous snapshot")
     approvals = read_json(RELEASE_REGISTRY)
     for seq, record in observed.items():
         row = index[seq]
         previous_row = old_index.get(seq, {})
         prior = checks.get(seq, {}) | previous_row.get("verification", {})
         row["verification"] = stamp_observation(row, record, after["file_sha256"], after["captured_at"], prior)
+        if daily is not None and record["status"] == "COLLECTED":
+            checked_at = daily.verified_at(seq)
+            require(checked_at, "C03 missing verification time")
+            proof = row["verification"]
+            proof["last_verified_at"] = proof["observed_at"] = checked_at
+            days = daily.periods[seq]
+            proof["next_check_at"] = (datetime.fromisoformat(checked_at) + timedelta(days=days)).isoformat() if days else None
         if (row["delivery"] == "OFFICIAL_LINK" and previous_row.get("delivery") == "APPROVED_RELEASE"
                 and record.get("sha256") == previous_row["release"]["member_sha256"]
                 and release_link(approvals, seq, row) == previous_row["release"]):
