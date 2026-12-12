@@ -1,0 +1,26 @@
+name: T25 one-day isolated law validation
+run-name: T25 isolated 178 laws / ${{ github.event_name }} / ${{ github.event.schedule }}
+
+on:
+  schedule:
+    - cron: '0 14 12 12 *'   # 23:00 KST, 2026-12-12 is checked by the trial
+    - cron: '35 14 12 12 *'  # 23:35 KST
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: law-t25-one-day-validation
+  cancel-in-progress: false
+
+jobs:
+  isolated:
+    if: github.repository == 'kcgbck/bckprojectindex' && github.ref == 'refs/heads/main'
+    uses: kcgbck/bckprojectindex/.github/workflows/law-t25-live.yml@43b90ba2b54d42894823037b39d85d604e2588b1
+    permissions:
+      contents: write
+    with:
+      code: '43b90ba2b54d42894823037b39d85d604e2588b1'
+      day: '2026-12-12'
+    secrets:
+      LAW_API_KEY: ${{ secrets.LAW_API_KEY }}
