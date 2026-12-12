@@ -3,7 +3,6 @@ from contextlib import contextmanager, closing
 from datetime import datetime, timedelta
 from email.utils import parsedate_to_datetime
 from hashlib import sha256
-from itertools import zip_longest
 from pathlib import Path
 from threading import Lock
 from time import monotonic
@@ -24,6 +23,7 @@ CREATE TABLE requests (day TEXT, slot INTEGER, seq TEXT, category TEXT, started 
 CREATE TABLE work (seq TEXT PRIMARY KEY, identity TEXT, category TEXT, state TEXT, attempted TEXT,
                    verified TEXT, digest TEXT, body BLOB);
 """
+URGENT_HEADROOM = 9  # Balanced targets of 59 weekly and 28 monthly leave 9 of 96 slots.
 
 
 @contextmanager
@@ -108,7 +108,8 @@ class DailyChecks(RequestBudget):
         self.index = index
         self.changed = changed
         now = self.now()
-        queues = {7: [], 30: []}
+        critical = []
+        regular = []
         urgent = []
         previous = {s: (key, state, attempt, verified) for s, key, state, attempt, verified in
                     self.db.execute("SELECT seq,identity,state,attempted,verified FROM work")}
@@ -137,11 +138,20 @@ class DailyChecks(RequestBudget):
                             self.db.execute("UPDATE work SET identity=? WHERE seq=?", (key, seq))
                     last = verified or proof.get("last_verified_at")
                     due = None
+                    ready = False
                     if days:
-                        due = (datetime.fromisoformat(last) + timedelta(days=days) if last else
-                               self.first_due[seq])
-                    failed = proof.get("status") not in (None, "COLLECTED", "PDF_ALTERNATIVE")
-                    if state == "DONE" and (not due or due > now):
+                        if last:
+                            due = datetime.fromisoformat(last).astimezone(KST) + timedelta(days=days)
+                            # Spread an inherited cohort before the first local check. Thereafter,
+                            # aim one KST day ahead of the true deadline to leave room for retries.
+                            lead = 1 if attempt else 3
+                        else:
+                            due = self.first_due[seq]
+                            lead = 1
+                        ready = now.date() >= due.date() - timedelta(days=lead)
+                    status = proof.get("status")
+                    failed = status not in (None, "COLLECTED", "PDF_ALTERNATIVE", "REFERENCE_ONLY", "BUDGET_DEFERRED")
+                    if state == "DONE" and not ready:
                         # Recover a completed regular check lost before candidate assembly as well.
                         previous_at = proof.get("last_verified_at")
                         if seq in changed or not previous_at or datetime.fromisoformat(previous_at) < datetime.fromisoformat(verified):
@@ -153,7 +163,7 @@ class DailyChecks(RequestBudget):
                         reason = "changed"
                     elif failed and not verified:
                         reason = "retry"
-                    elif state == "PENDING" or due and due <= now:
+                    elif state == "PENDING" or ready or (not days and status == "BUDGET_DEFERRED"):
                         reason = name if days else "retry"
                     else:
                         continue
@@ -162,12 +172,19 @@ class DailyChecks(RequestBudget):
                         identity=excluded.identity,category=excluded.category,state='PENDING',
                         verified=coalesce(work.verified,excluded.verified),body=NULL""",
                         (seq, key, reason, last, proof.get("last_verified_sha256")))
-                    if reason in ("changed", "retry"):
+                    if due and due.date() <= now.date():
+                        critical.append((due, seq))
+                    elif reason in ("changed", "retry"):
                         urgent.append((reason, seq))
                     else:
-                        queues[days].append((due, seq))
-        regular = zip_longest(sorted(queues[7]), sorted(queues[30]))
-        return [seq for _, seq in sorted(urgent)] + [pair[1] for row in regular for pair in row if pair]
+                        regular.append((due, seq))
+        used_urgent, = self.db.execute(
+            "SELECT count(*) FROM requests WHERE day=? AND category IN ('changed','retry','fallback')",
+            (self.day,)).fetchone()
+        credits = max(0, URGENT_HEADROOM - used_urgent)
+        urgent_ids = [seq for _, seq in sorted(urgent, key=lambda pair: (pair[0] != "retry", pair[1]))]
+        return ([seq for _, seq in sorted(critical)] + urgent_ids[:credits]
+                + [seq for _, seq in sorted(regular)] + urgent_ids[credits:])
 
     def identity(self, seq):
         row = self.index[seq]

@@ -154,6 +154,44 @@ class DailyTests(unittest.TestCase):
             self.assertEqual(daily.sent, 1)
             self.assertEqual(daily.restored, {"1"})
 
+    def test_regular_checks_open_before_the_original_deadline(self):
+        self.index = rows(2)
+        tiers = {"weekly": ["0"], "monthly": ["1"], "on_change": []}
+        self.index["0"]["verification"] = {"status": "COLLECTED",
+            "last_verified_at": (NOW - timedelta(days=6)).isoformat(), "last_verified_sha256": "a"*64}
+        with self.open(True) as daily:
+            daily.collect(self.cache, self.index, tiers, {})
+        self.assertEqual(self.http.calls, ["1", "0"])
+        success = {"status": "COLLECTED", "last_verified_at": NOW.isoformat(), "last_verified_sha256": "b"*64}
+        for row in self.index.values():
+            row["verification"] = success
+        self.now += timedelta(days=5)
+        with self.open() as daily:
+            daily.collect(self.cache, self.index, tiers, {})
+            self.assertEqual(daily.sent, 0)
+        self.now += timedelta(days=1)
+        with self.open() as daily:
+            daily.collect(self.cache, self.index, tiers, {})
+            self.assertEqual(daily.sent, 1)
+        self.assertEqual(self.http.calls, ["1", "0", "0"])
+
+    def test_deadline_and_urgent_headroom_share_one_daily_cap(self):
+        self.index = rows(110)
+        daily_ids = ["0", "1"]
+        changed_ids = sorted(set(self.index) - set(daily_ids))
+        tiers = {"weekly": daily_ids, "monthly": [], "on_change": changed_ids}
+        # File 0 is due today, file 1 can be checked a day early.
+        with self.open(True) as daily:
+            observed, _, _ = daily.collect(self.cache, self.index, tiers, dict.fromkeys(changed_ids, "revision"))
+            self.assertEqual(self.http.calls[:11], ["0", *changed_ids[:9], "1"])
+            self.assertEqual(daily.sent, 96)
+            self.assertEqual(sum(row["status"] == "BUDGET_DEFERRED" for row in observed.values()), 14)
+        self.now += timedelta(minutes=35)
+        with self.open() as daily:
+            daily.collect(self.cache, self.index, tiers, dict.fromkeys(changed_ids, "revision"))
+            self.assertEqual(daily.sent, 0)
+            self.assertEqual(daily.used(), 96)
+
     def test_unknown_reservation_is_held_then_retried_the_next_day(self):
         with self.open(True) as daily:
             daily.plan(self.index, groups(self.index), self.changed)
@@ -195,7 +233,8 @@ def exercise(root, snapshot, phase):
     index = {row["attachment_id"]: dict(row, verification={}) for group in plan.values() for row in group}
     assert len(index) == 10613
     changed = dict.fromkeys(tiers["on_change"][:24], "injected-change")
-    first, second = list(changed)[:2]
+    due_today = sorted(tiers["weekly"][::7] + tiers["monthly"][::30])
+    first, second = due_today[:2]
     path = root / "daily.sqlite3"
     if phase == "inspect":
         with closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True)) as db:
@@ -240,7 +279,9 @@ def exercise(root, snapshot, phase):
         assert http.calls.count(second) == 1 and daily.verified_at(second)
         assert all(report["by_category"][key] > 0 for key in ("changed", "retry", "weekly", "monthly"))
         assert report["states"]["DONE"] == 93 and report["states"]["RESERVED"] == 1
-        assert report["states"]["PENDING"] == 7
+        eligible_initial = sum(i % days <= 1 for name, days in (("weekly", 7), ("monthly", 30))
+                               for i in range(len(tiers[name])))
+        assert report["states"]["PENDING"] == eligible_initial + len(changed) - 94
         report.update(mock=True, duplicate_successes=0, recovered_retries=1, physical_excess=0)
         print(json.dumps(report, sort_keys=True))
 
