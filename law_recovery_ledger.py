@@ -5,6 +5,7 @@ from pathlib import Path
 import re
 from subprocess import CalledProcessError
 from tempfile import TemporaryDirectory
+from time import sleep
 
 from law_attachment_daily import KST
 from law_publication import git, remote_commit, snapshot_tree
@@ -44,6 +45,16 @@ class BatchLedger:
                 "Batch state hash, schema or approved SHA mismatch")
         return state
 
+    def _observe_push(self, parent):
+        observed = remote_commit(self.repo, self.target)
+        # A remote read can still see the old ref immediately after a successful push.
+        for delay in (0.25, 0.5, 1, 2, 4):
+            if observed != parent:
+                break
+            sleep(delay)
+            observed = remote_commit(self.repo, self.target)
+        return observed
+
     def update(self, transform):
         for _ in range(4):
             parent = remote_commit(self.repo, self.target)
@@ -68,13 +79,13 @@ class BatchLedger:
                     git(self.repo, "push", "--no-follow-tags", "origin", f"{commit}:{self.target}")
                 except CalledProcessError:
                     # A lost push response and a competing writer are distinct outcomes.
-                    observed = remote_commit(self.repo, self.target)
+                    observed = self._observe_push(parent)
                     if observed == commit:
                         return replacement
                     if observed != parent:
                         continue
                     raise
-                require(remote_commit(self.repo, self.target) == commit, "Batch write cannot be confirmed")
+                require(self._observe_push(parent) == commit, "Batch write cannot be confirmed")
                 return replacement
         raise ValueError("Batch ledger state kept changing")
 

@@ -5,6 +5,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import subprocess
 import unittest
+from unittest.mock import patch
 
 from law_publication import git, remote_commit
 from law_attachment_state import durable_daily
@@ -37,6 +38,39 @@ class NightlyTests(unittest.TestCase):
 
     def persisted(self):
         return self.main.read(remote_commit(self.main.repo, REF))["batch"]
+
+    def test_successful_push_can_temporarily_read_the_previous_ref(self):
+        day = batch_day(self.now)
+        reservation = self.main.reserve("external", "5:1", day)
+        owner = self.main.claim(reservation, "10:1", CODE)
+        parent = remote_commit(self.main.repo, REF)
+        reads = 0
+
+        def delayed_read(repo, target):
+            nonlocal reads
+            reads += 1
+            return parent if reads <= 3 else remote_commit(repo, target)
+
+        with patch("law_recovery_ledger.remote_commit", side_effect=delayed_read), patch("law_recovery_ledger.sleep"):
+            prepared = self.main.prepare_publish(owner, PREVIOUS, BATCH_HASH, MANIFEST_HASH)
+        self.assertEqual(prepared["status"], "publishing")
+        self.assertEqual(self.persisted(), prepared)
+        head = remote_commit(self.main.repo, REF)
+        self.assertEqual(git(self.main.repo, "rev-parse", f"{head}^").decode().strip(), parent)
+        self.assertEqual(reads, 4)
+
+    def test_unconfirmed_ref_never_authorizes_publication(self):
+        day = batch_day(self.now)
+        reservation = self.main.reserve("external", "5:1", day)
+        old = remote_commit(self.main.repo, REF)
+        with patch("law_recovery_ledger.remote_commit", return_value=old), patch("law_recovery_ledger.sleep"):
+            with self.assertRaisesRegex(ValueError, "Batch write cannot be confirmed"):
+                execute_reserved(self.main, reservation, "10:1", CODE,
+                                 lambda _: self.fail("unconfirmed collection"),
+                                 lambda _: self.fail("unconfirmed publication"), self.verified)
+        self.assertEqual(self.persisted()["status"], "collecting")
+        head = remote_commit(self.main.repo, REF)
+        self.assertEqual(git(self.main.repo, "rev-parse", f"{head}^").decode().strip(), old)
 
     def test_concurrent_sources_have_one_collection_and_publish_owner(self):
         day = batch_day(self.now)
