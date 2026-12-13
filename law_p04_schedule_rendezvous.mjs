@@ -21,6 +21,8 @@ export async function probe(env, scheduledTime, now, fetcher = globalThis.fetch)
   const get = async suffix => {
     const response = await fetcher(repo + suffix, {headers, redirect: "manual"});
     if (response.status !== 200) throw new Error("read status " + response.status);
+    const expiry = Date.parse(response.headers.get("GitHub-Authentication-Token-Expiration"));
+    if (Number.isFinite(expiry)) state.tokenExpiresAt = new Date(expiry).toISOString();
     return response.json();
   };
   const workflowRuns = async (workflow, event, since = operationalStart) => {

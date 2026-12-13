@@ -35,7 +35,8 @@ function fixture({controls = [production], schedules = [native], dispatches = []
     if (endpoint.endsWith("/451936638")) return Response.json({path, state: "active"});
     const rows = endpoint.includes("/255148911/") ? controls
       : address.searchParams.get("event") === "schedule" ? schedules : dispatches;
-    return Response.json({workflow_runs: rows, total_count: rows.length});
+    return Response.json({workflow_runs: rows, total_count: rows.length},
+      {headers: {"GitHub-Authentication-Token-Expiration": "2026-12-14 06:00:00 UTC"}});
   };
   return {writes, request};
 }
@@ -46,6 +47,7 @@ test("observation observes the operating schedule with no dispatch before admiss
   const result = await probe(env, before, before, request.request);
   assert.equal(result.result, "observation-only");
   assert.equal(result.operationRuns[0].id, 101);
+  assert.equal(result.tokenExpiresAt, "2026-12-14T06:00:00.000Z");
   assert.deepEqual(request.writes, []);
 });
 
