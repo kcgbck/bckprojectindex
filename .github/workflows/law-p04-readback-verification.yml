@@ -1,0 +1,34 @@
+name: Verify P0-4 ledger readback in isolation
+on:
+  push:
+    branches: [codex/law-v22-batch-recovery]
+    paths:
+      - .github/workflows/law-p04-readback-verification.yml
+      - verify_law_p04_readback.py
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    if: github.repository == 'kcgbck/bckprojectindex' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    env:
+      FIXED_CODE: d1ee2c69acc7b5b2f0a5921733c59d2c881778ed
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Stage the replay harness outside the fixed checkout
+        run: cp verify_law_p04_readback.py "$RUNNER_TEMP/"
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ env.FIXED_CODE }}
+          persist-credentials: false
+      - name: Replay GitHub state visibility failures
+        run: |
+          set -euo pipefail
+          [[ "$(git rev-parse HEAD)" == "$FIXED_CODE" ]]
+          PYTHONPATH="$PWD" python3 -u -B "$RUNNER_TEMP/verify_law_p04_readback.py" \
+            | tee -a "$GITHUB_STEP_SUMMARY"
