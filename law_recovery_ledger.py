@@ -26,9 +26,11 @@ def batch_day(now):
 class BatchLedger:
     """Use a normal, non-forced Git push as the atomic state transition."""
 
-    def __init__(self, repo, code, clock):
+    def __init__(self, repo, code, clock, target=REF):
         require(COMMIT.fullmatch(code), "Expected approved collection SHA")
-        self.repo, self.code, self.clock = repo, code, clock
+        require(target == REF or re.fullmatch(r"refs/heads/codex/law-recovery-p04-[0-9]{12}-state", target),
+                "Unapproved batch state ref")
+        self.repo, self.code, self.clock, self.target = repo, code, clock, target
 
     def read(self, commit):
         if commit is None:
@@ -44,7 +46,7 @@ class BatchLedger:
 
     def update(self, transform):
         for _ in range(4):
-            parent = remote_commit(self.repo, REF)
+            parent = remote_commit(self.repo, self.target)
             state = self.read(parent)
             replacement = transform(state["batch"])
             if replacement is None:
@@ -60,19 +62,19 @@ class BatchLedger:
                 commit = git(self.repo, "-c", "user.name=law-v2[bot]", "-c",
                              "user.email=law-v2@users.noreply.github.com", "commit-tree", tree, *ancestry,
                              "-m", f"Nightly batch {replacement['day']} {replacement['status']}").decode().strip()
-                if remote_commit(self.repo, REF) != parent:
+                if remote_commit(self.repo, self.target) != parent:
                     continue
                 try:
-                    git(self.repo, "push", "--no-follow-tags", "origin", f"{commit}:{REF}")
+                    git(self.repo, "push", "--no-follow-tags", "origin", f"{commit}:{self.target}")
                 except CalledProcessError:
                     # A lost push response and a competing writer are distinct outcomes.
-                    observed = remote_commit(self.repo, REF)
+                    observed = remote_commit(self.repo, self.target)
                     if observed == commit:
                         return replacement
                     if observed != parent:
                         continue
                     raise
-                require(remote_commit(self.repo, REF) == commit, "Batch write cannot be confirmed")
+                require(remote_commit(self.repo, self.target) == commit, "Batch write cannot be confirmed")
                 return replacement
         raise ValueError("Batch ledger state kept changing")
 
@@ -167,7 +169,7 @@ def execute_reserved(ledger, reservation, run, approved_code, collect, publish, 
     candidate = collect(owner["day"])
     publishing = ledger.prepare_publish(owner, candidate["previous"],
                                         candidate["batch_hash"], candidate["manifest_hash"])
-    require(ledger.read(remote_commit(ledger.repo, REF))["batch"] == publishing,
+    require(ledger.read(remote_commit(ledger.repo, ledger.target))["batch"] == publishing,
             "Batch owner changed before publication")
     publish(candidate)
     return ledger.complete(publishing, verify_publication)
