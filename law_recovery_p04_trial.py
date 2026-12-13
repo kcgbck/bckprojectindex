@@ -114,7 +114,7 @@ def main():
     require(origin == ORIGIN and git(repo, "rev-parse", "HEAD").decode().strip() == args.code,
             "Unapproved trial checkout")
     run = f"{os.environ['GITHUB_RUN_ID']}:{os.environ['GITHUB_RUN_ATTEMPT']}"
-    result = run_trial(repo, args.code, args.trial, source, run, clock=now, pause=sleep, hold_seconds=240)
+    result = run_trial(repo, args.code, args.trial, source, run, clock=now, pause=sleep, hold_seconds=18 * 60)
     proof = "P04_RESULT " + json.dumps(result, sort_keys=True)
     print(proof, flush=True)
     with Path(os.environ["GITHUB_STEP_SUMMARY"]).open("a", encoding="utf-8") as out:
