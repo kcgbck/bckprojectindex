@@ -1,0 +1,68 @@
+name: Verify P0-4 independent overnight fallback
+run-name: Law P0-4 202612131500 / independent fallback
+on:
+  workflow_dispatch:
+    inputs:
+      native_run:
+        description: Fixed marker for the missing-native test
+        required: true
+        type: string
+      production_run:
+        description: Exact verification workflow SHA authorized by the test Worker
+        required: true
+        type: string
+
+permissions: {}
+jobs:
+  fallback:
+    if: github.repository == 'kcgbck/bckprojectindex' && github.ref == 'refs/heads/codex/law-v22-batch-recovery' && github.event_name == 'workflow_dispatch' && github.run_attempt == 1 && inputs.native_run == 'fallback' && inputs.production_run == github.sha
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    env:
+      FIXED_CODE: d1ee2c69acc7b5b2f0a5921733c59d2c881778ed
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ env.FIXED_CODE }}
+      - name: Publish exactly one isolated mock batch
+        run: |
+          set -euo pipefail
+          [[ "$(git rev-parse HEAD)" == "$FIXED_CODE" ]]
+          python3 -u -B - <<'PY' | tee -a "$GITHUB_STEP_SUMMARY"
+          from datetime import datetime, timezone
+          import json
+          import os
+          from pathlib import Path
+
+          from law_publication import git, remote_commit
+          from law_recovery_ledger import batch_day
+          from law_recovery_p04_trial import ORIGIN, run_trial
+          from law_release_package import require
+
+          trial = "202612131500"
+          repo = Path.cwd()
+          now = lambda: datetime.now(timezone.utc)
+          current = now()
+          require(datetime.fromisoformat("2026-12-13T15:20:00+00:00") <= current
+                  < datetime.fromisoformat("2026-12-13T16:05:00+00:00"), "Outside P0-4 fallback window")
+          require(git(repo, "remote", "get-url", "--push", "origin").decode().strip().removesuffix(".git")
+                  == ORIGIN, "Unexpected isolated repository")
+          require(batch_day(current) == "2026-12-13", "KST date rollover changed the batch")
+          code = os.environ["FIXED_CODE"]
+          args = {"clock": now, "pause": lambda seconds: None, "hold_seconds": 0}
+          run = os.environ["GITHUB_RUN_ID"] + ":1"
+          winner = run_trial(repo, code, trial, "external", run, **args)
+          duplicate = run_trial(repo, code, trial, "manual", run, **args)
+          require(winner["decision"] == "published"
+                  and winner["mock_collections"] == winner["mock_publications"] == 1
+                  and duplicate["decision"] == "skip-duplicate"
+                  and duplicate["mock_collections"] == duplicate["mock_publications"] == 0,
+                  "Expected one isolated publication and one blocked replay")
+          commit = remote_commit(repo, f"refs/heads/codex/law-recovery-p04-{trial}-data")
+          require(commit == winner["receipt"]["commit"]
+                  and git(repo, "rev-list", "--count", commit).strip() == b"1", "Unexpected mock history")
+          print("P04_FALLBACK_RESULT " + json.dumps({"batch_day": batch_day(current),
+                "primary": winner, "duplicate_fixture": duplicate}, sort_keys=True))
+          PY

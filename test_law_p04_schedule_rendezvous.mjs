@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { probe } from "./law_p04_schedule_rendezvous.mjs";
+import { fallback, probe } from "./law_p04_schedule_rendezvous.mjs";
 
 const sha = "a".repeat(40);
 const env = {TRIAL_MAIN_SHA: sha, GITHUB_DISPATCH_TOKEN: "fixture"};
@@ -82,4 +82,29 @@ test("an expired or unconfirmed trigger cannot run the same native slot again", 
   const end = Date.parse("2026-12-14T15:00:00Z");
   assert.equal((await probe(env, end, end, request.request)).result, "outside-observation");
   assert.equal(request.writes.length, 1);
+});
+
+test("the independent fallback uses just one Cron slot and the fixed verification ref", async () => {
+  const tick = Date.parse("2026-12-13T15:28:00Z");
+  const config = {...env, FALLBACK_TICK: new Date(tick).toISOString(), FALLBACK_SHA: sha};
+  const writes = [];
+  const request = async (url, options) => {
+    assert.match(url, /\/actions\/workflows\/451936638\//);
+    if (options.method === "POST") {
+      writes.push(JSON.parse(options.body));
+      return Response.json({workflow_run_id: 912});
+    }
+    assert.equal(new URL(url).searchParams.get("head_sha"), sha);
+    return Response.json({total_count: 0});
+  };
+  assert.equal(await fallback(config, tick - 120_000, tick, request), null);
+  assert.equal((await fallback(config, tick + 1000, tick + 1500, request)).result, "fallback-accepted");
+  assert.equal(await fallback(config, tick + 120_000, tick + 120_000, request), null);
+  assert.deepEqual(writes, [{ref: "codex/law-v22-batch-recovery",
+    inputs: {native_run: "fallback", production_run: sha}}]);
+  const existing = await fallback(config, tick, tick + 100, async (_url, options) => {
+    assert.equal(options.method, undefined);
+    return Response.json({total_count: 1});
+  });
+  assert.equal(existing.result, "fallback-already-accepted");
 });

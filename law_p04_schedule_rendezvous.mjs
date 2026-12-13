@@ -97,8 +97,43 @@ export async function probe(env, scheduledTime, now, fetcher = globalThis.fetch)
   }
 }
 
+export async function fallback(env, scheduledTime, now, fetcher = globalThis.fetch) {
+  const starts = Date.parse(env.FALLBACK_TICK);
+  const sha = env.FALLBACK_SHA;
+  const branch = "codex/law-v22-batch-recovery";
+  if (!Number.isFinite(starts) || Math.floor(scheduledTime / 60_000) !== starts / 60_000
+      || now < starts || now >= starts + 5 * 60_000 || !/^[a-f\d]{40}$/.test(sha || "")
+      || !env.GITHUB_DISPATCH_TOKEN) return null;
+  const headers = {Authorization: "Bearer " + env.GITHUB_DISPATCH_TOKEN,
+    Accept: "application/vnd.github+json", "Content-Type": "application/json",
+    "X-GitHub-Api-Version": "2026-03-10", "User-Agent": "law-p04-overnight-fallback"};
+  const workflow = repo + "/actions/workflows/" + trialWorkflow;
+  try {
+    const query = new URLSearchParams({ branch, head_sha: sha, event: "workflow_dispatch", per_page: "10" });
+    const seen = await fetcher(workflow + "/runs?" + query, {headers, redirect: "manual"});
+    if (seen.status !== 200) return {result: "fallback-history-unavailable", status: seen.status};
+    if ((await seen.json()).total_count !== 0) return {result: "fallback-already-accepted"};
+    const response = await fetcher(workflow + "/dispatches", {headers, redirect: "manual", method: "POST",
+      body: JSON.stringify({ref: branch, inputs: {native_run: "fallback", production_run: sha}})});
+    if (response.status !== 200) return {result: "fallback-unconfirmed", status: response.status};
+    const receipt = await response.json();
+    if (Number.isSafeInteger(receipt.workflow_run_id) && receipt.workflow_run_id > 0) {
+      return {result: "fallback-accepted", run: receipt.workflow_run_id, sha};
+    }
+  } catch {
+    // A lost response is reported. The Worker will never dispatch on a later slot.
+  }
+  return {result: "fallback-unconfirmed"};
+}
+
 export default {
   async scheduled(trigger, env) {
-    console.log(JSON.stringify(await probe(env, trigger.scheduledTime, Date.now())));
+    const at = Date.now();
+    const observation = await probe(env, trigger.scheduledTime, at);
+    if (observation.result === "await-production-schedule") {
+      const alternative = await fallback(env, trigger.scheduledTime, at);
+      if (alternative) observation.fallback = alternative;
+    }
+    console.log(JSON.stringify(observation));
   },
 };
