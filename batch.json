@@ -4,9 +4,10 @@
     "day": "2026-12-12",
     "dispatcher": "49072973884:1",
     "reserved_at": "2026-12-13T14:42:57.057365+09:00",
-    "run": null,
+    "run": "49072973884:1",
     "source": "external",
-    "status": "reserved"
+    "started_at": "2026-12-13T05:42:58.905450+00:00",
+    "status": "collecting"
   },
   "code": "c3a466003a3b0bd9787764157609184b66e848f5",
   "schema": 1
