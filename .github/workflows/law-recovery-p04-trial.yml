@@ -1,0 +1,34 @@
+name: Law P0-4 isolated schedule trial
+run-name: Law P0-4 202612130520 / ${{ github.event_name }}
+on:
+  schedule:
+    - cron: '44,49 5 * * *'
+  workflow_dispatch:
+    inputs:
+      trial:
+        description: Isolated trial identifier
+        required: true
+        type: string
+permissions: {}
+jobs:
+  race:
+    if: github.repository == 'kcgbck/bckprojectindex' && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || inputs.trial == '202612130520')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    env:
+      TRIAL_ID: '202612130520'
+      TEST_CODE: 'c3a466003a3b0bd9787764157609184b66e848f5'
+      NATIVE_SCHEDULE: '44,49 5 * * *'
+      OBSERVED_SCHEDULE: ${{ github.event.schedule || '' }}
+      DISPATCH_TRIAL: ${{ inputs.trial || '' }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ env.TEST_CODE }}
+      - name: Apply isolated batch ownership
+        run: |
+          set -euo pipefail
+          python3 -B law_recovery_p04_trial.py --trial "$TRIAL_ID" --dispatch-trial "$DISPATCH_TRIAL" \
+            --schedule "$OBSERVED_SCHEDULE" --expected-schedule "$NATIVE_SCHEDULE" --code "$TEST_CODE"
