@@ -1,0 +1,10 @@
+{
+  "kind": "mock-only",
+  "sources": [
+    {
+      "id": "fixture-1",
+      "text": "isolated schedule test"
+    }
+  ],
+  "trial": "202612131500"
+}
