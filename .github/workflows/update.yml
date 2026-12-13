@@ -1,6 +1,6 @@
 name: Verify V2 stage 2 without production publication
 
-run-name: V2 validation / ${{ inputs.phase }} / ${{ inputs.audit_id }}
+run-name: ${{ inputs.phase == 'schedule-recovery-mock' && format('Law recovery mock / {0}', inputs.recovery_day) || format('V2 validation / {0} / {1}', inputs.phase, inputs.audit_id) }}
 
 on:
   workflow_dispatch:
@@ -17,6 +17,15 @@ on:
           - live-v2
           - publish-v2
           - publish-live-v2
+          - schedule-recovery-mock
+      recovery_day:
+        description: KST observation date for the mock recovery
+        type: string
+        required: false
+      scheduler_sha:
+        description: Exact scheduler validation commit
+        type: string
+        required: false
       audit_id:
         description: Optional verification identifier
         type: string
@@ -58,10 +67,65 @@ permissions:
   contents: read
 
 concurrency:
-  group: verify-law-v2-stage2
+  group: ${{ inputs.phase == 'schedule-recovery-mock' && 'law-v22-recovery-mock' || 'verify-law-v2-stage2' }}
   cancel-in-progress: false
 
 jobs:
+  schedule-recovery-mock:
+    if: github.repository == 'kcgbck/bckprojectindex' && github.ref == 'refs/heads/codex/law-v22-batch-recovery' && github.event_name == 'workflow_dispatch' && inputs.phase == 'schedule-recovery-mock'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    env:
+      RECOVERY_DAY: ${{ inputs.recovery_day }}
+      SCHEDULER_SHA: ${{ inputs.scheduler_sha }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.13.11'
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - name: Validate inputs and fetch only approved test inputs
+        run: |
+          set -euo pipefail
+          [[ "$RECOVERY_DAY" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]
+          [[ "$SCHEDULER_SHA" =~ ^[0-9a-f]{40}$ ]]
+          pin=65c6c3dd435f76a0fd5cb7a17877e2642a712ae5
+          git fetch --no-tags --depth=1 origin "$pin" refs/heads/codex/law-schedule-recovery:refs/remotes/origin/codex/law-schedule-recovery
+          [[ "$(git rev-parse refs/remotes/origin/codex/law-schedule-recovery)" == "$SCHEDULER_SHA" ]]
+          mkdir "$RUNNER_TEMP/snapshot" "$RUNNER_TEMP/scheduler"
+          git archive "$pin" | tar -xf - -C "$RUNNER_TEMP/snapshot"
+          git archive "$SCHEDULER_SHA" law_schedule_recovery.py test_law_schedule_recovery.py | tar -xf - -C "$RUNNER_TEMP/scheduler"
+          echo "c9d79fe7c9c8fe68904085b06d9eb7da1e224bf05eb5f20628aec5fd2163cd4d  $RUNNER_TEMP/snapshot/manifest.json" | sha256sum --check --strict
+      - name: Simulate observation and reconcile duplicate collection attempts
+        run: |
+          set -euo pipefail
+          (cd "$RUNNER_TEMP/scheduler" && python3 -B -m unittest -v test_law_schedule_recovery)
+          node --test test_law_recovery_worker.mjs
+          python3 -B -m unittest -v test_law_recovery_ledger test_law_attachment_daily test_law_attachment_state test_law_t25_live
+      - name: Verify isolated recovery and snapshot
+        run: |
+          set -euo pipefail
+          python3 -m pip install --no-deps --target "$RUNNER_TEMP/law-parsers" -r requirements-law-parsers.txt
+          export PYTHONPATH="$RUNNER_TEMP/law-parsers"
+          python3 -B verify_law_c06.py "$RUNNER_TEMP/snapshot" "$GITHUB_SHA" "$RUNNER_TEMP/recovery-normal.json" normal
+          python3 -B verify_law_c06.py "$RUNNER_TEMP/snapshot" "$GITHUB_SHA" "$RUNNER_TEMP/recovery-fault.json" fault
+          jq -s --arg day "$RECOVERY_DAY" --arg scheduler "$SCHEDULER_SHA" \
+            '{mode:"mock", day:$day, scheduler:$scheduler, fixture: .[0].snapshot_commit, normal: .[0].normal, fault: .[1].fault}' \
+            "$RUNNER_TEMP/recovery-normal.json" "$RUNNER_TEMP/recovery-fault.json" \
+            | tee "$RUNNER_TEMP/recovery-proof.json" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: law-recovery-mock-proof
+          path: ${{ runner.temp }}/recovery-proof.json
+          if-no-files-found: error
+          retention-days: 5
+
   attachment-ledger-resume:
     if: github.repository == 'kcgbck/bckprojectindex' && github.ref == 'refs/heads/codex/law-v22' && (inputs.phase == 'attachment-ledger-recover' || inputs.phase == 'attachment-ledger-midnight')
     runs-on: ubuntu-24.04
