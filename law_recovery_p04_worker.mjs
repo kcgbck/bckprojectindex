@@ -51,7 +51,7 @@ export async function probe(env, scheduledTime, now, fetcher = (...args) => glob
   try {
     const response = await fetcher(repository + workflow + "/dispatches", {
       method: "POST", headers, redirect: "manual",
-      body: JSON.stringify({ ref: "main", return_run_details: true, inputs: { trial } }),
+      body: JSON.stringify({ ref: "main", inputs: { trial } }),
     });
     if (response.status !== 200) return { ...observed, state: "dispatch-unconfirmed", status: response.status };
     const receipt = await response.json();

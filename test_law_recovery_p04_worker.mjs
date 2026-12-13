@@ -30,7 +30,7 @@ test("one authorized Cloudflare slot dispatches only the fixed mock workflow", a
   assert.equal(response.state, "accepted");
   assert.equal(response.run, 923);
   assert.equal(gh.calls.filter(call => call.method === "POST").length, 1);
-  assert.deepEqual(JSON.parse(gh.calls.at(-1).body), { ref: "main", return_run_details: true, inputs: { trial: env.TRIAL_ID } });
+  assert.deepEqual(JSON.parse(gh.calls.at(-1).body), { ref: "main", inputs: { trial: env.TRIAL_ID } });
 });
 
 test("no attempt outside its one scheduled minute or after trial expiry", async () => {
