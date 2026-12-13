@@ -3,11 +3,16 @@
     "attempt": 1,
     "day": "2026-12-13",
     "dispatcher": "49127849957:1",
+    "intent": {
+      "candidate_manifest": "aaad54055993538c0302a0f154a0e5c93b7f7ed79924fd276a1ce4e9d128ba7b",
+      "checked_batch": "6ce20ec89804f079cc16a840eef2121c6b506f6fb4e49653c08e8a64e206c219",
+      "previous": "d4957d65349af9952e91251a945492da6a2ce6b8"
+    },
     "reserved_at": "2026-12-14T00:28:22.537128+09:00",
     "run": "49127849957:1",
     "source": "external",
     "started_at": "2026-12-13T15:28:24.775376+00:00",
-    "status": "collecting"
+    "status": "publishing"
   },
   "code": "d1ee2c69acc7b5b2f0a5921733c59d2c881778ed",
   "schema": 1
