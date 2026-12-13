@@ -1,8 +1,9 @@
 name: Law P0-4 isolated schedule trial
-run-name: Law P0-4 202612130520 / ${{ github.event_name }}
+run-name: ${{ github.event_name == 'schedule' && github.event.schedule == '43,53 6 * * *' && 'Law P0-4 native check 202612130700' || format('Law P0-4 202612130700 / {0}', github.event_name) }}
 on:
   schedule:
-    - cron: '44,49 5 * * *'
+    - cron: '43,53 6 * * *'
+    - cron: '24-49/5 7 * * *'
   workflow_dispatch:
     inputs:
       trial:
@@ -11,16 +12,23 @@ on:
         type: string
 permissions: {}
 jobs:
-  race:
-    if: github.repository == 'kcgbck/bckprojectindex' && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || inputs.trial == '202612130520')
+  native-check:
+    if: github.repository == 'kcgbck/bckprojectindex' && github.ref == 'refs/heads/main' && github.run_attempt == 1 && github.event_name == 'schedule' && github.event.schedule == '43,53 6 * * *'
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
+    timeout-minutes: 2
+    steps:
+      - name: Record native schedule receipt
+        run: printf 'P04_NATIVE_CHECK event=%s run=%s\n' "$GITHUB_EVENT_NAME" "$GITHUB_RUN_ID"
+  race:
+    if: github.repository == 'kcgbck/bckprojectindex' && github.ref == 'refs/heads/main' && github.run_attempt == 1 && ((github.event_name == 'schedule' && github.event.schedule == '24-49/5 7 * * *') || (github.event_name == 'workflow_dispatch' && inputs.trial == '202612130700'))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 24
     permissions:
       contents: write
     env:
-      TRIAL_ID: '202612130520'
-      TEST_CODE: 'c3a466003a3b0bd9787764157609184b66e848f5'
-      NATIVE_SCHEDULE: '44,49 5 * * *'
+      TRIAL_ID: '202612130700'
+      TEST_CODE: 'f651fb85550d9c79338d359932e00ff6cb1da4a3'
+      NATIVE_SCHEDULE: '24-49/5 7 * * *'
       OBSERVED_SCHEDULE: ${{ github.event.schedule || '' }}
       DISPATCH_TRIAL: ${{ inputs.trial || '' }}
     steps:
