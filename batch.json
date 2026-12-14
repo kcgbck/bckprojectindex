@@ -1,0 +1,13 @@
+{
+  "batch": {
+    "attempt": 1,
+    "day": "2026-12-14",
+    "dispatcher": "49325554076:1",
+    "reserved_at": "2026-12-15T00:44:30.714448+09:00",
+    "run": null,
+    "source": "external",
+    "status": "reserved"
+  },
+  "code": "57562b65832f497bf6a39d3a56f1405554556d19",
+  "schema": 1
+}
