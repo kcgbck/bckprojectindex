@@ -4,7 +4,6 @@ const repo = "https://api.github.com/repos/kcgbck/bckprojectindex";
 const workflow = "/actions/workflows/451936638";
 const path = ".github/workflows/law-recovery-p04-trial.yml";
 const branch = "codex/law-v22-batch-recovery";
-const prefix = "Law recovery retry mock / ";
 const minute = 60_000;
 const delays = [10, 20];
 const fixedSHA = /^[0-9a-f]{40}$/;
@@ -16,6 +15,11 @@ export async function reconcile(env, scheduledTime, now, pull = fetch) {
   const start = Date.parse(env.RETRY_TRIAL_START);
   const end = Date.parse(env.RETRY_TRIAL_END);
   const sha = env.RETRY_TRIAL_SHA;
+  const live = env.RETRY_TRIAL_MODE === "live";
+  const request = live ? "retry-live-" : "retry-";
+  const prefix = live ? "Law recovery retry live / " : "Law recovery retry mock / ";
+  const limit = live ? 2 : 3;
+  if (env.RETRY_TRIAL_MODE && !live) return state("unconfigured");
   if (!fixedSHA.test(sha || "") || !env.GITHUB_DISPATCH_TOKEN ||
       !Number.isFinite(start) || !Number.isFinite(end) || start >= end) return state("unconfigured");
   if (scheduledTime < start || now >= end || now < scheduledTime ||
@@ -35,7 +39,7 @@ export async function reconcile(env, scheduledTime, now, pull = fetch) {
   };
 
   let next = 1;
-  const title = prefix + "retry-" + slot.day + "-";
+  const title = prefix + request + slot.day + "-";
   try {
     const metadata = await get(workflow);
     if (metadata.path !== path || metadata.state !== "active") return state("unverified-workflow");
@@ -48,7 +52,8 @@ export async function reconcile(env, scheduledTime, now, pull = fetch) {
     if (runs.length > 12 || new Set(runs.map(run => run.id)).size !== runs.length ||
         runs.some(run => !Number.isSafeInteger(run.id) || run.id <= 0 || run.run_attempt !== 1 ||
           run.head_sha !== sha || run.head_branch !== branch || run.path !== path ||
-          run.event !== "workflow_dispatch" || !/^[1-3]$/.test(run.display_title.slice(title.length)))) {
+          run.event !== "workflow_dispatch" || !/^[1-3]$/.test(run.display_title.slice(title.length)) ||
+          Number(run.display_title.slice(title.length)) > limit)) {
       return state("unverified-run");
     }
     if (runs.some(run => run.status !== "completed")) return state("running");
@@ -58,13 +63,16 @@ export async function reconcile(env, scheduledTime, now, pull = fetch) {
       const page = await get("/actions/runs/" + run.id + "/attempts/1/jobs?per_page=100");
       if (!Array.isArray(page.jobs) || page.jobs.length !== page.total_count ||
           page.jobs.length >= 100) return state("unverified-run");
-      const job = page.jobs.find(job => job.name === "retry-mock" &&
+      const job = page.jobs.find(job => job.name === (live ? "retry-live" : "retry-mock") &&
         job.run_id === run.id && job.head_sha === sha);
       const succeeded = name => job?.steps?.some(step => step.name === name && step.conclusion === "success");
       if (run.conclusion === "success" && job?.conclusion === "success" &&
           succeeded("Verify publication receipt")) return state("complete", { run: run.id });
       if (run.conclusion === "success" && job?.conclusion === "success" &&
-          succeeded("Confirm skipped attempt")) continue;
+          succeeded("Confirm skipped attempt")) {
+        if (live) return state("unverified-outcome", { run: run.id });
+        continue;
+      }
       const step = job?.steps?.find(item => item.name === "Report recorded retryable failure" &&
         item.conclusion === "failure");
       const ended = Date.parse(step?.completed_at);
@@ -73,13 +81,13 @@ export async function reconcile(env, scheduledTime, now, pull = fetch) {
       attempts[Number(run.display_title.slice(title.length)) - 1].push(ended);
     }
 
-    for (; next <= 3; next++) {
+    for (; next <= limit; next++) {
       const failures = attempts[next - 1];
       if (!failures.length) break;
       if (failures.length !== 1) return state("ambiguous-attempt");
-      if (next < 3 && now < failures[0] + delays[next - 1] * minute) return state("backoff", { attempt: next });
+      if (next < limit && now < failures[0] + delays[next - 1] * minute) return state("backoff", { attempt: next });
     }
-    if (next > 3) return state("exhausted");
+    if (next > limit) return state("exhausted");
     if (runs.some(run => Number(run.display_title.slice(title.length)) > next)) {
       return state("unverified-history");
     }
@@ -91,7 +99,7 @@ export async function reconcile(env, scheduledTime, now, pull = fetch) {
     const response = await pull(repo + workflow + "/dispatches", {
       method: "POST", headers, redirect: "error",
       body: JSON.stringify({ ref: branch, inputs: {
-        native_run: "retry-" + slot.day + "-" + next, production_run: sha,
+        native_run: request + slot.day + "-" + next, production_run: sha,
       } }),
     });
     if (response.status !== 200) return state("dispatch-unconfirmed", { status: response.status });

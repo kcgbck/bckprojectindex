@@ -102,3 +102,24 @@ test("skipped duplicates do not count as failures and exhausted retries do not d
   assert.equal((await cf.tick(37)).state, "exhausted");
   assert.equal(cf.posts.length, 1);
 });
+
+test("live mode allows only two attempts and requires the live failure marker", async () => {
+  const cf = stub();
+  const liveEnv = { ...env, RETRY_TRIAL_MODE: "live" };
+  const liveRun = (id, attempt) => ({
+    ...run(id, attempt),
+    display_title: "Law recovery retry live / retry-live-2026-12-14-" + attempt,
+  });
+  assert.equal((await cf.tick(1, liveEnv)).attempt, 1);
+  cf.runs = [liveRun(901, 1)];
+  cf.jobs[901] = [failure(901, 2)];
+  assert.equal((await cf.tick(12, liveEnv)).state, "unverified-outcome");
+  cf.jobs[901][0].name = "retry-live";
+  assert.equal((await cf.tick(11, liveEnv)).state, "backoff");
+  assert.equal((await cf.tick(12, liveEnv)).attempt, 2);
+  cf.runs.push(liveRun(902, 2));
+  cf.jobs[902] = [{ ...failure(902, 14), name: "retry-live" }];
+  assert.equal((await cf.tick(35, liveEnv)).state, "exhausted");
+  assert.deepEqual(cf.posts.map(post => post.inputs.native_run),
+    ["retry-live-2026-12-14-1", "retry-live-2026-12-14-2"]);
+});

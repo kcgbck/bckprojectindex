@@ -1,5 +1,5 @@
 name: Verify P0-4 independent overnight fallback
-run-name: ${{ startsWith(inputs.native_run, 'retry-') && format('Law recovery retry mock / {0}', inputs.native_run) || 'Law P0-4 202612131500 / independent fallback' }}
+run-name: ${{ startsWith(inputs.native_run, 'retry-live-') && format('Law recovery retry live / {0}', inputs.native_run) || startsWith(inputs.native_run, 'retry-') && format('Law recovery retry mock / {0}', inputs.native_run) || 'Law P0-4 202612131500 / independent fallback' }}
 on:
   workflow_dispatch:
     inputs:
@@ -68,7 +68,7 @@ jobs:
           PY
 
   retry-mock:
-    if: github.repository == 'kcgbck/bckprojectindex' && github.ref == 'refs/heads/codex/law-v22-batch-recovery' && github.event_name == 'workflow_dispatch' && github.run_attempt == 1 && startsWith(inputs.native_run, 'retry-') && inputs.production_run == github.sha
+    if: github.repository == 'kcgbck/bckprojectindex' && github.ref == 'refs/heads/codex/law-v22-batch-recovery' && github.event_name == 'workflow_dispatch' && github.run_attempt == 1 && startsWith(inputs.native_run, 'retry-') && !startsWith(inputs.native_run, 'retry-live-') && inputs.production_run == github.sha
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     permissions:
@@ -84,6 +84,60 @@ jobs:
       - name: Verify publication receipt
         if: steps.recovery.outputs.state == 'complete'
         run: echo 'The committed pointer and publication receipt were verified.'
+      - name: Confirm skipped attempt
+        if: steps.recovery.outputs.state == 'skipped'
+        run: echo 'The isolated ledger declined this attempt.'
+      - name: Report recorded retryable failure
+        if: steps.recovery.outputs.state == 'retryable'
+        run: exit 75
+
+  retry-live:
+    if: github.repository == 'kcgbck/bckprojectindex' && github.ref == 'refs/heads/codex/law-v22-batch-recovery' && github.event_name == 'workflow_dispatch' && github.run_attempt == 1 && startsWith(inputs.native_run, 'retry-live-') && inputs.production_run == github.sha
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    permissions:
+      contents: write
+    concurrency:
+      group: law-v22-isolated-live-retry
+      cancel-in-progress: false
+    env:
+      RECOVERY_REQUEST: ${{ inputs.native_run }}
+      APPROVED_SHA: ${{ inputs.production_run }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.13.11'
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '20.20.2'
+      - name: Prepare pinned live validators
+        run: |
+          [[ "$(git rev-parse HEAD)" == "$APPROVED_SHA" ]]
+          python3 -m pip install --no-deps --target "$RUNNER_TEMP/law-parsers" -r requirements-law-parsers.txt
+          python3 -m pip install --no-deps --target "$RUNNER_TEMP/hwp-tools" -r requirements-law-hwp.txt
+          python3 -B fetch_law_release_assets.py --output "$RUNNER_TEMP/releases"
+      - name: Collect and verify the isolated live batch
+        id: recovery
+        env:
+          LAW_API_KEY: ${{ secrets.LAW_API_KEY }}
+          PYTHONPATH: ${{ runner.temp }}/law-parsers
+        run: |
+          python3 -u -B law_recovery_retry_live.py --workspace "$RUNNER_TEMP/recovery-live" \
+            --hwp-tools "$RUNNER_TEMP/hwp-tools" --releases "$RUNNER_TEMP/releases" \
+            --proof "$RUNNER_TEMP/recovery-live-proof.json"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: steps.recovery.outputs.state == 'retryable' || steps.recovery.outputs.state == 'complete'
+        with:
+          name: isolated-live-recovery-proof
+          path: |
+            ${{ runner.temp }}/recovery-live-proof.json
+            ${{ runner.temp }}/recovery-live/verified-archives
+          if-no-files-found: error
+          retention-days: 2
+      - name: Verify publication receipt
+        if: steps.recovery.outputs.state == 'complete'
+        run: echo 'Verified the live receipt through the isolated data branch.'
       - name: Confirm skipped attempt
         if: steps.recovery.outputs.state == 'skipped'
         run: echo 'The isolated ledger declined this attempt.'

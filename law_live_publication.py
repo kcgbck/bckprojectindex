@@ -33,7 +33,7 @@ def replace_json(output, name, value):
 
 def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifest_sha,
                  impact_report=None, observations=None, hwp_tools=None, fetch=None, observation_limit=96,
-                 future_input=None, release_directory=None, daily=None):
+                 future_input=None, release_directory=None, daily=None, source_package=None):
     require(COMMIT.fullmatch(ref) and COMMIT.fullmatch(prior_commit) and COMMIT.fullmatch(base)
             and SHA256.fullmatch(prior_manifest_sha), "실수집 발행 기준 SHA 형식 오류")
     previous_manifest = verify_public(previous, base, file_record(previous / "laws_data.json")["sha256"],
@@ -60,7 +60,7 @@ def prepare_live(batch, previous, output, ref, prior_commit, base, prior_manifes
     extractor = extractor_sha256()
     stale = stale_validator_items(prior_catalog, extractor)
     with TemporaryDirectory(dir=output.parent) as directory:
-        package = Path(directory) / "source"
+        package = source_package if source_package is not None else Path(directory) / "source"
         verified = verify_sources(batch, package, ref)
         periodic = {}
         received = deferred = 0
