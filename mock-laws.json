@@ -1,0 +1,10 @@
+{
+  "batch_day": "2026-12-14",
+  "kind": "mock-only",
+  "sources": [
+    {
+      "id": "fixture-1"
+    }
+  ],
+  "version": "previous"
+}
