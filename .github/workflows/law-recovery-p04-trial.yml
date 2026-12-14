@@ -1,5 +1,5 @@
 name: Verify P0-4 independent overnight fallback
-run-name: ${{ startsWith(inputs.native_run, 'retry-live-') && format('Law recovery retry live / {0}', inputs.native_run) || startsWith(inputs.native_run, 'retry-') && format('Law recovery retry mock / {0}', inputs.native_run) || 'Law P0-4 202612131500 / independent fallback' }}
+run-name: ${{ inputs.native_run == 'probe-live' && 'Law recovery live / TLS connectivity probe' || startsWith(inputs.native_run, 'retry-live-') && format('Law recovery retry live / {0}', inputs.native_run) || startsWith(inputs.native_run, 'retry-') && format('Law recovery retry mock / {0}', inputs.native_run) || 'Law P0-4 202612131500 / independent fallback' }}
 on:
   workflow_dispatch:
     inputs:
@@ -91,6 +91,15 @@ jobs:
         if: steps.recovery.outputs.state == 'retryable'
         run: exit 75
 
+  live-connectivity:
+    if: github.repository == 'kcgbck/bckprojectindex' && github.ref == 'refs/heads/codex/law-v22-batch-recovery' && github.event_name == 'workflow_dispatch' && github.run_attempt == 1 && inputs.native_run == 'probe-live' && inputs.production_run == github.sha
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    permissions: {}
+    steps:
+      - name: Verify unauthenticated TLS connectivity to the law server
+        run: timeout 15 openssl s_client -brief -verify_return_error -connect www.law.go.kr:443 -servername www.law.go.kr </dev/null
+
   retry-live:
     if: github.repository == 'kcgbck/bckprojectindex' && github.ref == 'refs/heads/codex/law-v22-batch-recovery' && github.event_name == 'workflow_dispatch' && github.run_attempt == 1 && startsWith(inputs.native_run, 'retry-live-') && inputs.production_run == github.sha
     runs-on: ubuntu-24.04
@@ -111,6 +120,8 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: '20.20.2'
+      - name: Verify the live runner can reach the law server
+        run: timeout 15 openssl s_client -brief -verify_return_error -connect www.law.go.kr:443 -servername www.law.go.kr </dev/null
       - name: Prepare pinned live validators
         run: |
           [[ "$(git rev-parse HEAD)" == "$APPROVED_SHA" ]]
