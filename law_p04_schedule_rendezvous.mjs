@@ -46,9 +46,6 @@ export async function probe(env, scheduledTime, now, fetcher = globalThis.fetch)
     state.operationRuns = controls.map(({id, created_at, run_started_at, status, conclusion}) =>
       ({id, created_at, run_started_at, status, conclusion}));
     if (now < admitFrom || now >= admitUntil) return {...state, result: "observation-only"};
-    if (!controls.some(run => Date.parse(run.created_at) < admitUntil)) {
-      return {...state, result: "await-production-schedule"};
-    }
 
     const current = await get("/actions/workflows/" + trialWorkflow);
     if (current.path !== path || current.state !== "active") return {...state, result: "trial-not-active"};
@@ -71,9 +68,9 @@ export async function probe(env, scheduledTime, now, fetcher = globalThis.fetch)
       const ready = Date.parse(waiting?.started_at);
       const dispatchSlot = Math.ceil((Math.floor(ready / 60_000) + 2) / 2) * 2;
       // Exactly one eligible two-minute slot per native run, including after a lost HTTP response.
-      if (sourceControl && Math.floor(scheduledTime / 60_000) === dispatchSlot) {
+      if ((sourceControl || job?.name === "native-0") && Math.floor(scheduledTime / 60_000) === dispatchSlot) {
         native = candidate;
-        control = sourceControl;
+        control = sourceControl?.id ?? 0;
         break;
       }
     }
@@ -85,13 +82,13 @@ export async function probe(env, scheduledTime, now, fetcher = globalThis.fetch)
   try {
     const response = await fetcher(repo + "/actions/workflows/" + trialWorkflow + "/dispatches",
       {headers, redirect: "manual", method: "POST",
-       body: JSON.stringify({ref: "main", inputs: {native_run: String(native.id), production_run: String(control.id)}})});
+       body: JSON.stringify({ref: "main", inputs: {native_run: String(native.id), production_run: String(control)}})});
     if (response.status !== 200) return {...state, result: "dispatch-unconfirmed", status: response.status};
     const receipt = await response.json();
     if (!Number.isSafeInteger(receipt.workflow_run_id) || receipt.workflow_run_id <= 0) {
       return {...state, result: "dispatch-unconfirmed"};
     }
-    return {...state, result: "accepted", native: native.id, control: control.id, external: receipt.workflow_run_id};
+    return {...state, result: "accepted", native: native.id, control, external: receipt.workflow_run_id};
   } catch {
     return {...state, result: "dispatch-unconfirmed"};
   }
@@ -130,7 +127,7 @@ export default {
   async scheduled(trigger, env) {
     const at = Date.now();
     const observation = await probe(env, trigger.scheduledTime, at);
-    if (observation.result === "await-production-schedule") {
+    if (observation.result === "await-native-schedule" && observation.operationRuns.length === 0) {
       const alternative = await fallback(env, trigger.scheduledTime, at);
       if (alternative) observation.fallback = alternative;
     }

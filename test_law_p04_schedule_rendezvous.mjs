@@ -64,7 +64,7 @@ test("actual control and ready native schedule authorize only the isolated dispa
 
 test("missing receipts, wrong ready job, prior dispatch and failed reads never authorize writes", async () => {
   for (const [input, outcome] of [
-    [{controls: []}, "await-production-schedule"], [{schedules: []}, "await-native-schedule"],
+    [{controls: []}, "await-native-schedule"], [{schedules: []}, "await-native-schedule"],
     [{name: "native-999"}, "await-native-schedule"], [{ready: "2026-12-13T14:22:00Z"}, "accepted"],
     [{dispatches: [external]}, "external-already-accepted"], [{status: 401}, "observation-unavailable"],
   ]) {
@@ -72,6 +72,15 @@ test("missing receipts, wrong ready job, prior dispatch and failed reads never a
     assert.equal((await probe(env, at, at, request.request)).result, outcome);
     assert.equal(request.writes.length, outcome === "accepted" ? 1 : 0);
   }
+});
+
+test("a real native schedule can reach the isolated ledger without an operating run", async () => {
+  const request = fixture({controls: [], name: "native-0"});
+  const result = await probe(env, at, at, request.request);
+  assert.equal(result.result, "accepted");
+  assert.equal(result.control, 0);
+  assert.deepEqual(result.operationRuns, []);
+  assert.equal(request.writes[0].body.inputs.production_run, "0");
 });
 
 test("an expired or unconfirmed trigger cannot run the same native slot again", async () => {
