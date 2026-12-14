@@ -10,13 +10,13 @@ on:
         required: true
         type: string
       production_run:
-        description: Existing scheduled operating run used as a read-only control
+        description: Operating schedule ID for observation, or zero when absent
         required: true
         type: string
 
 permissions: {}
 env:
-  TEST_CODE: '99d5701c4af45263c0f9e0d9e46a50972a6c25b4'
+  TEST_CODE: '4899447f55ffb6a075373314a22f71a0e4a7c16f'
   P04_NATIVE_CRON: ${{ github.event.schedule || '' }}
 
 jobs:
