@@ -1,15 +1,12 @@
 {
   "batch": {
-    "attempt": 1,
+    "attempt": 2,
     "day": "2026-12-14",
-    "dispatcher": "49325554076:1",
-    "failure": "transient",
-    "reserved_at": "2026-12-15T00:44:30.714448+09:00",
-    "retry_after": "2026-12-15T00:54:36.198981+09:00",
-    "run": "49325554076:1",
+    "dispatcher": "49328165536:1",
+    "reserved_at": "2026-12-15T00:56:31.866243+09:00",
+    "run": null,
     "source": "external",
-    "started_at": "2026-12-14T15:44:32.756293+00:00",
-    "status": "retryable"
+    "status": "reserved"
   },
   "code": "57562b65832f497bf6a39d3a56f1405554556d19",
   "schema": 1
