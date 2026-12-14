@@ -46149,8 +46149,8 @@
     },
     {
       "source_key": "admrul:68861",
-      "source_version": "2100000181898",
-      "effective_date": "2019-09-03",
+      "source_version": "2100000289596",
+      "effective_date": "2026-12-01",
       "kind": "별지",
       "annex_key": "000100",
       "name": "위반선박 및 위반자조치 지휘건의",
@@ -46158,32 +46158,43 @@
       "pointer": "/AdmRulService/별표/별표단위/0",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=45455257",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537659",
+          "kind": "pdf",
+          "status": "COLLECTED",
+          "detail": "",
+          "format": "PDF",
+          "sha": "f7ced68ea5c046732cf2685322ce8f9d61e8be9b6e551221b11074b7bce31618",
+          "size": 48311
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537655",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
           "format": "HWP",
-          "sha": "611c447c4db32752b520c61524f019cff187109b42e6e21a52748633cad36275",
-          "size": 12288
+          "sha": "269d1743dea3ec0d9052f67f7e6020ecfea011916a1ac3510827058ceefe6265",
+          "size": 32768
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=45455257",
-        "kind": "office",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537659",
+        "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
-        "format": "HWP",
-        "sha": "611c447c4db32752b520c61524f019cff187109b42e6e21a52748633cad36275",
-        "size": 12288
+        "format": "PDF",
+        "sha": "f7ced68ea5c046732cf2685322ce8f9d61e8be9b6e551221b11074b7bce31618",
+        "size": 48311
       },
+      "pages": 1,
+      "traits": [],
       "status": "REVIEW",
-      "type": "OFFICE_ONLY",
-      "reason": "NO_VERIFIED_PDF"
+      "type": "IRREGULAR",
+      "reason": "PDF_GRID_INCOMPLETE"
     },
     {
       "source_key": "admrul:68861",
-      "source_version": "2100000181898",
-      "effective_date": "2019-09-03",
+      "source_version": "2100000289596",
+      "effective_date": "2026-12-01",
       "kind": "별지",
       "annex_key": "000200",
       "name": "위반선박 및 위반자조치 결과보고",
@@ -46191,32 +46202,43 @@
       "pointer": "/AdmRulService/별표/별표단위/1",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=45455357",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537665",
+          "kind": "pdf",
+          "status": "COLLECTED",
+          "detail": "",
+          "format": "PDF",
+          "sha": "735389d9d899e5f12d12e2a063505802af1ae7198e1b0b31739d362a0e911a10",
+          "size": 53183
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537661",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
           "format": "HWP",
-          "sha": "a4ee6b828fa480bfdbfb563906da248073e74f07c32f847b27c14e8b662b86f0",
-          "size": 12800
+          "sha": "ddbd4b2215276a7f80039bc4b01c679c7cb0b808b74ba53410215c712d89459c",
+          "size": 34816
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=45455357",
-        "kind": "office",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537665",
+        "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
-        "format": "HWP",
-        "sha": "a4ee6b828fa480bfdbfb563906da248073e74f07c32f847b27c14e8b662b86f0",
-        "size": 12800
+        "format": "PDF",
+        "sha": "735389d9d899e5f12d12e2a063505802af1ae7198e1b0b31739d362a0e911a10",
+        "size": 53183
       },
-      "status": "REVIEW",
-      "type": "OFFICE_ONLY",
-      "reason": "NO_VERIFIED_PDF"
+      "pages": 1,
+      "traits": [],
+      "status": "FAIL",
+      "type": "MERGED",
+      "reason": "CELL_TEXT_MISMATCH"
     },
     {
       "source_key": "admrul:68861",
-      "source_version": "2100000181898",
-      "effective_date": "2019-09-03",
+      "source_version": "2100000289596",
+      "effective_date": "2026-12-01",
       "kind": "별지",
       "annex_key": "000300",
       "name": "領事機關 通報要請確認書",
@@ -46224,32 +46246,45 @@
       "pointer": "/AdmRulService/별표/별표단위/2",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=45455499",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537671",
+          "kind": "pdf",
+          "status": "COLLECTED",
+          "detail": "",
+          "format": "PDF",
+          "sha": "d2ac89b237f641c373c83fbeb2a99935f437eada040a4baf1bf12405f04357f0",
+          "size": 85487
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537667",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
           "format": "HWP",
-          "sha": "f3a8dc58fa26e7a06ffd6fff193e154ac174666c8592607cff4443feaafe307a",
-          "size": 15872
+          "sha": "55ac24220b3bc7a2d44b2d0683a2f54354c0979bf06aecd6a2c6899627ed4b54",
+          "size": 48128
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=45455499",
-        "kind": "office",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537671",
+        "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
-        "format": "HWP",
-        "sha": "f3a8dc58fa26e7a06ffd6fff193e154ac174666c8592607cff4443feaafe307a",
-        "size": 15872
+        "format": "PDF",
+        "sha": "d2ac89b237f641c373c83fbeb2a99935f437eada040a4baf1bf12405f04357f0",
+        "size": 85487
       },
+      "pages": 1,
+      "traits": [],
       "status": "REVIEW",
-      "type": "OFFICE_ONLY",
-      "reason": "NO_VERIFIED_PDF"
+      "type": "MULTIPLE_TABLES",
+      "reason": "TABLE_COUNT_UNPROVEN",
+      "pdf_tables": 1,
+      "office_tables": 2
     },
     {
       "source_key": "admrul:68861",
-      "source_version": "2100000181898",
-      "effective_date": "2019-09-03",
+      "source_version": "2100000289596",
+      "effective_date": "2026-12-01",
       "kind": "별지",
       "annex_key": "000400",
       "name": "체포(구속) 통보",
@@ -46257,32 +46292,45 @@
       "pointer": "/AdmRulService/별표/별표단위/3",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=45455599",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537677",
+          "kind": "pdf",
+          "status": "COLLECTED",
+          "detail": "",
+          "format": "PDF",
+          "sha": "22a78a7de6e4e781cd1d32f88a11d73e13b9b68f0540efcaf46cb8f812f798c2",
+          "size": 59123
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537673",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
           "format": "HWP",
-          "sha": "44701a5d1d8d5989da461bb67f3dda3094f84d0a90c420f034cf3df11e2efba4",
-          "size": 13824
+          "sha": "b5cb91b31a637231f8401847cd5cf4a3d489f551a4dc315ceb38692d018075f2",
+          "size": 36352
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=45455599",
-        "kind": "office",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537677",
+        "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
-        "format": "HWP",
-        "sha": "44701a5d1d8d5989da461bb67f3dda3094f84d0a90c420f034cf3df11e2efba4",
-        "size": 13824
+        "format": "PDF",
+        "sha": "22a78a7de6e4e781cd1d32f88a11d73e13b9b68f0540efcaf46cb8f812f798c2",
+        "size": 59123
       },
+      "pages": 1,
+      "traits": [],
       "status": "REVIEW",
-      "type": "OFFICE_ONLY",
-      "reason": "NO_VERIFIED_PDF"
+      "type": "MULTIPLE_TABLES",
+      "reason": "TABLE_COUNT_UNPROVEN",
+      "pdf_tables": 0,
+      "office_tables": 3
     },
     {
       "source_key": "admrul:68861",
-      "source_version": "2100000181898",
-      "effective_date": "2019-09-03",
+      "source_version": "2100000289596",
+      "effective_date": "2026-12-01",
       "kind": "별지",
       "annex_key": "000500",
       "name": "중국어선 불법조업 조사 사전통보",
@@ -46290,32 +46338,45 @@
       "pointer": "/AdmRulService/별표/별표단위/4",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=45455615",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537683",
+          "kind": "pdf",
+          "status": "COLLECTED",
+          "detail": "",
+          "format": "PDF",
+          "sha": "8e2a6311372682150569482df3e16740ff9f0a54731dac0e20760979bf102acb",
+          "size": 73980
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537679",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
           "format": "HWP",
-          "sha": "66b4cba19dd1f92375eb63a153aacc8e06315786646a2024c9472767c83f2ba2",
-          "size": 14848
+          "sha": "efb02471f164f8b6935999341ccdf1be113604e72b95fed9334992cb9aafbf95",
+          "size": 37376
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=45455615",
-        "kind": "office",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537683",
+        "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
-        "format": "HWP",
-        "sha": "66b4cba19dd1f92375eb63a153aacc8e06315786646a2024c9472767c83f2ba2",
-        "size": 14848
+        "format": "PDF",
+        "sha": "8e2a6311372682150569482df3e16740ff9f0a54731dac0e20760979bf102acb",
+        "size": 73980
       },
+      "pages": 1,
+      "traits": [],
       "status": "REVIEW",
-      "type": "OFFICE_ONLY",
-      "reason": "NO_VERIFIED_PDF"
+      "type": "MULTIPLE_TABLES",
+      "reason": "TABLE_COUNT_UNPROVEN",
+      "pdf_tables": 1,
+      "office_tables": 2
     },
     {
       "source_key": "admrul:68861",
-      "source_version": "2100000181898",
-      "effective_date": "2019-09-03",
+      "source_version": "2100000289596",
+      "effective_date": "2026-12-01",
       "kind": "별지",
       "annex_key": "000600",
       "name": "체포(구속)통보",
@@ -46323,32 +46384,45 @@
       "pointer": "/AdmRulService/별표/별표단위/5",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=45455619",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537689",
+          "kind": "pdf",
+          "status": "COLLECTED",
+          "detail": "",
+          "format": "PDF",
+          "sha": "e97ee4fe5b1c4054a6e544afc7b20173014b17f0db42cb3cb7702a41c32ed75c",
+          "size": 53368
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537685",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
           "format": "HWP",
-          "sha": "c375cd493fc00fd20b3a10395c264b44dd6927c7d0feee9143119b006af1711c",
-          "size": 13824
+          "sha": "ab7f955e97d15293725207b75018dbc03f67b1c8a9c4e63e12ef987e457336de",
+          "size": 30720
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=45455619",
-        "kind": "office",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537689",
+        "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
-        "format": "HWP",
-        "sha": "c375cd493fc00fd20b3a10395c264b44dd6927c7d0feee9143119b006af1711c",
-        "size": 13824
+        "format": "PDF",
+        "sha": "e97ee4fe5b1c4054a6e544afc7b20173014b17f0db42cb3cb7702a41c32ed75c",
+        "size": 53368
       },
+      "pages": 1,
+      "traits": [
+        "VECTOR_GRAPHIC"
+      ],
       "status": "REVIEW",
-      "type": "OFFICE_ONLY",
-      "reason": "NO_VERIFIED_PDF"
+      "type": "GRAPHIC",
+      "reason": "GRAPHIC_RELATION_UNPROVEN"
     },
     {
       "source_key": "admrul:68861",
-      "source_version": "2100000181898",
-      "effective_date": "2019-09-03",
+      "source_version": "2100000289596",
+      "effective_date": "2026-12-01",
       "kind": "별지",
       "annex_key": "000700",
       "name": "중국영사기관 접견 등 거부 확인서",
@@ -46356,32 +46430,45 @@
       "pointer": "/AdmRulService/별표/별표단위/6",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=45455627",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537695",
+          "kind": "pdf",
+          "status": "COLLECTED",
+          "detail": "",
+          "format": "PDF",
+          "sha": "1e83c696cdd977261a422a55d5cd5a7865d4f896691e8d920a5da605bf2daab6",
+          "size": 63424
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537691",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
           "format": "HWP",
-          "sha": "a7c52a254c93e1d6f267575eb87424812ceb235e54e74b0a946327408e1bc0d9",
-          "size": 14336
+          "sha": "3ea6662dc8dbf09d39381675b295663be4eeeff3ad329e39d5c422cb6487cd57",
+          "size": 34304
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=45455627",
-        "kind": "office",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537695",
+        "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
-        "format": "HWP",
-        "sha": "a7c52a254c93e1d6f267575eb87424812ceb235e54e74b0a946327408e1bc0d9",
-        "size": 14336
+        "format": "PDF",
+        "sha": "1e83c696cdd977261a422a55d5cd5a7865d4f896691e8d920a5da605bf2daab6",
+        "size": 63424
       },
+      "pages": 1,
+      "traits": [
+        "VECTOR_GRAPHIC"
+      ],
       "status": "REVIEW",
-      "type": "OFFICE_ONLY",
-      "reason": "NO_VERIFIED_PDF"
+      "type": "GRAPHIC",
+      "reason": "GRAPHIC_RELATION_UNPROVEN"
     },
     {
       "source_key": "admrul:68861",
-      "source_version": "2100000181898",
-      "effective_date": "2019-09-03",
+      "source_version": "2100000289596",
+      "effective_date": "2026-12-01",
       "kind": "별지",
       "annex_key": "000800",
       "name": "중국영사기관 우편수발신 거부 확인서",
@@ -46389,32 +46476,45 @@
       "pointer": "/AdmRulService/별표/별표단위/7",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=45455633",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537701",
+          "kind": "pdf",
+          "status": "COLLECTED",
+          "detail": "",
+          "format": "PDF",
+          "sha": "8393aca288616382da8171992d472b6ad4c652e344a076bb00220808e034e89a",
+          "size": 63982
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537697",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
           "format": "HWP",
-          "sha": "4aaedeb48bb294d7bb27555476a1157db7f92d6e41cb8a99147484f74f1e11a8",
-          "size": 14336
+          "sha": "f9a1ee7faa2b8ccca6c038346007298502981aa52b4237a64991fa7d5dd78a71",
+          "size": 34816
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=45455633",
-        "kind": "office",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537701",
+        "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
-        "format": "HWP",
-        "sha": "4aaedeb48bb294d7bb27555476a1157db7f92d6e41cb8a99147484f74f1e11a8",
-        "size": 14336
+        "format": "PDF",
+        "sha": "8393aca288616382da8171992d472b6ad4c652e344a076bb00220808e034e89a",
+        "size": 63982
       },
+      "pages": 1,
+      "traits": [],
       "status": "REVIEW",
-      "type": "OFFICE_ONLY",
-      "reason": "NO_VERIFIED_PDF"
+      "type": "MULTIPLE_TABLES",
+      "reason": "TABLE_COUNT_UNPROVEN",
+      "pdf_tables": 1,
+      "office_tables": 2
     },
     {
       "source_key": "admrul:68861",
-      "source_version": "2100000181898",
-      "effective_date": "2019-09-03",
+      "source_version": "2100000289596",
+      "effective_date": "2026-12-01",
       "kind": "별지",
       "annex_key": "000900",
       "name": "중국영사기관 체포·구속사실 등 고지 확인서",
@@ -46422,27 +46522,40 @@
       "pointer": "/AdmRulService/별표/별표단위/8",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=45455641",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537707",
+          "kind": "pdf",
+          "status": "COLLECTED",
+          "detail": "",
+          "format": "PDF",
+          "sha": "ee6757d0f0ad23f8e4d6ab72f2869a1b30cd27e1f6e94e1fff76916764ab915a",
+          "size": 70704
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537703",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
           "format": "HWP",
-          "sha": "4decd407a13b2e55bfafdde19acb29a4fe8c52cf2cfb05adbeba75fe09e1d157",
-          "size": 15360
+          "sha": "618a9ec7fc0335c3be6ad5bb165896bdce0a5d157d684eea37938706a912f7df",
+          "size": 42496
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=45455641",
-        "kind": "office",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537707",
+        "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
-        "format": "HWP",
-        "sha": "4decd407a13b2e55bfafdde19acb29a4fe8c52cf2cfb05adbeba75fe09e1d157",
-        "size": 15360
+        "format": "PDF",
+        "sha": "ee6757d0f0ad23f8e4d6ab72f2869a1b30cd27e1f6e94e1fff76916764ab915a",
+        "size": 70704
       },
+      "pages": 1,
+      "traits": [],
       "status": "REVIEW",
-      "type": "OFFICE_ONLY",
-      "reason": "NO_VERIFIED_PDF"
+      "type": "MULTIPLE_TABLES",
+      "reason": "TABLE_COUNT_UNPROVEN",
+      "pdf_tables": 1,
+      "office_tables": 2
     },
     {
       "source_key": "admrul:72385",

@@ -1,0 +1,942 @@
+{
+  "impact": {
+    "affected_laws": [
+      {
+        "after_version": {
+          "effective_date": "2026-12-01",
+          "source_key": "admrul:68861",
+          "version": "2100000289596"
+        },
+        "annexes": [
+          {
+            "action": "REVERIFY",
+            "annex_key": "000100",
+            "attachment_ids": [
+              "172537655",
+              "172537659"
+            ],
+            "kind": "별지",
+            "reason": "DEFINITION_CHANGED"
+          },
+          {
+            "action": "REVERIFY",
+            "annex_key": "000200",
+            "attachment_ids": [
+              "172537661",
+              "172537665"
+            ],
+            "kind": "별지",
+            "reason": "DEFINITION_CHANGED"
+          },
+          {
+            "action": "REVERIFY",
+            "annex_key": "000300",
+            "attachment_ids": [
+              "172537667",
+              "172537671"
+            ],
+            "kind": "별지",
+            "reason": "DEFINITION_CHANGED"
+          },
+          {
+            "action": "REVERIFY",
+            "annex_key": "000400",
+            "attachment_ids": [
+              "172537673",
+              "172537677"
+            ],
+            "kind": "별지",
+            "reason": "DEFINITION_CHANGED"
+          },
+          {
+            "action": "REVERIFY",
+            "annex_key": "000500",
+            "attachment_ids": [
+              "172537679",
+              "172537683"
+            ],
+            "kind": "별지",
+            "reason": "DEFINITION_CHANGED"
+          },
+          {
+            "action": "REVERIFY",
+            "annex_key": "000600",
+            "attachment_ids": [
+              "172537685",
+              "172537689"
+            ],
+            "kind": "별지",
+            "reason": "DEFINITION_CHANGED"
+          },
+          {
+            "action": "REVERIFY",
+            "annex_key": "000700",
+            "attachment_ids": [
+              "172537691",
+              "172537695"
+            ],
+            "kind": "별지",
+            "reason": "DEFINITION_CHANGED"
+          },
+          {
+            "action": "REVERIFY",
+            "annex_key": "000800",
+            "attachment_ids": [
+              "172537697",
+              "172537701"
+            ],
+            "kind": "별지",
+            "reason": "DEFINITION_CHANGED"
+          },
+          {
+            "action": "REVERIFY",
+            "annex_key": "000900",
+            "attachment_ids": [
+              "172537703",
+              "172537707"
+            ],
+            "kind": "별지",
+            "reason": "DEFINITION_CHANGED"
+          }
+        ],
+        "attachments": [
+          {
+            "action": "REVERIFY",
+            "after": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [],
+                "pointer": "/AdmRulService/첨부파일/첨부파일링크"
+              }
+            ],
+            "attachment_id": "172526545",
+            "before": [],
+            "reasons": [
+              "ADDED",
+              "SOURCE_VERSION_CHANGED"
+            ]
+          },
+          {
+            "action": "REVERIFY",
+            "after": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별지"
+                  ],
+                  [
+                    "별표키",
+                    "000100"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/0/별표서식파일링크"
+              }
+            ],
+            "attachment_id": "172537655",
+            "before": [],
+            "reasons": [
+              "ADDED",
+              "SOURCE_VERSION_CHANGED"
+            ]
+          },
+          {
+            "action": "REVERIFY",
+            "after": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별지"
+                  ],
+                  [
+                    "별표키",
+                    "000100"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/0/별표서식PDF파일링크"
+              }
+            ],
+            "attachment_id": "172537659",
+            "before": [],
+            "reasons": [
+              "ADDED",
+              "SOURCE_VERSION_CHANGED"
+            ]
+          },
+          {
+            "action": "REVERIFY",
+            "after": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별지"
+                  ],
+                  [
+                    "별표키",
+                    "000200"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/1/별표서식파일링크"
+              }
+            ],
+            "attachment_id": "172537661",
+            "before": [],
+            "reasons": [
+              "ADDED",
+              "SOURCE_VERSION_CHANGED"
+            ]
+          },
+          {
+            "action": "REVERIFY",
+            "after": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별지"
+                  ],
+                  [
+                    "별표키",
+                    "000200"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/1/별표서식PDF파일링크"
+              }
+            ],
+            "attachment_id": "172537665",
+            "before": [],
+            "reasons": [
+              "ADDED",
+              "SOURCE_VERSION_CHANGED"
+            ]
+          },
+          {
+            "action": "REVERIFY",
+            "after": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별지"
+                  ],
+                  [
+                    "별표키",
+                    "000300"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/2/별표서식파일링크"
+              }
+            ],
+            "attachment_id": "172537667",
+            "before": [],
+            "reasons": [
+              "ADDED",
+              "SOURCE_VERSION_CHANGED"
+            ]
+          },
+          {
+            "action": "REVERIFY",
+            "after": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별지"
+                  ],
+                  [
+                    "별표키",
+                    "000300"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/2/별표서식PDF파일링크"
+              }
+            ],
+            "attachment_id": "172537671",
+            "before": [],
+            "reasons": [
+              "ADDED",
+              "SOURCE_VERSION_CHANGED"
+            ]
+          },
+          {
+            "action": "REVERIFY",
+            "after": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별지"
+                  ],
+                  [
+                    "별표키",
+                    "000400"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/3/별표서식파일링크"
+              }
+            ],
+            "attachment_id": "172537673",
+            "before": [],
+            "reasons": [
+              "ADDED",
+              "SOURCE_VERSION_CHANGED"
+            ]
+          },
+          {
+            "action": "REVERIFY",
+            "after": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별지"
+                  ],
+                  [
+                    "별표키",
+                    "000400"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/3/별표서식PDF파일링크"
+              }
+            ],
+            "attachment_id": "172537677",
+            "before": [],
+            "reasons": [
+              "ADDED",
+              "SOURCE_VERSION_CHANGED"
+            ]
+          },
+          {
+            "action": "REVERIFY",
+            "after": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별지"
+                  ],
+                  [
+                    "별표키",
+                    "000500"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/4/별표서식파일링크"
+              }
+            ],
+            "attachment_id": "172537679",
+            "before": [],
+            "reasons": [
+              "ADDED",
+              "SOURCE_VERSION_CHANGED"
+            ]
+          },
+          {
+            "action": "REVERIFY",
+            "after": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별지"
+                  ],
+                  [
+                    "별표키",
+                    "000500"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/4/별표서식PDF파일링크"
+              }
+            ],
+            "attachment_id": "172537683",
+            "before": [],
+            "reasons": [
+              "ADDED",
+              "SOURCE_VERSION_CHANGED"
+            ]
+          },
+          {
+            "action": "REVERIFY",
+            "after": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별지"
+                  ],
+                  [
+                    "별표키",
+                    "000600"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/5/별표서식파일링크"
+              }
+            ],
+            "attachment_id": "172537685",
+            "before": [],
+            "reasons": [
+              "ADDED",
+              "SOURCE_VERSION_CHANGED"
+            ]
+          },
+          {
+            "action": "REVERIFY",
+            "after": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별지"
+                  ],
+                  [
+                    "별표키",
+                    "000600"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/5/별표서식PDF파일링크"
+              }
+            ],
+            "attachment_id": "172537689",
+            "before": [],
+            "reasons": [
+              "ADDED",
+              "SOURCE_VERSION_CHANGED"
+            ]
+          },
+          {
+            "action": "REVERIFY",
+            "after": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별지"
+                  ],
+                  [
+                    "별표키",
+                    "000700"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/6/별표서식파일링크"
+              }
+            ],
+            "attachment_id": "172537691",
+            "before": [],
+            "reasons": [
+              "ADDED",
+              "SOURCE_VERSION_CHANGED"
+            ]
+          },
+          {
+            "action": "REVERIFY",
+            "after": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별지"
+                  ],
+                  [
+                    "별표키",
+                    "000700"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/6/별표서식PDF파일링크"
+              }
+            ],
+            "attachment_id": "172537695",
+            "before": [],
+            "reasons": [
+              "ADDED",
+              "SOURCE_VERSION_CHANGED"
+            ]
+          },
+          {
+            "action": "REVERIFY",
+            "after": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별지"
+                  ],
+                  [
+                    "별표키",
+                    "000800"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/7/별표서식파일링크"
+              }
+            ],
+            "attachment_id": "172537697",
+            "before": [],
+            "reasons": [
+              "ADDED",
+              "SOURCE_VERSION_CHANGED"
+            ]
+          },
+          {
+            "action": "REVERIFY",
+            "after": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별지"
+                  ],
+                  [
+                    "별표키",
+                    "000800"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/7/별표서식PDF파일링크"
+              }
+            ],
+            "attachment_id": "172537701",
+            "before": [],
+            "reasons": [
+              "ADDED",
+              "SOURCE_VERSION_CHANGED"
+            ]
+          },
+          {
+            "action": "REVERIFY",
+            "after": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별지"
+                  ],
+                  [
+                    "별표키",
+                    "000900"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/8/별표서식파일링크"
+              }
+            ],
+            "attachment_id": "172537703",
+            "before": [],
+            "reasons": [
+              "ADDED",
+              "SOURCE_VERSION_CHANGED"
+            ]
+          },
+          {
+            "action": "REVERIFY",
+            "after": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별지"
+                  ],
+                  [
+                    "별표키",
+                    "000900"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/8/별표서식PDF파일링크"
+              }
+            ],
+            "attachment_id": "172537707",
+            "before": [],
+            "reasons": [
+              "ADDED",
+              "SOURCE_VERSION_CHANGED"
+            ]
+          },
+          {
+            "action": "REMOVE",
+            "after": [],
+            "attachment_id": "45426086",
+            "before": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [],
+                "pointer": "/AdmRulService/첨부파일/첨부파일링크/0"
+              }
+            ],
+            "reasons": [
+              "REMOVED"
+            ]
+          },
+          {
+            "action": "REMOVE",
+            "after": [],
+            "attachment_id": "45426087",
+            "before": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [],
+                "pointer": "/AdmRulService/첨부파일/첨부파일링크/1"
+              }
+            ],
+            "reasons": [
+              "REMOVED"
+            ]
+          },
+          {
+            "action": "REMOVE",
+            "after": [],
+            "attachment_id": "45455257",
+            "before": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별지"
+                  ],
+                  [
+                    "별표키",
+                    "000100"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/0/별표서식파일링크"
+              }
+            ],
+            "reasons": [
+              "REMOVED"
+            ]
+          },
+          {
+            "action": "REMOVE",
+            "after": [],
+            "attachment_id": "45455357",
+            "before": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별지"
+                  ],
+                  [
+                    "별표키",
+                    "000200"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/1/별표서식파일링크"
+              }
+            ],
+            "reasons": [
+              "REMOVED"
+            ]
+          },
+          {
+            "action": "REMOVE",
+            "after": [],
+            "attachment_id": "45455499",
+            "before": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별지"
+                  ],
+                  [
+                    "별표키",
+                    "000300"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/2/별표서식파일링크"
+              }
+            ],
+            "reasons": [
+              "REMOVED"
+            ]
+          },
+          {
+            "action": "REMOVE",
+            "after": [],
+            "attachment_id": "45455599",
+            "before": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별지"
+                  ],
+                  [
+                    "별표키",
+                    "000400"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/3/별표서식파일링크"
+              }
+            ],
+            "reasons": [
+              "REMOVED"
+            ]
+          },
+          {
+            "action": "REMOVE",
+            "after": [],
+            "attachment_id": "45455615",
+            "before": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별지"
+                  ],
+                  [
+                    "별표키",
+                    "000500"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/4/별표서식파일링크"
+              }
+            ],
+            "reasons": [
+              "REMOVED"
+            ]
+          },
+          {
+            "action": "REMOVE",
+            "after": [],
+            "attachment_id": "45455619",
+            "before": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별지"
+                  ],
+                  [
+                    "별표키",
+                    "000600"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/5/별표서식파일링크"
+              }
+            ],
+            "reasons": [
+              "REMOVED"
+            ]
+          },
+          {
+            "action": "REMOVE",
+            "after": [],
+            "attachment_id": "45455627",
+            "before": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별지"
+                  ],
+                  [
+                    "별표키",
+                    "000700"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/6/별표서식파일링크"
+              }
+            ],
+            "reasons": [
+              "REMOVED"
+            ]
+          },
+          {
+            "action": "REMOVE",
+            "after": [],
+            "attachment_id": "45455633",
+            "before": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별지"
+                  ],
+                  [
+                    "별표키",
+                    "000800"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/7/별표서식파일링크"
+              }
+            ],
+            "reasons": [
+              "REMOVED"
+            ]
+          },
+          {
+            "action": "REMOVE",
+            "after": [],
+            "attachment_id": "45455641",
+            "before": [
+              {
+                "kind": "download",
+                "occurrence": 0,
+                "owners": [
+                  [
+                    "별표구분",
+                    "별지"
+                  ],
+                  [
+                    "별표키",
+                    "000900"
+                  ]
+                ],
+                "pointer": "/AdmRulService/별표/별표단위/8/별표서식파일링크"
+              }
+            ],
+            "reasons": [
+              "REMOVED"
+            ]
+          }
+        ],
+        "before_version": {
+          "effective_date": "2019-09-03",
+          "source_key": "admrul:68861",
+          "version": "2100000181898"
+        },
+        "legacy_id": "2100000181898"
+      }
+    ],
+    "byte_check": {
+      "observations": 0,
+      "scope": "NOT_CHECKED"
+    },
+    "current_batch_sha256": "372aabde51bf84e83b071bd9c354f351bafcd195bef7195044742e933de04df7",
+    "laws_checked": 178,
+    "previous_batch_sha256": "37632e4dac082ba7a2db9628fe9f70dca33a76a9a1c3c9a0ef104df410cab57a",
+    "requires_revalidation": true,
+    "revalidate_attachment_ids": [
+      "172526545",
+      "172537655",
+      "172537659",
+      "172537661",
+      "172537665",
+      "172537667",
+      "172537671",
+      "172537673",
+      "172537677",
+      "172537679",
+      "172537683",
+      "172537685",
+      "172537689",
+      "172537691",
+      "172537695",
+      "172537697",
+      "172537701",
+      "172537703",
+      "172537707"
+    ],
+    "schema_version": 1,
+    "unreferenced_attachment_ids": [
+      "45426086",
+      "45426087",
+      "45455257",
+      "45455357",
+      "45455499",
+      "45455599",
+      "45455615",
+      "45455619",
+      "45455627",
+      "45455633",
+      "45455641"
+    ]
+  },
+  "verification": {
+    "annexes_revalidated": 9,
+    "checked": 19,
+    "received_bytes": 1086048,
+    "removed": [
+      "45426086",
+      "45426087",
+      "45455257",
+      "45455357",
+      "45455499",
+      "45455599",
+      "45455615",
+      "45455619",
+      "45455627",
+      "45455633",
+      "45455641"
+    ],
+    "results": {
+      "COLLECTED": 18,
+      "INVALID_FILE": 1
+    },
+    "retried": [
+      "172526545",
+      "172537655",
+      "172537659",
+      "172537661",
+      "172537665",
+      "172537667",
+      "172537671",
+      "172537673",
+      "172537677",
+      "172537679",
+      "172537683",
+      "172537685",
+      "172537689",
+      "172537691",
+      "172537695",
+      "172537697",
+      "172537701",
+      "172537703",
+      "172537707"
+    ],
+    "same_url_changes": []
+  }
+}

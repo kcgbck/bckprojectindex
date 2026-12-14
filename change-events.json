@@ -1,14 +1,1620 @@
 {
   "comparisons": [
     {
-      "after_captured_at": "2026-12-13T05:41:32.422000+00:00",
-      "after_sha256": "37632e4dac082ba7a2db9628fe9f70dca33a76a9a1c3c9a0ef104df410cab57a",
-      "before_captured_at": "2026-12-12T07:09:01.017000+00:00",
-      "before_sha256": "f6ab96746eccad8c8a62b196488677682fbae18f904662f342258c82a2b6a0be",
-      "events": [],
+      "after_captured_at": "2026-12-14T05:04:00.240000+00:00",
+      "after_sha256": "372aabde51bf84e83b071bd9c354f351bafcd195bef7195044742e933de04df7",
+      "before_captured_at": "2026-12-13T05:41:32.422000+00:00",
+      "before_sha256": "37632e4dac082ba7a2db9628fe9f70dca33a76a9a1c3c9a0ef104df410cab57a",
+      "events": [
+        {
+          "after": "CURRENT",
+          "after_version": {
+            "effective_date": "2026-12-01",
+            "normalized_source_sha256": "323149566c76ea194d9a0c0e4f672fef7e3b02dc11ed75bb5ddd9154afdbd664",
+            "source_key": "admrul:68861",
+            "version": "2100000289596"
+          },
+          "before": "CURRENT",
+          "before_version": {
+            "effective_date": "2019-09-03",
+            "normalized_source_sha256": "4e2db54d863d9abe708e9a673157d1024ca97c7af769a30d70d066e7bc982158",
+            "source_key": "admrul:68861",
+            "version": "2100000181898"
+          },
+          "change_type": "EFFECTIVE_VERSION_CHANGED",
+          "law_name": "불법조업 외국어선 사법처리 절차 등에 관한 규칙",
+          "legacy_id": "2100000181898",
+          "location": {},
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%B6%88%EB%B2%95%EC%A1%B0%EC%97%85%20%EC%99%B8%EA%B5%AD%EC%96%B4%EC%84%A0%20%EC%82%AC%EB%B2%95%EC%B2%98%EB%A6%AC%20%EC%A0%88%EC%B0%A8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "source_key": "admrul:68861"
+        },
+        {
+          "after": "1532811",
+          "after_version": {
+            "effective_date": "2026-12-01",
+            "normalized_source_sha256": "323149566c76ea194d9a0c0e4f672fef7e3b02dc11ed75bb5ddd9154afdbd664",
+            "source_key": "admrul:68861",
+            "version": "2100000289596"
+          },
+          "before": "1532587",
+          "before_version": {
+            "effective_date": "2019-09-03",
+            "normalized_source_sha256": "4e2db54d863d9abe708e9a673157d1024ca97c7af769a30d70d066e7bc982158",
+            "source_key": "admrul:68861",
+            "version": "2100000181898"
+          },
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "law_name": "불법조업 외국어선 사법처리 절차 등에 관한 규칙",
+          "legacy_id": "2100000181898",
+          "location": {
+            "field": "담당부서기관코드"
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%B6%88%EB%B2%95%EC%A1%B0%EC%97%85%20%EC%99%B8%EA%B5%AD%EC%96%B4%EC%84%A0%20%EC%82%AC%EB%B2%95%EC%B2%98%EB%A6%AC%20%EC%A0%88%EC%B0%A8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "source_key": "admrul:68861"
+        },
+        {
+          "after": "최일주",
+          "after_version": {
+            "effective_date": "2026-12-01",
+            "normalized_source_sha256": "323149566c76ea194d9a0c0e4f672fef7e3b02dc11ed75bb5ddd9154afdbd664",
+            "source_key": "admrul:68861",
+            "version": "2100000289596"
+          },
+          "before": "윤종민",
+          "before_version": {
+            "effective_date": "2019-09-03",
+            "normalized_source_sha256": "4e2db54d863d9abe708e9a673157d1024ca97c7af769a30d70d066e7bc982158",
+            "source_key": "admrul:68861",
+            "version": "2100000181898"
+          },
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "law_name": "불법조업 외국어선 사법처리 절차 등에 관한 규칙",
+          "legacy_id": "2100000181898",
+          "location": {
+            "field": "담당자명"
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%B6%88%EB%B2%95%EC%A1%B0%EC%97%85%20%EC%99%B8%EA%B5%AD%EC%96%B4%EC%84%A0%20%EC%82%AC%EB%B2%95%EC%B2%98%EB%A6%AC%20%EC%A0%88%EC%B0%A8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "source_key": "admrul:68861"
+        },
+        {
+          "after": "508",
+          "after_version": {
+            "effective_date": "2026-12-01",
+            "normalized_source_sha256": "323149566c76ea194d9a0c0e4f672fef7e3b02dc11ed75bb5ddd9154afdbd664",
+            "source_key": "admrul:68861",
+            "version": "2100000289596"
+          },
+          "before": "139",
+          "before_version": {
+            "effective_date": "2019-09-03",
+            "normalized_source_sha256": "4e2db54d863d9abe708e9a673157d1024ca97c7af769a30d70d066e7bc982158",
+            "source_key": "admrul:68861",
+            "version": "2100000181898"
+          },
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "law_name": "불법조업 외국어선 사법처리 절차 등에 관한 규칙",
+          "legacy_id": "2100000181898",
+          "location": {
+            "field": "발령번호"
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%B6%88%EB%B2%95%EC%A1%B0%EC%97%85%20%EC%99%B8%EA%B5%AD%EC%96%B4%EC%84%A0%20%EC%82%AC%EB%B2%95%EC%B2%98%EB%A6%AC%20%EC%A0%88%EC%B0%A8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "source_key": "admrul:68861"
+        },
+        {
+          "after": "20261201",
+          "after_version": {
+            "effective_date": "2026-12-01",
+            "normalized_source_sha256": "323149566c76ea194d9a0c0e4f672fef7e3b02dc11ed75bb5ddd9154afdbd664",
+            "source_key": "admrul:68861",
+            "version": "2100000289596"
+          },
+          "before": "20190903",
+          "before_version": {
+            "effective_date": "2019-09-03",
+            "normalized_source_sha256": "4e2db54d863d9abe708e9a673157d1024ca97c7af769a30d70d066e7bc982158",
+            "source_key": "admrul:68861",
+            "version": "2100000181898"
+          },
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "law_name": "불법조업 외국어선 사법처리 절차 등에 관한 규칙",
+          "legacy_id": "2100000181898",
+          "location": {
+            "field": "발령일자"
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%B6%88%EB%B2%95%EC%A1%B0%EC%97%85%20%EC%99%B8%EA%B5%AD%EC%96%B4%EC%84%A0%20%EC%82%AC%EB%B2%95%EC%B2%98%EB%A6%AC%20%EC%A0%88%EC%B0%A8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "source_key": "admrul:68861"
+        },
+        {
+          "after": "일부개정",
+          "after_version": {
+            "effective_date": "2026-12-01",
+            "normalized_source_sha256": "323149566c76ea194d9a0c0e4f672fef7e3b02dc11ed75bb5ddd9154afdbd664",
+            "source_key": "admrul:68861",
+            "version": "2100000289596"
+          },
+          "before": "제정",
+          "before_version": {
+            "effective_date": "2019-09-03",
+            "normalized_source_sha256": "4e2db54d863d9abe708e9a673157d1024ca97c7af769a30d70d066e7bc982158",
+            "source_key": "admrul:68861",
+            "version": "2100000181898"
+          },
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "law_name": "불법조업 외국어선 사법처리 절차 등에 관한 규칙",
+          "legacy_id": "2100000181898",
+          "location": {
+            "field": "제개정구분명"
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%B6%88%EB%B2%95%EC%A1%B0%EC%97%85%20%EC%99%B8%EA%B5%AD%EC%96%B4%EC%84%A0%20%EC%82%AC%EB%B2%95%EC%B2%98%EB%A6%AC%20%EC%A0%88%EC%B0%A8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "source_key": "admrul:68861"
+        },
+        {
+          "after": "200403",
+          "after_version": {
+            "effective_date": "2026-12-01",
+            "normalized_source_sha256": "323149566c76ea194d9a0c0e4f672fef7e3b02dc11ed75bb5ddd9154afdbd664",
+            "source_key": "admrul:68861",
+            "version": "2100000289596"
+          },
+          "before": "200401",
+          "before_version": {
+            "effective_date": "2019-09-03",
+            "normalized_source_sha256": "4e2db54d863d9abe708e9a673157d1024ca97c7af769a30d70d066e7bc982158",
+            "source_key": "admrul:68861",
+            "version": "2100000181898"
+          },
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "law_name": "불법조업 외국어선 사법처리 절차 등에 관한 규칙",
+          "legacy_id": "2100000181898",
+          "location": {
+            "field": "제개정구분코드"
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%B6%88%EB%B2%95%EC%A1%B0%EC%97%85%20%EC%99%B8%EA%B5%AD%EC%96%B4%EC%84%A0%20%EC%82%AC%EB%B2%95%EC%B2%98%EB%A6%AC%20%EC%A0%88%EC%B0%A8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "source_key": "admrul:68861"
+        },
+        {
+          "after": {
+            "sha256": "41b55100e783ec66ab714fb8655641e98c8c8cfe0948a8b41aa35ad98f539d4d"
+          },
+          "after_version": {
+            "effective_date": "2026-12-01",
+            "normalized_source_sha256": "323149566c76ea194d9a0c0e4f672fef7e3b02dc11ed75bb5ddd9154afdbd664",
+            "source_key": "admrul:68861",
+            "version": "2100000289596"
+          },
+          "before": {
+            "sha256": "def3a49118fc98ba397762b09949986fc96040ebeaf186498bb348183dfda7ea"
+          },
+          "before_version": {
+            "effective_date": "2019-09-03",
+            "normalized_source_sha256": "4e2db54d863d9abe708e9a673157d1024ca97c7af769a30d70d066e7bc982158",
+            "source_key": "admrul:68861",
+            "version": "2100000181898"
+          },
+          "change_type": "TRANSITION_RULE_CHANGED",
+          "law_name": "불법조업 외국어선 사법처리 절차 등에 관한 규칙",
+          "legacy_id": "2100000181898",
+          "location": {
+            "field": "transitions"
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%B6%88%EB%B2%95%EC%A1%B0%EC%97%85%20%EC%99%B8%EA%B5%AD%EC%96%B4%EC%84%A0%20%EC%82%AC%EB%B2%95%EC%B2%98%EB%A6%AC%20%EC%A0%88%EC%B0%A8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "source_key": "admrul:68861"
+        },
+        {
+          "after": {
+            "sha256": "a691a45a35937995b72d01bea683502a0045c1cd0033b1ad04c42fb3f67ed57b"
+          },
+          "after_version": {
+            "effective_date": "2026-12-01",
+            "normalized_source_sha256": "323149566c76ea194d9a0c0e4f672fef7e3b02dc11ed75bb5ddd9154afdbd664",
+            "source_key": "admrul:68861",
+            "version": "2100000289596"
+          },
+          "before": {
+            "sha256": "6221bc500d49a6455c4be33e530dcb62cf45594b6d886f498fc418c6b9128a22"
+          },
+          "before_version": {
+            "effective_date": "2019-09-03",
+            "normalized_source_sha256": "4e2db54d863d9abe708e9a673157d1024ca97c7af769a30d70d066e7bc982158",
+            "source_key": "admrul:68861",
+            "version": "2100000181898"
+          },
+          "change_type": "ATTACHMENT_REFERENCES_CHANGED",
+          "law_name": "불법조업 외국어선 사법처리 절차 등에 관한 규칙",
+          "legacy_id": "2100000181898",
+          "location": {
+            "field": "other_attachments"
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%B6%88%EB%B2%95%EC%A1%B0%EC%97%85%20%EC%99%B8%EA%B5%AD%EC%96%B4%EC%84%A0%20%EC%82%AC%EB%B2%95%EC%B2%98%EB%A6%AC%20%EC%A0%88%EC%B0%A8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "source_key": "admrul:68861"
+        },
+        {
+          "after": {
+            "sha256": "61a2e50cd5e05878ed1ba6a45d5c16c39209178bb92d90ecf36792b231633e12"
+          },
+          "after_version": {
+            "effective_date": "2026-12-01",
+            "normalized_source_sha256": "323149566c76ea194d9a0c0e4f672fef7e3b02dc11ed75bb5ddd9154afdbd664",
+            "source_key": "admrul:68861",
+            "version": "2100000289596"
+          },
+          "before": {
+            "sha256": "018116e0463703f6f382fec32a96e545cff0814d8d88c611a0a1ef3ebc151811"
+          },
+          "before_version": {
+            "effective_date": "2019-09-03",
+            "normalized_source_sha256": "4e2db54d863d9abe708e9a673157d1024ca97c7af769a30d70d066e7bc982158",
+            "source_key": "admrul:68861",
+            "version": "2100000181898"
+          },
+          "change_type": "ARTICLE_CHANGED",
+          "law_name": "불법조업 외국어선 사법처리 절차 등에 관한 규칙",
+          "legacy_id": "2100000181898",
+          "location": {
+            "path": [
+              "article",
+              "10"
+            ]
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%B6%88%EB%B2%95%EC%A1%B0%EC%97%85%20%EC%99%B8%EA%B5%AD%EC%96%B4%EC%84%A0%20%EC%82%AC%EB%B2%95%EC%B2%98%EB%A6%AC%20%EC%A0%88%EC%B0%A8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "source_key": "admrul:68861"
+        },
+        {
+          "after": {
+            "sha256": "06dc4d258a2f3f733d1e60262c8127784074b88924b82ed331b940b3b8246c10"
+          },
+          "after_version": {
+            "effective_date": "2026-12-01",
+            "normalized_source_sha256": "323149566c76ea194d9a0c0e4f672fef7e3b02dc11ed75bb5ddd9154afdbd664",
+            "source_key": "admrul:68861",
+            "version": "2100000289596"
+          },
+          "before": {
+            "sha256": "47ba63a2edc555d9a362554e7d9ec3f930589e2b794bf919f9f30e0478253604"
+          },
+          "before_version": {
+            "effective_date": "2019-09-03",
+            "normalized_source_sha256": "4e2db54d863d9abe708e9a673157d1024ca97c7af769a30d70d066e7bc982158",
+            "source_key": "admrul:68861",
+            "version": "2100000181898"
+          },
+          "change_type": "ARTICLE_CHANGED",
+          "law_name": "불법조업 외국어선 사법처리 절차 등에 관한 규칙",
+          "legacy_id": "2100000181898",
+          "location": {
+            "path": [
+              "article",
+              "14"
+            ]
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%B6%88%EB%B2%95%EC%A1%B0%EC%97%85%20%EC%99%B8%EA%B5%AD%EC%96%B4%EC%84%A0%20%EC%82%AC%EB%B2%95%EC%B2%98%EB%A6%AC%20%EC%A0%88%EC%B0%A8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "source_key": "admrul:68861"
+        },
+        {
+          "after": {
+            "sha256": "16fe02315b3b6a1f1c631c88d9b9e3fe1e1c576787c818a720b91ae9ab666752"
+          },
+          "after_version": {
+            "effective_date": "2026-12-01",
+            "normalized_source_sha256": "323149566c76ea194d9a0c0e4f672fef7e3b02dc11ed75bb5ddd9154afdbd664",
+            "source_key": "admrul:68861",
+            "version": "2100000289596"
+          },
+          "before": {
+            "sha256": "70f98e607954b7d289b8f15c93e7f32749f2604babdcf9610fba8e64e5a5ecf1"
+          },
+          "before_version": {
+            "effective_date": "2019-09-03",
+            "normalized_source_sha256": "4e2db54d863d9abe708e9a673157d1024ca97c7af769a30d70d066e7bc982158",
+            "source_key": "admrul:68861",
+            "version": "2100000181898"
+          },
+          "change_type": "ARTICLE_CHANGED",
+          "law_name": "불법조업 외국어선 사법처리 절차 등에 관한 규칙",
+          "legacy_id": "2100000181898",
+          "location": {
+            "path": [
+              "article",
+              "2"
+            ]
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%B6%88%EB%B2%95%EC%A1%B0%EC%97%85%20%EC%99%B8%EA%B5%AD%EC%96%B4%EC%84%A0%20%EC%82%AC%EB%B2%95%EC%B2%98%EB%A6%AC%20%EC%A0%88%EC%B0%A8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "source_key": "admrul:68861"
+        },
+        {
+          "after": {
+            "sha256": "639604ab54b0264e2596a259ee27cd650b6cdeb236998603cd8fcd30b2e6c8d1"
+          },
+          "after_version": {
+            "effective_date": "2026-12-01",
+            "normalized_source_sha256": "323149566c76ea194d9a0c0e4f672fef7e3b02dc11ed75bb5ddd9154afdbd664",
+            "source_key": "admrul:68861",
+            "version": "2100000289596"
+          },
+          "before": {
+            "sha256": "7d729d01c89fb9ceed839a7c1e804024d8581fd25b2401eb514cc27a9a23d706"
+          },
+          "before_version": {
+            "effective_date": "2019-09-03",
+            "normalized_source_sha256": "4e2db54d863d9abe708e9a673157d1024ca97c7af769a30d70d066e7bc982158",
+            "source_key": "admrul:68861",
+            "version": "2100000181898"
+          },
+          "change_type": "ARTICLE_CHANGED",
+          "law_name": "불법조업 외국어선 사법처리 절차 등에 관한 규칙",
+          "legacy_id": "2100000181898",
+          "location": {
+            "path": [
+              "article",
+              "5"
+            ]
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%B6%88%EB%B2%95%EC%A1%B0%EC%97%85%20%EC%99%B8%EA%B5%AD%EC%96%B4%EC%84%A0%20%EC%82%AC%EB%B2%95%EC%B2%98%EB%A6%AC%20%EC%A0%88%EC%B0%A8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "source_key": "admrul:68861"
+        },
+        {
+          "after": {
+            "sha256": "99eeb001b2e57eda2db4b0636daf4604a334e8064dc2859dd68598b5c760c89d"
+          },
+          "after_version": {
+            "effective_date": "2026-12-01",
+            "normalized_source_sha256": "323149566c76ea194d9a0c0e4f672fef7e3b02dc11ed75bb5ddd9154afdbd664",
+            "source_key": "admrul:68861",
+            "version": "2100000289596"
+          },
+          "before": {
+            "sha256": "2dccda655ef047fa3999c6815dd2c8c9bd48c9079fffd18fe0b890ff18588fbf"
+          },
+          "before_version": {
+            "effective_date": "2019-09-03",
+            "normalized_source_sha256": "4e2db54d863d9abe708e9a673157d1024ca97c7af769a30d70d066e7bc982158",
+            "source_key": "admrul:68861",
+            "version": "2100000181898"
+          },
+          "change_type": "ARTICLE_CHANGED",
+          "law_name": "불법조업 외국어선 사법처리 절차 등에 관한 규칙",
+          "legacy_id": "2100000181898",
+          "location": {
+            "path": [
+              "article",
+              "6"
+            ]
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%B6%88%EB%B2%95%EC%A1%B0%EC%97%85%20%EC%99%B8%EA%B5%AD%EC%96%B4%EC%84%A0%20%EC%82%AC%EB%B2%95%EC%B2%98%EB%A6%AC%20%EC%A0%88%EC%B0%A8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "source_key": "admrul:68861"
+        },
+        {
+          "after": {
+            "sha256": "05e985840ce32ab96ae269e1090a92c747b72ac3273147e839810f99b67a23e0"
+          },
+          "after_version": {
+            "effective_date": "2026-12-01",
+            "normalized_source_sha256": "323149566c76ea194d9a0c0e4f672fef7e3b02dc11ed75bb5ddd9154afdbd664",
+            "source_key": "admrul:68861",
+            "version": "2100000289596"
+          },
+          "before": {
+            "sha256": "8e85016378beb9402eb71f89158b62e9914d7db65fc0c838d63f2569b2a94318"
+          },
+          "before_version": {
+            "effective_date": "2019-09-03",
+            "normalized_source_sha256": "4e2db54d863d9abe708e9a673157d1024ca97c7af769a30d70d066e7bc982158",
+            "source_key": "admrul:68861",
+            "version": "2100000181898"
+          },
+          "change_type": "ARTICLE_CHANGED",
+          "law_name": "불법조업 외국어선 사법처리 절차 등에 관한 규칙",
+          "legacy_id": "2100000181898",
+          "location": {
+            "path": [
+              "article",
+              "7"
+            ]
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%B6%88%EB%B2%95%EC%A1%B0%EC%97%85%20%EC%99%B8%EA%B5%AD%EC%96%B4%EC%84%A0%20%EC%82%AC%EB%B2%95%EC%B2%98%EB%A6%AC%20%EC%A0%88%EC%B0%A8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "source_key": "admrul:68861"
+        },
+        {
+          "after": {
+            "sha256": "28ac9502eb5d5dda475b92d319e78fb21df27da106dc037450dcbccc8c76f9f9"
+          },
+          "after_version": {
+            "effective_date": "2026-12-01",
+            "normalized_source_sha256": "323149566c76ea194d9a0c0e4f672fef7e3b02dc11ed75bb5ddd9154afdbd664",
+            "source_key": "admrul:68861",
+            "version": "2100000289596"
+          },
+          "before": {
+            "sha256": "38d74bc55e10bb0504f429b51b65eeefb371b4cfbb2d782cf6457c149db4b22a"
+          },
+          "before_version": {
+            "effective_date": "2019-09-03",
+            "normalized_source_sha256": "4e2db54d863d9abe708e9a673157d1024ca97c7af769a30d70d066e7bc982158",
+            "source_key": "admrul:68861",
+            "version": "2100000181898"
+          },
+          "change_type": "ARTICLE_CHANGED",
+          "law_name": "불법조업 외국어선 사법처리 절차 등에 관한 규칙",
+          "legacy_id": "2100000181898",
+          "location": {
+            "path": [
+              "article",
+              "8"
+            ]
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%B6%88%EB%B2%95%EC%A1%B0%EC%97%85%20%EC%99%B8%EA%B5%AD%EC%96%B4%EC%84%A0%20%EC%82%AC%EB%B2%95%EC%B2%98%EB%A6%AC%20%EC%A0%88%EC%B0%A8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "source_key": "admrul:68861"
+        },
+        {
+          "after": {
+            "sha256": "bcfbc8ba1a460e7949c241166d4bd4b46359edcee7163ea2f99a0d44cb4d9f05"
+          },
+          "after_version": {
+            "effective_date": "2026-12-01",
+            "normalized_source_sha256": "323149566c76ea194d9a0c0e4f672fef7e3b02dc11ed75bb5ddd9154afdbd664",
+            "source_key": "admrul:68861",
+            "version": "2100000289596"
+          },
+          "before": {
+            "sha256": "b6b1c96eff6fac3227f624440380fdaa7c8753d855568b332149c52c6d7649ce"
+          },
+          "before_version": {
+            "effective_date": "2019-09-03",
+            "normalized_source_sha256": "4e2db54d863d9abe708e9a673157d1024ca97c7af769a30d70d066e7bc982158",
+            "source_key": "admrul:68861",
+            "version": "2100000181898"
+          },
+          "change_type": "ARTICLE_CHANGED",
+          "law_name": "불법조업 외국어선 사법처리 절차 등에 관한 규칙",
+          "legacy_id": "2100000181898",
+          "location": {
+            "path": [
+              "article",
+              "9"
+            ]
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%B6%88%EB%B2%95%EC%A1%B0%EC%97%85%20%EC%99%B8%EA%B5%AD%EC%96%B4%EC%84%A0%20%EC%82%AC%EB%B2%95%EC%B2%98%EB%A6%AC%20%EC%A0%88%EC%B0%A8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "source_key": "admrul:68861"
+        },
+        {
+          "after": {
+            "sha256": "ec2a4349c0b46ac8738efd3eae80b3afae3872e168e6a6e52dd3875b2e27ae0f"
+          },
+          "after_links": {
+            "별표서식PDF파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537659"
+            ],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537655"
+            ]
+          },
+          "after_title": "위반선박 및 위반자조치 지휘건의",
+          "after_version": {
+            "effective_date": "2026-12-01",
+            "normalized_source_sha256": "323149566c76ea194d9a0c0e4f672fef7e3b02dc11ed75bb5ddd9154afdbd664",
+            "source_key": "admrul:68861",
+            "version": "2100000289596"
+          },
+          "before": {
+            "sha256": "2212ef7dd32629c7fa3363f2416189bb4bd61df8fdb75f278be5d97eb67c3e1f"
+          },
+          "before_links": {
+            "별표서식PDF파일링크": [],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=45455257"
+            ]
+          },
+          "before_title": "위반선박 및 위반자조치 지휘건의",
+          "before_version": {
+            "effective_date": "2019-09-03",
+            "normalized_source_sha256": "4e2db54d863d9abe708e9a673157d1024ca97c7af769a30d70d066e7bc982158",
+            "source_key": "admrul:68861",
+            "version": "2100000181898"
+          },
+          "change_type": "APPENDIX_CHANGED",
+          "detail_level": "OFFICIAL_APPENDIX",
+          "law_name": "불법조업 외국어선 사법처리 절차 등에 관한 규칙",
+          "legacy_id": "2100000181898",
+          "location": {
+            "appendix_key": "000100",
+            "kind": "별지"
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%B6%88%EB%B2%95%EC%A1%B0%EC%97%85%20%EC%99%B8%EA%B5%AD%EC%96%B4%EC%84%A0%20%EC%82%AC%EB%B2%95%EC%B2%98%EB%A6%AC%20%EC%A0%88%EC%B0%A8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "source_key": "admrul:68861"
+        },
+        {
+          "after": {
+            "sha256": "6e9edef47b474638c5efc8c2742271f5aac7b7564015d3a12bc90af67f1cbb18"
+          },
+          "after_links": {
+            "별표서식PDF파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537665"
+            ],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537661"
+            ]
+          },
+          "after_title": "위반선박 및 위반자조치 결과보고",
+          "after_version": {
+            "effective_date": "2026-12-01",
+            "normalized_source_sha256": "323149566c76ea194d9a0c0e4f672fef7e3b02dc11ed75bb5ddd9154afdbd664",
+            "source_key": "admrul:68861",
+            "version": "2100000289596"
+          },
+          "before": {
+            "sha256": "89fd00264ba684246ad645044e0760949c3d8199e6d3ac6c2e3b88056a885527"
+          },
+          "before_links": {
+            "별표서식PDF파일링크": [],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=45455357"
+            ]
+          },
+          "before_title": "위반선박 및 위반자조치 결과보고",
+          "before_version": {
+            "effective_date": "2019-09-03",
+            "normalized_source_sha256": "4e2db54d863d9abe708e9a673157d1024ca97c7af769a30d70d066e7bc982158",
+            "source_key": "admrul:68861",
+            "version": "2100000181898"
+          },
+          "change_type": "APPENDIX_CHANGED",
+          "detail_level": "OFFICIAL_APPENDIX",
+          "law_name": "불법조업 외국어선 사법처리 절차 등에 관한 규칙",
+          "legacy_id": "2100000181898",
+          "location": {
+            "appendix_key": "000200",
+            "kind": "별지"
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%B6%88%EB%B2%95%EC%A1%B0%EC%97%85%20%EC%99%B8%EA%B5%AD%EC%96%B4%EC%84%A0%20%EC%82%AC%EB%B2%95%EC%B2%98%EB%A6%AC%20%EC%A0%88%EC%B0%A8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "source_key": "admrul:68861"
+        },
+        {
+          "after": {
+            "sha256": "f944400417c7efd53befd5c8ce4acbaba7b8a7f054f0d2a95a0fd9bbce77ca70"
+          },
+          "after_links": {
+            "별표서식PDF파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537671"
+            ],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537667"
+            ]
+          },
+          "after_title": "領事機關 通報要請確認書",
+          "after_version": {
+            "effective_date": "2026-12-01",
+            "normalized_source_sha256": "323149566c76ea194d9a0c0e4f672fef7e3b02dc11ed75bb5ddd9154afdbd664",
+            "source_key": "admrul:68861",
+            "version": "2100000289596"
+          },
+          "before": {
+            "sha256": "5336dcc12c92bc7294d40869e0d367d09e3cfb40a76ec0e02f4a9db86b95212b"
+          },
+          "before_links": {
+            "별표서식PDF파일링크": [],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=45455499"
+            ]
+          },
+          "before_title": "領事機關 通報要請確認書",
+          "before_version": {
+            "effective_date": "2019-09-03",
+            "normalized_source_sha256": "4e2db54d863d9abe708e9a673157d1024ca97c7af769a30d70d066e7bc982158",
+            "source_key": "admrul:68861",
+            "version": "2100000181898"
+          },
+          "change_type": "APPENDIX_CHANGED",
+          "detail_level": "OFFICIAL_APPENDIX",
+          "law_name": "불법조업 외국어선 사법처리 절차 등에 관한 규칙",
+          "legacy_id": "2100000181898",
+          "location": {
+            "appendix_key": "000300",
+            "kind": "별지"
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%B6%88%EB%B2%95%EC%A1%B0%EC%97%85%20%EC%99%B8%EA%B5%AD%EC%96%B4%EC%84%A0%20%EC%82%AC%EB%B2%95%EC%B2%98%EB%A6%AC%20%EC%A0%88%EC%B0%A8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "source_key": "admrul:68861"
+        },
+        {
+          "after": {
+            "sha256": "f4458cd3ed4d7fb6a93bf3c4466f36d790778d19cba5a6e387edaf493a200714"
+          },
+          "after_links": {
+            "별표서식PDF파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537677"
+            ],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537673"
+            ]
+          },
+          "after_title": "체포(구속) 통보",
+          "after_version": {
+            "effective_date": "2026-12-01",
+            "normalized_source_sha256": "323149566c76ea194d9a0c0e4f672fef7e3b02dc11ed75bb5ddd9154afdbd664",
+            "source_key": "admrul:68861",
+            "version": "2100000289596"
+          },
+          "before": {
+            "sha256": "1d4b5b8711d40832225a167b05deda6fa2a9db0d9479d2859d37821010e7426d"
+          },
+          "before_links": {
+            "별표서식PDF파일링크": [],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=45455599"
+            ]
+          },
+          "before_title": "체포(구속) 통보",
+          "before_version": {
+            "effective_date": "2019-09-03",
+            "normalized_source_sha256": "4e2db54d863d9abe708e9a673157d1024ca97c7af769a30d70d066e7bc982158",
+            "source_key": "admrul:68861",
+            "version": "2100000181898"
+          },
+          "change_type": "APPENDIX_CHANGED",
+          "detail_level": "OFFICIAL_APPENDIX",
+          "law_name": "불법조업 외국어선 사법처리 절차 등에 관한 규칙",
+          "legacy_id": "2100000181898",
+          "location": {
+            "appendix_key": "000400",
+            "kind": "별지"
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%B6%88%EB%B2%95%EC%A1%B0%EC%97%85%20%EC%99%B8%EA%B5%AD%EC%96%B4%EC%84%A0%20%EC%82%AC%EB%B2%95%EC%B2%98%EB%A6%AC%20%EC%A0%88%EC%B0%A8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "source_key": "admrul:68861"
+        },
+        {
+          "after": {
+            "sha256": "5948adb8e9e982e137b9d8b592c025624cd1750a5a5162e2868c31cb486f9771"
+          },
+          "after_links": {
+            "별표서식PDF파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537683"
+            ],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537679"
+            ]
+          },
+          "after_title": "중국어선 불법조업 조사 사전통보",
+          "after_version": {
+            "effective_date": "2026-12-01",
+            "normalized_source_sha256": "323149566c76ea194d9a0c0e4f672fef7e3b02dc11ed75bb5ddd9154afdbd664",
+            "source_key": "admrul:68861",
+            "version": "2100000289596"
+          },
+          "before": {
+            "sha256": "7730d469a2391c27ad3934c77aee7908adefa14b8c0cae9f03ba600393eae7a0"
+          },
+          "before_links": {
+            "별표서식PDF파일링크": [],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=45455615"
+            ]
+          },
+          "before_title": "중국어선 불법조업 조사 사전통보",
+          "before_version": {
+            "effective_date": "2019-09-03",
+            "normalized_source_sha256": "4e2db54d863d9abe708e9a673157d1024ca97c7af769a30d70d066e7bc982158",
+            "source_key": "admrul:68861",
+            "version": "2100000181898"
+          },
+          "change_type": "APPENDIX_CHANGED",
+          "detail_level": "OFFICIAL_APPENDIX",
+          "law_name": "불법조업 외국어선 사법처리 절차 등에 관한 규칙",
+          "legacy_id": "2100000181898",
+          "location": {
+            "appendix_key": "000500",
+            "kind": "별지"
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%B6%88%EB%B2%95%EC%A1%B0%EC%97%85%20%EC%99%B8%EA%B5%AD%EC%96%B4%EC%84%A0%20%EC%82%AC%EB%B2%95%EC%B2%98%EB%A6%AC%20%EC%A0%88%EC%B0%A8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "source_key": "admrul:68861"
+        },
+        {
+          "after": {
+            "sha256": "1960a2368f6530f8b4d8623992e8db3ef624684835f6fc62d86a0230cdbf3c81"
+          },
+          "after_links": {
+            "별표서식PDF파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537689"
+            ],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537685"
+            ]
+          },
+          "after_title": "체포(구속)통보",
+          "after_version": {
+            "effective_date": "2026-12-01",
+            "normalized_source_sha256": "323149566c76ea194d9a0c0e4f672fef7e3b02dc11ed75bb5ddd9154afdbd664",
+            "source_key": "admrul:68861",
+            "version": "2100000289596"
+          },
+          "before": {
+            "sha256": "7d56673cf4ffab09b970911ab86d17418107f514d819889caa7514457496e816"
+          },
+          "before_links": {
+            "별표서식PDF파일링크": [],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=45455619"
+            ]
+          },
+          "before_title": "체포(구속)통보",
+          "before_version": {
+            "effective_date": "2019-09-03",
+            "normalized_source_sha256": "4e2db54d863d9abe708e9a673157d1024ca97c7af769a30d70d066e7bc982158",
+            "source_key": "admrul:68861",
+            "version": "2100000181898"
+          },
+          "change_type": "APPENDIX_CHANGED",
+          "detail_level": "OFFICIAL_APPENDIX",
+          "law_name": "불법조업 외국어선 사법처리 절차 등에 관한 규칙",
+          "legacy_id": "2100000181898",
+          "location": {
+            "appendix_key": "000600",
+            "kind": "별지"
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%B6%88%EB%B2%95%EC%A1%B0%EC%97%85%20%EC%99%B8%EA%B5%AD%EC%96%B4%EC%84%A0%20%EC%82%AC%EB%B2%95%EC%B2%98%EB%A6%AC%20%EC%A0%88%EC%B0%A8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "source_key": "admrul:68861"
+        },
+        {
+          "after": {
+            "sha256": "ffe9418a7cbc1505a9a379e457a7a27da6dd08f151038920d8e9dd0718046eee"
+          },
+          "after_links": {
+            "별표서식PDF파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537695"
+            ],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537691"
+            ]
+          },
+          "after_title": "중국영사기관 접견 등 거부 확인서",
+          "after_version": {
+            "effective_date": "2026-12-01",
+            "normalized_source_sha256": "323149566c76ea194d9a0c0e4f672fef7e3b02dc11ed75bb5ddd9154afdbd664",
+            "source_key": "admrul:68861",
+            "version": "2100000289596"
+          },
+          "before": {
+            "sha256": "80c9f317280b4bb49f78bca6e92bba1a20d5685dc2347f0c9d7982e825e12cdf"
+          },
+          "before_links": {
+            "별표서식PDF파일링크": [],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=45455627"
+            ]
+          },
+          "before_title": "중국영사기관 접견 등 거부 확인서",
+          "before_version": {
+            "effective_date": "2019-09-03",
+            "normalized_source_sha256": "4e2db54d863d9abe708e9a673157d1024ca97c7af769a30d70d066e7bc982158",
+            "source_key": "admrul:68861",
+            "version": "2100000181898"
+          },
+          "change_type": "APPENDIX_CHANGED",
+          "detail_level": "OFFICIAL_APPENDIX",
+          "law_name": "불법조업 외국어선 사법처리 절차 등에 관한 규칙",
+          "legacy_id": "2100000181898",
+          "location": {
+            "appendix_key": "000700",
+            "kind": "별지"
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%B6%88%EB%B2%95%EC%A1%B0%EC%97%85%20%EC%99%B8%EA%B5%AD%EC%96%B4%EC%84%A0%20%EC%82%AC%EB%B2%95%EC%B2%98%EB%A6%AC%20%EC%A0%88%EC%B0%A8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "source_key": "admrul:68861"
+        },
+        {
+          "after": {
+            "sha256": "12d8c9f5f84763100de4043026d25221ea48a6724b91f15408bd74fc6b8e54c8"
+          },
+          "after_links": {
+            "별표서식PDF파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537701"
+            ],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537697"
+            ]
+          },
+          "after_title": "중국영사기관 우편수발신 거부 확인서",
+          "after_version": {
+            "effective_date": "2026-12-01",
+            "normalized_source_sha256": "323149566c76ea194d9a0c0e4f672fef7e3b02dc11ed75bb5ddd9154afdbd664",
+            "source_key": "admrul:68861",
+            "version": "2100000289596"
+          },
+          "before": {
+            "sha256": "e996d22a326c8f82895519e59169cfd0bbef5a00e8e2ec80271a6617abba5523"
+          },
+          "before_links": {
+            "별표서식PDF파일링크": [],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=45455633"
+            ]
+          },
+          "before_title": "중국영사기관 우편수발신 거부 확인서",
+          "before_version": {
+            "effective_date": "2019-09-03",
+            "normalized_source_sha256": "4e2db54d863d9abe708e9a673157d1024ca97c7af769a30d70d066e7bc982158",
+            "source_key": "admrul:68861",
+            "version": "2100000181898"
+          },
+          "change_type": "APPENDIX_CHANGED",
+          "detail_level": "OFFICIAL_APPENDIX",
+          "law_name": "불법조업 외국어선 사법처리 절차 등에 관한 규칙",
+          "legacy_id": "2100000181898",
+          "location": {
+            "appendix_key": "000800",
+            "kind": "별지"
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%B6%88%EB%B2%95%EC%A1%B0%EC%97%85%20%EC%99%B8%EA%B5%AD%EC%96%B4%EC%84%A0%20%EC%82%AC%EB%B2%95%EC%B2%98%EB%A6%AC%20%EC%A0%88%EC%B0%A8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "source_key": "admrul:68861"
+        },
+        {
+          "after": {
+            "sha256": "1c1558a9213aef1c4409bc1bdd70d8628ba4831a9f00b9d0aba77a0cb16a5139"
+          },
+          "after_links": {
+            "별표서식PDF파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537707"
+            ],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=172537703"
+            ]
+          },
+          "after_title": "중국영사기관 체포·구속사실 등 고지 확인서",
+          "after_version": {
+            "effective_date": "2026-12-01",
+            "normalized_source_sha256": "323149566c76ea194d9a0c0e4f672fef7e3b02dc11ed75bb5ddd9154afdbd664",
+            "source_key": "admrul:68861",
+            "version": "2100000289596"
+          },
+          "before": {
+            "sha256": "3c750717e1b4ad2ed1e4740aad040498ed000bcd9b291adcb4040ed85574a48b"
+          },
+          "before_links": {
+            "별표서식PDF파일링크": [],
+            "별표서식이미지파일링크": [],
+            "별표서식파일링크": [
+              "https://www.law.go.kr/LSW/flDownload.do?flSeq=45455641"
+            ]
+          },
+          "before_title": "중국영사기관 체포·구속사실 등 고지 확인서",
+          "before_version": {
+            "effective_date": "2019-09-03",
+            "normalized_source_sha256": "4e2db54d863d9abe708e9a673157d1024ca97c7af769a30d70d066e7bc982158",
+            "source_key": "admrul:68861",
+            "version": "2100000181898"
+          },
+          "change_type": "APPENDIX_CHANGED",
+          "detail_level": "OFFICIAL_APPENDIX",
+          "law_name": "불법조업 외국어선 사법처리 절차 등에 관한 규칙",
+          "legacy_id": "2100000181898",
+          "location": {
+            "appendix_key": "000900",
+            "kind": "별지"
+          },
+          "official_url": "https://www.law.go.kr/행정규칙/%EB%B6%88%EB%B2%95%EC%A1%B0%EC%97%85%20%EC%99%B8%EA%B5%AD%EC%96%B4%EC%84%A0%20%EC%82%AC%EB%B2%95%EC%B2%98%EB%A6%AC%20%EC%A0%88%EC%B0%A8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "source_key": "admrul:68861"
+        },
+        {
+          "after": {
+            "부서단위": [
+              {
+                "부서명": "산업안전정책과-과태료, 적용범위, 공표, 지자체·이사회보고",
+                "부서연락처": "044-202-8996, 8810, 8819, 8809",
+                "부서키": "398041",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "건설산재예방감독과-안전관리비·재해예방지도기관, 환산재해율, 안전관리자-건설업",
+                "부서연락처": "044-202-8942, 8939, 8940",
+                "부서키": "398039",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "안전보건감독기획과-산재발생보고",
+                "부서연락처": "044-202-8910",
+                "부서키": "398043",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "안전문화협력팀-산보위·관리책임자·관리감독자",
+                "부서연락처": "044-202-8928, 8927",
+                "부서키": "398045",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "화학사고예방과-MSDS, PSM",
+                "부서연락처": "044-202-8971, 8967",
+                "부서키": "398047",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "산업보건정책과-감염병·석면, 건강진단, 작업환경측정·유해물질, 보건관리자·보건조치",
+                "부서연락처": "044-202-8878, 8877,  8875",
+                "부서키": "398049",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "직업건강증진팀-휴게시설·고객응대, 미세먼지·고열, 직무스트레스·과로",
+                "부서연락처": "044-202-8893, 8895, 8894",
+                "부서키": "398051",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "산업안전기준과-도급·안전조치, 인증·검사, 안전관리자-제조업",
+                "부서연락처": "044-202-8855, 8857, 8856",
+                "부서키": "398053",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "안전문화협력림-안전보건교육",
+                "부서연락처": "044-202-8820, 8993, 8921",
+                "부서키": "398055",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              }
+            ]
+          },
+          "after_version": {
+            "effective_date": "2026-03-02",
+            "normalized_source_sha256": "71a4f4641746b5ee094a35564eaf9e61a1a69772f21878f5b8eb683cf08e7ef7",
+            "source_key": "law:007363",
+            "version": "0073632025090100450"
+          },
+          "before": {
+            "부서단위": [
+              {
+                "부서명": "산업안전보건정책과-과태료, 적용범위, 공표, 지자체·이사회보고",
+                "부서연락처": "044-202-8809, 8810, 8819, 8815",
+                "부서키": "398041",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "건설산재예방과-안전관리비·재해예방지도기관, 환산재해율, 안전관리자-건설업",
+                "부서연락처": "044-202-8942, 8939, 8940",
+                "부서키": "398039",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "안전보건감독기획과-산재발생보고",
+                "부서연락처": "044-202-8910",
+                "부서키": "398043",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "안전문화협력팀-산보위·관리책임자·관리감독자",
+                "부서연락처": "044-202-8928, 8927",
+                "부서키": "398045",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "화학사고예방과-MSDS, PSM",
+                "부서연락처": "044-202-8971, 8967",
+                "부서키": "398047",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "산업보건기준과-감염병·석면, 건강진단, 작업환경측정·유해물질, 보건관리자·보건조치",
+                "부서연락처": "044-202-8878, 8877,  8875",
+                "부서키": "398049",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "직업건강증진팀-휴게시설·고객응대, 미세먼지·고열, 직무스트레스·과로",
+                "부서연락처": "044-202-8893, 8895, 8894",
+                "부서키": "398051",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "산업안전기준과-도급·안전조치, 인증·검사, 안전관리자-제조업",
+                "부서연락처": "044-202-8855, 8857, 8856",
+                "부서키": "398053",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "안전문화협력림-안전보건교육",
+                "부서연락처": "044-202-8820, 8993, 8921",
+                "부서키": "398055",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              }
+            ]
+          },
+          "before_version": {
+            "effective_date": "2026-03-02",
+            "normalized_source_sha256": "94e2355c9aa886306af068d402125a4498681a1efaf23a5d8dd0d5517c245998",
+            "source_key": "law:007363",
+            "version": "0073632025090100450"
+          },
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "law_name": "산업안전보건기준에 관한 규칙",
+          "legacy_id": "law_95",
+          "location": {
+            "field": "연락부서"
+          },
+          "official_url": "https://www.law.go.kr/법령/%EC%82%B0%EC%97%85%EC%95%88%EC%A0%84%EB%B3%B4%EA%B1%B4%EA%B8%B0%EC%A4%80%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "source_key": "law:007363"
+        },
+        {
+          "after": "044-202-8996, 8810, 8819, 8809",
+          "after_version": {
+            "effective_date": "2026-03-02",
+            "normalized_source_sha256": "71a4f4641746b5ee094a35564eaf9e61a1a69772f21878f5b8eb683cf08e7ef7",
+            "source_key": "law:007363",
+            "version": "0073632025090100450"
+          },
+          "before": "044-202-8809, 8810, 8819, 8815",
+          "before_version": {
+            "effective_date": "2026-03-02",
+            "normalized_source_sha256": "94e2355c9aa886306af068d402125a4498681a1efaf23a5d8dd0d5517c245998",
+            "source_key": "law:007363",
+            "version": "0073632025090100450"
+          },
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "law_name": "산업안전보건기준에 관한 규칙",
+          "legacy_id": "law_95",
+          "location": {
+            "field": "전화번호"
+          },
+          "official_url": "https://www.law.go.kr/법령/%EC%82%B0%EC%97%85%EC%95%88%EC%A0%84%EB%B3%B4%EA%B1%B4%EA%B8%B0%EC%A4%80%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B7%9C%EC%B9%99",
+          "source_key": "law:007363"
+        },
+        {
+          "after": {
+            "부서단위": [
+              {
+                "부서명": "산업안전정책과-과태료, 적용범위, 공표, 지자체·이사회보고",
+                "부서연락처": "044-202-8996, 8810, 8819, 8809",
+                "부서키": "432901",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "안전문화협력팀-안전보건교육",
+                "부서연락처": "044-202-8820, 8993, 8921",
+                "부서키": "432899",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "산업안전정책과-산보위·관리책임자·관리감독자",
+                "부서연락처": "044-202-8996",
+                "부서키": "432903",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "화학사고예방조사과-MSDS, PSM",
+                "부서연락처": "044-202-8971, 8967",
+                "부서키": "432905",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "산업안전기준과-도급안전조치, 인증검사, 안전관리자-제조업",
+                "부서연락처": "044-202-8855, 8857, 8856",
+                "부서키": "432907",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "산업보건정책과-감염병·석면, 건강진단, 작업환경측정·유해물질, 보건관리자·보건조치",
+                "부서연락처": "044-202-8876, 8874, 8878, 8875",
+                "부서키": "432909",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "직업건강증진팀-휴게시설·고객응대, 미세먼지·고열, 직무스트레스·과로",
+                "부서연락처": "044-202-8893, 8895, 8894",
+                "부서키": "432911",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "안전보건감독기획과-산재발생보고",
+                "부서연락처": "044-202-8910",
+                "부서키": "432913",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "건설산재예방감독과-안전관리비·재해예방지도기관, 환산재해율, 안전관리자-건설업",
+                "부서연락처": "044-202-8942, 8939, 8940",
+                "부서키": "432917",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              }
+            ]
+          },
+          "after_version": {
+            "effective_date": "2026-12-08",
+            "normalized_source_sha256": "aa4b53baf8ee0a153cba981fea2f846810f0533c637b363e34eeb20e704c0986",
+            "source_key": "law:001766",
+            "version": "0017662026040721534"
+          },
+          "before": {
+            "부서단위": [
+              {
+                "부서명": "산업안전보건정책과-과태료, 적용범위, 공표, 지자체·이사회보고",
+                "부서연락처": "044-202-8810, 8819, 8815, 8997",
+                "부서키": "432901",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "안전문화협력팀-안전보건교육",
+                "부서연락처": "044-202-8820, 8993, 8921",
+                "부서키": "432899",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "산업안전보건정책과-산보위·관리책임자·관리감독자",
+                "부서연락처": "044-202-8996",
+                "부서키": "432903",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "화학사고예방과-MSDS, PSM",
+                "부서연락처": "044-202-8971, 8967",
+                "부서키": "432905",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "산업안전기준과-도급안전조치, 인증검사, 안전관리자-제조업",
+                "부서연락처": "044-202-8855, 8857, 8856",
+                "부서키": "432907",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "산업보건기준과-감염병·석면, 건강진단, 작업환경측정·유해물질, 보건관리자·보건조치",
+                "부서연락처": "044-202-8876, 8874, 8878, 8875",
+                "부서키": "432909",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "직업건강증진팀-휴게시설·고객응대, 미세먼지·고열, 직무스트레스·과로",
+                "부서연락처": "044-202-8893, 8895, 8894",
+                "부서키": "432911",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "안전보건감독기획과-산재발생보고",
+                "부서연락처": "044-202-8910",
+                "부서키": "432913",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "건설산재예방과-안전관리비·재해예방지도기관, 환산재해율, 안전관리자-건설업",
+                "부서연락처": "044-202-8942, 8939, 8940",
+                "부서키": "432917",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              }
+            ]
+          },
+          "before_version": {
+            "effective_date": "2026-12-08",
+            "normalized_source_sha256": "e82b05ec79bc3218cd288e15df6db0ba870cac01c4c9ecaa27838f0ac828f912",
+            "source_key": "law:001766",
+            "version": "0017662026040721534"
+          },
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "law_name": "산업안전보건법",
+          "legacy_id": "law_96",
+          "location": {
+            "field": "연락부서"
+          },
+          "official_url": "https://www.law.go.kr/법령/%EC%82%B0%EC%97%85%EC%95%88%EC%A0%84%EB%B3%B4%EA%B1%B4%EB%B2%95",
+          "source_key": "law:001766"
+        },
+        {
+          "after": "044-202-8996, 8810, 8819, 8809",
+          "after_version": {
+            "effective_date": "2026-12-08",
+            "normalized_source_sha256": "aa4b53baf8ee0a153cba981fea2f846810f0533c637b363e34eeb20e704c0986",
+            "source_key": "law:001766",
+            "version": "0017662026040721534"
+          },
+          "before": "044-202-8810, 8819, 8815, 8997",
+          "before_version": {
+            "effective_date": "2026-12-08",
+            "normalized_source_sha256": "e82b05ec79bc3218cd288e15df6db0ba870cac01c4c9ecaa27838f0ac828f912",
+            "source_key": "law:001766",
+            "version": "0017662026040721534"
+          },
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "law_name": "산업안전보건법",
+          "legacy_id": "law_96",
+          "location": {
+            "field": "전화번호"
+          },
+          "official_url": "https://www.law.go.kr/법령/%EC%82%B0%EC%97%85%EC%95%88%EC%A0%84%EB%B3%B4%EA%B1%B4%EB%B2%95",
+          "source_key": "law:001766"
+        },
+        {
+          "after": {
+            "부서단위": [
+              {
+                "부서명": "안전보건감독기획과-산재발생보고",
+                "부서연락처": "044-202-8910",
+                "부서키": "436055",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "산업안전정책과-산보위·관리책임자·관리감독자",
+                "부서연락처": "044-202-8996",
+                "부서키": "436057",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "화학사고예방과-MSDS, PSM",
+                "부서연락처": "044-202-8971, 8967",
+                "부서키": "436059",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "건설산재예방감독과-안전관리비·재해예방지도기관, 환산재해율, 안전관리자-건설업",
+                "부서연락처": "044-202-8942, 8939, 8940",
+                "부서키": "436061",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "직업건강증진팀-휴게시설·고객응대, 미세먼지·고열, 직무스트레스·과로",
+                "부서연락처": "044-202-8893, 8895, 8894",
+                "부서키": "436063",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "산업안전기준과-도급안전조치, 인증검사, 안전관리자-제조업",
+                "부서연락처": "044-202-8855, 8857, 8856",
+                "부서키": "436065",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "산업보건정책과-감염병·석면, 건강진단, 작업환경측정·유해물질, 보건관리자·보건조치",
+                "부서연락처": "044-202-8876, 8874, 8878, 8875",
+                "부서키": "436069",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "안전문화협력팀-안전보건교육",
+                "부서연락처": "044-202-8820, 8993, 8921",
+                "부서키": "436067",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "산업안전정책과-과태료, 적용범위, 공표, 지자체·이사회보고",
+                "부서연락처": "044-202-8996, 8810, 8819, 8809",
+                "부서키": "436071",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              }
+            ]
+          },
+          "after_version": {
+            "effective_date": "2026-12-08",
+            "normalized_source_sha256": "a0243af20e5f48dc83b5e131684cb6c1c16aeb26a8b3b42335a1a017e0cfde95",
+            "source_key": "law:003786",
+            "version": "0037862026120736905"
+          },
+          "before": {
+            "부서단위": [
+              {
+                "부서명": "안전보건감독기획과-산재발생보고",
+                "부서연락처": "044-202-8910",
+                "부서키": "436055",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "산업안전보건정책과-산보위·관리책임자·관리감독자",
+                "부서연락처": "044-202-8996",
+                "부서키": "436057",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "화학사고예방과-MSDS, PSM",
+                "부서연락처": "044-202-8971, 8967",
+                "부서키": "436059",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "건설산재예방과-안전관리비·재해예방지도기관, 환산재해율, 안전관리자-건설업",
+                "부서연락처": "044-202-8942, 8939, 8940",
+                "부서키": "436061",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "직업건강증진팀-휴게시설·고객응대, 미세먼지·고열, 직무스트레스·과로",
+                "부서연락처": "044-202-8893, 8895, 8894",
+                "부서키": "436063",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "산업안전기준과-도급안전조치, 인증검사, 안전관리자-제조업",
+                "부서연락처": "044-202-8855, 8857, 8856",
+                "부서키": "436065",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "산업보건기준과-감염병·석면, 건강진단, 작업환경측정·유해물질, 보건관리자·보건조치",
+                "부서연락처": "044-202-8876, 8874, 8878, 8875",
+                "부서키": "436069",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "안전문화협력팀-안전보건교육",
+                "부서연락처": "044-202-8820, 8993, 8921",
+                "부서키": "436067",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "산업안전보건정책과-과태료, 적용범위, 공표, 지자체·이사회보고",
+                "부서연락처": "044-202-8810, 8819, 8815, 8997",
+                "부서키": "436071",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              }
+            ]
+          },
+          "before_version": {
+            "effective_date": "2026-12-08",
+            "normalized_source_sha256": "f027684bca1a0cb1e08c777016d79b37959397dbb9781f4363381550247fd7cd",
+            "source_key": "law:003786",
+            "version": "0037862026120736905"
+          },
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "law_name": "산업안전보건법 시행령",
+          "legacy_id": "law_97",
+          "location": {
+            "field": "연락부서"
+          },
+          "official_url": "https://www.law.go.kr/법령/%EC%82%B0%EC%97%85%EC%95%88%EC%A0%84%EB%B3%B4%EA%B1%B4%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "source_key": "law:003786"
+        },
+        {
+          "after": {
+            "부서단위": [
+              {
+                "부서명": "산업안전정책과-과태료, 적용범위, 공표, 지자체·이사회보고",
+                "부서연락처": "044-202-8996, 8810, 8819, 8809",
+                "부서키": "436225",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "건설산재예방감독과-안전관리비·재해예방지도기관, 환산재해율, 안전관리자-건설업",
+                "부서연락처": "044-202-8942, 8939, 8940",
+                "부서키": "436217",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "산업안전정책과-산보위·관리책임자·관리감독자",
+                "부서연락처": "044-202-8996",
+                "부서키": "436219",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "산업안전기준과-도급안전조치, 인증검사, 안전관리자-제조업",
+                "부서연락처": "044-202-8855, 8857, 8856",
+                "부서키": "436221",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "안전문화협력팀-안전보건교육",
+                "부서연락처": "044-202-8820, 8993, 8921",
+                "부서키": "436223",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "직업건강증진팀-휴게시설·고객응대, 미세먼지·고열, 직무스트레스·과로",
+                "부서연락처": "044-202-8893, 8895, 8894",
+                "부서키": "436215",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "안전보건감독기획과-산재발생보고",
+                "부서연락처": "044-202-8910",
+                "부서키": "436267",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "화학사고예방과-MSDS, PSM",
+                "부서연락처": "044-202-8971, 8967",
+                "부서키": "436269",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "산업보건정책과-감염병·석면, 건강진단, 작업환경측정·유해물질, 보건관리자·보건조치",
+                "부서연락처": "044-202-8876, 8874, 8878, 8875",
+                "부서키": "436271",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              }
+            ]
+          },
+          "after_version": {
+            "effective_date": "2026-12-08",
+            "normalized_source_sha256": "ccd08d03d088af93c7efc79874d54d06e4d54fcab8cc3f489b5492cd560686d7",
+            "source_key": "law:007364",
+            "version": "0073642026120800490"
+          },
+          "before": {
+            "부서단위": [
+              {
+                "부서명": "산업안전보건정책과-과태료, 적용범위, 공표, 지자체·이사회보고",
+                "부서연락처": "044-202-8810, 8819, 8815, 8997",
+                "부서키": "436225",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "건설산재예방과-안전관리비·재해예방지도기관, 환산재해율, 안전관리자-건설업",
+                "부서연락처": "044-202-8942, 8939, 8940",
+                "부서키": "436217",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "산업안전보건정책과-산보위·관리책임자·관리감독자",
+                "부서연락처": "044-202-8996",
+                "부서키": "436219",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "산업안전기준과-도급안전조치, 인증검사, 안전관리자-제조업",
+                "부서연락처": "044-202-8855, 8857, 8856",
+                "부서키": "436221",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "안전문화협력팀-안전보건교육",
+                "부서연락처": "044-202-8820, 8993, 8921",
+                "부서키": "436223",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "직업건강증진팀-휴게시설·고객응대, 미세먼지·고열, 직무스트레스·과로",
+                "부서연락처": "044-202-8893, 8895, 8894",
+                "부서키": "436215",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "안전보건감독기획과-산재발생보고",
+                "부서연락처": "044-202-8910",
+                "부서키": "436267",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "화학사고예방과-MSDS, PSM",
+                "부서연락처": "044-202-8971, 8967",
+                "부서키": "436269",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              },
+              {
+                "부서명": "산업보건기준과-감염병·석면, 건강진단, 작업환경측정·유해물질, 보건관리자·보건조치",
+                "부서연락처": "044-202-8876, 8874, 8878, 8875",
+                "부서키": "436271",
+                "소관부처명": "고용노동부",
+                "소관부처코드": "1492000"
+              }
+            ]
+          },
+          "before_version": {
+            "effective_date": "2026-12-08",
+            "normalized_source_sha256": "9238710cc6aae6736990f7ba7a98f0e7440a9745519856eeef35f54a773fa2e2",
+            "source_key": "law:007364",
+            "version": "0073642026120800490"
+          },
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "law_name": "산업안전보건법 시행규칙",
+          "legacy_id": "law_98",
+          "location": {
+            "field": "연락부서"
+          },
+          "official_url": "https://www.law.go.kr/법령/%EC%82%B0%EC%97%85%EC%95%88%EC%A0%84%EB%B3%B4%EA%B1%B4%EB%B2%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "source_key": "law:007364"
+        },
+        {
+          "after": "044-202-8996, 8810, 8819, 8809",
+          "after_version": {
+            "effective_date": "2026-12-08",
+            "normalized_source_sha256": "ccd08d03d088af93c7efc79874d54d06e4d54fcab8cc3f489b5492cd560686d7",
+            "source_key": "law:007364",
+            "version": "0073642026120800490"
+          },
+          "before": "044-202-8810, 8819, 8815, 8997",
+          "before_version": {
+            "effective_date": "2026-12-08",
+            "normalized_source_sha256": "9238710cc6aae6736990f7ba7a98f0e7440a9745519856eeef35f54a773fa2e2",
+            "source_key": "law:007364",
+            "version": "0073642026120800490"
+          },
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "law_name": "산업안전보건법 시행규칙",
+          "legacy_id": "law_98",
+          "location": {
+            "field": "전화번호"
+          },
+          "official_url": "https://www.law.go.kr/법령/%EC%82%B0%EC%97%85%EC%95%88%EC%A0%84%EB%B3%B4%EA%B1%B4%EB%B2%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "source_key": "law:007364"
+        }
+      ],
       "purpose": "LIVE_PUBLICATION",
       "sources_compared": 178,
-      "totals": {}
+      "totals": {
+        "APPENDIX_CHANGED": 9,
+        "ARTICLE_CHANGED": 8,
+        "ATTACHMENT_REFERENCES_CHANGED": 1,
+        "EFFECTIVE_VERSION_CHANGED": 1,
+        "SOURCE_METADATA_CHANGED": 13,
+        "TRANSITION_RULE_CHANGED": 1
+      }
     }
   ],
   "normalization_version": "1",
