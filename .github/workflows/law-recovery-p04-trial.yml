@@ -1,10 +1,10 @@
 name: Verify P0-4 independent overnight fallback
-run-name: Law P0-4 202612131500 / independent fallback
+run-name: ${{ startsWith(inputs.native_run, 'retry-') && format('Law recovery retry mock / {0}', inputs.native_run) || 'Law P0-4 202612131500 / independent fallback' }}
 on:
   workflow_dispatch:
     inputs:
       native_run:
-        description: Fixed marker for the missing-native test
+        description: Missing-native marker or dated retry test identifier
         required: true
         type: string
       production_run:
@@ -66,3 +66,27 @@ jobs:
           print("P04_FALLBACK_RESULT " + json.dumps({"batch_day": batch_day(current),
                 "primary": winner, "duplicate_fixture": duplicate}, sort_keys=True))
           PY
+
+  retry-mock:
+    if: github.repository == 'kcgbck/bckprojectindex' && github.ref == 'refs/heads/codex/law-v22-batch-recovery' && github.event_name == 'workflow_dispatch' && github.run_attempt == 1 && startsWith(inputs.native_run, 'retry-') && inputs.production_run == github.sha
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Advance the isolated recovery ledger
+        id: recovery
+        env:
+          RECOVERY_REQUEST: ${{ inputs.native_run }}
+          APPROVED_SHA: ${{ inputs.production_run }}
+        run: python3 -u -B law_recovery_retry_mock.py "$RECOVERY_REQUEST" "$APPROVED_SHA"
+      - name: Verify publication receipt
+        if: steps.recovery.outputs.state == 'complete'
+        run: echo 'The committed pointer and publication receipt were verified.'
+      - name: Confirm skipped attempt
+        if: steps.recovery.outputs.state == 'skipped'
+        run: echo 'The isolated ledger declined this attempt.'
+      - name: Report recorded retryable failure
+        if: steps.recovery.outputs.state == 'retryable'
+        run: exit 75

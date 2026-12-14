@@ -89,7 +89,7 @@ class BatchLedger:
                 return replacement
         raise ValueError("Batch ledger state kept changing")
 
-    def reserve(self, source, dispatcher, dispatch_day):
+    def reserve(self, source, dispatcher, dispatch_day, *, expected_attempt=None):
         """Reserve one attempt before contacting GitHub; the ID travels with the dispatch."""
         require(source in SOURCES and OWNER.fullmatch(dispatcher), "Invalid dispatcher")
         now = self.clock().astimezone(KST)
@@ -111,6 +111,8 @@ class BatchLedger:
                 if dispatch_day != latest:
                     return None
                 attempt = 1
+            if expected_attempt is not None and attempt != expected_attempt:
+                return None
             return {"day": dispatch_day, "attempt": attempt, "source": source, "dispatcher": dispatcher,
                     "status": "reserved", "run": None, "reserved_at": now.isoformat()}
 
