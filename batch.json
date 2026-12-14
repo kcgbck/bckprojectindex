@@ -8,11 +8,17 @@
       "checked_batch": "5042f587745eddb477e4ebf219790e5fb2a824d36b3d825b86ebc51ac5416177",
       "previous": "f4022cb3a34cbf27976ee9aa0cc605fbfcf33a20"
     },
+    "receipt": {
+      "checked_batch_sha256": "5042f587745eddb477e4ebf219790e5fb2a824d36b3d825b86ebc51ac5416177",
+      "commit": "2b28471c060082026372c840a705b6dfba43b3d3",
+      "manifest_sha256": "67b1a835ff757418d1b1f57d149670376720be8c1babff00b68ab765b2c0a6b4",
+      "result": "PUBLISHED"
+    },
     "reserved_at": "2026-12-15T00:56:31.866243+09:00",
     "run": "49328165536:1",
     "source": "external",
     "started_at": "2026-12-14T15:56:34.287919+00:00",
-    "status": "publishing"
+    "status": "complete"
   },
   "code": "57562b65832f497bf6a39d3a56f1405554556d19",
   "schema": 1
