@@ -17,6 +17,7 @@ PUBLIC_REF = "refs/heads/codex/law-v2-published"
 VALIDATION_REF = "refs/heads/codex/law-v22-validation-data"
 T25_DATA_REF = "refs/heads/codex/law-v22-t25-data"
 LIVE_RETRY_DATA_REF = "refs/heads/codex/law-v22-live-retry-r2-data"
+SCHEDULER_LIVE_DATA_REF = re.compile(r"refs/heads/codex/law-scheduler-live-[1-9][0-9]*-data")
 SCHEMA = 1
 TEXT_FORMATS = {".json", ".txt", ".html", ".css"}
 ROOT_ASSETS = {".gitattributes", "laws_data.json", "attachments.json", "catalog.json", "index.html", "summary.json",
@@ -164,7 +165,8 @@ def status_tree(repo, parent, status, scratch):
 
 
 def publish(repo, payload, manifest, expected_current, scratch, target=PUBLIC_REF):
-    require(target in {PUBLIC_REF, VALIDATION_REF, T25_DATA_REF, LIVE_RETRY_DATA_REF}, "허용되지 않은 발행 브랜치")
+    require(target in {PUBLIC_REF, VALIDATION_REF, T25_DATA_REF, LIVE_RETRY_DATA_REF}
+            or SCHEDULER_LIVE_DATA_REF.fullmatch(target), "허용되지 않은 발행 브랜치")
     require(expected_current == "empty" or COMMIT.fullmatch(expected_current), "이전 발행 커밋 형식 오류")
     identifier = manifest["snapshot_id"]
     manifest_sha = file_record(payload / "manifest.json")["sha256"]

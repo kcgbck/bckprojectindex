@@ -67,7 +67,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: ${{ github.ref == 'refs/heads/codex/law-v22-batch-recovery' && startsWith(inputs.audit_id, 'cloud-scheduler-e2e-') && 'law-scheduler-e2e-child' || inputs.phase == 'schedule-recovery-mock' && 'law-v22-recovery-mock' || 'verify-law-v2-stage2' }}
+  group: ${{ github.ref == 'refs/heads/codex/law-v22-batch-recovery' && startsWith(inputs.audit_id, 'cloud-scheduler-') && 'law-scheduler-e2e-child' || inputs.phase == 'schedule-recovery-mock' && 'law-v22-recovery-mock' || 'verify-law-v2-stage2' }}
   cancel-in-progress: false
 
 jobs:
@@ -87,6 +87,45 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - name: Publish the verified snapshot and pointer together
         run: PYTHONPATH="$GITHUB_WORKSPACE" python3 -B verification/law_scheduler_e2e.py publish
+
+  publish-scheduler-live:
+    if: github.repository == 'kcgbck/bckprojectindex' && github.ref == 'refs/heads/codex/law-v22-batch-recovery' && github.event_name == 'workflow_dispatch' && github.run_attempt == 1 && inputs.phase == 'publish-live-v2' && startsWith(inputs.audit_id, 'cloud-scheduler-live-')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    permissions:
+      actions: read
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TRIAL_AUDIT: ${{ inputs.audit_id }}
+      TRIAL_PREVIOUS: ${{ inputs.publication_previous }}
+      TRIAL_MANIFEST: ${{ inputs.publication_previous_manifest }}
+      TRIAL_BASE: ${{ inputs.publication_base }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.13.11'
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '20.20.2'
+      - name: Prepare pinned live validators
+        run: |
+          python3 -m pip install --no-deps --target "$RUNNER_TEMP/law-parsers" -r requirements-law-parsers.txt
+          python3 -m pip install --no-deps --target "$RUNNER_TEMP/hwp-tools" -r requirements-law-hwp.txt
+          python3 -B fetch_law_release_assets.py --output "$RUNNER_TEMP/releases"
+      - name: Publish the verified snapshot and pointer together
+        env:
+          LAW_API_KEY: ${{ secrets.LAW_API_KEY }}
+        run: PYTHONPATH="$GITHUB_WORKSPACE:$RUNNER_TEMP/law-parsers" python3 -u -B verification/law_scheduler_e2e.py collect
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: isolated-scheduler-live-proof
+          path: |
+            ${{ runner.temp }}/scheduler-collection/receipt.json
+            ${{ runner.temp }}/scheduler-collection/archives
+          if-no-files-found: error
+          retention-days: 2
 
   schedule-recovery-mock:
     if: github.repository == 'kcgbck/bckprojectindex' && github.ref == 'refs/heads/codex/law-v22-batch-recovery' && github.event_name == 'workflow_dispatch' && inputs.phase == 'schedule-recovery-mock'

@@ -11,9 +11,12 @@ import textwrap
 from time import monotonic
 from urllib.parse import urlencode
 
-from law_publication import git, previous_pointer, remote_commit, verify_public
-from law_release_package import COMMIT, file_record, read_json, require
-from law_t25_live import unpack
+from law_attachment_daily import SLOT_LIMIT, daily_ledger
+from law_live_publication import prepare_live
+from law_publication import SCHEDULER_LIVE_DATA_REF, git, previous_pointer, publish, remote_commit, verify_public
+from law_publication_checks import verify_no_secret
+from law_release_package import COMMIT, encoded, file_record, read_json, require
+from law_t25_live import collect, unpack
 
 
 REPO = "kcgbck/bckprojectindex"
@@ -22,6 +25,8 @@ WORKFLOW = "actions/workflows/update.yml"
 PARENT_PATH = ".github/workflows/verify-law-scheduler-dispatch.yml"
 PHASE = "publish-live-v2"
 AUDIT_PREFIX = "cloud-scheduler-e2e-"
+LIVE_AUDIT_PREFIX = "cloud-scheduler-live-"
+LIVE_MARKER = "[scheduler-live-collect]"
 DELAY_SECONDS = 20
 SEED = "9430ed122230bbc5c1f1a3af53617771ef2ff2f7"
 FIXTURE = "6e64a04f5060cc4be7151ff20df44115ea7dfdce"
@@ -36,16 +41,19 @@ def api(path, *flags, payload=None):
     return json.loads(result.stdout) if result.stdout else {}
 
 
-def checked_parent(parent_id, code):
+def checked_parent(parent_id, code, *, live=False):
     require(re.fullmatch(r"[1-9][0-9]*", parent_id), "Invalid scheduler trial ID")
     parent = api(f"actions/runs/{parent_id}")
     require(parent["id"] == int(parent_id) and parent["path"] == PARENT_PATH and parent["head_sha"] == code
             and parent["head_branch"] == BRANCH and parent["event"] == "push" and parent["run_attempt"] == 1,
             "Unexpected scheduler trial parent")
+    if live:
+        require(LIVE_MARKER in parent["head_commit"]["message"], "Parent did not authorize live collection")
+        return f"codex/law-scheduler-live-{parent_id}-data"
     return f"codex/law-scheduler-e2e-{parent_id}-data"
 
 
-def candidate_script(data_branch, workflow_id):
+def candidate_script(data_branch, workflow_id, *, live=False):
     raw = (Path(__file__).with_name("law-v22-main-update.yml")).read_text(encoding="utf-8")
     source = textwrap.dedent(raw.split("python3 - <<'PYTHON'\n", 1)[1]).removesuffix("PYTHON\n")
     replacements = {
@@ -53,8 +61,9 @@ def candidate_script(data_branch, workflow_id):
         'data_branch = "codex/law-v2-published"': f'data_branch = "{data_branch}"',
         'parent["head_branch"] == "main"': 'parent["head_branch"] == branch',
         'parent["workflow_id"]': str(workflow_id),
-        '"cloud-check-{parent_id}"': f'"{AUDIT_PREFIX}{{parent_id}}"',
-        'job.get("name") == "publish-v2"': 'job.get("name") == "publish-scheduler-fixture"',
+        '"cloud-check-{parent_id}"': f'"{LIVE_AUDIT_PREFIX if live else AUDIT_PREFIX}{{parent_id}}"',
+        'job.get("name") == "publish-v2"':
+            'job.get("name") == "publish-scheduler-live"' if live else 'job.get("name") == "publish-scheduler-fixture"',
         "result = subprocess.run(command,": "result = trial_transport(command,",
     }
     for old, new in replacements.items():
@@ -63,13 +72,13 @@ def candidate_script(data_branch, workflow_id):
     return compile(source, "law-v22-main-update.yml", "exec")
 
 
-def parent_trial(parent_id, code):
-    data_branch = checked_parent(parent_id, code)
-    audit = AUDIT_PREFIX + parent_id
+def parent_trial(parent_id, code, *, live=False):
+    data_branch = checked_parent(parent_id, code, live=live)
+    audit = (LIVE_AUDIT_PREFIX if live else AUDIT_PREFIX) + parent_id
     workflow = api(WORKFLOW)
     require(workflow["path"] == ".github/workflows/update.yml" and workflow["state"] == "active"
             and type(workflow["id"]) is int, "Unexpected child workflow")
-    script = candidate_script(data_branch, workflow["id"])
+    script = candidate_script(data_branch, workflow["id"], live=live)
     seed = api("git/refs", "--method", "POST", "--input", "-", payload=json.dumps({
         "ref": f"refs/heads/{data_branch}", "sha": SEED,
     }).encode())
@@ -116,13 +125,20 @@ def parent_trial(parent_id, code):
                if row.get("display_title") == f"V2 validation / {PHASE} / {audit}"]
     require(posts == 1 and delayed >= 2 and visible > 0 and matches == [scope["child_id"]] == [dispatched_child],
             "Live dispatch or delayed metadata proof was incomplete")
-    commit, _, digest = scope["verified_pointer"]()
+    commit, manifest, digest = scope["verified_pointer"]()
     parents = api(f"git/commits/{commit}")["parents"]
-    require(commit == FIXTURE and digest == FIXTURE_MANIFEST and [parent["sha"] for parent in parents] == [SEED],
+    require(commit != SEED and [parent["sha"] for parent in parents] == [SEED]
+            and json.loads(scope["content"]("latest.json", commit))["previous_commit"] == SEED,
             "Isolated pointer lacks a single verified successor")
+    if live:
+        require(manifest["collection_commit"] == code and manifest["coverage"]["laws"] == 178,
+                "Latest pointer did not identify the live batch")
+    else:
+        require(commit == FIXTURE and digest == FIXTURE_MANIFEST, "The pinned fixture was not published")
     result = {"parent": int(parent_id), "child": dispatched_child, "audit": audit, "posts": posts,
               "delayed_reads": delayed, "delay_seconds": DELAY_SECONDS, "accepted_reads": visible,
-              "ref": data_branch, "commit": commit, "previous": SEED, "manifest_sha256": digest}
+              "ref": data_branch, "commit": commit, "previous": SEED, "manifest_sha256": digest,
+              "mode": "live" if live else "fixture"}
     print("SCHEDULER_E2E " + json.dumps(result, sort_keys=True), flush=True)
     with Path(os.environ["GITHUB_STEP_SUMMARY"]).open("a", encoding="utf-8") as summary:
         print("SCHEDULER_E2E " + json.dumps(result, sort_keys=True), file=summary)
@@ -162,9 +178,62 @@ def publish_fixture(code):
 DEPLOY_TARGET = re.compile(r"refs/heads/codex/law-scheduler-e2e-[1-9][0-9]*-data")
 
 
+def publish_collected(code):
+    audit = os.environ["TRIAL_AUDIT"]
+    require(audit.startswith(LIVE_AUDIT_PREFIX), "Unexpected live collection audit")
+    parent_id = audit.removeprefix(LIVE_AUDIT_PREFIX)
+    ref = "refs/heads/" + checked_parent(parent_id, code, live=True)
+    repo = Path.cwd()
+    require(SCHEDULER_LIVE_DATA_REF.fullmatch(ref) and os.environ["TRIAL_PREVIOUS"] == SEED
+            and os.environ["TRIAL_MANIFEST"] == SEED_MANIFEST and remote_commit(repo, ref) == SEED,
+            "Unexpected live collection predecessor")
+    secret = os.environ.get("LAW_API_KEY")
+    require(secret, "Missing law service credential")
+    workspace = Path(os.environ["RUNNER_TEMP"]) / "scheduler-collection"
+    workspace.mkdir()
+    previous, batch, future, candidate, archives, scratch = (
+        workspace / part for part in ("previous", "batch", "future.json", "candidate", "archives", "publish"))
+    unpack(repo, SEED, previous)
+    base = read_json(previous / "manifest.json")["base_commit"]
+    require(os.environ["TRIAL_BASE"] == base, "The scheduler selected a different baseline")
+    verify_public(previous, base, file_record(previous / "laws_data.json")["sha256"],
+                  SEED_MANIFEST, published=True)
+    collect(batch, future)
+    with daily_ledger(workspace / "attachments.sqlite3", initialize=True) as daily:
+        report = prepare_live(batch, previous, candidate, code, SEED, base, SEED_MANIFEST,
+                              hwp_tools=Path(os.environ["RUNNER_TEMP"]) / "hwp-tools",
+                              future_input=future, release_directory=Path(os.environ["RUNNER_TEMP"]) / "releases",
+                              daily=daily, source_package=archives)
+        budget = daily.report()
+    live = report["live"]
+    require(live["source_count"] == live["fetched_count"] == live["notebooklm_source_count"] == 178
+            and live["notebooklm_count"] == 11 and budget["requests"] <= SLOT_LIMIT, "Live coverage or budget mismatch")
+    hashes = {name: file_record(archives / name)["sha256"] for name in live["hashes"]}
+    require(hashes == live["hashes"], "Collected ZIP or manifest hash mismatch")
+    verify_no_secret(candidate, secret)
+    verify_no_secret(archives, secret)
+    verified = verify_public(candidate, base, report["batch_sha256"], report["manifest_sha256"])
+    require(verified["coverage"]["laws"] == 178
+            and len(list((candidate / "laws_consolidated").glob("*.txt"))) == 11, "Incomplete publication candidate")
+    scratch.mkdir()
+    receipt = publish(repo, candidate, verified, SEED, scratch, target=ref)
+    commit = receipt["commit"]
+    pointer = previous_pointer(repo, commit, ref)
+    require(receipt["result"] == "PUBLISHED" and remote_commit(repo, ref) == commit
+            and pointer["previous_commit"] == SEED and pointer["manifest_sha256"] == report["manifest_sha256"]
+            and previous_pointer(repo, SEED, ref)["manifest_sha256"] == SEED_MANIFEST,
+            "Live publication did not preserve its predecessor or update latest")
+    proof = {"audit": audit, "run": int(os.environ["GITHUB_RUN_ID"]), "ref": ref.removeprefix("refs/heads/"),
+             "previous": SEED, "commit": commit, "manifest_sha256": pointer["manifest_sha256"],
+             "batch_sha256": report["batch_sha256"], "zip_hashes": hashes,
+             "sources": live["fetched_count"], "notebooklm": live["notebooklm_count"], "budget": budget}
+    (workspace / "receipt.json").write_bytes(encoded(proof))
+    print("SCHEDULER_COLLECTED " + json.dumps(proof, sort_keys=True), flush=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=("parent", "publish"))
+    parser.add_argument("mode", choices=("parent", "publish", "collect"))
     mode = parser.parse_args().mode
     code = os.environ["GITHUB_SHA"]
     require(os.environ["GITHUB_REPOSITORY"] == REPO and os.environ["GITHUB_REF"] == f"refs/heads/{BRANCH}"
@@ -173,9 +242,11 @@ def main():
     require(os.environ["GITHUB_EVENT_NAME"] == ("push" if mode == "parent" else "workflow_dispatch"),
             "Unexpected scheduler trial trigger")
     if mode == "parent":
-        parent_trial(os.environ["GITHUB_RUN_ID"], code)
-    else:
+        parent_trial(os.environ["GITHUB_RUN_ID"], code, live=os.environ.get("TRIAL_KIND") == "live")
+    elif mode == "publish":
         publish_fixture(code)
+    else:
+        publish_collected(code)
 
 
 if __name__ == "__main__":
