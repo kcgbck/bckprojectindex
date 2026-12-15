@@ -1,0 +1,23 @@
+name: Verify isolated law scheduler dispatch
+on:
+  push:
+    branches: [codex/law-v22-batch-recovery]
+    paths:
+      - ".github/workflows/verify-law-scheduler-dispatch.yml"
+      - "verification/law-v22-main-update.yml"
+      - "test_law_scheduler_dispatch.py"
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    if: github.repository == 'kcgbck/bckprojectindex' && github.ref == 'refs/heads/codex/law-v22-batch-recovery'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify dispatch once and follow the same publication
+        run: python3 -B -m unittest -v test_law_scheduler_dispatch test_law_v22

@@ -51,6 +51,8 @@ jobs:
           workflow = "actions/workflows/update.yml"
           phase = "publish-live-v2"
           CHILD_BUDGET_SECONDS = (60 + 25 + 25) * 60
+          METADATA_GRACE_SECONDS = 180
+          NO_RUN = object()
 
           def scheduled_day(created, expression):
               minute = {"0 14 * * *": 0, "35 14 * * *": 35}[expression]
@@ -70,18 +72,18 @@ jobs:
               result = subprocess.run(command, input=payload, capture_output=True, check=True, timeout=30)
               return json.loads(result.stdout) if result.stdout else {}
 
-          def lookup(read):
-              for attempt in range(12):
+          def poll(read, deadline, message, interval=5):
+              while monotonic() < deadline:
                   try:
                       value = read()
                       if value is not None:
                           return value
                   except (subprocess.SubprocessError, json.JSONDecodeError):
-                      if attempt == 11:
-                          raise
-                  if attempt < 11:
-                      sleep(5)
-              raise SystemExit("GitHub has not made the workflow run visible.")
+                      pass
+                  remaining = deadline - monotonic()
+                  if remaining > 0:
+                      sleep(min(interval, remaining))
+              raise SystemExit(message)
 
           def head(ref):
               value = api(f"git/ref/heads/{ref}")
@@ -95,14 +97,67 @@ jobs:
               require(item["encoding"] == "base64", f"Unexpected encoding for {name}")
               return base64.b64decode("".join(item["content"].split()), validate=True)
 
+          def verified_pointer():
+              commit = head(data_branch)
+              pointer = json.loads(content("latest.json", commit))
+              raw_manifest = content("manifest.json", commit)
+              manifest = json.loads(raw_manifest)
+              digest = sha256(raw_manifest).hexdigest()
+              require(pointer["schema_version"] == manifest["schema_version"] == 1
+                      and pointer["snapshot_id"] == manifest["snapshot_id"]
+                      and re.fullmatch(r"[0-9a-f]{64}", pointer["snapshot_id"])
+                      and pointer["manifest_sha256"] == digest and re.fullmatch(r"[0-9a-f]{40}", manifest["base_commit"]),
+                      "The V2 snapshot pointer failed verification.")
+              return commit, manifest, digest
+
           def matching_run(audit_id):
               query = urlencode({"branch": branch, "event": "workflow_dispatch", "per_page": 100,
                                  "created": ">=" + day + "T00:00:00Z"})
               pages = api(f"{workflow}/runs?{query}", "--paginate", "--slurp")
               title = f"V2 validation / {phase} / {audit_id}"
-              matches = [run for page in pages for run in page["workflow_runs"] if run["display_title"] == title]
+              runs = [run for page in pages for run in page["workflow_runs"]]
+              matches = [run for run in runs if run.get("display_title") == title]
               require(len(matches) <= 1, f"More than one V2 run for {audit_id}")
-              return matches[0] if matches else None
+              if matches:
+                  return matches[0]
+              if any(not (run.get("display_title") or "").startswith("V2 validation / ")
+                     and run.get("status") != "completed" for run in runs):
+                  return None  # The filtered list contains a run whose inputs are not visible yet.
+              return NO_RUN
+
+          def find_existing(audit_id):
+              return poll(lambda: matching_run(audit_id), monotonic() + METADATA_GRACE_SECONDS,
+                          f"GitHub run history is still incomplete for {audit_id}.")
+
+          def verified_child(child_id, audit_id):
+              require(type(child_id) is int and child_id > 0, "Invalid child workflow ID")
+              run = api(f"actions/runs/{child_id}")
+              expected = {"id": child_id, "workflow_id": parent["workflow_id"],
+                          "path": ".github/workflows/update.yml", "head_branch": branch,
+                          "head_sha": expected_code, "event": "workflow_dispatch",
+                          "display_title": f"V2 validation / {phase} / {audit_id}"}
+              if all(run.get(key) == value for key, value in expected.items()):
+                  return run
+              return None
+
+          def verified_publish_job(child_id, attempt):
+              require(type(attempt) is int and attempt > 0, "Invalid child workflow attempt")
+              pages = api(f"actions/runs/{child_id}/attempts/{attempt}/jobs?per_page=100", "--paginate", "--slurp")
+              jobs = [job for page in pages for job in page["jobs"] if job.get("name") == "publish-v2"]
+              if not jobs:
+                  return None
+              require(len(jobs) == 1, "More than one publication job in the child attempt.")
+              job = jobs[0]
+              if (job.get("run_id") != child_id or job.get("head_sha") != expected_code
+                      or job.get("status") != "completed" or not job.get("conclusion")):
+                  return None
+              require(job["conclusion"] == "success", "The child did not complete the V2 publication job.")
+              step = next((step for step in job.get("steps", [])
+                           if step.get("name") == "Publish the verified snapshot and pointer together"), {})
+              if not step.get("conclusion"):
+                  return None
+              require(step["conclusion"] == "success", "The child did not complete the V2 publication step.")
+              return job
 
           require(re.fullmatch(r"[0-9a-f]{40}", expected_code), "Pin an approved V2.2 code SHA before deployment.")
           parent = api(f"actions/runs/{parent_id}")
@@ -111,27 +166,26 @@ jobs:
           created = datetime.fromisoformat(parent["created_at"])
           day = scheduled_day(created, os.environ["SCHEDULER_CRON"]) if event == "schedule" else created.date().isoformat()
           audit = f"cloud-kst-{day}" if event == "schedule" else f"cloud-check-{parent_id}"
-          run = matching_run(audit)
-          if event == "schedule" and run and run["status"] == "completed" and run["conclusion"] != "success":
-              audit += "-retry"
-              run = matching_run(audit)
+          existing = find_existing(audit)
+          if event == "schedule" and existing is not NO_RUN and existing.get("status") == "completed":
+              listed = poll(lambda: verified_child(existing["id"], audit), monotonic() + METADATA_GRACE_SECONDS,
+                            f"Could not verify the metadata of existing V2 run {existing['id']}.")
+              if listed["status"] == "completed" and listed.get("conclusion") not in (None, "success"):
+                  audit += "-retry"
+                  existing = find_existing(audit)
 
-          if run is None:
+          if existing is NO_RUN:
               require(head(branch) == expected_code, "Validated V2 code branch has moved.")
-              before = head(data_branch)
-              pointer = json.loads(content("latest.json", before))
-              raw_manifest = content("manifest.json", before)
-              manifest = json.loads(raw_manifest)
-              digest = sha256(raw_manifest).hexdigest()
-              base = manifest["base_commit"]
-              require(pointer["schema_version"] == manifest["schema_version"] == 1
-                      and pointer["snapshot_id"] == manifest["snapshot_id"]
-                      and re.fullmatch(r"[0-9a-f]{64}", pointer["snapshot_id"])
-                      and pointer["manifest_sha256"] == digest and re.fullmatch(r"[0-9a-f]{40}", base),
-                      "The previous V2 snapshot failed verification.")
+              before, manifest, digest = verified_pointer()
               require(head(branch) == expected_code, "Validated V2 code branch changed before dispatch.")
+              existing = find_existing(audit)
+
+          deadline = monotonic() + CHILD_BUDGET_SECONDS
+          if existing is NO_RUN:
+              require(os.environ.get("GITHUB_RUN_ATTEMPT") == "1",
+                      "A rerun may only follow an existing V2 dispatch.")
               request = {"ref": branch, "return_run_details": True, "inputs": {
-                  "phase": phase, "audit_id": audit, "publication_base": base,
+                  "phase": phase, "audit_id": audit, "publication_base": manifest["base_commit"],
                   "publication_previous": before, "publication_previous_manifest": digest,
               }}
               try:
@@ -142,36 +196,41 @@ jobs:
                         flush=True)
                   response = {}
               child_id = response.get("workflow_run_id")
-              if child_id is None:
-                  run = lookup(lambda: matching_run(audit))
-                  child_id = run["id"]
+              if type(child_id) is not int or child_id <= 0:
+                  def dispatched_run():
+                      run = matching_run(audit)
+                      return run if run is not NO_RUN else None
+
+                  child_id = poll(dispatched_run, deadline,
+                                  f"Dispatch outcome unconfirmed for {audit}; no repeat dispatch was sent.")["id"]
               disposition = "dispatched"
           else:
-              child_id = run["id"]
+              child_id = existing["id"]
               disposition = "existing"
 
           require(type(child_id) is int and child_id > 0, "Invalid child workflow ID")
           url = f"https://github.com/{repo}/actions/runs/{child_id}"
-          deadline = monotonic() + CHILD_BUDGET_SECONDS
           print("CLOUD_V2 " + json.dumps({"child_id": child_id, "audit_id": audit, "disposition": disposition,
                                         "parent_event": event, "url": url}), flush=True)
-          while monotonic() < deadline:
-              run = lookup(lambda: api(f"actions/runs/{child_id}"))
-              require(run["head_branch"] == branch and run["head_sha"] == expected_code
-                      and run["event"] == "workflow_dispatch"
-                      and run["display_title"] == f"V2 validation / {phase} / {audit}",
-                      "The child run does not match the approved V2 publication.")
-              if run["status"] == "completed":
-                  with Path(os.environ["GITHUB_STEP_SUMMARY"]).open("a", encoding="utf-8") as summary:
-                      print(f"V2 publication [{child_id}]({url}) · {run['conclusion']} · {audit}", file=summary)
-                  if run["conclusion"] != "success":
-                      last = head(data_branch)
-                      manifest = json.loads(content("manifest.json", last))
-                      with Path(os.environ["GITHUB_STEP_SUMMARY"]).open("a", encoding="utf-8") as summary:
-                          print(f"Latest available data: {last} · {manifest.get('captured_at', 'unknown')}", file=summary)
-                  require(run["conclusion"] == "success", f"V2 publication {child_id} concluded {run['conclusion']}.")
-                  break
-              sleep(30)
-          else:
-              raise SystemExit(f"Timed out while waiting for {url}")
+          detail = lambda: verified_child(child_id, audit)
+          poll(detail, deadline,
+               f"Could not verify the workflow, ref, SHA, event, and audit ID of {url}.")
+
+          def completed_child():
+              current = detail()
+              if current and current.get("status") == "completed" and current.get("conclusion"):
+                  return current
+              return None
+
+          run = poll(completed_child, deadline, f"Timed out waiting for the final result of {url}.", interval=30)
+          if run["conclusion"] == "success":
+              poll(lambda: verified_publish_job(child_id, run.get("run_attempt")),
+                   min(deadline, monotonic() + METADATA_GRACE_SECONDS),
+                   f"Could not verify the publication job of {url}.")
+          last, manifest, _ = poll(verified_pointer, min(deadline, monotonic() + METADATA_GRACE_SECONDS),
+                                   "Could not read the latest verified V2 data pointer.")
+          with Path(os.environ["GITHUB_STEP_SUMMARY"]).open("a", encoding="utf-8") as summary:
+              print(f"V2 publication [{child_id}]({url}) · {run['conclusion']} · {audit}", file=summary)
+              print(f"Latest verified data: {last} · {manifest.get('captured_at', 'unknown')}", file=summary)
+          require(run["conclusion"] == "success", f"V2 publication {child_id} concluded {run['conclusion']}.")
           PYTHON
