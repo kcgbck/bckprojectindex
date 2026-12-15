@@ -1,20 +1,12 @@
 {
   "batch": {
-    "attempt": 1,
+    "attempt": 2,
     "day": "2026-12-15",
-    "dispatcher": "49618092528:1",
-    "failure": "transient",
-    "intent": {
-      "candidate_manifest": "9329d45e718873c1bf9c75714e9f369edb858d2aacd2eb72fb52818faa6f40b6",
-      "checked_batch": "4a3a38fc9993fc29aa60f198fc96654253f9a754cd9f8f2d9faf24368f87a75d",
-      "previous": "9430ed122230bbc5c1f1a3af53617771ef2ff2f7"
-    },
-    "reserved_at": "2026-12-16T03:42:41.475184+09:00",
-    "retry_after": "2026-12-16T04:04:06.677083+09:00",
-    "run": "49618092528:1",
+    "dispatcher": "49623022468:1",
+    "reserved_at": "2026-12-16T04:06:54.078996+09:00",
+    "run": null,
     "source": "external",
-    "started_at": "2026-12-15T18:42:43.642326+00:00",
-    "status": "retryable"
+    "status": "reserved"
   },
   "code": "f3488fdaecd9e43e9a0a05d22bd8432005f55390",
   "schema": 1
