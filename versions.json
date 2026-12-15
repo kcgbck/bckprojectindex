@@ -1,4 +1,18 @@
 {
-  "coverage": "FIXED_MANIFEST_ONLY",
+  "coverage": "NATIONAL_LAW_ONLY",
+  "query": {
+    "checked_at": "2026-12-15T19:15:22.084Z",
+    "from": "2026-12-17",
+    "official_results_read": 0,
+    "source_types": [
+      "law"
+    ],
+    "unsupported": [
+      "admrul",
+      "ordin"
+    ],
+    "until": "2027-12-16"
+  },
+  "retained_notices": [],
   "versions": []
 }

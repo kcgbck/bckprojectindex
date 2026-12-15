@@ -1,9 +1,10 @@
 {
   "total": 2777,
-  "batch_sha256": "372aabde51bf84e83b071bd9c354f351bafcd195bef7195044742e933de04df7",
+  "batch_sha256": "afa3c791f25a82f67fb0702ec519c24de8315100a4e04f2c990b73b5ac9c0d16",
   "status": {
-    "PASS": 94,
-    "REVIEW": 2654,
+    "PASS": 45,
+    "REVIEW": 2669,
+    "SOURCE_MISSING": 34,
     "FAIL": 29
   },
   "kind": {
@@ -18,17 +19,19 @@
       "REVIEW": 6
     },
     "별표": {
-      "PASS": 87,
-      "REVIEW": 643,
+      "PASS": 42,
+      "REVIEW": 659,
+      "SOURCE_MISSING": 29,
       "FAIL": 11
     },
     "부록": {
       "REVIEW": 3
     },
     "서식": {
-      "REVIEW": 1946,
-      "PASS": 7,
-      "FAIL": 16
+      "REVIEW": 1945,
+      "SOURCE_MISSING": 5,
+      "FAIL": 16,
+      "PASS": 3
     }
   },
   "type": {
@@ -36,94 +39,110 @@
       "REVIEW": 4
     },
     "GRAPHIC": {
-      "REVIEW": 1095
+      "REVIEW": 1117
     },
     "IRREGULAR": {
       "REVIEW": 138
     },
     "MERGED": {
-      "PASS": 16,
-      "REVIEW": 63,
+      "PASS": 5,
+      "REVIEW": 62,
       "FAIL": 19
     },
     "MULTILEVEL_HEADER": {
-      "REVIEW": 59
+      "REVIEW": 58
     },
     "MULTIPAGE": {
-      "REVIEW": 483,
+      "REVIEW": 456,
       "FAIL": 10
     },
     "MULTIPLE_TABLES": {
-      "REVIEW": 540
+      "REVIEW": 537
     },
     "NO_GRID": {
       "REVIEW": 220
     },
     "OFFICE_ONLY": {
-      "REVIEW": 13
+      "REVIEW": 24
     },
     "OFFICE_UNREADABLE": {
       "REVIEW": 9
     },
+    "PDF_ONLY": {
+      "REVIEW": 14
+    },
     "REGULAR": {
-      "PASS": 61,
+      "PASS": 31,
       "REVIEW": 30
     },
     "REGULAR_WITH_NOTES": {
-      "PASS": 17
+      "PASS": 9
+    },
+    "SOURCE_UNAVAILABLE": {
+      "SOURCE_MISSING": 34
     }
   },
   "reasons": {
-    "GRAPHIC_RELATION_UNPROVEN": 1095,
-    "PAGE_CONTINUITY_UNPROVEN": 448,
+    "GRAPHIC_RELATION_UNPROVEN": 1085,
+    "PAGE_CONTINUITY_UNPROVEN": 425,
     "DELETED_APPENDIX": 4,
-    "NO_VERIFIED_PDF": 13,
+    "NO_VERIFIED_PDF": 24,
+    "NO_VERIFIED_OFFICIAL_BYTES": 34,
     "NOTE_REFERENCE_UNPROVEN": 3,
-    "TABLE_COUNT_UNPROVEN": 628,
-    "COLUMN_HEADERS_UNPROVEN": 59,
+    "TABLE_COUNT_UNPROVEN": 625,
+    "COLUMN_HEADERS_UNPROVEN": 58,
     "NO_TABULAR_GRID": 220,
-    "PAGE_GRID_INCOMPLETE": 26,
+    "VERIFIED_IMAGE_ONLY": 32,
+    "NO_VERIFIED_OFFICE": 14,
+    "PAGE_GRID_INCOMPLETE": 23,
     "PDF_GRID_INCOMPLETE": 50,
     "CELL_SPAN_MISMATCH": 10,
-    "PAGE_COLUMN_COUNT_CHANGED": 6,
+    "PAGE_COLUMN_COUNT_CHANGED": 5,
     "OUTSIDE_CONTEXT_UNPROVEN": 3,
     "OFFICE_PARSER_FAILURE": 9,
-    "GRID_ALIGNMENT_UNPROVEN": 90,
+    "GRID_ALIGNMENT_UNPROVEN": 89,
     "NUMBER_MISMATCH": 3,
     "CELL_TEXT_MISMATCH": 16
   },
   "traits": {
-    "MULTIPAGE": 835,
-    "VECTOR_GRAPHIC": 972,
-    "GRAPHIC": 175
+    "MULTIPAGE": 803,
+    "VECTOR_GRAPHIC": 967,
+    "GRAPHIC": 168
   },
   "annex_only_reasons": {
-    "GRAPHIC_RELATION_UNPROVEN": 118,
-    "PAGE_CONTINUITY_UNPROVEN": 263,
+    "GRAPHIC_RELATION_UNPROVEN": 112,
+    "PAGE_CONTINUITY_UNPROVEN": 242,
     "DELETED_APPENDIX": 4,
-    "NO_VERIFIED_PDF": 3,
+    "NO_VERIFIED_PDF": 13,
+    "NO_VERIFIED_OFFICIAL_BYTES": 29,
     "NOTE_REFERENCE_UNPROVEN": 1,
     "TABLE_COUNT_UNPROVEN": 121,
-    "COLUMN_HEADERS_UNPROVEN": 31,
+    "COLUMN_HEADERS_UNPROVEN": 30,
     "NO_TABULAR_GRID": 52,
-    "PAGE_GRID_INCOMPLETE": 26,
+    "VERIFIED_IMAGE_ONLY": 28,
+    "NO_VERIFIED_OFFICE": 10,
+    "PAGE_GRID_INCOMPLETE": 23,
     "PDF_GRID_INCOMPLETE": 4,
     "CELL_SPAN_MISMATCH": 9,
-    "PAGE_COLUMN_COUNT_CHANGED": 6,
+    "PAGE_COLUMN_COUNT_CHANGED": 5,
     "OUTSIDE_CONTEXT_UNPROVEN": 3,
     "OFFICE_PARSER_FAILURE": 1,
     "GRID_ALIGNMENT_UNPROVEN": 10,
     "NUMBER_MISMATCH": 2
   },
   "fallback": {
-    "pdf": 2670,
-    "office": 13
+    "pdf": 2642,
+    "office": 24,
+    "official_link_only": 34,
+    "image": 32
   },
   "files": {
-    "REFERENCE_ONLY": 4684,
-    "COLLECTED": 5541
+    "REFERENCE_ONLY": 3644,
+    "COLLECTED": 5423,
+    "PDF_ALTERNATIVE": 737,
+    "BUDGET_DEFERRED": 422
   },
-  "received_bytes": 1086048,
-  "unique_cached_bytes": 903338,
+  "received_bytes": 4431757,
+  "unique_cached_bytes": 4399339,
   "cache_scope": "CURRENT_INCREMENTAL_DOWNLOADS"
 }
