@@ -148,6 +148,10 @@ def publish_fixture(code):
                         and len(list((snapshot / "laws_consolidated").glob("*.txt"))) == 11,
                         "Fixture predecessor or NotebookLM collection changed")
     require(DEPLOY_TARGET.fullmatch(ref) and remote_commit(repo, ref) == SEED, "Publication target drifted")
+    # unpack() fetches each fixture at depth one, so Git cannot yet see the fast-forward relationship.
+    git(repo, "fetch", "--no-tags", "--depth=2", "origin", FIXTURE)
+    require(git(repo, "rev-parse", f"{FIXTURE}^").decode().strip() == SEED
+            and remote_commit(repo, ref) == SEED, "Unverified fast-forward for the isolated fixture")
     git(repo, "push", "--no-follow-tags", "origin", f"{FIXTURE}:{ref}")
     pointer = previous_pointer(repo, FIXTURE, ref)
     require(remote_commit(repo, ref) == FIXTURE and pointer["manifest_sha256"] == FIXTURE_MANIFEST
