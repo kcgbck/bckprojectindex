@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0",
   "source_key": "law:005528",
-  "source_version": "0055282026062336439",
-  "effective_date": "2026-07-01",
+  "source_version": "0055282026121536941",
+  "effective_date": "2026-12-15",
   "kind": "별표",
   "annex_key": "000300E",
   "name": "국가관리연안항과 지방관리연안항의 구분(제3조제3항 관련)",
@@ -10,16 +10,16 @@
   "pointer": "/법령/별표/별표단위/2",
   "sources": [
     {
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030183",
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424163",
       "kind": "pdf",
       "status": "COLLECTED",
       "detail": "",
       "format": "PDF",
-      "sha": "0fdaf8a03f9ad93a17587f34fbbcf7ba200d3113f371803a1fe8e45f1fa81ccb",
+      "sha": "c470fb189a838691d98ee55d6d00c869825a7f6d1d24ba5f08023662d6e92bf0",
       "size": 61296
     },
     {
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030181",
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424161",
       "kind": "office",
       "status": "COLLECTED",
       "detail": "",
@@ -28,18 +28,18 @@
       "size": 28672
     },
     {
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030185",
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424165",
       "kind": "image",
       "status": "NOT_FETCHED"
     }
   ],
   "original": {
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030183",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424163",
     "kind": "pdf",
     "status": "COLLECTED",
     "detail": "",
     "format": "PDF",
-    "sha": "0fdaf8a03f9ad93a17587f34fbbcf7ba200d3113f371803a1fe8e45f1fa81ccb",
+    "sha": "c470fb189a838691d98ee55d6d00c869825a7f6d1d24ba5f08023662d6e92bf0",
     "size": 61296
   },
   "pages": 1,
@@ -48,9 +48,9 @@
   "type": "REGULAR",
   "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
   "outputs": {
-    "json": "tables/a08203e86775eb304505/table.json",
-    "html": "tables/a08203e86775eb304505/table.html",
-    "cards": "tables/a08203e86775eb304505/cards.html"
+    "json": "tables/bd15a908a8680d4701c5/table.json",
+    "html": "tables/bd15a908a8680d4701c5/table.html",
+    "cards": "tables/bd15a908a8680d4701c5/cards.html"
   },
   "table": {
     "rows": 3,

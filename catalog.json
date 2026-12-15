@@ -10397,8 +10397,8 @@
     },
     {
       "source_key": "law:005528",
-      "source_version": "0055282026062336439",
-      "effective_date": "2026-07-01",
+      "source_version": "0055282026121536941",
+      "effective_date": "2026-12-15",
       "kind": "별표",
       "annex_key": "000100E",
       "name": "항만의 구분ㆍ명칭ㆍ위치 및 구역(제3조제1항 관련)",
@@ -10406,124 +10406,129 @@
       "pointer": "/법령/별표/별표단위/0",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165028617",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422195",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "3e5d5da804c588acb9bb7b7ee6abe194aeaeadc24781e00d4fe2633d273bfd43",
-          "size": 256896
+          "sha": "fd62aae8a17f49d522812f998d95a4b26f144678866c6e565842598c381c1e39",
+          "size": 260744
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165028615",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422193",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
           "format": "HWP",
-          "sha": "2861c719f4199a10deeb8ed33cb2926629be11ea730076727d3a3efb6bf32698",
-          "size": 87552
+          "sha": "02a69313b3b953a9d2dbca7bf28d64a40b743ad3f994fdcac72bc90541d290fe",
+          "size": 84992
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030139",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422197",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030141",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422199",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030143",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422201",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030145",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422203",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030147",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422205",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030149",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422207",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030151",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422209",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030153",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422211",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030155",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422213",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030157",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422215",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030159",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422217",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030161",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424139",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030163",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424141",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030165",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424143",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030167",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424145",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030169",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424147",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030171",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424149",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030173",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424151",
+          "kind": "image",
+          "status": "NOT_FETCHED"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424153",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165028617",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422195",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "3e5d5da804c588acb9bb7b7ee6abe194aeaeadc24781e00d4fe2633d273bfd43",
-        "size": 256896
+        "sha": "fd62aae8a17f49d522812f998d95a4b26f144678866c6e565842598c381c1e39",
+        "size": 260744
       },
-      "pages": 18,
+      "pages": 19,
       "traits": [
         "MULTIPAGE"
       ],
@@ -10535,8 +10540,8 @@
     },
     {
       "source_key": "law:005528",
-      "source_version": "0055282026062336439",
-      "effective_date": "2026-07-01",
+      "source_version": "0055282026121536941",
+      "effective_date": "2026-12-15",
       "kind": "별표",
       "annex_key": "000200E",
       "name": "국가관리무역항과 지방관리무역항의 구분(제3조제2항 관련)",
@@ -10544,37 +10549,37 @@
       "pointer": "/법령/별표/별표단위/1",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030177",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424157",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "23bf24fc826faa8a16c6ffe61863900c56305ad573c20a7d2917eb7d4f45b6be",
-          "size": 57761
+          "sha": "57421dfc376e616187cd30044ab32f27b6b5825803625a6d887faf8f0f8a7656",
+          "size": 60617
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030175",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424155",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
           "format": "HWP",
-          "sha": "cbbd41bdf347927b2361ae5627802732ed0dccdd69090dfce6f68e4b05551539",
-          "size": 27648
+          "sha": "937fd4b43b186aac3027607dc75364919f511d1e303a00e3dbd27b5968051e0b",
+          "size": 27136
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030179",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424159",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030177",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424157",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "23bf24fc826faa8a16c6ffe61863900c56305ad573c20a7d2917eb7d4f45b6be",
-        "size": 57761
+        "sha": "57421dfc376e616187cd30044ab32f27b6b5825803625a6d887faf8f0f8a7656",
+        "size": 60617
       },
       "pages": 1,
       "traits": [],
@@ -10582,15 +10587,15 @@
       "type": "REGULAR",
       "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
       "outputs": {
-        "json": "tables/1d6991cfa57aeb775204/table.json",
-        "html": "tables/1d6991cfa57aeb775204/table.html",
-        "cards": "tables/1d6991cfa57aeb775204/cards.html"
+        "json": "tables/5f8ea557b857a9bece0d/table.json",
+        "html": "tables/5f8ea557b857a9bece0d/table.html",
+        "cards": "tables/5f8ea557b857a9bece0d/cards.html"
       }
     },
     {
       "source_key": "law:005528",
-      "source_version": "0055282026062336439",
-      "effective_date": "2026-07-01",
+      "source_version": "0055282026121536941",
+      "effective_date": "2026-12-15",
       "kind": "별표",
       "annex_key": "000300E",
       "name": "국가관리연안항과 지방관리연안항의 구분(제3조제3항 관련)",
@@ -10598,16 +10603,16 @@
       "pointer": "/법령/별표/별표단위/2",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030183",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424163",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "0fdaf8a03f9ad93a17587f34fbbcf7ba200d3113f371803a1fe8e45f1fa81ccb",
+          "sha": "c470fb189a838691d98ee55d6d00c869825a7f6d1d24ba5f08023662d6e92bf0",
           "size": 61296
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030181",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424161",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -10616,18 +10621,18 @@
           "size": 28672
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030185",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424165",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030183",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424163",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "0fdaf8a03f9ad93a17587f34fbbcf7ba200d3113f371803a1fe8e45f1fa81ccb",
+        "sha": "c470fb189a838691d98ee55d6d00c869825a7f6d1d24ba5f08023662d6e92bf0",
         "size": 61296
       },
       "pages": 1,
@@ -10636,15 +10641,15 @@
       "type": "REGULAR",
       "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
       "outputs": {
-        "json": "tables/a08203e86775eb304505/table.json",
-        "html": "tables/a08203e86775eb304505/table.html",
-        "cards": "tables/a08203e86775eb304505/cards.html"
+        "json": "tables/bd15a908a8680d4701c5/table.json",
+        "html": "tables/bd15a908a8680d4701c5/table.html",
+        "cards": "tables/bd15a908a8680d4701c5/cards.html"
       }
     },
     {
       "source_key": "law:005528",
-      "source_version": "0055282026062336439",
-      "effective_date": "2026-07-01",
+      "source_version": "0055282026121536941",
+      "effective_date": "2026-12-15",
       "kind": "별표",
       "annex_key": "000400E",
       "name": "국가 또는 시ㆍ도에 귀속되는 토지의 범위(제24조제1항제1호 관련)",
@@ -10652,16 +10657,16 @@
       "pointer": "/법령/별표/별표단위/3",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030189",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424169",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "06035ae20724d7245421f635ec4ad45b26b960f1ba328600921c3ca1e853245a",
+          "sha": "cd4ce8a6343a36bee406d828561b18a3cef08ea5b2a4d6380e3cf0b9f7914912",
           "size": 111056
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030187",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424167",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -10670,18 +10675,18 @@
           "size": 52224
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030191",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424171",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030189",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424169",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "06035ae20724d7245421f635ec4ad45b26b960f1ba328600921c3ca1e853245a",
+        "sha": "cd4ce8a6343a36bee406d828561b18a3cef08ea5b2a4d6380e3cf0b9f7914912",
         "size": 111056
       },
       "pages": 1,
@@ -10692,8 +10697,8 @@
     },
     {
       "source_key": "law:005528",
-      "source_version": "0055282026062336439",
-      "effective_date": "2026-07-01",
+      "source_version": "0055282026121536941",
+      "effective_date": "2026-12-15",
       "kind": "별표",
       "annex_key": "000500E",
       "name": "시설장비(제38조 관련)",
@@ -10701,16 +10706,16 @@
       "pointer": "/법령/별표/별표단위/4",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030195",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424175",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "267391f68c6c620d24188b26cefdb41b19600e2da9bc897fb5f58a574472ecbc",
+          "sha": "047bb434413c7789cf68cc0bb2e160256df74a72f583ffa005535a1f0def8653",
           "size": 162574
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030193",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424173",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -10719,23 +10724,23 @@
           "size": 64000
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030197",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424177",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030199",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424179",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030195",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424175",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "267391f68c6c620d24188b26cefdb41b19600e2da9bc897fb5f58a574472ecbc",
+        "sha": "047bb434413c7789cf68cc0bb2e160256df74a72f583ffa005535a1f0def8653",
         "size": 162574
       },
       "pages": 2,
@@ -10750,8 +10755,8 @@
     },
     {
       "source_key": "law:005528",
-      "source_version": "0055282026062336439",
-      "effective_date": "2026-07-01",
+      "source_version": "0055282026121536941",
+      "effective_date": "2026-12-15",
       "kind": "별표",
       "annex_key": "000600E",
       "name": "정기안전점검ㆍ정밀안전점검ㆍ긴급안전점검의 실시 시기 등(제41조제1항 관련)",
@@ -10759,16 +10764,16 @@
       "pointer": "/법령/별표/별표단위/5",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030203",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424183",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "fe9d9c50f384735e160becf0bf24d9e56bcec6807c08c1169c0a144a1bd4587d",
+          "sha": "2279f6e9d2246f634191df140218c13cbfcef3cd97c2640c2534182b98307930",
           "size": 134130
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030201",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424181",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -10777,23 +10782,23 @@
           "size": 62976
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030205",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424185",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030207",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424187",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030203",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424183",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "fe9d9c50f384735e160becf0bf24d9e56bcec6807c08c1169c0a144a1bd4587d",
+        "sha": "2279f6e9d2246f634191df140218c13cbfcef3cd97c2640c2534182b98307930",
         "size": 134130
       },
       "pages": 2,
@@ -10808,8 +10813,8 @@
     },
     {
       "source_key": "law:005528",
-      "source_version": "0055282026062336439",
-      "effective_date": "2026-07-01",
+      "source_version": "0055282026121536941",
+      "effective_date": "2026-12-15",
       "kind": "별표",
       "annex_key": "000700E",
       "name": "과태료의 부과기준(제96조 관련)",
@@ -10817,16 +10822,16 @@
       "pointer": "/법령/별표/별표단위/6",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030211",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424191",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "c6e20f978fa44019ec03a81adef434eed67bc256467a8b61e357cd02b700948c",
+          "sha": "23d5b4cafb70a9e84cd8913f3b7cb8175a5d7a35fbf033915fd43132cf5aea75",
           "size": 133246
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030209",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424189",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -10835,28 +10840,28 @@
           "size": 62976
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030213",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424193",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030215",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424195",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030217",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424197",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030211",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424191",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "c6e20f978fa44019ec03a81adef434eed67bc256467a8b61e357cd02b700948c",
+        "sha": "23d5b4cafb70a9e84cd8913f3b7cb8175a5d7a35fbf033915fd43132cf5aea75",
         "size": 133246
       },
       "pages": 3,

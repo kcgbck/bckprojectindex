@@ -47486,34 +47486,6 @@
       ],
       "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164999683"
     },
-    "165028615": {
-      "delivery": "OFFICIAL_LINK",
-      "kind": "office",
-      "owners": [
-        {
-          "annex_key": "000100E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/0/별표서식파일링크",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165028615"
-    },
-    "165028617": {
-      "delivery": "OFFICIAL_LINK",
-      "kind": "pdf",
-      "owners": [
-        {
-          "annex_key": "000100E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/0/별표서식PDF파일링크",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165028617"
-    },
     "165029801": {
       "delivery": "OFFICIAL_LINK",
       "kind": "office",
@@ -47577,678 +47549,6 @@
         }
       ],
       "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165029807"
-    },
-    "165030139": {
-      "alternative_pdf": {
-        "attachment_id": "165028617",
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165028617"
-      },
-      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
-      "kind": "image",
-      "owners": [
-        {
-          "annex_key": "000100E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/0",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030139"
-    },
-    "165030141": {
-      "alternative_pdf": {
-        "attachment_id": "165028617",
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165028617"
-      },
-      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
-      "kind": "image",
-      "owners": [
-        {
-          "annex_key": "000100E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/1",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030141"
-    },
-    "165030143": {
-      "alternative_pdf": {
-        "attachment_id": "165028617",
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165028617"
-      },
-      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
-      "kind": "image",
-      "owners": [
-        {
-          "annex_key": "000100E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/2",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030143"
-    },
-    "165030145": {
-      "alternative_pdf": {
-        "attachment_id": "165028617",
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165028617"
-      },
-      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
-      "kind": "image",
-      "owners": [
-        {
-          "annex_key": "000100E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/3",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030145"
-    },
-    "165030147": {
-      "alternative_pdf": {
-        "attachment_id": "165028617",
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165028617"
-      },
-      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
-      "kind": "image",
-      "owners": [
-        {
-          "annex_key": "000100E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/4",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030147"
-    },
-    "165030149": {
-      "alternative_pdf": {
-        "attachment_id": "165028617",
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165028617"
-      },
-      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
-      "kind": "image",
-      "owners": [
-        {
-          "annex_key": "000100E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/5",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030149"
-    },
-    "165030151": {
-      "alternative_pdf": {
-        "attachment_id": "165028617",
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165028617"
-      },
-      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
-      "kind": "image",
-      "owners": [
-        {
-          "annex_key": "000100E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/6",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030151"
-    },
-    "165030153": {
-      "alternative_pdf": {
-        "attachment_id": "165028617",
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165028617"
-      },
-      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
-      "kind": "image",
-      "owners": [
-        {
-          "annex_key": "000100E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/7",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030153"
-    },
-    "165030155": {
-      "alternative_pdf": {
-        "attachment_id": "165028617",
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165028617"
-      },
-      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
-      "kind": "image",
-      "owners": [
-        {
-          "annex_key": "000100E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/8",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030155"
-    },
-    "165030157": {
-      "alternative_pdf": {
-        "attachment_id": "165028617",
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165028617"
-      },
-      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
-      "kind": "image",
-      "owners": [
-        {
-          "annex_key": "000100E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/9",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030157"
-    },
-    "165030159": {
-      "alternative_pdf": {
-        "attachment_id": "165028617",
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165028617"
-      },
-      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
-      "kind": "image",
-      "owners": [
-        {
-          "annex_key": "000100E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/10",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030159"
-    },
-    "165030161": {
-      "alternative_pdf": {
-        "attachment_id": "165028617",
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165028617"
-      },
-      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
-      "kind": "image",
-      "owners": [
-        {
-          "annex_key": "000100E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/11",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030161"
-    },
-    "165030163": {
-      "alternative_pdf": {
-        "attachment_id": "165028617",
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165028617"
-      },
-      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
-      "kind": "image",
-      "owners": [
-        {
-          "annex_key": "000100E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/12",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030163"
-    },
-    "165030165": {
-      "alternative_pdf": {
-        "attachment_id": "165028617",
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165028617"
-      },
-      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
-      "kind": "image",
-      "owners": [
-        {
-          "annex_key": "000100E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/13",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030165"
-    },
-    "165030167": {
-      "alternative_pdf": {
-        "attachment_id": "165028617",
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165028617"
-      },
-      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
-      "kind": "image",
-      "owners": [
-        {
-          "annex_key": "000100E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/14",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030167"
-    },
-    "165030169": {
-      "alternative_pdf": {
-        "attachment_id": "165028617",
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165028617"
-      },
-      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
-      "kind": "image",
-      "owners": [
-        {
-          "annex_key": "000100E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/15",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030169"
-    },
-    "165030171": {
-      "alternative_pdf": {
-        "attachment_id": "165028617",
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165028617"
-      },
-      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
-      "kind": "image",
-      "owners": [
-        {
-          "annex_key": "000100E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/16",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030171"
-    },
-    "165030173": {
-      "alternative_pdf": {
-        "attachment_id": "165028617",
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165028617"
-      },
-      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
-      "kind": "image",
-      "owners": [
-        {
-          "annex_key": "000100E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/17",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030173"
-    },
-    "165030175": {
-      "delivery": "OFFICIAL_LINK",
-      "kind": "office",
-      "owners": [
-        {
-          "annex_key": "000200E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/1/별표서식파일링크",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030175"
-    },
-    "165030177": {
-      "delivery": "OFFICIAL_LINK",
-      "kind": "pdf",
-      "owners": [
-        {
-          "annex_key": "000200E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/1/별표서식PDF파일링크",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030177"
-    },
-    "165030179": {
-      "alternative_pdf": {
-        "attachment_id": "165030177",
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030177"
-      },
-      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
-      "kind": "image",
-      "owners": [
-        {
-          "annex_key": "000200E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/1/별표서식이미지파일링크",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030179"
-    },
-    "165030181": {
-      "delivery": "OFFICIAL_LINK",
-      "kind": "office",
-      "owners": [
-        {
-          "annex_key": "000300E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/2/별표서식파일링크",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030181"
-    },
-    "165030183": {
-      "delivery": "OFFICIAL_LINK",
-      "kind": "pdf",
-      "owners": [
-        {
-          "annex_key": "000300E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/2/별표서식PDF파일링크",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030183"
-    },
-    "165030185": {
-      "alternative_pdf": {
-        "attachment_id": "165030183",
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030183"
-      },
-      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
-      "kind": "image",
-      "owners": [
-        {
-          "annex_key": "000300E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/2/별표서식이미지파일링크",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030185"
-    },
-    "165030187": {
-      "delivery": "OFFICIAL_LINK",
-      "kind": "office",
-      "owners": [
-        {
-          "annex_key": "000400E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/3/별표서식파일링크",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030187"
-    },
-    "165030189": {
-      "delivery": "OFFICIAL_LINK",
-      "kind": "pdf",
-      "owners": [
-        {
-          "annex_key": "000400E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/3/별표서식PDF파일링크",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030189"
-    },
-    "165030191": {
-      "alternative_pdf": {
-        "attachment_id": "165030189",
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030189"
-      },
-      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
-      "kind": "image",
-      "owners": [
-        {
-          "annex_key": "000400E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/3/별표서식이미지파일링크",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030191"
-    },
-    "165030193": {
-      "delivery": "OFFICIAL_LINK",
-      "kind": "office",
-      "owners": [
-        {
-          "annex_key": "000500E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/4/별표서식파일링크",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030193"
-    },
-    "165030195": {
-      "delivery": "OFFICIAL_LINK",
-      "kind": "pdf",
-      "owners": [
-        {
-          "annex_key": "000500E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/4/별표서식PDF파일링크",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030195"
-    },
-    "165030197": {
-      "alternative_pdf": {
-        "attachment_id": "165030195",
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030195"
-      },
-      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
-      "kind": "image",
-      "owners": [
-        {
-          "annex_key": "000500E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/4/별표서식이미지파일링크/0",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030197"
-    },
-    "165030199": {
-      "alternative_pdf": {
-        "attachment_id": "165030195",
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030195"
-      },
-      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
-      "kind": "image",
-      "owners": [
-        {
-          "annex_key": "000500E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/4/별표서식이미지파일링크/1",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030199"
-    },
-    "165030201": {
-      "delivery": "OFFICIAL_LINK",
-      "kind": "office",
-      "owners": [
-        {
-          "annex_key": "000600E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/5/별표서식파일링크",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030201"
-    },
-    "165030203": {
-      "delivery": "OFFICIAL_LINK",
-      "kind": "pdf",
-      "owners": [
-        {
-          "annex_key": "000600E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/5/별표서식PDF파일링크",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030203"
-    },
-    "165030205": {
-      "alternative_pdf": {
-        "attachment_id": "165030203",
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030203"
-      },
-      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
-      "kind": "image",
-      "owners": [
-        {
-          "annex_key": "000600E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/5/별표서식이미지파일링크/0",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030205"
-    },
-    "165030207": {
-      "alternative_pdf": {
-        "attachment_id": "165030203",
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030203"
-      },
-      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
-      "kind": "image",
-      "owners": [
-        {
-          "annex_key": "000600E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/5/별표서식이미지파일링크/1",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030207"
-    },
-    "165030209": {
-      "delivery": "OFFICIAL_LINK",
-      "kind": "office",
-      "owners": [
-        {
-          "annex_key": "000700E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/6/별표서식파일링크",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030209"
-    },
-    "165030211": {
-      "delivery": "OFFICIAL_LINK",
-      "kind": "pdf",
-      "owners": [
-        {
-          "annex_key": "000700E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/6/별표서식PDF파일링크",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030211"
-    },
-    "165030213": {
-      "alternative_pdf": {
-        "attachment_id": "165030211",
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030211"
-      },
-      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
-      "kind": "image",
-      "owners": [
-        {
-          "annex_key": "000700E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/6/별표서식이미지파일링크/0",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030213"
-    },
-    "165030215": {
-      "alternative_pdf": {
-        "attachment_id": "165030211",
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030211"
-      },
-      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
-      "kind": "image",
-      "owners": [
-        {
-          "annex_key": "000700E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/6/별표서식이미지파일링크/1",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030215"
-    },
-    "165030217": {
-      "alternative_pdf": {
-        "attachment_id": "165030211",
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030211"
-      },
-      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
-      "kind": "image",
-      "owners": [
-        {
-          "annex_key": "000700E",
-          "kind": "별표",
-          "pointer": "/법령/별표/별표단위/6/별표서식이미지파일링크/2",
-          "source_key": "law:005528",
-          "source_version": "0055282026062336439"
-        }
-      ],
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030217"
     },
     "165059789": {
       "delivery": "OFFICIAL_LINK",
@@ -173880,6 +173180,915 @@
         "status": "COLLECTED"
       }
     },
+    "172418901": {
+      "delivery": "OFFICIAL_LINK",
+      "kind": "other",
+      "owners": [
+        {
+          "annex_key": null,
+          "kind": null,
+          "pointer": "/법령/개정문/개정문내용/0/9",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172418901",
+      "verification": {
+        "bytes": 32418,
+        "format": "GIF",
+        "sha256": "91ec15a514bcabd1b1b6dd5ab5c801a5655951c3e1ad3b91e5d061707ac656f4",
+        "status": "COLLECTED"
+      }
+    },
+    "172422193": {
+      "delivery": "OFFICIAL_LINK",
+      "kind": "office",
+      "owners": [
+        {
+          "annex_key": "000100E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/0/별표서식파일링크",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422193",
+      "verification": {
+        "bytes": 84992,
+        "format": "HWP",
+        "sha256": "02a69313b3b953a9d2dbca7bf28d64a40b743ad3f994fdcac72bc90541d290fe",
+        "status": "COLLECTED"
+      }
+    },
+    "172422195": {
+      "delivery": "OFFICIAL_LINK",
+      "kind": "pdf",
+      "owners": [
+        {
+          "annex_key": "000100E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/0/별표서식PDF파일링크",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422195",
+      "verification": {
+        "bytes": 260744,
+        "format": "PDF",
+        "sha256": "fd62aae8a17f49d522812f998d95a4b26f144678866c6e565842598c381c1e39",
+        "status": "COLLECTED"
+      }
+    },
+    "172422197": {
+      "alternative_pdf": {
+        "attachment_id": "172422195",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422195"
+      },
+      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
+      "kind": "image",
+      "owners": [
+        {
+          "annex_key": "000100E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/0",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422197",
+      "verification": {
+        "status": "PDF_ALTERNATIVE"
+      }
+    },
+    "172422199": {
+      "alternative_pdf": {
+        "attachment_id": "172422195",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422195"
+      },
+      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
+      "kind": "image",
+      "owners": [
+        {
+          "annex_key": "000100E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/1",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422199",
+      "verification": {
+        "status": "PDF_ALTERNATIVE"
+      }
+    },
+    "172422201": {
+      "alternative_pdf": {
+        "attachment_id": "172422195",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422195"
+      },
+      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
+      "kind": "image",
+      "owners": [
+        {
+          "annex_key": "000100E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/2",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422201",
+      "verification": {
+        "status": "PDF_ALTERNATIVE"
+      }
+    },
+    "172422203": {
+      "alternative_pdf": {
+        "attachment_id": "172422195",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422195"
+      },
+      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
+      "kind": "image",
+      "owners": [
+        {
+          "annex_key": "000100E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/3",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422203",
+      "verification": {
+        "status": "PDF_ALTERNATIVE"
+      }
+    },
+    "172422205": {
+      "alternative_pdf": {
+        "attachment_id": "172422195",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422195"
+      },
+      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
+      "kind": "image",
+      "owners": [
+        {
+          "annex_key": "000100E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/4",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422205",
+      "verification": {
+        "status": "PDF_ALTERNATIVE"
+      }
+    },
+    "172422207": {
+      "alternative_pdf": {
+        "attachment_id": "172422195",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422195"
+      },
+      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
+      "kind": "image",
+      "owners": [
+        {
+          "annex_key": "000100E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/5",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422207",
+      "verification": {
+        "status": "PDF_ALTERNATIVE"
+      }
+    },
+    "172422209": {
+      "alternative_pdf": {
+        "attachment_id": "172422195",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422195"
+      },
+      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
+      "kind": "image",
+      "owners": [
+        {
+          "annex_key": "000100E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/6",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422209",
+      "verification": {
+        "status": "PDF_ALTERNATIVE"
+      }
+    },
+    "172422211": {
+      "alternative_pdf": {
+        "attachment_id": "172422195",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422195"
+      },
+      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
+      "kind": "image",
+      "owners": [
+        {
+          "annex_key": "000100E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/7",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422211",
+      "verification": {
+        "status": "PDF_ALTERNATIVE"
+      }
+    },
+    "172422213": {
+      "alternative_pdf": {
+        "attachment_id": "172422195",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422195"
+      },
+      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
+      "kind": "image",
+      "owners": [
+        {
+          "annex_key": "000100E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/8",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422213",
+      "verification": {
+        "status": "PDF_ALTERNATIVE"
+      }
+    },
+    "172422215": {
+      "alternative_pdf": {
+        "attachment_id": "172422195",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422195"
+      },
+      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
+      "kind": "image",
+      "owners": [
+        {
+          "annex_key": "000100E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/9",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422215",
+      "verification": {
+        "status": "PDF_ALTERNATIVE"
+      }
+    },
+    "172422217": {
+      "alternative_pdf": {
+        "attachment_id": "172422195",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422195"
+      },
+      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
+      "kind": "image",
+      "owners": [
+        {
+          "annex_key": "000100E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/10",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422217",
+      "verification": {
+        "status": "PDF_ALTERNATIVE"
+      }
+    },
+    "172424139": {
+      "alternative_pdf": {
+        "attachment_id": "172422195",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422195"
+      },
+      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
+      "kind": "image",
+      "owners": [
+        {
+          "annex_key": "000100E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/11",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424139",
+      "verification": {
+        "status": "PDF_ALTERNATIVE"
+      }
+    },
+    "172424141": {
+      "alternative_pdf": {
+        "attachment_id": "172422195",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422195"
+      },
+      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
+      "kind": "image",
+      "owners": [
+        {
+          "annex_key": "000100E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/12",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424141",
+      "verification": {
+        "status": "PDF_ALTERNATIVE"
+      }
+    },
+    "172424143": {
+      "alternative_pdf": {
+        "attachment_id": "172422195",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422195"
+      },
+      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
+      "kind": "image",
+      "owners": [
+        {
+          "annex_key": "000100E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/13",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424143",
+      "verification": {
+        "status": "PDF_ALTERNATIVE"
+      }
+    },
+    "172424145": {
+      "alternative_pdf": {
+        "attachment_id": "172422195",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422195"
+      },
+      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
+      "kind": "image",
+      "owners": [
+        {
+          "annex_key": "000100E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/14",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424145",
+      "verification": {
+        "status": "PDF_ALTERNATIVE"
+      }
+    },
+    "172424147": {
+      "alternative_pdf": {
+        "attachment_id": "172422195",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422195"
+      },
+      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
+      "kind": "image",
+      "owners": [
+        {
+          "annex_key": "000100E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/15",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424147",
+      "verification": {
+        "status": "PDF_ALTERNATIVE"
+      }
+    },
+    "172424149": {
+      "alternative_pdf": {
+        "attachment_id": "172422195",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422195"
+      },
+      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
+      "kind": "image",
+      "owners": [
+        {
+          "annex_key": "000100E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/16",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424149",
+      "verification": {
+        "status": "PDF_ALTERNATIVE"
+      }
+    },
+    "172424151": {
+      "alternative_pdf": {
+        "attachment_id": "172422195",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422195"
+      },
+      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
+      "kind": "image",
+      "owners": [
+        {
+          "annex_key": "000100E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/17",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424151",
+      "verification": {
+        "status": "PDF_ALTERNATIVE"
+      }
+    },
+    "172424153": {
+      "alternative_pdf": {
+        "attachment_id": "172422195",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172422195"
+      },
+      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
+      "kind": "image",
+      "owners": [
+        {
+          "annex_key": "000100E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/0/별표서식이미지파일링크/18",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424153",
+      "verification": {
+        "status": "PDF_ALTERNATIVE"
+      }
+    },
+    "172424155": {
+      "delivery": "OFFICIAL_LINK",
+      "kind": "office",
+      "owners": [
+        {
+          "annex_key": "000200E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/1/별표서식파일링크",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424155",
+      "verification": {
+        "bytes": 27136,
+        "format": "HWP",
+        "sha256": "937fd4b43b186aac3027607dc75364919f511d1e303a00e3dbd27b5968051e0b",
+        "status": "COLLECTED"
+      }
+    },
+    "172424157": {
+      "delivery": "OFFICIAL_LINK",
+      "kind": "pdf",
+      "owners": [
+        {
+          "annex_key": "000200E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/1/별표서식PDF파일링크",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424157",
+      "verification": {
+        "bytes": 60617,
+        "format": "PDF",
+        "sha256": "57421dfc376e616187cd30044ab32f27b6b5825803625a6d887faf8f0f8a7656",
+        "status": "COLLECTED"
+      }
+    },
+    "172424159": {
+      "alternative_pdf": {
+        "attachment_id": "172424157",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424157"
+      },
+      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
+      "kind": "image",
+      "owners": [
+        {
+          "annex_key": "000200E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/1/별표서식이미지파일링크",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424159",
+      "verification": {
+        "status": "PDF_ALTERNATIVE"
+      }
+    },
+    "172424161": {
+      "delivery": "OFFICIAL_LINK",
+      "kind": "office",
+      "owners": [
+        {
+          "annex_key": "000300E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/2/별표서식파일링크",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424161",
+      "verification": {
+        "bytes": 28672,
+        "format": "HWP",
+        "sha256": "61d79c6c49ac3b55c5158ef501e4c343d5592ff26e36f9ecc98a21bd70b2cfbb",
+        "status": "COLLECTED"
+      }
+    },
+    "172424163": {
+      "delivery": "OFFICIAL_LINK",
+      "kind": "pdf",
+      "owners": [
+        {
+          "annex_key": "000300E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/2/별표서식PDF파일링크",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424163",
+      "verification": {
+        "bytes": 61296,
+        "format": "PDF",
+        "sha256": "c470fb189a838691d98ee55d6d00c869825a7f6d1d24ba5f08023662d6e92bf0",
+        "status": "COLLECTED"
+      }
+    },
+    "172424165": {
+      "alternative_pdf": {
+        "attachment_id": "172424163",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424163"
+      },
+      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
+      "kind": "image",
+      "owners": [
+        {
+          "annex_key": "000300E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/2/별표서식이미지파일링크",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424165",
+      "verification": {
+        "status": "PDF_ALTERNATIVE"
+      }
+    },
+    "172424167": {
+      "delivery": "OFFICIAL_LINK",
+      "kind": "office",
+      "owners": [
+        {
+          "annex_key": "000400E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/3/별표서식파일링크",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424167",
+      "verification": {
+        "bytes": 52224,
+        "format": "HWP",
+        "sha256": "96f2b6918eb59788ea86a4ab520c31299701fdc8c98519bc716fcef67c119f89",
+        "status": "COLLECTED"
+      }
+    },
+    "172424169": {
+      "delivery": "OFFICIAL_LINK",
+      "kind": "pdf",
+      "owners": [
+        {
+          "annex_key": "000400E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/3/별표서식PDF파일링크",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424169",
+      "verification": {
+        "bytes": 111056,
+        "format": "PDF",
+        "sha256": "cd4ce8a6343a36bee406d828561b18a3cef08ea5b2a4d6380e3cf0b9f7914912",
+        "status": "COLLECTED"
+      }
+    },
+    "172424171": {
+      "alternative_pdf": {
+        "attachment_id": "172424169",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424169"
+      },
+      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
+      "kind": "image",
+      "owners": [
+        {
+          "annex_key": "000400E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/3/별표서식이미지파일링크",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424171",
+      "verification": {
+        "status": "PDF_ALTERNATIVE"
+      }
+    },
+    "172424173": {
+      "delivery": "OFFICIAL_LINK",
+      "kind": "office",
+      "owners": [
+        {
+          "annex_key": "000500E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/4/별표서식파일링크",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424173",
+      "verification": {
+        "bytes": 64000,
+        "format": "HWP",
+        "sha256": "9f811535bd7cf1c34e41fd115b637be0d7a62dd7355f4006fda7045e2c75a688",
+        "status": "COLLECTED"
+      }
+    },
+    "172424175": {
+      "delivery": "OFFICIAL_LINK",
+      "kind": "pdf",
+      "owners": [
+        {
+          "annex_key": "000500E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/4/별표서식PDF파일링크",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424175",
+      "verification": {
+        "bytes": 162574,
+        "format": "PDF",
+        "sha256": "047bb434413c7789cf68cc0bb2e160256df74a72f583ffa005535a1f0def8653",
+        "status": "COLLECTED"
+      }
+    },
+    "172424177": {
+      "alternative_pdf": {
+        "attachment_id": "172424175",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424175"
+      },
+      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
+      "kind": "image",
+      "owners": [
+        {
+          "annex_key": "000500E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/4/별표서식이미지파일링크/0",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424177",
+      "verification": {
+        "status": "PDF_ALTERNATIVE"
+      }
+    },
+    "172424179": {
+      "alternative_pdf": {
+        "attachment_id": "172424175",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424175"
+      },
+      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
+      "kind": "image",
+      "owners": [
+        {
+          "annex_key": "000500E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/4/별표서식이미지파일링크/1",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424179",
+      "verification": {
+        "status": "PDF_ALTERNATIVE"
+      }
+    },
+    "172424181": {
+      "delivery": "OFFICIAL_LINK",
+      "kind": "office",
+      "owners": [
+        {
+          "annex_key": "000600E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/5/별표서식파일링크",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424181",
+      "verification": {
+        "bytes": 62976,
+        "format": "HWP",
+        "sha256": "51d799381896d91bd7e9789ab752fe5d82929cf8217cf6efb58c6aadca33996d",
+        "status": "COLLECTED"
+      }
+    },
+    "172424183": {
+      "delivery": "OFFICIAL_LINK",
+      "kind": "pdf",
+      "owners": [
+        {
+          "annex_key": "000600E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/5/별표서식PDF파일링크",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424183",
+      "verification": {
+        "bytes": 134130,
+        "format": "PDF",
+        "sha256": "2279f6e9d2246f634191df140218c13cbfcef3cd97c2640c2534182b98307930",
+        "status": "COLLECTED"
+      }
+    },
+    "172424185": {
+      "alternative_pdf": {
+        "attachment_id": "172424183",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424183"
+      },
+      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
+      "kind": "image",
+      "owners": [
+        {
+          "annex_key": "000600E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/5/별표서식이미지파일링크/0",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424185",
+      "verification": {
+        "status": "PDF_ALTERNATIVE"
+      }
+    },
+    "172424187": {
+      "alternative_pdf": {
+        "attachment_id": "172424183",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424183"
+      },
+      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
+      "kind": "image",
+      "owners": [
+        {
+          "annex_key": "000600E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/5/별표서식이미지파일링크/1",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424187",
+      "verification": {
+        "status": "PDF_ALTERNATIVE"
+      }
+    },
+    "172424189": {
+      "delivery": "OFFICIAL_LINK",
+      "kind": "office",
+      "owners": [
+        {
+          "annex_key": "000700E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/6/별표서식파일링크",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424189",
+      "verification": {
+        "bytes": 62976,
+        "format": "HWP",
+        "sha256": "3e0541ed77fc89b8c2698a49c04ef2cd15daf5c20838a41fca73e1bd29c8ee6d",
+        "status": "COLLECTED"
+      }
+    },
+    "172424191": {
+      "delivery": "OFFICIAL_LINK",
+      "kind": "pdf",
+      "owners": [
+        {
+          "annex_key": "000700E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/6/별표서식PDF파일링크",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424191",
+      "verification": {
+        "bytes": 133246,
+        "format": "PDF",
+        "sha256": "23d5b4cafb70a9e84cd8913f3b7cb8175a5d7a35fbf033915fd43132cf5aea75",
+        "status": "COLLECTED"
+      }
+    },
+    "172424193": {
+      "alternative_pdf": {
+        "attachment_id": "172424191",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424191"
+      },
+      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
+      "kind": "image",
+      "owners": [
+        {
+          "annex_key": "000700E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/6/별표서식이미지파일링크/0",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424193",
+      "verification": {
+        "status": "PDF_ALTERNATIVE"
+      }
+    },
+    "172424195": {
+      "alternative_pdf": {
+        "attachment_id": "172424191",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424191"
+      },
+      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
+      "kind": "image",
+      "owners": [
+        {
+          "annex_key": "000700E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/6/별표서식이미지파일링크/1",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424195",
+      "verification": {
+        "status": "PDF_ALTERNATIVE"
+      }
+    },
+    "172424197": {
+      "alternative_pdf": {
+        "attachment_id": "172424191",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424191"
+      },
+      "delivery": "OFFICIAL_PDF_ALTERNATIVE",
+      "kind": "image",
+      "owners": [
+        {
+          "annex_key": "000700E",
+          "kind": "별표",
+          "pointer": "/법령/별표/별표단위/6/별표서식이미지파일링크/2",
+          "source_key": "law:005528",
+          "source_version": "0055282026121536941"
+        }
+      ],
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424197",
+      "verification": {
+        "status": "PDF_ALTERNATIVE"
+      }
+    },
     "172526545": {
       "delivery": "OFFICIAL_LINK",
       "kind": "other",
@@ -175074,7 +175283,7 @@
       "url": "https://www.law.go.kr/flDownload.do?flSeq=68090903"
     },
     "70951801": {
-      "delivery": "APPROVED_RELEASE",
+      "delivery": "OFFICIAL_LINK",
       "kind": "image",
       "owners": [
         {
@@ -175082,18 +175291,16 @@
           "kind": "부칙",
           "pointer": "/법령/부칙/부칙단위/0/부칙내용/0/79",
           "source_key": "law:005528",
-          "source_version": "0055282026062336439"
+          "source_version": "0055282026121536941"
         }
       ],
-      "release": {
-        "member": "attachments/70951801.gif",
-        "member_bytes": 2737,
-        "member_sha256": "8e8e7e22a43c3df55580407be8cf0038ed7db075f184de3a66795812a9b2c5a7",
-        "sha256_url": "https://github.com/kcgbck/bckprojectindex/releases/download/law-priority-attachments-20261210-verify/laws-priority-attachments-20261210.zip.sha256",
-        "zip_sha256": "8c168fe29a8b0d8c62d497a4c3b85c6e5608a806c40c21265a64a4ccfdab6dd2",
-        "zip_url": "https://github.com/kcgbck/bckprojectindex/releases/download/law-priority-attachments-20261210-verify/laws-priority-attachments-20261210.zip"
-      },
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=70951801"
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=70951801",
+      "verification": {
+        "bytes": 2737,
+        "format": "GIF",
+        "sha256": "8e8e7e22a43c3df55580407be8cf0038ed7db075f184de3a66795812a9b2c5a7",
+        "status": "COLLECTED"
+      }
     },
     "75680431": {
       "delivery": "OFFICIAL_LINK",
@@ -175366,6 +175573,6 @@
       "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=84570097"
     }
   },
-  "source_batch_sha256": "372aabde51bf84e83b071bd9c354f351bafcd195bef7195044742e933de04df7",
+  "source_batch_sha256": "411a10c0caf1a0fae42af18f4ebb0f678bd1311377cc25048e7efeb9fde18941",
   "source_snapshot_id": "c4f85db2b572fb3b8097dfc4a6a8ec11808a6a2b0ce34027cc95cdd5d0236087"
 }

@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0",
   "source_key": "law:005528",
-  "source_version": "0055282026062336439",
-  "effective_date": "2026-07-01",
+  "source_version": "0055282026121536941",
+  "effective_date": "2026-12-15",
   "kind": "별표",
   "annex_key": "000200E",
   "name": "국가관리무역항과 지방관리무역항의 구분(제3조제2항 관련)",
@@ -10,37 +10,37 @@
   "pointer": "/법령/별표/별표단위/1",
   "sources": [
     {
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030177",
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424157",
       "kind": "pdf",
       "status": "COLLECTED",
       "detail": "",
       "format": "PDF",
-      "sha": "23bf24fc826faa8a16c6ffe61863900c56305ad573c20a7d2917eb7d4f45b6be",
-      "size": 57761
+      "sha": "57421dfc376e616187cd30044ab32f27b6b5825803625a6d887faf8f0f8a7656",
+      "size": 60617
     },
     {
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030175",
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424155",
       "kind": "office",
       "status": "COLLECTED",
       "detail": "",
       "format": "HWP",
-      "sha": "cbbd41bdf347927b2361ae5627802732ed0dccdd69090dfce6f68e4b05551539",
-      "size": 27648
+      "sha": "937fd4b43b186aac3027607dc75364919f511d1e303a00e3dbd27b5968051e0b",
+      "size": 27136
     },
     {
-      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030179",
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424159",
       "kind": "image",
       "status": "NOT_FETCHED"
     }
   ],
   "original": {
-    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=165030177",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172424157",
     "kind": "pdf",
     "status": "COLLECTED",
     "detail": "",
     "format": "PDF",
-    "sha": "23bf24fc826faa8a16c6ffe61863900c56305ad573c20a7d2917eb7d4f45b6be",
-    "size": 57761
+    "sha": "57421dfc376e616187cd30044ab32f27b6b5825803625a6d887faf8f0f8a7656",
+    "size": 60617
   },
   "pages": 1,
   "traits": [],
@@ -48,9 +48,9 @@
   "type": "REGULAR",
   "reason": "INDEPENDENT_CELL_AND_LAYOUT_MATCH",
   "outputs": {
-    "json": "tables/1d6991cfa57aeb775204/table.json",
-    "html": "tables/1d6991cfa57aeb775204/table.html",
-    "cards": "tables/1d6991cfa57aeb775204/cards.html"
+    "json": "tables/5f8ea557b857a9bece0d/table.json",
+    "html": "tables/5f8ea557b857a9bece0d/table.html",
+    "cards": "tables/5f8ea557b857a9bece0d/cards.html"
   },
   "table": {
     "rows": 3,
@@ -65,10 +65,10 @@
         "source_location": {
           "page": 1,
           "bbox": [
-            58.049,
-            118.071,
-            170.668,
-            138.449
+            72.321,
+            132.335,
+            184.941,
+            152.713
           ],
           "office_row": 2,
           "office_col": 0
@@ -83,10 +83,10 @@
         "source_location": {
           "page": 1,
           "bbox": [
-            170.668,
-            118.071,
-            508.527,
-            138.449
+            184.941,
+            132.335,
+            522.799,
+            152.713
           ],
           "office_row": 2,
           "office_col": 1
@@ -101,10 +101,10 @@
         "source_location": {
           "page": 1,
           "bbox": [
-            58.049,
-            138.449,
-            170.668,
-            183.759
+            72.321,
+            152.713,
+            184.941,
+            219.24
           ],
           "office_row": 3,
           "office_col": 0
@@ -115,14 +115,14 @@
         "col": 1,
         "row_span": 1,
         "col_span": 1,
-        "text_raw": "경인항, 인천항, 평택ㆍ당진항, 대산항, 장항항, 군산항, 목포항,  여수항, 광양항, 마산항, 부산항, 울산항, 포항항, 동해ㆍ묵호항",
+        "text_raw": "경인항, 인천항, 평택ㆍ당진항, 대산항, 장항항, 새만금항, 목포 항, 여수항, 광양항, 마산항, 부산항, 울산항, 포항항, 동해ㆍ묵 호항",
         "source_location": {
           "page": 1,
           "bbox": [
-            170.668,
-            138.449,
-            508.527,
-            183.759
+            184.941,
+            152.713,
+            522.799,
+            219.24
           ],
           "office_row": 3,
           "office_col": 1
@@ -137,10 +137,10 @@
         "source_location": {
           "page": 1,
           "bbox": [
-            58.049,
-            183.759,
-            170.668,
-            250.286
+            72.321,
+            219.24,
+            184.941,
+            285.648
           ],
           "office_row": 4,
           "office_col": 0
@@ -155,17 +155,17 @@
         "source_location": {
           "page": 1,
           "bbox": [
-            170.668,
-            183.759,
-            508.527,
-            250.286
+            184.941,
+            219.24,
+            522.799,
+            285.648
           ],
           "office_row": 4,
           "office_col": 1
         }
       }
     ],
-    "context": "■ 항만법 시행령 [별표 2]\n국가관리무역항과 지방관리무역항의 구분(제3조제2항 관련)",
+    "context": "■ 항만법 시행령 [별표 2] <개정 2026. 12. 15.>\n국가관리무역항과 지방관리무역항의 구분(제3조제2항 관련)",
     "footnotes": [],
     "repeated_headers": [],
     "checks": [

@@ -5,22 +5,22 @@
     "snapshot_id": "c4f85db2b572fb3b8097dfc4a6a8ec11808a6a2b0ce34027cc95cdd5d0236087"
   },
   "base_commit": "a13c72269987309474b556c9b3870568519c5a9f",
-  "batch_sha256": "372aabde51bf84e83b071bd9c354f351bafcd195bef7195044742e933de04df7",
-  "captured_at": "2026-12-14T05:04:00.240000+00:00",
+  "batch_sha256": "411a10c0caf1a0fae42af18f4ebb0f678bd1311377cc25048e7efeb9fde18941",
+  "captured_at": "2026-12-15T11:26:23.641000+00:00",
   "collection_commit": "6d5fc139fd6b66242d2a4090f95d1c7c67784fe9",
   "coverage": {
     "annexes": 2777,
     "attachment_kind_counts": {
       "image:COLLECTED": 78,
-      "image:REFERENCE_ONLY": 4881,
+      "image:REFERENCE_ONLY": 4882,
       "office:COLLECTED": 2777,
-      "other:COLLECTED": 15,
+      "other:COLLECTED": 16,
       "other:REFERENCE_ONLY": 106,
       "pdf:COLLECTED": 2764
     },
     "attachment_status": {
-      "COLLECTED": 5634,
-      "REFERENCE_ONLY": 4987
+      "COLLECTED": 5635,
+      "REFERENCE_ONLY": 4988
     },
     "laws": 178,
     "table_status": {
@@ -36,20 +36,20 @@
       "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
     },
     "attachments.json": {
-      "bytes": 5637197,
-      "sha256": "57e082106f9549a0ee5bfde48cfed7f8d444b294e24f911bdfd03ecae2171ed8"
+      "bytes": 5642753,
+      "sha256": "7cfbfd3580017744b0ef6a48d7e209f06db43ba4620721e331597673a77e16a5"
     },
     "catalog.json": {
-      "bytes": 4920419,
-      "sha256": "a0de3c4bf0dafab6818bdd4e4c21ec9ba8c40e72fb269e7906b58464f703aadc"
+      "bytes": 4920577,
+      "sha256": "5ad15b34468ada9d54f105caf54f5ca0bf0f7774bf84f0baaba49c6d78e91d82"
     },
     "change-events.json": {
-      "bytes": 75607,
-      "sha256": "d3f1d0994afecbdb4a669311680047f36a580ac7d3cb0184af621eab39736021"
+      "bytes": 164515,
+      "sha256": "4b8a4d8e59c8d9298b7233040323e1e823825b2b4f4ebe081f1bf2403673a1ee"
     },
     "index.html": {
       "bytes": 814433,
-      "sha256": "2c05a1a63e47c8a307f05ae64a2d4982d34c9aade84f205dcd11e1114d493f91"
+      "sha256": "1e346600fa9aea203c1a732334ef10ea4a026b701caeb1807b2bfdf4e3c6d107"
     },
     "laws_consolidated/01_법률_통합본_01.txt": {
       "bytes": 6512382,
@@ -60,8 +60,8 @@
       "sha256": "3e8c532f225c59b4e93c8bfa7bde2123bfb5e4a765ee2cdbc59310e5856b9555"
     },
     "laws_consolidated/02_시행령_통합본_01.txt": {
-      "bytes": 6588278,
-      "sha256": "8448ba85bba6039354ac8950221ef1409a1094bb2c8701a68cc2ee11b8fb3186"
+      "bytes": 6591365,
+      "sha256": "1d42a293ad925544e92a3ae82b2fde625fe8e42fcd1686892da908f0dadf5965"
     },
     "laws_consolidated/02_시행령_통합본_02.txt": {
       "bytes": 2813788,
@@ -80,8 +80,8 @@
       "sha256": "2a9694335b3b55e7a428e8c1100f26147dc4ee8138e862b502fa29dacd4d395f"
     },
     "laws_consolidated/03_시행규칙_통합본_04.txt": {
-      "bytes": 6208261,
-      "sha256": "4224133cbe966d1fb6300f5196477fcfe82f756da2a5398a06081903268a974f"
+      "bytes": 6208259,
+      "sha256": "be628f6d822aaeb9dbf33260177e1f041759c63fa667c93baa7d7edd876a8ccc"
     },
     "laws_consolidated/03_시행규칙_통합본_05.txt": {
       "bytes": 5583251,
@@ -96,8 +96,8 @@
       "sha256": "fe18a3352780fc6d84704b35ea43b24b8f8f96227464f2b9a429fdc0b74ab788"
     },
     "laws_data.json": {
-      "bytes": 57765917,
-      "sha256": "372aabde51bf84e83b071bd9c354f351bafcd195bef7195044742e933de04df7"
+      "bytes": 57769217,
+      "sha256": "411a10c0caf1a0fae42af18f4ebb0f678bd1311377cc25048e7efeb9fde18941"
     },
     "laws_history/admrul/68861/2100000181898.json": {
       "bytes": 60349,
@@ -114,6 +114,10 @@
     "laws_history/admrul/87086/2100000231428.json": {
       "bytes": 6262,
       "sha256": "01858a551eda8c0e6e515bb7d305a9e91e177b43e48e2dfbabe201e8b0db7b72"
+    },
+    "laws_history/law/005528/0055282026062336439.json": {
+      "bytes": 405250,
+      "sha256": "815fbce731a0759548bdaa6855778d9f233bd89b29d98f1af53bad704eb14c84"
     },
     "laws_txt/(강릉해양경찰서) 수상레저활동 금지구역 지정 고시.txt": {
       "bytes": 11759,
@@ -548,8 +552,8 @@
       "sha256": "5ff8de9afc04063744cab8ec17be6f2a7e382641cee5585140f88688debc5709"
     },
     "laws_txt/연안사고 예방에 관한 법률 시행규칙.txt": {
-      "bytes": 160780,
-      "sha256": "e766b57b784496cfae8a186e201c163d210f86989cb58005d9c2d2b66ec0eb16"
+      "bytes": 160778,
+      "sha256": "48908c7c4d7acab0f064a78bcfa82b6968a54629c10c8ba75ae82905eac130c8"
     },
     "laws_txt/연안사고 예방에 관한 법률 시행령.txt": {
       "bytes": 72678,
@@ -648,8 +652,8 @@
       "sha256": "1a6d66cc4a9d70ff43ff1c68de7df57724f02914644aaa40fca0bb9e474e856a"
     },
     "laws_txt/항만법 시행령.txt": {
-      "bytes": 405249,
-      "sha256": "f1fbf2899f559f37abb446cbabf5fb4269ac729c15772cf64b5ecc0e752c6d25"
+      "bytes": 408293,
+      "sha256": "463fa5d45a112a528fc66a2fccd6a21955f66754a1374709e049d1a81a506c45"
     },
     "laws_txt/항만법.txt": {
       "bytes": 309399,
@@ -828,16 +832,16 @@
       "sha256": "ce8d0f8ac932bb75c8727eb10e7040751240f20d091dcd66cfc92bff59d91f44"
     },
     "revision-impact.json": {
-      "bytes": 24948,
-      "sha256": "50a2d393af9dc751ff69971ae0d0be37495b581093fac0e243de57b290f0e839"
+      "bytes": 67407,
+      "sha256": "3f5847997621d9782d43c96bda7357193e3b0e54991addaa2387e1bd7705f8fa"
     },
     "styles.css": {
       "bytes": 1467,
       "sha256": "7390862315247150758c3ed2146a9f89bdff9006d4eaf43eefd244740bc52673"
     },
     "summary.json": {
-      "bytes": 2614,
-      "sha256": "5a87c6fd007da1943b6e1adea97d5e32434c3cc11665422474578f13e93ddc90"
+      "bytes": 2642,
+      "sha256": "4af1c1fa76690bc69d4e893b6f174d3f2d6325b11c7bd3eefc55ce3f121f5599"
     },
     "tables/0e88120d8a3118446a8d/cards.html": {
       "bytes": 4321,
@@ -946,18 +950,6 @@
     "tables/1bb6aa621640fd99b095/table.json": {
       "bytes": 15972,
       "sha256": "d060e3e4abee750f84d18284f30751aba06e84a79b68bc32807dc5009c8d4d79"
-    },
-    "tables/1d6991cfa57aeb775204/cards.html": {
-      "bytes": 1641,
-      "sha256": "e101145a83ccd511df8a4ffeacc01e8341242f8451dba6ec3ca2ccb585bd97ae"
-    },
-    "tables/1d6991cfa57aeb775204/table.html": {
-      "bytes": 1716,
-      "sha256": "2db6d31dfd6b384b20a593b98849e8099b07eeaed2588be1918a0a6eaa3224a9"
-    },
-    "tables/1d6991cfa57aeb775204/table.json": {
-      "bytes": 4660,
-      "sha256": "242b26848faea4c6d5735f6c85f3bc325910db7a030c4486517b47236621d700"
     },
     "tables/20273451f5a085b6ff1f/cards.html": {
       "bytes": 3389,
@@ -1259,6 +1251,18 @@
       "bytes": 10791,
       "sha256": "b795b04e5bfcc2204cb9cf27c52ba435bb3f13498681d18c8c5f18a92d3be620"
     },
+    "tables/5f8ea557b857a9bece0d/cards.html": {
+      "bytes": 1674,
+      "sha256": "40a09a45892a5c570fb46a99a132bfc05b2904d69a8ee512dbca8140f05b21e3"
+    },
+    "tables/5f8ea557b857a9bece0d/table.html": {
+      "bytes": 1749,
+      "sha256": "944ec011c2bd1fc7155727e4d9d72327c4a81383ec6d661f0e3eda722d3d0754"
+    },
+    "tables/5f8ea557b857a9bece0d/table.json": {
+      "bytes": 4683,
+      "sha256": "8368b54baaf4bc5b96cffe028f1a29867fe01bbd4b7afdcc67588739a5f57520"
+    },
     "tables/604efab78713525b690d/cards.html": {
       "bytes": 2090,
       "sha256": "9a6897ce9cb99f9ab7da5283e20e1ea5efbb6a597cd24a3e0522d202fe176de4"
@@ -1439,18 +1443,6 @@
       "bytes": 41137,
       "sha256": "8e2c87bc7bc010410991cfa0e086b1b546fc1fadcb450a6a3dd555fedfa191ef"
     },
-    "tables/a08203e86775eb304505/cards.html": {
-      "bytes": 1708,
-      "sha256": "63c9a17702f9cb47a2b754b6342088aaf395dc0f0a775f24c48c0a264a056421"
-    },
-    "tables/a08203e86775eb304505/table.html": {
-      "bytes": 1783,
-      "sha256": "1f2b7230cde5484249663fa5f4f4738a9321c0295637a14b5ccf9179f286c26c"
-    },
-    "tables/a08203e86775eb304505/table.json": {
-      "bytes": 4721,
-      "sha256": "f88d3b76d718c51be04382c3e0e31af90724150c0adaac8f32c48a4ea3abb667"
-    },
     "tables/a5f25e82d151da3b7678/cards.html": {
       "bytes": 2118,
       "sha256": "7595bfd20a8980419cf1f93a335b88020c66152fa4a5652035feeaa7404f2936"
@@ -1630,6 +1622,18 @@
     "tables/b794962d7a9bdeabbfe3/table.json": {
       "bytes": 15966,
       "sha256": "725ad3bc58cbab733d16803350beb66643239389e04b3044e8325cd63b76879e"
+    },
+    "tables/bd15a908a8680d4701c5/cards.html": {
+      "bytes": 1708,
+      "sha256": "86e623f27c0a1b9cb51bd09447d599fcb2a1492b63599109aa3e711b182575e0"
+    },
+    "tables/bd15a908a8680d4701c5/table.html": {
+      "bytes": 1783,
+      "sha256": "7ed1da91d2890c83ddd108d6e31bb353ad4b964d03ee2eb4148d1f13f0765cea"
+    },
+    "tables/bd15a908a8680d4701c5/table.json": {
+      "bytes": 4721,
+      "sha256": "51e54b46d496e64b16e86c7a3169395bfebf1d138c751046ab1d1a419d00192d"
     },
     "tables/c0efbbda69e044255d7b/cards.html": {
       "bytes": 1351,
@@ -1968,16 +1972,16 @@
       "sha256": "6af13d5bb2b11e93b495fdf0c0815c1b963d0560dd46360dd96453a8f8d4b176"
     },
     "version-manifest.json": {
-      "bytes": 160063,
-      "sha256": "a442f53c70b74dde3d396a1f20fd17e01c131afa98dd311acd520b055f331368"
+      "bytes": 160883,
+      "sha256": "7b213b64cdf4a243625a2d1d9a6262eabf7649509898bccf28f8bd191d6f803e"
     },
     "versions.json": {
       "bytes": 58,
       "sha256": "7d1259adfb8307e107f29676e08934d6e5c001900a37e70b264f7adde65c9a2f"
     }
   },
-  "previous_publication_commit": "07acac585fe3f2d666482ab2e0e48599f1019622",
+  "previous_publication_commit": "9430ed122230bbc5c1f1a3af53617771ef2ff2f7",
   "schema_version": 1,
-  "snapshot_id": "53864cf493c13485338b039a518aa454f8f8c2183216e2ce556c47792599ae2a",
-  "source_manifest_sha256": "7900fa13df655d4e8eb4cadf2513c4d3cdb29d5333d594020dd009f8534a17cc"
+  "snapshot_id": "4c6dcee51cee002756ce6eb7379369282e11c7275c35f2b545623c29ddc1f02e",
+  "source_manifest_sha256": "86d720b09c3406a261edf0f8223be9673b10402a2c35e139c1d54e31b15cabbf"
 }
