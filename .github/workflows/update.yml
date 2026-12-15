@@ -67,10 +67,27 @@ permissions:
   contents: read
 
 concurrency:
-  group: ${{ inputs.phase == 'schedule-recovery-mock' && 'law-v22-recovery-mock' || 'verify-law-v2-stage2' }}
+  group: ${{ github.ref == 'refs/heads/codex/law-v22-batch-recovery' && startsWith(inputs.audit_id, 'cloud-scheduler-e2e-') && 'law-scheduler-e2e-child' || inputs.phase == 'schedule-recovery-mock' && 'law-v22-recovery-mock' || 'verify-law-v2-stage2' }}
   cancel-in-progress: false
 
 jobs:
+  publish-scheduler-fixture:
+    if: github.repository == 'kcgbck/bckprojectindex' && github.ref == 'refs/heads/codex/law-v22-batch-recovery' && github.event_name == 'workflow_dispatch' && github.run_attempt == 1 && inputs.phase == 'publish-live-v2' && startsWith(inputs.audit_id, 'cloud-scheduler-e2e-')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      actions: read
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TRIAL_AUDIT: ${{ inputs.audit_id }}
+      TRIAL_PREVIOUS: ${{ inputs.publication_previous }}
+      TRIAL_MANIFEST: ${{ inputs.publication_previous_manifest }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Publish the verified snapshot and pointer together
+        run: PYTHONPATH="$GITHUB_WORKSPACE" python3 -B verification/law_scheduler_e2e.py publish
+
   schedule-recovery-mock:
     if: github.repository == 'kcgbck/bckprojectindex' && github.ref == 'refs/heads/codex/law-v22-batch-recovery' && github.event_name == 'workflow_dispatch' && inputs.phase == 'schedule-recovery-mock'
     runs-on: ubuntu-24.04

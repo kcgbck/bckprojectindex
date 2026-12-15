@@ -6,6 +6,7 @@ on:
       - ".github/workflows/verify-law-scheduler-dispatch.yml"
       - "verification/law-v22-main-update.yml"
       - "test_law_scheduler_dispatch.py"
+      - "verification/law_scheduler_e2e.py"
 
 permissions:
   contents: read
@@ -21,3 +22,20 @@ jobs:
           persist-credentials: false
       - name: Verify dispatch once and follow the same publication
         run: python3 -B -m unittest -v test_law_scheduler_dispatch test_law_v22
+
+  live-dispatch:
+    if: github.repository == 'kcgbck/bckprojectindex' && github.ref == 'refs/heads/codex/law-v22-batch-recovery' && github.run_attempt == 1 && contains(github.event.head_commit.message, '[scheduler-e2e]')
+    needs: verify
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions:
+      actions: write
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Dispatch one real child and check the isolated publication
+        run: PYTHONPATH="$GITHUB_WORKSPACE" python3 -B verification/law_scheduler_e2e.py parent
