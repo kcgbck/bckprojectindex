@@ -218,7 +218,7 @@ def receive_changed(db_path, index, ids, fetch, *, budget=BATCH_BYTES, seconds=T
                     current = {"status": status}
                     if fmt:
                         current.update(format=fmt, bytes=len(body), sha256=sha256(body).hexdigest())
-                    if ordered and not fmt and transfer.detail:
+                    if not fmt and transfer.detail:
                         current["failure_detail"] = transfer.detail
                     observations[seq] = current
                     if role in ("pdf", "office"):

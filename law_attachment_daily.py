@@ -58,6 +58,7 @@ class DailyChecks(RequestBudget):
         self.index = {}
         self.restored = set()
         self.held = set()
+        self.published = set()
         self.live = False
         self.sent = 0
         self.metrics = {}
@@ -110,18 +111,20 @@ class DailyChecks(RequestBudget):
                 self.durable.save(self)
         return response
 
-    def plan(self, index, groups, changed):
+    def plan(self, index, groups, changed, *, fresh=None):
         assigned = [s for group in groups.values() for s in group if s in index]
         require(len(assigned) == len(set(assigned)) and set(assigned) == index.keys()
                 and changed.keys() <= index.keys(), "Incomplete C03 assignment")
         self.index = index
         self.changed = changed
+        fresh = changed.keys() if fresh is None else set(fresh)
+        self.published = set()
         now = self.now()
         critical = []
         regular = []
         urgent = []
-        previous = {s: (key, state, attempt, verified, cached) for s, key, state, attempt, verified, cached in
-                    self.db.execute("SELECT seq,identity,state,attempted,verified,body IS NOT NULL FROM work")}
+        previous = {seq: tuple(record) for seq, *record in self.db.execute(
+            "SELECT seq,identity,state,attempted,verified,digest,body IS NOT NULL FROM work")}
         self.periods = {}
         self.rehydrate = []
         with self.db:
@@ -135,15 +138,18 @@ class DailyChecks(RequestBudget):
                     row = index[seq]
                     proof = row.get("verification", {})
                     key = self.identity(seq)
-                    old, state, attempt, verified, cached = previous.get(seq, (None,) * 5)
+                    old, state, attempt, verified, digest, cached = previous.get(seq, (None,) * 6)
                     if state == "RESERVED" and attempt[:10] == self.day:
                         self.held.add(seq)
                         continue  # Unknown wire outcome. Never replay this reservation on its KST day.
+                    published = (state == "DONE" and seq not in fresh and verified and digest
+                                 and proof.get("last_verified_at") == verified
+                                 and proof.get("last_verified_sha256") == digest)
                     if old != key and old is not None:
-                        if seq in changed:
+                        if seq in changed and not published:
                             state = "PENDING"
                         elif state == "DONE":
-                            # A committed change disappears from the next impact report.
+                            # Refreshing a related annex does not invalidate this published proof.
                             self.db.execute("UPDATE work SET identity=? WHERE seq=?", (key, seq))
                     last = verified or proof.get("last_verified_at")
                     due = None
@@ -161,6 +167,8 @@ class DailyChecks(RequestBudget):
                     status = proof.get("status")
                     failed = status not in (None, "COLLECTED", "PDF_ALTERNATIVE", "REFERENCE_ONLY", "BUDGET_DEFERRED")
                     if state == "DONE" and not ready:
+                        if published:
+                            self.published.add(seq)
                         # Recover a completed regular check lost before candidate assembly as well.
                         previous_at = proof.get("last_verified_at")
                         if (not self.durable or cached) and (seq in changed or not previous_at
@@ -219,7 +227,8 @@ class DailyChecks(RequestBudget):
                                VALUES(?,?,'fallback','PENDING')""", (seq, self.identity(seq)))
         state, attempt, digest, body = self.db.execute(
             "SELECT state,attempted,digest,body FROM work WHERE seq=?", (seq,)).fetchone()
-        if self.durable and state == "DONE" and body is None and attempt and attempt[:10] == self.day:
+        if state == "DONE" and body is None and (
+                seq in self.published or self.durable and attempt and attempt[:10] == self.day):
             return Transfer("BUDGET_DEFERRED", None, 0, 0, "Verified body unavailable")
         if state == "DONE" and (seq in self.rehydrate or seq in self.attempted):
             require(body and sha256(body).hexdigest() == digest, "C03 cache digest mismatch")
@@ -228,14 +237,13 @@ class DailyChecks(RequestBudget):
             if self.live:
                 require(readable_transfer(transfer).payload, "Unreadable C03 cached attachment")
             return transfer
-        if state == "DONE":
-            # A newly changed sibling requires fresh proof, even when this file was not due.
-            with self.db:
-                self.db.execute("UPDATE work SET state='PENDING',category='fallback' WHERE seq=?", (seq,))
         if seq in self.attempted or state == "RESERVED" and attempt[:10] == self.day:
             return Transfer("BUDGET_DEFERRED", None, 0, 0)
         if self.used() >= self.ceiling or self.stop_status:
             return Transfer("BUDGET_DEFERRED", None, 0, 0)
+        if state == "DONE":
+            with self.db:
+                self.db.execute("UPDATE work SET state='PENDING',category='fallback' WHERE seq=?", (seq,))
         self.attempted.add(seq)
         handlers = [IdentityRedirect(), self]
         if self.transport is not None:
@@ -255,8 +263,8 @@ class DailyChecks(RequestBudget):
                 self.db.execute("UPDATE work SET state='FAILED' WHERE seq=?", (seq,))
         return transfer
 
-    def collect(self, cache, index, groups, changed):
-        selected = self.plan(index, groups, changed)
+    def collect(self, cache, index, groups, changed, *, fresh=None):
+        selected = self.plan(index, groups, changed, fresh=fresh)
         if self.durable:
             self.durable.order = selected
         # Use durable, hash-checked bytes for downstream checks without HTTP.
@@ -293,7 +301,7 @@ def collect_current(daily, cache, old_index, catalog, rows, before, after, impac
     changed = {seq: sorted({after["docs"][key]["version"]["normalized_source_sha256"]
                             for key in owners}) for seq, owners in
                owner_keys(index, mandatory, after).items()}
-    return daily.collect(cache, index, groups, changed)
+    return daily.collect(cache, index, groups, changed, fresh=impact["revalidate_attachment_ids"])
 
 
 def owner_keys(index, mandatory, after):

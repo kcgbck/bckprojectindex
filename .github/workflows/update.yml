@@ -89,7 +89,7 @@ jobs:
         run: PYTHONPATH="$GITHUB_WORKSPACE" python3 -B verification/law_scheduler_e2e.py publish
 
   publish-scheduler-live:
-    if: github.repository == 'kcgbck/bckprojectindex' && github.ref == 'refs/heads/codex/law-v22-batch-recovery' && github.event_name == 'workflow_dispatch' && github.run_attempt == 1 && inputs.phase == 'publish-live-v2' && startsWith(inputs.audit_id, 'cloud-scheduler-live-')
+    if: github.repository == 'kcgbck/bckprojectindex' && github.ref == 'refs/heads/codex/law-v22-batch-recovery' && github.event_name == 'workflow_dispatch' && github.run_attempt == 1 && inputs.phase == 'publish-live-v2' && inputs.audit_id == 'cloud-scheduler-carry-2026-12-17' && inputs.scheduler_sha == github.sha
     runs-on: ubuntu-24.04
     timeout-minutes: 55
     permissions:
@@ -101,6 +101,7 @@ jobs:
       TRIAL_PREVIOUS: ${{ inputs.publication_previous }}
       TRIAL_MANIFEST: ${{ inputs.publication_previous_manifest }}
       TRIAL_BASE: ${{ inputs.publication_base }}
+      TRIAL_CODE: ${{ inputs.scheduler_sha }}
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1

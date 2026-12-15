@@ -213,6 +213,8 @@ def download(url, limit, *, opener=None, attempts=2):
         except (URLError, OSError, HTTPException) as error:
             transient = True
             detail = type(error).__name__
+            if isinstance(error, URLError) and isinstance(error.reason, BaseException):
+                detail += "/" + type(error.reason).__name__
             if isinstance(error, IncompleteRead):
                 count += len(error.partial)
         received += count

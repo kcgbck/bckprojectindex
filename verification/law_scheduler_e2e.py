@@ -11,7 +11,8 @@ import textwrap
 from time import monotonic
 from urllib.parse import urlencode
 
-from law_attachment_daily import SLOT_LIMIT, daily_ledger
+from verification import law_attachment_carry as carry
+from law_attachment_daily import SLOT_LIMIT
 from law_live_publication import prepare_live
 from law_publication import SCHEDULER_LIVE_DATA_REF, git, previous_pointer, publish, remote_commit, verify_public
 from law_publication_checks import verify_no_secret
@@ -180,12 +181,12 @@ DEPLOY_TARGET = re.compile(r"refs/heads/codex/law-scheduler-e2e-[1-9][0-9]*-data
 
 def publish_collected(code):
     audit = os.environ["TRIAL_AUDIT"]
-    require(audit.startswith(LIVE_AUDIT_PREFIX), "Unexpected live collection audit")
-    parent_id = audit.removeprefix(LIVE_AUDIT_PREFIX)
-    ref = "refs/heads/" + checked_parent(parent_id, code, live=True)
+    require(audit == carry.AUDIT and os.environ["TRIAL_CODE"] == code,
+            "Unexpected isolated attachment continuation trial")
+    ref, predecessor, prior_manifest = carry.DATA_REF, carry.PREVIOUS, carry.PREVIOUS_MANIFEST
     repo = Path.cwd()
-    require(SCHEDULER_LIVE_DATA_REF.fullmatch(ref) and os.environ["TRIAL_PREVIOUS"] == SEED
-            and os.environ["TRIAL_MANIFEST"] == SEED_MANIFEST and remote_commit(repo, ref) == SEED,
+    require(SCHEDULER_LIVE_DATA_REF.fullmatch(ref) and os.environ["TRIAL_PREVIOUS"] == predecessor
+            and os.environ["TRIAL_MANIFEST"] == prior_manifest and remote_commit(repo, ref) == predecessor,
             "Unexpected live collection predecessor")
     secret = os.environ.get("LAW_API_KEY")
     require(secret, "Missing law service credential")
@@ -193,18 +194,21 @@ def publish_collected(code):
     workspace.mkdir()
     previous, batch, future, candidate, archives, scratch = (
         workspace / part for part in ("previous", "batch", "future.json", "candidate", "archives", "publish"))
-    unpack(repo, SEED, previous)
+    unpack(repo, predecessor, previous)
     base = read_json(previous / "manifest.json")["base_commit"]
     require(os.environ["TRIAL_BASE"] == base, "The scheduler selected a different baseline")
     verify_public(previous, base, file_record(previous / "laws_data.json")["sha256"],
-                  SEED_MANIFEST, published=True)
-    collect(batch, future)
-    with daily_ledger(workspace / "attachments.sqlite3", initialize=True) as daily:
-        report = prepare_live(batch, previous, candidate, code, SEED, base, SEED_MANIFEST,
-                              hwp_tools=Path(os.environ["RUNNER_TEMP"]) / "hwp-tools",
-                              future_input=future, release_directory=Path(os.environ["RUNNER_TEMP"]) / "releases",
+                  prior_manifest, published=True)
+    with carry.resumed_ledger(repo, previous, os.environ["GITHUB_RUN_ID"]) as (daily, state, evidence):
+        collect(batch, future)
+        carry.require_unchanged_completed(previous, batch, evidence[3])
+        report = prepare_live(batch, previous, candidate, code, predecessor, base, prior_manifest,
+                              hwp_tools=Path(os.environ["RUNNER_TEMP"]) / "hwp-tools", future_input=future,
+                              release_directory=Path(os.environ["RUNNER_TEMP"]) / "releases",
                               daily=daily, source_package=archives)
         budget = daily.report()
+        proof_carry = carry.carry_result(daily, state, evidence, candidate)
+    proof_carry["ledger_commit"] = state.commit
     live = report["live"]
     require(live["source_count"] == live["fetched_count"] == live["notebooklm_source_count"] == 178
             and live["notebooklm_count"] == 11 and budget["requests"] <= SLOT_LIMIT, "Live coverage or budget mismatch")
@@ -216,17 +220,18 @@ def publish_collected(code):
     require(verified["coverage"]["laws"] == 178
             and len(list((candidate / "laws_consolidated").glob("*.txt"))) == 11, "Incomplete publication candidate")
     scratch.mkdir()
-    receipt = publish(repo, candidate, verified, SEED, scratch, target=ref)
+    receipt = publish(repo, candidate, verified, predecessor, scratch, target=ref)
     commit = receipt["commit"]
     pointer = previous_pointer(repo, commit, ref)
     require(receipt["result"] == "PUBLISHED" and remote_commit(repo, ref) == commit
-            and pointer["previous_commit"] == SEED and pointer["manifest_sha256"] == report["manifest_sha256"]
-            and previous_pointer(repo, SEED, ref)["manifest_sha256"] == SEED_MANIFEST,
+            and pointer["previous_commit"] == predecessor and pointer["manifest_sha256"] == report["manifest_sha256"]
+            and previous_pointer(repo, predecessor, ref)["manifest_sha256"] == prior_manifest,
             "Live publication did not preserve its predecessor or update latest")
     proof = {"audit": audit, "run": int(os.environ["GITHUB_RUN_ID"]), "ref": ref.removeprefix("refs/heads/"),
-             "previous": SEED, "commit": commit, "manifest_sha256": pointer["manifest_sha256"],
+             "previous": predecessor, "commit": commit, "manifest_sha256": pointer["manifest_sha256"],
              "batch_sha256": report["batch_sha256"], "zip_hashes": hashes,
-             "sources": live["fetched_count"], "notebooklm": live["notebooklm_count"], "budget": budget}
+             "sources": live["fetched_count"], "notebooklm": live["notebooklm_count"], "budget": budget,
+             "attachment_carry": proof_carry}
     (workspace / "receipt.json").write_bytes(encoded(proof))
     print("SCHEDULER_COLLECTED " + json.dumps(proof, sort_keys=True), flush=True)
 

@@ -11,13 +11,14 @@ import sqlite3
 import sys
 from tempfile import TemporaryDirectory
 import unittest
+from urllib.error import URLError
 from urllib.request import HTTPSHandler
 from urllib.response import addinfourl
 
 from collect_law_attachments import official_sequence
 from law_attachment_daily import KST, daily_ledger
 from law_attachment_priority import build_report
-from law_revision_refresh import LINK
+from law_revision_refresh import LINK, receive_changed
 
 NOW = datetime(2026, 12, 12, 23, tzinfo=KST)
 PDF = b"%PDF-1.4\nfixture\n%%EOF"
@@ -69,6 +70,38 @@ class DailyTests(unittest.TestCase):
 
     def run_batch(self, daily):
         return daily.collect(self.cache, self.index, groups(self.index), self.changed)
+
+    def test_published_proof_is_retained_for_related_annex_but_not_new_revision(self):
+        self.index = rows(1)
+        self.changed = {"0": "first revision"}
+        with self.open(True) as daily:
+            self.run_batch(daily)
+            proof = {"last_verified_at": daily.verified_at("0"), "last_verified_sha256": sha256(PDF).hexdigest()}
+            daily.db.execute("UPDATE work SET body=NULL")
+            daily.db.commit()
+        self.index["0"]["verification"] = proof
+        self.now += timedelta(days=1)
+        self.changed = {"0": "related annex"}
+        with self.open() as daily:
+            daily.collect(self.cache, self.index, groups(self.index), self.changed, fresh=set())
+            self.assertEqual(daily.fetch(LINK + "0", 1000).detail, "Verified body unavailable")
+            self.assertEqual(daily.report()["states"], {"DONE": 1})
+            self.assertEqual(daily.sent, 0)
+        with self.open() as daily:
+            daily.collect(self.cache, self.index, groups(self.index), {"0": "new source revision"}, fresh={"0"})
+            self.assertEqual(daily.report()["states"], {"DONE": 1})
+            self.assertEqual(daily.sent, 1)
+
+    def test_sheet_fallback_keeps_safe_connection_failure_detail(self):
+        class FailedOrigin(Fixture):
+            def https_open(self, request):
+                raise URLError(TimeoutError("private diagnostic"))
+
+        self.http = FailedOrigin()
+        with self.open(True) as daily:
+            daily.plan(self.index, groups(self.index), self.changed)
+            result, _ = receive_changed(self.cache, self.index, ["0"], daily.fetch, workers=1)
+        self.assertEqual(result["0"], {"status": "DOWNLOAD_FAILED", "failure_detail": "URLError/TimeoutError"})
 
     def test_missing_damaged_duplicate_bootstrap_or_concurrent_ledger_stops(self):
         with self.assertRaises(sqlite3.OperationalError), self.open():

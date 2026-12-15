@@ -16,6 +16,7 @@ from law_release_package import COMMIT, digest, encoded, require
 REF = "refs/heads/codex/law-v22-validation-ledger"
 T25_LEDGER_REF = "refs/heads/codex/law-v22-t25-ledger"
 LIVE_RETRY_LEDGER_REF = "refs/heads/codex/law-v22-live-retry-r2-ledger"
+SCHEDULER_CARRY_LEDGER_REF = "refs/heads/codex/law-scheduler-carry-ledger"
 GRANT_SIZE = 8
 FILES = {
     "control": ("version,first_day,pause_until,reason", "version"),
@@ -27,7 +28,8 @@ FILES = {
 class LedgerState:
     def __init__(self, repository, stream, *, initialize=False, target=REF):
         require(COMMIT.fullmatch(stream), "Expected the validation code commit")
-        require(target in (REF, T25_LEDGER_REF, LIVE_RETRY_LEDGER_REF), "Unapproved ledger branch")
+        require(target in (REF, T25_LEDGER_REF, LIVE_RETRY_LEDGER_REF, SCHEDULER_CARRY_LEDGER_REF),
+                "Unapproved ledger branch")
         self.repository = repository
         self.target = target
         self.stream = stream
