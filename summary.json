@@ -1,14 +1,16 @@
 {
   "total": 2777,
-  "batch_sha256": "372aabde51bf84e83b071bd9c354f351bafcd195bef7195044742e933de04df7",
+  "batch_sha256": "704517ece56af755ed1d3988bce0e613ffceb1ceaf467c0008af9a032c968186",
   "status": {
-    "PASS": 94,
-    "REVIEW": 2654,
+    "PASS": 46,
+    "REVIEW": 2667,
+    "SOURCE_MISSING": 35,
     "FAIL": 29
   },
   "kind": {
     "별도": {
-      "REVIEW": 3
+      "SOURCE_MISSING": 1,
+      "REVIEW": 2
     },
     "별지": {
       "REVIEW": 53,
@@ -18,17 +20,19 @@
       "REVIEW": 6
     },
     "별표": {
-      "PASS": 87,
-      "REVIEW": 643,
+      "PASS": 43,
+      "REVIEW": 658,
+      "SOURCE_MISSING": 29,
       "FAIL": 11
     },
     "부록": {
       "REVIEW": 3
     },
     "서식": {
-      "REVIEW": 1946,
-      "PASS": 7,
-      "FAIL": 16
+      "REVIEW": 1945,
+      "SOURCE_MISSING": 5,
+      "FAIL": 16,
+      "PASS": 3
     }
   },
   "type": {
@@ -36,94 +40,114 @@
       "REVIEW": 4
     },
     "GRAPHIC": {
-      "REVIEW": 1095
+      "REVIEW": 1086
     },
     "IRREGULAR": {
       "REVIEW": 138
     },
     "MERGED": {
-      "PASS": 16,
-      "REVIEW": 63,
+      "PASS": 5,
+      "REVIEW": 62,
       "FAIL": 19
     },
     "MULTILEVEL_HEADER": {
-      "REVIEW": 59
+      "REVIEW": 58
     },
     "MULTIPAGE": {
-      "REVIEW": 483,
+      "REVIEW": 459,
       "FAIL": 10
     },
     "MULTIPLE_TABLES": {
-      "REVIEW": 540
+      "REVIEW": 537
     },
     "NO_GRID": {
       "REVIEW": 220
     },
     "OFFICE_ONLY": {
-      "REVIEW": 13
+      "REVIEW": 28
     },
     "OFFICE_UNREADABLE": {
       "REVIEW": 9
     },
+    "PDF_ONLY": {
+      "REVIEW": 35
+    },
     "REGULAR": {
-      "PASS": 61,
+      "PASS": 32,
       "REVIEW": 30
     },
     "REGULAR_WITH_NOTES": {
-      "PASS": 17
+      "PASS": 9,
+      "REVIEW": 1
+    },
+    "SOURCE_UNAVAILABLE": {
+      "SOURCE_MISSING": 35
     }
   },
   "reasons": {
-    "GRAPHIC_RELATION_UNPROVEN": 1095,
-    "PAGE_CONTINUITY_UNPROVEN": 448,
+    "GRAPHIC_RELATION_UNPROVEN": 1083,
+    "NO_VERIFIED_PDF": 28,
+    "PAGE_CONTINUITY_UNPROVEN": 427,
     "DELETED_APPENDIX": 4,
-    "NO_VERIFIED_PDF": 13,
     "NOTE_REFERENCE_UNPROVEN": 3,
-    "TABLE_COUNT_UNPROVEN": 628,
-    "COLUMN_HEADERS_UNPROVEN": 59,
+    "TABLE_COUNT_UNPROVEN": 625,
+    "COLUMN_HEADERS_UNPROVEN": 58,
     "NO_TABULAR_GRID": 220,
-    "PAGE_GRID_INCOMPLETE": 26,
+    "NO_VERIFIED_OFFICIAL_BYTES": 35,
+    "PAGE_GRID_INCOMPLETE": 24,
+    "NO_VERIFIED_OFFICE": 35,
     "PDF_GRID_INCOMPLETE": 50,
     "CELL_SPAN_MISMATCH": 10,
-    "PAGE_COLUMN_COUNT_CHANGED": 6,
+    "PAGE_COLUMN_COUNT_CHANGED": 5,
     "OUTSIDE_CONTEXT_UNPROVEN": 3,
     "OFFICE_PARSER_FAILURE": 9,
-    "GRID_ALIGNMENT_UNPROVEN": 90,
+    "GRID_ALIGNMENT_UNPROVEN": 89,
+    "VERIFIED_IMAGE_ONLY": 3,
     "NUMBER_MISMATCH": 3,
+    "INCOMPLETE_ATTACHMENT_EVIDENCE": 1,
     "CELL_TEXT_MISMATCH": 16
   },
   "traits": {
-    "MULTIPAGE": 835,
-    "VECTOR_GRAPHIC": 972,
-    "GRAPHIC": 175
+    "MULTIPAGE": 817,
+    "VECTOR_GRAPHIC": 968,
+    "GRAPHIC": 170
   },
   "annex_only_reasons": {
-    "GRAPHIC_RELATION_UNPROVEN": 118,
-    "PAGE_CONTINUITY_UNPROVEN": 263,
+    "GRAPHIC_RELATION_UNPROVEN": 111,
+    "NO_VERIFIED_PDF": 14,
+    "PAGE_CONTINUITY_UNPROVEN": 244,
     "DELETED_APPENDIX": 4,
-    "NO_VERIFIED_PDF": 3,
     "NOTE_REFERENCE_UNPROVEN": 1,
     "TABLE_COUNT_UNPROVEN": 121,
-    "COLUMN_HEADERS_UNPROVEN": 31,
+    "COLUMN_HEADERS_UNPROVEN": 30,
     "NO_TABULAR_GRID": 52,
-    "PAGE_GRID_INCOMPLETE": 26,
+    "NO_VERIFIED_OFFICIAL_BYTES": 29,
+    "PAGE_GRID_INCOMPLETE": 24,
+    "NO_VERIFIED_OFFICE": 30,
     "PDF_GRID_INCOMPLETE": 4,
     "CELL_SPAN_MISMATCH": 9,
-    "PAGE_COLUMN_COUNT_CHANGED": 6,
+    "PAGE_COLUMN_COUNT_CHANGED": 5,
     "OUTSIDE_CONTEXT_UNPROVEN": 3,
     "OFFICE_PARSER_FAILURE": 1,
     "GRID_ALIGNMENT_UNPROVEN": 10,
-    "NUMBER_MISMATCH": 2
+    "VERIFIED_IMAGE_ONLY": 3,
+    "NUMBER_MISMATCH": 2,
+    "INCOMPLETE_ATTACHMENT_EVIDENCE": 1
   },
   "fallback": {
-    "pdf": 2670,
-    "office": 13
+    "pdf": 2665,
+    "office": 28,
+    "official_link_only": 35,
+    "image": 3
   },
   "files": {
-    "REFERENCE_ONLY": 4684,
-    "COLLECTED": 5541
+    "PDF_ALTERNATIVE": 737,
+    "REFERENCE_ONLY": 3642,
+    "COLLECTED": 5429,
+    "BUDGET_DEFERRED": 395,
+    "DOWNLOAD_FAILED": 23
   },
-  "received_bytes": 1086048,
-  "unique_cached_bytes": 903338,
+  "received_bytes": 7680551,
+  "unique_cached_bytes": 7680551,
   "cache_scope": "CURRENT_INCREMENTAL_DOWNLOADS"
 }

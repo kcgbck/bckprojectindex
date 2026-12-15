@@ -1,14 +1,15 @@
 {
-  "as_of_kst": "2026-12-14",
-  "captured_at": "2026-12-14T05:04:00.240000+00:00",
+  "as_of_kst": "2026-12-16",
+  "captured_at": "2026-12-15T22:11:08.382000+00:00",
   "normalization_version": "1",
   "schema_version": "2.0",
-  "snapshot_sha256": "372aabde51bf84e83b071bd9c354f351bafcd195bef7195044742e933de04df7",
+  "snapshot_sha256": "704517ece56af755ed1d3988bce0e613ffceb1ceaf467c0008af9a032c968186",
   "sources": [
     {
       "appendix_count": 9,
       "legacy_id": "2100000181898",
       "node_count": 14,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -48,6 +49,7 @@
       "appendix_count": 0,
       "legacy_id": "2100000188479",
       "node_count": 7,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -70,6 +72,7 @@
       "appendix_count": 8,
       "legacy_id": "2100000192325",
       "node_count": 17,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "전부개정",
@@ -92,6 +95,7 @@
       "appendix_count": 5,
       "legacy_id": "2100000215085",
       "node_count": 18,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -114,6 +118,7 @@
       "appendix_count": 1,
       "legacy_id": "2100000219500",
       "node_count": 1,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "폐지제정",
@@ -153,6 +158,7 @@
       "appendix_count": 1,
       "legacy_id": "2100000225134",
       "node_count": 12,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -175,6 +181,7 @@
       "appendix_count": 23,
       "legacy_id": "2100000225688",
       "node_count": 138,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "전부개정",
@@ -197,6 +204,7 @@
       "appendix_count": 1,
       "legacy_id": "2100000231428",
       "node_count": 1,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "폐지제정",
@@ -236,6 +244,7 @@
       "appendix_count": 1,
       "legacy_id": "2100000234070",
       "node_count": 1,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -258,6 +267,7 @@
       "appendix_count": 0,
       "legacy_id": "2100000237242",
       "node_count": 15,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "제정",
@@ -280,6 +290,7 @@
       "appendix_count": 1,
       "legacy_id": "2100000237324",
       "node_count": 1,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "제정",
@@ -302,6 +313,7 @@
       "appendix_count": 0,
       "legacy_id": "2100000237508",
       "node_count": 0,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "폐지제정",
@@ -324,6 +336,7 @@
       "appendix_count": 1,
       "legacy_id": "2100000244118",
       "node_count": 1,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -346,6 +359,7 @@
       "appendix_count": 0,
       "legacy_id": "2100000246304",
       "node_count": 0,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "폐지제정",
@@ -368,6 +382,7 @@
       "appendix_count": 6,
       "legacy_id": "2100000246764",
       "node_count": 10,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "전부개정",
@@ -390,6 +405,7 @@
       "appendix_count": 0,
       "legacy_id": "2100000248022",
       "node_count": 0,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "제정",
@@ -412,6 +428,7 @@
       "appendix_count": 1,
       "legacy_id": "2100000248176",
       "node_count": 1,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "폐지제정",
@@ -434,6 +451,7 @@
       "appendix_count": 6,
       "legacy_id": "2100000249826",
       "node_count": 8,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -456,6 +474,7 @@
       "appendix_count": 0,
       "legacy_id": "2100000249996",
       "node_count": 4,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -478,6 +497,7 @@
       "appendix_count": 7,
       "legacy_id": "2100000251878",
       "node_count": 30,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -500,6 +520,7 @@
       "appendix_count": 1,
       "legacy_id": "2100000260854",
       "node_count": 1,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "제정",
@@ -522,6 +543,7 @@
       "appendix_count": 1,
       "legacy_id": "2100000260990",
       "node_count": 1,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -544,6 +566,7 @@
       "appendix_count": 0,
       "legacy_id": "2100000261840",
       "node_count": 1,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -566,6 +589,7 @@
       "appendix_count": 4,
       "legacy_id": "2100000261918",
       "node_count": 11,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "제정",
@@ -605,6 +629,7 @@
       "appendix_count": 1,
       "legacy_id": "2100000262082",
       "node_count": 1,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -627,6 +652,7 @@
       "appendix_count": 0,
       "legacy_id": "2100000262268",
       "node_count": 3,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -649,6 +675,7 @@
       "appendix_count": 1,
       "legacy_id": "2100000262888",
       "node_count": 1,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -671,6 +698,7 @@
       "appendix_count": 0,
       "legacy_id": "2100000263736",
       "node_count": 1,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "제정",
@@ -693,6 +721,7 @@
       "appendix_count": 4,
       "legacy_id": "2100000264514",
       "node_count": 15,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -715,6 +744,7 @@
       "appendix_count": 16,
       "legacy_id": "2100000272918",
       "node_count": 28,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -737,6 +767,7 @@
       "appendix_count": 0,
       "legacy_id": "2100000273404",
       "node_count": 0,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "제정",
@@ -759,6 +790,7 @@
       "appendix_count": 6,
       "legacy_id": "2100000275534",
       "node_count": 23,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -781,6 +813,7 @@
       "appendix_count": 3,
       "legacy_id": "2100000275576",
       "node_count": 6,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -803,6 +836,7 @@
       "appendix_count": 1,
       "legacy_id": "2100000282952",
       "node_count": 1,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "폐지제정",
@@ -825,6 +859,7 @@
       "appendix_count": 0,
       "legacy_id": "law_1",
       "node_count": 395,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -847,6 +882,7 @@
       "appendix_count": 2,
       "legacy_id": "law_10",
       "node_count": 218,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -869,6 +905,7 @@
       "appendix_count": 4,
       "legacy_id": "law_100",
       "node_count": 1003,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -891,6 +928,7 @@
       "appendix_count": 299,
       "legacy_id": "law_101",
       "node_count": 1145,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -913,6 +951,7 @@
       "appendix_count": 0,
       "legacy_id": "law_102",
       "node_count": 142,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -935,6 +974,7 @@
       "appendix_count": 8,
       "legacy_id": "law_103",
       "node_count": 132,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -957,6 +997,7 @@
       "appendix_count": 0,
       "legacy_id": "law_104",
       "node_count": 459,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -979,6 +1020,7 @@
       "appendix_count": 2,
       "legacy_id": "law_105",
       "node_count": 305,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -1001,6 +1043,7 @@
       "appendix_count": 18,
       "legacy_id": "law_106",
       "node_count": 109,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -1023,6 +1066,7 @@
       "appendix_count": 0,
       "legacy_id": "law_107",
       "node_count": 157,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -1045,6 +1089,7 @@
       "appendix_count": 1,
       "legacy_id": "law_108",
       "node_count": 115,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -1067,6 +1112,25 @@
       "appendix_count": 16,
       "legacy_id": "law_109",
       "node_count": 107,
+      "same_version_corrections": [
+        {
+          "archive": "laws_history/law/012137/0121372025101700765/29855785af0183ebf0a35d9f667adbf9813e52c7624a9e6f0fa0fcc167a9ca05.json",
+          "archive_file_sha256": "d79fdccac9ad115dd6e38eb72ae1f57f0674adb2b3dafc1951828f49e9ba991e",
+          "change_label": "일부개정",
+          "current_flag": null,
+          "domain": "law",
+          "effective_date": "2025-10-23",
+          "evidence": "HISTORICAL_RECORD",
+          "legacy_id": "law_109",
+          "normalized_source_sha256": "29855785af0183ebf0a35d9f667adbf9813e52c7624a9e6f0fa0fcc167a9ca05",
+          "official_url": "https://www.law.go.kr/법령/%EC%97%B0%EC%95%88%EC%82%AC%EA%B3%A0%20%EC%98%88%EB%B0%A9%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+          "repeal": false,
+          "source_key": "law:012137",
+          "status": "HISTORICAL",
+          "title": "연안사고 예방에 관한 법률 시행규칙",
+          "version": "0121372025101700765"
+        }
+      ],
       "versions": [
         {
           "change_label": "일부개정",
@@ -1075,7 +1139,7 @@
           "effective_date": "2025-10-23",
           "evidence": "CURRENT_SNAPSHOT",
           "legacy_id": "law_109",
-          "normalized_source_sha256": "29855785af0183ebf0a35d9f667adbf9813e52c7624a9e6f0fa0fcc167a9ca05",
+          "normalized_source_sha256": "5bf31d3b72df7f67efa4fdfb3229e411bb844dbca726bf1086ee032a629d7f35",
           "official_url": "https://www.law.go.kr/법령/%EC%97%B0%EC%95%88%EC%82%AC%EA%B3%A0%20%EC%98%88%EB%B0%A9%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
           "repeal": false,
           "source_key": "law:012137",
@@ -1089,6 +1153,7 @@
       "appendix_count": 0,
       "legacy_id": "law_11",
       "node_count": 219,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -1111,6 +1176,7 @@
       "appendix_count": 27,
       "legacy_id": "law_12",
       "node_count": 245,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -1133,6 +1199,7 @@
       "appendix_count": 0,
       "legacy_id": "law_127",
       "node_count": 3,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "제정",
@@ -1155,6 +1222,7 @@
       "appendix_count": 0,
       "legacy_id": "law_128",
       "node_count": 504,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -1177,6 +1245,7 @@
       "appendix_count": 2,
       "legacy_id": "law_129",
       "node_count": 348,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -1199,6 +1268,7 @@
       "appendix_count": 9,
       "legacy_id": "law_13",
       "node_count": 265,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -1221,6 +1291,7 @@
       "appendix_count": 40,
       "legacy_id": "law_130",
       "node_count": 257,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -1243,6 +1314,7 @@
       "appendix_count": 0,
       "legacy_id": "law_131",
       "node_count": 130,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -1265,6 +1337,7 @@
       "appendix_count": 1,
       "legacy_id": "law_132",
       "node_count": 43,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -1287,6 +1360,7 @@
       "appendix_count": 28,
       "legacy_id": "law_133",
       "node_count": 194,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -1309,6 +1383,7 @@
       "appendix_count": 0,
       "legacy_id": "law_134",
       "node_count": 10,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "제정",
@@ -1331,6 +1406,7 @@
       "appendix_count": 0,
       "legacy_id": "law_135",
       "node_count": 187,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -1353,6 +1429,7 @@
       "appendix_count": 0,
       "legacy_id": "law_136",
       "node_count": 88,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -1375,6 +1452,7 @@
       "appendix_count": 2,
       "legacy_id": "law_137",
       "node_count": 83,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -1397,6 +1475,7 @@
       "appendix_count": 2,
       "legacy_id": "law_138",
       "node_count": 16,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -1419,6 +1498,7 @@
       "appendix_count": 0,
       "legacy_id": "law_139",
       "node_count": 27,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "제정",
@@ -1441,6 +1521,7 @@
       "appendix_count": 0,
       "legacy_id": "law_14",
       "node_count": 1001,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -1463,6 +1544,7 @@
       "appendix_count": 0,
       "legacy_id": "law_140",
       "node_count": 23,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -1485,6 +1567,7 @@
       "appendix_count": 0,
       "legacy_id": "law_141",
       "node_count": 138,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -1507,6 +1590,7 @@
       "appendix_count": 2,
       "legacy_id": "law_142",
       "node_count": 111,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -1529,6 +1613,7 @@
       "appendix_count": 4,
       "legacy_id": "law_143",
       "node_count": 72,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -1551,6 +1636,7 @@
       "appendix_count": 0,
       "legacy_id": "law_144",
       "node_count": 49,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -1573,6 +1659,7 @@
       "appendix_count": 4,
       "legacy_id": "law_145",
       "node_count": 67,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -1595,6 +1682,7 @@
       "appendix_count": 0,
       "legacy_id": "law_146",
       "node_count": 1006,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -1617,6 +1705,7 @@
       "appendix_count": 11,
       "legacy_id": "law_147",
       "node_count": 1690,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -1639,6 +1728,7 @@
       "appendix_count": 43,
       "legacy_id": "law_148",
       "node_count": 175,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -1661,6 +1751,7 @@
       "appendix_count": 0,
       "legacy_id": "law_149",
       "node_count": 113,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -1683,6 +1774,7 @@
       "appendix_count": 76,
       "legacy_id": "law_15",
       "node_count": 698,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -1705,6 +1797,7 @@
       "appendix_count": 0,
       "legacy_id": "law_150",
       "node_count": 16,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "제정",
@@ -1727,6 +1820,7 @@
       "appendix_count": 0,
       "legacy_id": "law_151",
       "node_count": 30,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -1749,6 +1843,7 @@
       "appendix_count": 162,
       "legacy_id": "law_152",
       "node_count": 557,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -1771,6 +1866,7 @@
       "appendix_count": 0,
       "legacy_id": "law_153",
       "node_count": 24,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "제정",
@@ -1793,6 +1889,7 @@
       "appendix_count": 0,
       "legacy_id": "law_154",
       "node_count": 111,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -1815,6 +1912,7 @@
       "appendix_count": 6,
       "legacy_id": "law_155",
       "node_count": 73,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -1837,6 +1935,7 @@
       "appendix_count": 6,
       "legacy_id": "law_156",
       "node_count": 59,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "제정",
@@ -1859,6 +1958,7 @@
       "appendix_count": 9,
       "legacy_id": "law_157",
       "node_count": 266,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -1881,6 +1981,7 @@
       "appendix_count": 18,
       "legacy_id": "law_158",
       "node_count": 563,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -1903,6 +2004,7 @@
       "appendix_count": 0,
       "legacy_id": "law_159",
       "node_count": 122,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -1925,6 +2027,7 @@
       "appendix_count": 2,
       "legacy_id": "law_16",
       "node_count": 475,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -1947,6 +2050,7 @@
       "appendix_count": 7,
       "legacy_id": "law_160",
       "node_count": 122,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -1969,6 +2073,7 @@
       "appendix_count": 9,
       "legacy_id": "law_161",
       "node_count": 714,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -1991,6 +2096,7 @@
       "appendix_count": 42,
       "legacy_id": "law_162",
       "node_count": 399,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -2013,6 +2119,7 @@
       "appendix_count": 1,
       "legacy_id": "law_163",
       "node_count": 2,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -2035,6 +2142,7 @@
       "appendix_count": 0,
       "legacy_id": "law_164",
       "node_count": 36,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -2057,6 +2165,7 @@
       "appendix_count": 0,
       "legacy_id": "law_165",
       "node_count": 77,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "제정",
@@ -2079,6 +2188,7 @@
       "appendix_count": 0,
       "legacy_id": "law_166",
       "node_count": 20,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "제정",
@@ -2101,6 +2211,7 @@
       "appendix_count": 11,
       "legacy_id": "law_167",
       "node_count": 128,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -2123,6 +2234,7 @@
       "appendix_count": 0,
       "legacy_id": "law_168",
       "node_count": 837,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -2145,6 +2257,7 @@
       "appendix_count": 0,
       "legacy_id": "law_169",
       "node_count": 1834,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -2167,6 +2280,7 @@
       "appendix_count": 0,
       "legacy_id": "law_17",
       "node_count": 677,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -2189,6 +2303,7 @@
       "appendix_count": 0,
       "legacy_id": "law_170",
       "node_count": 1402,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -2211,6 +2326,7 @@
       "appendix_count": 13,
       "legacy_id": "law_171",
       "node_count": 846,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -2233,6 +2349,7 @@
       "appendix_count": 266,
       "legacy_id": "law_172",
       "node_count": 1109,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -2255,6 +2372,7 @@
       "appendix_count": 0,
       "legacy_id": "law_173",
       "node_count": 152,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -2277,6 +2395,7 @@
       "appendix_count": 1,
       "legacy_id": "law_174",
       "node_count": 14,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "제정",
@@ -2299,6 +2418,7 @@
       "appendix_count": 0,
       "legacy_id": "law_175",
       "node_count": 49,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -2321,6 +2441,7 @@
       "appendix_count": 0,
       "legacy_id": "law_176",
       "node_count": 497,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -2343,6 +2464,7 @@
       "appendix_count": 19,
       "legacy_id": "law_177",
       "node_count": 775,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -2365,6 +2487,7 @@
       "appendix_count": 104,
       "legacy_id": "law_178",
       "node_count": 733,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -2387,6 +2510,7 @@
       "appendix_count": 108,
       "legacy_id": "law_18",
       "node_count": 729,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -2409,6 +2533,7 @@
       "appendix_count": 14,
       "legacy_id": "law_19",
       "node_count": 594,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -2431,6 +2556,7 @@
       "appendix_count": 31,
       "legacy_id": "law_2",
       "node_count": 210,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -2453,6 +2579,7 @@
       "appendix_count": 0,
       "legacy_id": "law_20",
       "node_count": 459,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -2475,6 +2602,7 @@
       "appendix_count": 43,
       "legacy_id": "law_21",
       "node_count": 333,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -2497,6 +2625,7 @@
       "appendix_count": 20,
       "legacy_id": "law_22",
       "node_count": 380,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -2519,6 +2648,7 @@
       "appendix_count": 0,
       "legacy_id": "law_23",
       "node_count": 362,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -2541,6 +2671,7 @@
       "appendix_count": 45,
       "legacy_id": "law_24",
       "node_count": 255,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -2563,6 +2694,7 @@
       "appendix_count": 14,
       "legacy_id": "law_25",
       "node_count": 279,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -2585,6 +2717,7 @@
       "appendix_count": 0,
       "legacy_id": "law_26",
       "node_count": 185,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -2607,6 +2740,7 @@
       "appendix_count": 7,
       "legacy_id": "law_27",
       "node_count": 47,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -2629,6 +2763,7 @@
       "appendix_count": 2,
       "legacy_id": "law_28",
       "node_count": 83,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -2651,6 +2786,7 @@
       "appendix_count": 0,
       "legacy_id": "law_29",
       "node_count": 415,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -2673,6 +2809,7 @@
       "appendix_count": 7,
       "legacy_id": "law_3",
       "node_count": 159,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -2695,6 +2832,7 @@
       "appendix_count": 112,
       "legacy_id": "law_30",
       "node_count": 656,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -2717,6 +2855,7 @@
       "appendix_count": 4,
       "legacy_id": "law_31",
       "node_count": 96,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -2739,6 +2878,7 @@
       "appendix_count": 0,
       "legacy_id": "law_32",
       "node_count": 302,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -2761,6 +2901,7 @@
       "appendix_count": 21,
       "legacy_id": "law_33",
       "node_count": 179,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -2783,6 +2924,7 @@
       "appendix_count": 5,
       "legacy_id": "law_34",
       "node_count": 153,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -2805,6 +2947,7 @@
       "appendix_count": 0,
       "legacy_id": "law_35",
       "node_count": 481,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -2827,6 +2970,7 @@
       "appendix_count": 24,
       "legacy_id": "law_36",
       "node_count": 205,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -2849,6 +2993,7 @@
       "appendix_count": 1,
       "legacy_id": "law_37",
       "node_count": 403,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -2871,6 +3016,7 @@
       "appendix_count": 0,
       "legacy_id": "law_38",
       "node_count": 133,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "전부개정",
@@ -2893,6 +3039,7 @@
       "appendix_count": 3,
       "legacy_id": "law_39",
       "node_count": 96,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "전부개정",
@@ -2915,6 +3062,7 @@
       "appendix_count": 12,
       "legacy_id": "law_4",
       "node_count": 39,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -2937,6 +3085,7 @@
       "appendix_count": 2,
       "legacy_id": "law_40",
       "node_count": 80,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "전부개정",
@@ -2959,6 +3108,7 @@
       "appendix_count": 0,
       "legacy_id": "law_41",
       "node_count": 134,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -2981,6 +3131,7 @@
       "appendix_count": 0,
       "legacy_id": "law_42",
       "node_count": 37,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -3003,6 +3154,7 @@
       "appendix_count": 1,
       "legacy_id": "law_43",
       "node_count": 61,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -3025,6 +3177,7 @@
       "appendix_count": 0,
       "legacy_id": "law_44",
       "node_count": 989,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -3047,6 +3200,7 @@
       "appendix_count": 132,
       "legacy_id": "law_45",
       "node_count": 609,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -3069,6 +3223,7 @@
       "appendix_count": 22,
       "legacy_id": "law_46",
       "node_count": 721,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -3091,6 +3246,7 @@
       "appendix_count": 0,
       "legacy_id": "law_47",
       "node_count": 305,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -3113,6 +3269,7 @@
       "appendix_count": 4,
       "legacy_id": "law_48",
       "node_count": 314,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -3135,6 +3292,7 @@
       "appendix_count": 35,
       "legacy_id": "law_49",
       "node_count": 197,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -3157,6 +3315,7 @@
       "appendix_count": 0,
       "legacy_id": "law_5",
       "node_count": 620,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -3179,6 +3338,7 @@
       "appendix_count": 0,
       "legacy_id": "law_50",
       "node_count": 162,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "제정",
@@ -3201,6 +3361,7 @@
       "appendix_count": 5,
       "legacy_id": "law_51",
       "node_count": 111,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -3223,6 +3384,7 @@
       "appendix_count": 26,
       "legacy_id": "law_52",
       "node_count": 158,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "제정",
@@ -3245,6 +3407,7 @@
       "appendix_count": 144,
       "legacy_id": "law_6",
       "node_count": 891,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -3267,6 +3430,7 @@
       "appendix_count": 3,
       "legacy_id": "law_7",
       "node_count": 145,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -3289,6 +3453,7 @@
       "appendix_count": 0,
       "legacy_id": "law_70",
       "node_count": 510,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -3311,6 +3476,7 @@
       "appendix_count": 4,
       "legacy_id": "law_71",
       "node_count": 533,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -3333,6 +3499,7 @@
       "appendix_count": 44,
       "legacy_id": "law_72",
       "node_count": 249,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -3355,6 +3522,7 @@
       "appendix_count": 0,
       "legacy_id": "law_73",
       "node_count": 384,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -3377,6 +3545,7 @@
       "appendix_count": 4,
       "legacy_id": "law_74",
       "node_count": 420,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -3399,6 +3568,7 @@
       "appendix_count": 40,
       "legacy_id": "law_75",
       "node_count": 197,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -3421,6 +3591,7 @@
       "appendix_count": 0,
       "legacy_id": "law_76",
       "node_count": 751,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -3443,19 +3614,37 @@
       "appendix_count": 7,
       "legacy_id": "law_77",
       "node_count": 814,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
           "current_flag": null,
           "domain": "law",
-          "effective_date": "2026-07-01",
+          "effective_date": "2026-12-15",
           "evidence": "CURRENT_SNAPSHOT",
+          "legacy_id": "law_77",
+          "normalized_source_sha256": "6a4f38a329fcde1473ffd7b2e0b3df0a87e83a98807db8d233f546216414b976",
+          "official_url": "https://www.law.go.kr/법령/%ED%95%AD%EB%A7%8C%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "repeal": false,
+          "source_key": "law:005528",
+          "status": "CURRENT",
+          "title": "항만법 시행령",
+          "version": "0055282026121536941"
+        },
+        {
+          "archive": "laws_history/law/005528/0055282026062336439.json",
+          "archive_file_sha256": "815fbce731a0759548bdaa6855778d9f233bd89b29d98f1af53bad704eb14c84",
+          "change_label": "일부개정",
+          "current_flag": null,
+          "domain": "law",
+          "effective_date": "2026-07-01",
+          "evidence": "HISTORICAL_RECORD",
           "legacy_id": "law_77",
           "normalized_source_sha256": "0624b8dd7bbf460a1a22b313ab5978a72346d86320937faf54450cbac32e2f14",
           "official_url": "https://www.law.go.kr/법령/%ED%95%AD%EB%A7%8C%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
           "repeal": false,
           "source_key": "law:005528",
-          "status": "CURRENT",
+          "status": "HISTORICAL",
           "title": "항만법 시행령",
           "version": "0055282026062336439"
         }
@@ -3465,6 +3654,7 @@
       "appendix_count": 30,
       "legacy_id": "law_78",
       "node_count": 224,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -3487,6 +3677,7 @@
       "appendix_count": 0,
       "legacy_id": "law_79",
       "node_count": 449,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -3509,6 +3700,7 @@
       "appendix_count": 0,
       "legacy_id": "law_8",
       "node_count": 409,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -3531,6 +3723,7 @@
       "appendix_count": 4,
       "legacy_id": "law_80",
       "node_count": 285,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -3553,6 +3746,7 @@
       "appendix_count": 49,
       "legacy_id": "law_81",
       "node_count": 234,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -3575,6 +3769,7 @@
       "appendix_count": 0,
       "legacy_id": "law_82",
       "node_count": 89,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -3597,6 +3792,7 @@
       "appendix_count": 1,
       "legacy_id": "law_83",
       "node_count": 37,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -3619,6 +3815,7 @@
       "appendix_count": 15,
       "legacy_id": "law_84",
       "node_count": 14,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -3641,6 +3838,7 @@
       "appendix_count": 0,
       "legacy_id": "law_85",
       "node_count": 889,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "제정",
@@ -3663,6 +3861,7 @@
       "appendix_count": 10,
       "legacy_id": "law_86",
       "node_count": 234,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -3685,6 +3884,7 @@
       "appendix_count": 54,
       "legacy_id": "law_87",
       "node_count": 352,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -3707,6 +3907,7 @@
       "appendix_count": 0,
       "legacy_id": "law_88",
       "node_count": 304,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -3729,6 +3930,7 @@
       "appendix_count": 3,
       "legacy_id": "law_89",
       "node_count": 226,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -3751,6 +3953,7 @@
       "appendix_count": 33,
       "legacy_id": "law_9",
       "node_count": 243,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -3773,6 +3976,7 @@
       "appendix_count": 33,
       "legacy_id": "law_90",
       "node_count": 139,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -3795,6 +3999,7 @@
       "appendix_count": 10,
       "legacy_id": "law_91",
       "node_count": 54,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -3817,6 +4022,7 @@
       "appendix_count": 0,
       "legacy_id": "law_92",
       "node_count": 255,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -3839,6 +4045,7 @@
       "appendix_count": 4,
       "legacy_id": "law_93",
       "node_count": 141,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -3861,6 +4068,7 @@
       "appendix_count": 3,
       "legacy_id": "law_94",
       "node_count": 108,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -3883,6 +4091,7 @@
       "appendix_count": 23,
       "legacy_id": "law_95",
       "node_count": 2980,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "일부개정",
@@ -3905,6 +4114,7 @@
       "appendix_count": 0,
       "legacy_id": "law_96",
       "node_count": 1184,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -3927,6 +4137,7 @@
       "appendix_count": 35,
       "legacy_id": "law_97",
       "node_count": 989,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -3949,6 +4160,7 @@
       "appendix_count": 138,
       "legacy_id": "law_98",
       "node_count": 1595,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
@@ -3971,6 +4183,7 @@
       "appendix_count": 0,
       "legacy_id": "law_99",
       "node_count": 1134,
+      "same_version_corrections": [],
       "versions": [
         {
           "change_label": "타법개정",
