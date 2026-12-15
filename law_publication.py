@@ -16,7 +16,7 @@ from law_release_package import COMMIT, SHA256, digest, encoded, file_record, re
 PUBLIC_REF = "refs/heads/codex/law-v2-published"
 VALIDATION_REF = "refs/heads/codex/law-v22-validation-data"
 T25_DATA_REF = "refs/heads/codex/law-v22-t25-data"
-LIVE_RETRY_DATA_REF = "refs/heads/codex/law-v22-live-retry-data"
+LIVE_RETRY_DATA_REF = "refs/heads/codex/law-v22-live-retry-r2-data"
 SCHEMA = 1
 TEXT_FORMATS = {".json", ".txt", ".html", ".css"}
 ROOT_ASSETS = {".gitattributes", "laws_data.json", "attachments.json", "catalog.json", "index.html", "summary.json",

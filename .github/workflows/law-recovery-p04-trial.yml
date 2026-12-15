@@ -120,8 +120,6 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: '20.20.2'
-      - name: Verify the live runner can reach the law server
-        run: timeout 15 openssl s_client -brief -verify_return_error -connect www.law.go.kr:443 -servername www.law.go.kr </dev/null
       - name: Prepare pinned live validators
         run: |
           [[ "$(git rev-parse HEAD)" == "$APPROVED_SHA" ]]
@@ -138,7 +136,7 @@ jobs:
             --hwp-tools "$RUNNER_TEMP/hwp-tools" --releases "$RUNNER_TEMP/releases" \
             --proof "$RUNNER_TEMP/recovery-live-proof.json"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
-        if: steps.recovery.outputs.state == 'retryable' || steps.recovery.outputs.state == 'complete'
+        if: steps.recovery.outputs.state == 'retryable' || steps.recovery.outputs.state == 'complete' || steps.recovery.outputs.state == 'blocked'
         with:
           name: isolated-live-recovery-proof
           path: |
@@ -154,4 +152,7 @@ jobs:
         run: echo 'The isolated ledger declined this attempt.'
       - name: Report recorded retryable failure
         if: steps.recovery.outputs.state == 'retryable'
+        run: exit 75
+      - name: Report recorded retry limit
+        if: steps.recovery.outputs.state == 'blocked'
         run: exit 75

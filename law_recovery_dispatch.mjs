@@ -73,12 +73,14 @@ export async function reconcile(env, scheduledTime, now, pull = fetch) {
         if (live) return state("unverified-outcome", { run: run.id });
         continue;
       }
-      const step = job?.steps?.find(item => item.name === "Report recorded retryable failure" &&
+      const attempt = Number(run.display_title.slice(title.length));
+      const marker = live && attempt === limit ? "Report recorded retry limit" : "Report recorded retryable failure";
+      const step = job?.steps?.find(item => item.name === marker &&
         item.conclusion === "failure");
       const ended = Date.parse(step?.completed_at);
       if (run.conclusion !== "failure" || job?.conclusion !== "failure" ||
           !Number.isFinite(ended) || ended > now) return state("unverified-outcome", { run: run.id });
-      attempts[Number(run.display_title.slice(title.length)) - 1].push(ended);
+      attempts[attempt - 1].push(ended);
     }
 
     for (; next <= limit; next++) {

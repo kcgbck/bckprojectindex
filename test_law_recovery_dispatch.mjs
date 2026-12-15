@@ -119,6 +119,8 @@ test("live mode allows only two attempts and requires the live failure marker", 
   assert.equal((await cf.tick(12, liveEnv)).attempt, 2);
   cf.runs.push(liveRun(902, 2));
   cf.jobs[902] = [{ ...failure(902, 14), name: "retry-live" }];
+  assert.equal((await cf.tick(35, liveEnv)).state, "unverified-outcome");
+  cf.jobs[902][0].steps[0].name = "Report recorded retry limit";
   assert.equal((await cf.tick(35, liveEnv)).state, "exhausted");
   assert.deepEqual(cf.posts.map(post => post.inputs.native_run),
     ["retry-live-2026-12-14-1", "retry-live-2026-12-14-2"]);
