@@ -7,6 +7,7 @@
 - `main`의 V2 클라우드 스케줄러는 매일 23:00 KST에 발행을 요청하고, 23:35 KST에 실행 이력을 확인해 복구한다. 수동 실행도 지원한다.
 - 하위 `publish-live-v2`는 `codex/law-v2-publication`의 승인 SHA `6d5fc139fd6b66242d2a4090f95d1c7c67784fe9`에서 실행된다.
 - 발행 데이터와 `latest.json`, `manifest.json`은 `codex/law-v2-published`에 있다.
+- 단계 2에서 만료된 12월 일회성 시험 워크플로 2개(`law-t25-schedule.yml`, `law-schedule-probe-20261213.yml`)를 정리했다.
 
 ## 알려진 문제 및 남은 작업
 - 운영 기준 버전에서는 dispatch 직후 메타데이터 반영 지연으로 부모가 실패할 수 있고, 지연된 23:35 예약의 발행일이 어긋날 수 있다.
