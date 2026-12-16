@@ -1,0 +1,78 @@
+name: Law P0-4 isolated schedule trial
+run-name: ${{ github.event_name == 'schedule' && 'Law P0-4 202612131400 / native schedule' || format('Law P0-4 202612131400 / external {0}', inputs.native_run) }}
+on:
+  schedule:
+    - cron: '7-52/15 * 13,14 12 *'
+  workflow_dispatch:
+    inputs:
+      native_run:
+        description: Actual GitHub schedule run awaiting the isolated ledger
+        required: true
+        type: string
+      production_run:
+        description: Operating schedule ID for observation, or zero when absent
+        required: true
+        type: string
+
+permissions: {}
+env:
+  TEST_CODE: '4899447f55ffb6a075373314a22f71a0e4a7c16f'
+  P04_NATIVE_CRON: ${{ github.event.schedule || '' }}
+
+jobs:
+  observe:
+    if: github.repository == 'kcgbck/bckprojectindex' && github.ref == 'refs/heads/main' && github.event_name == 'schedule' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    permissions:
+      actions: read
+      contents: read
+    outputs:
+      control: ${{ steps.receipt.outputs.control }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ env.TEST_CODE }}
+          persist-credentials: false
+      - id: receipt
+        name: Record native and operating schedule receipts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B law_p04_schedule_rendezvous.py observe
+
+  native:
+    name: native-${{ needs.observe.outputs.control }}
+    needs: observe
+    if: github.event_name == 'schedule' && needs.observe.outputs.control != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 9
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ env.TEST_CODE }}
+      - name: Coordinate on isolated ledger
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CONTROL_RUN: ${{ needs.observe.outputs.control }}
+        run: python3 -u -B law_p04_schedule_rendezvous.py native --control "$CONTROL_RUN" --code "$TEST_CODE"
+
+  external:
+    if: github.repository == 'kcgbck/bckprojectindex' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ env.TEST_CODE }}
+      - name: Apply external recovery to the isolated ledger
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NATIVE_RUN: ${{ inputs.native_run }}
+          CONTROL_RUN: ${{ inputs.production_run }}
+        run: python3 -u -B law_p04_schedule_rendezvous.py external --native "$NATIVE_RUN" --control "$CONTROL_RUN" --code "$TEST_CODE"
