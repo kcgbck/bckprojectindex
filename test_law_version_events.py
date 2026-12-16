@@ -175,6 +175,30 @@ class LawVersionTests(unittest.TestCase):
         self.assertEqual(version_states([unknown], KST_DAY)[0]["status"], "UNVERIFIED")
         self.record({"upcoming_activation": True, "unverified_excluded": True})
 
+    def test_manifest_retains_same_version_at_distinct_effective_dates(self):
+        registry = {"test-law": {"source_key": "law:004026"}}
+        active = document(law())
+        future = [confirmed(law(effective=effective)) for effective in ("20261215", "20261220")]
+        result = manifest(snapshot(active), registry, future_records={"test-law": future})
+
+        self.assertEqual(
+            [(v["source_key"], v["version"], v["effective_date"], v["status"])
+             for v in result["sources"][0]["versions"]],
+            [("law:004026", active["version"]["version"], effective, status)
+             for effective, status in (("2025-12-21", "CURRENT"),
+                                       ("2026-12-15", "UPCOMING"), ("2026-12-20", "UPCOMING"))],
+        )
+
+    def test_manifest_rejects_conflicting_repeal_for_same_identity(self):
+        registry = {"test-law": {"source_key": "law:004026"}}
+        active = document(law())
+        future = [
+            confirmed(law(effective="20261215")),
+            confirmed(law(effective="20261215", change="폐지")),
+        ]
+        with self.assertRaisesRegex(ValueError, "같은 버전의 상태 근거 충돌"):
+            manifest(snapshot(active), registry, future_records={"test-law": future})
+
     def test_missing_and_past_are_not_inferred_repeal(self):
         active = document(law())
         self.assertEqual([e["change_type"] for e in compare_snapshots(snapshot(active), snapshot())], ["LAW_MISSING"])

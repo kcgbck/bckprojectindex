@@ -33,26 +33,30 @@ def prepare_future(previous, output, observed, registry, current, as_of):
     candidates = {}
     for record in version_file.get("retained_notices", []):
         old_archive = record["archive"]
-        require(re.fullmatch(r"laws_upcoming/law/[0-9]+/[0-9]+\.json", old_archive), "Invalid future archive path")
+        require(re.fullmatch(r"laws_upcoming/law/[0-9]+/[0-9]+(?:-[0-9]{8})?\.json", old_archive),
+                "Invalid future archive path")
         raw = read_json(previous / old_archive)
-        candidates[record["source_key"], record["version"]] = (raw, record["observed_on"], False)
+        candidates[record["source_key"], record["version"], record["effective_date"]] = (raw, record["observed_on"], False)
     for row in payload["candidates"]:
         _, _, fields = raw_info(row["raw_data"])
         require(fields["domain"] == "law" and date.fromisoformat(fields["effective_date"]) > as_of
                 and date.fromisoformat(row["observed_on"]) <= as_of,
                 "Candidate is not a national law with a confirmed future effective date")
-        candidates[fields["source_key"], fields["version"]] = (row["raw_data"], row["observed_on"], True)
+        candidates[fields["source_key"], fields["version"], fields["effective_date"]] = (
+            row["raw_data"], row["observed_on"], True)
     by_source = {row["source_key"]: key for key, row in registry.items()}
     by_key = defaultdict(list)
     notices = []
-    for (source, version), (raw, observed_on, fresh) in sorted(candidates.items()):
+    for (source, version, effective), (raw, observed_on, fresh) in sorted(candidates.items()):
         _, _, fields = raw_info(raw)
         legacy_id = by_source[source]
-        require(fields["source_key"] == source and fields["version"] == version, "Future archive identity mismatch")
-        if current[legacy_id]["version"]["version"] == version:
+        require((fields["source_key"], fields["version"], fields["effective_date"]) == (source, version, effective),
+                "Future archive identity mismatch")
+        active_version = current[legacy_id]["version"]
+        if (active_version["version"], active_version["effective_date"]) == (version, effective):
             continue
         identifier = source.split(":")[1]
-        saved = Path(UPCOMING_PATH) / "law" / identifier / f"{version}.json"
+        saved = Path(UPCOMING_PATH) / "law" / identifier / f"{version}-{effective.replace('-', '')}.json"
         path = output / saved
         path.parent.mkdir(parents=True, exist_ok=True)
         body = encoded(raw)

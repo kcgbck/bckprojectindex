@@ -563,9 +563,9 @@ def manifest(snapshot, registry, archive_dir=None, notices=None, as_of=None, fut
     for key, doc in sorted(snapshot["docs"].items()):
         observed = {}
         for version in [doc["version"], *confirmed[key], *future_records.get(key, []), *histories[key]]:
-            identity = version["source_key"], version["version"]
+            identity = version["source_key"], version["version"], version["effective_date"]
             prior = observed.setdefault(identity, version)
-            if prior["effective_date"] != version["effective_date"] or prior["repeal"] != version["repeal"]:
+            if prior["repeal"] != version["repeal"]:
                 raise ValueError(f"같은 버전의 상태 근거 충돌: {identity}")
         versions = version_states(list(observed.values()), as_of)
         rows.append({"legacy_id": key, "versions": versions, "node_count": len(doc["nodes"]),

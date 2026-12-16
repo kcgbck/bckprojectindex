@@ -2,7 +2,7 @@
 
 from collections import Counter
 from contextlib import contextmanager
-from datetime import date, datetime, timedelta
+from datetime import date, datetime
 from pathlib import Path
 
 from law_attachment_daily import KST, SLOT_LIMIT
@@ -17,7 +17,7 @@ PREVIOUS = "2e23bd9a86ebdce69d5ba05f5aa4bb7ba7239c1d"
 PREVIOUS_MANIFEST = "25fa484b899f084d2c057b38f195a7462c5a92e4239aac44d4b8d77f8fd84750"
 DATA_REF = "refs/heads/codex/law-scheduler-live-49658198683-data"
 PREVIOUS_DAY = date(2026, 12, 16)
-TRIAL_DAY = PREVIOUS_DAY + timedelta(days=1)
+TRIAL_DAY = date(2026, 12, 18)
 AUDIT = "cloud-scheduler-carry-" + TRIAL_DAY.isoformat()
 
 RESULTS = {"COLLECTED": 73, "DOWNLOAD_FAILED": 23, "BUDGET_DEFERRED": 401, "PDF_ALTERNATIVE": 1}
@@ -103,7 +103,7 @@ def carry_result(daily, state, evidence, candidate):
                     == expected[seq]["verification"]["last_verified_sha256"] for seq in completed)
     require(not completed_rechecked and completed <= done and preserved == len(completed)
             and 0 < sum(requests.values()) == daily.sent == daily.used() <= SLOT_LIMIT
-            and dates[PREVIOUS_DAY.isoformat()] == SLOT_LIMIT and rechecked,
+            and dates == {PREVIOUS_DAY.isoformat(): SLOT_LIMIT, TRIAL_DAY.isoformat(): daily.used()} and rechecked,
             "Attachment carry trial failed budget, no-duplicate or completed-state verification")
     report = {"inherited_ledger": state.receipts[0]["inherited"], "requests_by_kst_date": dates,
               "prior_completed": len(completed), "prior_completed_retained": len(completed & done),

@@ -1,0 +1,13 @@
+name = "law-v22-recovery-p04-trial"
+main = "carry-once.mjs"
+compatibility_date = "2026-12-13"
+compatibility_flags = ["fetch_redirect_error"]
+workers_dev = false
+preview_urls = false
+keep_vars = true
+
+[observability]
+enabled = true
+
+[triggers]
+crons = ["10 15 17 12 *"]

@@ -34,13 +34,13 @@ async function discover(from, until, registered, readJson) {
     const allowed = new Map(registered.filter(row => row.source_key.startsWith('law:'))
         .map(row => [row.source_key, row.name]));
     const candidates = new Map();
-    const query = {from, until, source_types: ['law'], unsupported: ['admrul', 'ordin']};
+    const query = {from, until, target: 'eflaw', nw: 2, source_types: ['law'], unsupported: ['admrul', 'ordin']};
     const id = value => /^\d+$/.test(String(value));
     const day = value => value.replaceAll('-', '');
     let total, read = 0;
     for (let page = 1; page <= PAGE_LIMIT; page += 1) {
-        const answer = await readJson('lawSearch.do', {target: 'law', efYd: `${day(from)}~${day(until)}`,
-            display: PAGE_SIZE, page, sort: 'efasc'});
+        const answer = await readJson('lawSearch.do', {target: query.target, nw: query.nw,
+            efYd: `${day(from)}~${day(until)}`, display: PAGE_SIZE, page, sort: 'efasc'});
         const found = answer?.LawSearch;
         const count = Number(found?.totalCnt);
         if (found?.totalCnt == null || !Number.isInteger(count) || count < 0 ||
@@ -59,15 +59,17 @@ async function discover(from, until, registered, readJson) {
                 normalizeTitle(allowed.get(source)) !== normalizeTitle(law.법령명한글)) {
                 throw new Error('Invalid registered future source reference');
             }
-            if (candidates.has(mst)) throw new Error('Duplicate official future source');
-            candidates.set(mst, law);
+            const identity = `${mst}:${effective}`;
+            if (candidates.has(identity)) throw new Error('Duplicate official future source');
+            candidates.set(identity, law);
         }
         read += laws.length;
         if (read === total) break;
     }
     const confirmed = [];
-    for (const [mst, item] of candidates) {
-        const raw = await readJson('lawService.do', {target: 'law', MST: mst});
+    for (const item of candidates.values()) {
+        const mst = String(item.법령일련번호);
+        const raw = await readJson('lawService.do', {target: query.target, MST: mst, efYd: String(item.시행일자)});
         const body = raw?.법령 ?? raw?.Law;
         const info = body?.기본정보;
         if (String(info?.법령ID) !== String(item.법령ID) || !id(body?.법령키) ||
@@ -79,8 +81,8 @@ async function discover(from, until, registered, readJson) {
         }
         confirmed.push({raw_data: raw});
     }
-    return {coverage: 'NATIONAL_LAW_ONLY',
-        query: {...query, official_results_read: read, checked_at: new Date().toISOString()}, candidates: confirmed};
+    return {coverage: 'NATIONAL_LAW_ONLY', query: {...query, official_results_read: read,
+        result: read ? 'COMPLETE' : 'EMPTY_UNCONFIRMED', checked_at: new Date().toISOString()}, candidates: confirmed};
 }
 
 async function readOfficial(endpoint, params) {
