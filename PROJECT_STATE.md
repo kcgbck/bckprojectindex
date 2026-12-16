@@ -1,23 +1,14 @@
 # PROJECT_STATE.md
 
 ## Current HEAD
-- `4e22574` (origin/main)
-- Changes: build_consolidated_txt.js, PROJECT_STATE.md, docs/partner/CURRENT.md
+- 운영 `main` 기준 `90f4141`
 
-## Recently Completed
-- [x] GitHub Actions 원격 자동 수집 및 Google Drive 동기화 1차 검증 성공 (`4e22574`)
-- [x] `build_consolidated_txt.js` 파일당 최대 6.5 MB 분할 로직 구현 및 적용 (총 10개 분할본)
-- [x] Google Drive `lawproject_txt/laws_consolidated/`에 10개 분할본 동기화 완료 (구글 드라이브 최신화 완료)
+## 운영 구조
+- `main`의 V2 클라우드 스케줄러는 매일 23:00 KST에 발행을 요청하고, 23:35 KST에 실행 이력을 확인해 복구한다. 수동 실행도 지원한다.
+- 하위 `publish-live-v2`는 `codex/law-v2-publication`의 승인 SHA `6d5fc139fd6b66242d2a4090f95d1c7c67784fe9`에서 실행된다.
+- 발행 데이터와 `latest.json`, `manifest.json`은 `codex/law-v2-published`에 있다.
 
-## Verified
-- `node -c build_consolidated_txt.js`: 문법 검사 정상 통과
-- `node build_consolidated_txt.js`: 167개 전체 법령 10개 분할본 정상 생성 (모든 파일 6.5 MB 미만 보장)
-- `rclone sync`: Google Drive에 10개 분할본 업로드 및 기존 통합본 정리 완료 (성공률 100%)
-- `node validate_laws.js`: 총 167개 대상 100% 일치 확인
-
-## Broken / Known Issues
-- 없음
-
-## Next Candidate Task
-- 사용자 NotebookLM에 10개 분할본 소스 등록 안내
-- 매일 밤 11시 스케줄 자동 실행 유지
+## 알려진 문제 및 남은 작업
+- 운영 기준 버전에서는 dispatch 직후 메타데이터 반영 지연으로 부모가 실패할 수 있고, 지연된 23:35 예약의 발행일이 어긋날 수 있다.
+- 단계 1 변경은 최대 180초 메타데이터 재조회와 cron별 KST 날짜 귀속을 적용한다. GitHub 예약이 같은 cron의 다음 예약 시각까지 지연되면 생성 시각만으로 원래 회차를 식별하기 어렵다.
+- 단계 1 반영 후 첫 예약과 복구 예약의 발행일, 부모·하위 결과, 중복 dispatch 여부를 운영에서 확인한다.
