@@ -5,8 +5,8 @@
     "snapshot_id": "c4f85db2b572fb3b8097dfc4a6a8ec11808a6a2b0ce34027cc95cdd5d0236087"
   },
   "base_commit": "a13c72269987309474b556c9b3870568519c5a9f",
-  "batch_sha256": "11f0f2ad3ab1b4fc1fa7f0cf8ef1007758a655c0385b09ebafa6f85319b41335",
-  "captured_at": "2026-12-16T07:04:41.122000+00:00",
+  "batch_sha256": "3fe8efee3488fee2909df02959bd8f4166d4d058d057411ad1f214209206af2b",
+  "captured_at": "2026-12-16T22:16:55.421000+00:00",
   "collection_commit": "6d5fc139fd6b66242d2a4090f95d1c7c67784fe9",
   "coverage": {
     "annexes": 2777,
@@ -37,7 +37,7 @@
     },
     "attachments.json": {
       "bytes": 5642753,
-      "sha256": "ddbcef34d36982383e7ac096e45b23cf0b79d00cd7c39cd207785556df4663fe"
+      "sha256": "47028a153be6f3e13237ef463ff0876576dcb1213a05b2bdccc9d9992c40e361"
     },
     "catalog.json": {
       "bytes": 4920577,
@@ -45,7 +45,7 @@
     },
     "change-events.json": {
       "bytes": 513,
-      "sha256": "f07ea583e5e74cf587c05ff2aaa3e7f24dd3fc46d477713a713c1cf96b9a3f02"
+      "sha256": "b0f24e3647587750947bc58eccd04bcd6ee0cfe96e7cc5d7af63ead99d3e0aae"
     },
     "index.html": {
       "bytes": 814433,
@@ -97,7 +97,7 @@
     },
     "laws_data.json": {
       "bytes": 57769217,
-      "sha256": "11f0f2ad3ab1b4fc1fa7f0cf8ef1007758a655c0385b09ebafa6f85319b41335"
+      "sha256": "3fe8efee3488fee2909df02959bd8f4166d4d058d057411ad1f214209206af2b"
     },
     "laws_history/admrul/68861/2100000181898.json": {
       "bytes": 60349,
@@ -833,7 +833,7 @@
     },
     "revision-impact.json": {
       "bytes": 721,
-      "sha256": "d1d340f6e8e6e3505234ba6352b41cfaf05402cc88eb24817a24857e3799eaef"
+      "sha256": "b10a4f50cde1a2a3f4b9a91979ea48271e166e4ef09d7f0934c5f0aced12874b"
     },
     "styles.css": {
       "bytes": 1467,
@@ -841,7 +841,7 @@
     },
     "summary.json": {
       "bytes": 2608,
-      "sha256": "ffdd55185242dd617c3f2efb5dd411f65f1c1911c4407ceebb7983b804fc258e"
+      "sha256": "652f4fa7864b6d1fb217f906662bee670070c30a3c391527ae0377353458d2a4"
     },
     "tables/0e88120d8a3118446a8d/cards.html": {
       "bytes": 4321,
@@ -1973,15 +1973,15 @@
     },
     "version-manifest.json": {
       "bytes": 160883,
-      "sha256": "ce3bc964ab4614c2b0b72e8a5923b6cf1431052fd8d570ac4de09d1b68d61d76"
+      "sha256": "b7e8f96f5351a05cfef9c184742796bd8d62d7e8409f950cc51960b7bbb3d01c"
     },
     "versions.json": {
       "bytes": 58,
       "sha256": "7d1259adfb8307e107f29676e08934d6e5c001900a37e70b264f7adde65c9a2f"
     }
   },
-  "previous_publication_commit": "31091ac4df8c5839d2af8febb812b187c0135227",
+  "previous_publication_commit": "ccc78697bc9ab52eec14b7d3370217804ef138e9",
   "schema_version": 1,
-  "snapshot_id": "a0f9d1163abcca04be5bc8cb164cc7ffe1d68960eb14887ac54704885980c315",
-  "source_manifest_sha256": "e34d0c67956e288bcfd47787745523a313f3378cd7ee78f44d59c6617aed619b"
+  "snapshot_id": "05415d24a2690234230d88058a0dba5e3cafd834997c6093256c70c256a0a727",
+  "source_manifest_sha256": "f13470e11e21be48da21a4cddc8dc6ef2dc298c5afbe62a0bc205343494b40c5"
 }

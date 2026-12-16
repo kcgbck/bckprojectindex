@@ -5,9 +5,9 @@
       "observations": 0,
       "scope": "NOT_CHECKED"
     },
-    "current_batch_sha256": "11f0f2ad3ab1b4fc1fa7f0cf8ef1007758a655c0385b09ebafa6f85319b41335",
+    "current_batch_sha256": "3fe8efee3488fee2909df02959bd8f4166d4d058d057411ad1f214209206af2b",
     "laws_checked": 178,
-    "previous_batch_sha256": "a84b323e800fed8cab4e981328172a8cb9e1367cb31f58c53dc06e2acb02e429",
+    "previous_batch_sha256": "11f0f2ad3ab1b4fc1fa7f0cf8ef1007758a655c0385b09ebafa6f85319b41335",
     "requires_revalidation": false,
     "revalidate_attachment_ids": [],
     "schema_version": 1,
