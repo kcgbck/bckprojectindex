@@ -20903,8 +20903,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "별표",
       "annex_key": "000100E",
       "name": "광역 및 지역 구조본부의 명칭ㆍ위치 및 수난구호 관할해역(제3조제1항 관련)",
@@ -20912,16 +20912,16 @@
       "pointer": "/법령/별표/별표단위/0",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339125",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665211",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "5bbcf1415c65cc82f1cbe4b957e7413510c4271d126aa71c81777ef839f5a05d",
+          "sha": "f4fc2add60410f33f3bc88721005f3079506b64ad6b81a3e3be18bd99c85edf7",
           "size": 53146
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339123",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665209",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -20930,28 +20930,28 @@
           "size": 102912
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339127",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665213",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339129",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665215",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339131",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665217",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339125",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665211",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "5bbcf1415c65cc82f1cbe4b957e7413510c4271d126aa71c81777ef839f5a05d",
+        "sha": "f4fc2add60410f33f3bc88721005f3079506b64ad6b81a3e3be18bd99c85edf7",
         "size": 53146
       },
       "pages": 3,
@@ -20966,8 +20966,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "별표",
       "annex_key": "000200E",
       "name": "수난구호참여자의 출동수당의 지급기준(제12조제3항 관련)",
@@ -20975,50 +20975,48 @@
       "pointer": "/법령/별표/별표단위/1",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339135",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665221",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "3c366d1341dffaf71b129a1280faf0200a539a37c3561e3880ee7e676550999f",
+          "sha": "d11ee14eac3fa60258db4e176c7bc63b56a2de394ff28f1f42888bbfbe64680d",
           "size": 110159
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339133",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665219",
           "kind": "office",
-          "status": "COLLECTED",
-          "detail": "",
-          "format": "HWP",
-          "sha": "47e3a58615538543fb3e7de523633dfbbbf3e709195325f435b9a2f0f5f82111",
-          "size": 62976
+          "status": "DOWNLOAD_FAILED",
+          "detail": "URLError",
+          "format": null,
+          "sha": null,
+          "size": 0
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339137",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665223",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339135",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665221",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "3c366d1341dffaf71b129a1280faf0200a539a37c3561e3880ee7e676550999f",
+        "sha": "d11ee14eac3fa60258db4e176c7bc63b56a2de394ff28f1f42888bbfbe64680d",
         "size": 110159
       },
       "pages": 1,
       "traits": [],
       "status": "REVIEW",
-      "type": "MULTIPLE_TABLES",
-      "reason": "TABLE_COUNT_UNPROVEN",
-      "pdf_tables": 1,
-      "office_tables": 2
+      "type": "PDF_ONLY",
+      "reason": "NO_VERIFIED_OFFICE"
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "별표",
       "annex_key": "000300E",
       "name": "실기시험 채점 기준(제12조의3제1항 관련)",
@@ -21026,16 +21024,16 @@
       "pointer": "/법령/별표/별표단위/2",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339141",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665227",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "086b40951c0a97ca64dadb1a16e77a7dbc3e335de63492d428c41bbcf7c198df",
+          "sha": "ce6a656c7afb8f977944f90139cd881561e5c67578b92da4ddc4dbf31a756d6b",
           "size": 135399
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339139",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665225",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -21044,28 +21042,28 @@
           "size": 58368
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339143",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665229",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339145",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665231",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339147",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665233",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339141",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665227",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "086b40951c0a97ca64dadb1a16e77a7dbc3e335de63492d428c41bbcf7c198df",
+        "sha": "ce6a656c7afb8f977944f90139cd881561e5c67578b92da4ddc4dbf31a756d6b",
         "size": 135399
       },
       "pages": 3,
@@ -21080,8 +21078,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "별표",
       "annex_key": "000400E",
       "name": "수상구조사 교육기관 지정기준(제12조의5제1항 관련)",
@@ -21089,16 +21087,16 @@
       "pointer": "/법령/별표/별표단위/3",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339151",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665237",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "c84281fad497f3c39fe0769a18a63601dff37e2f255a35fd814e77864a02b59c",
+          "sha": "1dec626c15596de587e94474eaefec48d291c50b86ab8defc21d2ccfce0bbad8",
           "size": 162153
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339149",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665235",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -21107,33 +21105,33 @@
           "size": 56320
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339153",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665239",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339155",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665241",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339157",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665243",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339159",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665245",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339151",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665237",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "c84281fad497f3c39fe0769a18a63601dff37e2f255a35fd814e77864a02b59c",
+        "sha": "1dec626c15596de587e94474eaefec48d291c50b86ab8defc21d2ccfce0bbad8",
         "size": 162153
       },
       "pages": 4,
@@ -21148,8 +21146,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "별표",
       "annex_key": "000500E",
       "name": "수상구조사 교육기관 지정취소 및 업무정지 기준(제12조의6제2항 관련)",
@@ -21157,16 +21155,16 @@
       "pointer": "/법령/별표/별표단위/4",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339163",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665249",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "6bce96dafea6e2ca39c2e9defcb94c689779c8b8349a9fa5150ad693c6ddc44e",
+          "sha": "3d3fd250cad00e499c832e0b3362ae887748df0a4d21c74811d330dface94ae5",
           "size": 53261
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339161",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665247",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -21175,23 +21173,23 @@
           "size": 92672
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339165",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665251",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339167",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665253",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339163",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665249",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "6bce96dafea6e2ca39c2e9defcb94c689779c8b8349a9fa5150ad693c6ddc44e",
+        "sha": "3d3fd250cad00e499c832e0b3362ae887748df0a4d21c74811d330dface94ae5",
         "size": 53261
       },
       "pages": 2,
@@ -21204,8 +21202,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "별표",
       "annex_key": "000600E",
       "name": "수상구조사 교육과정(제12조의7제1항 관련)",
@@ -21213,16 +21211,16 @@
       "pointer": "/법령/별표/별표단위/5",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339171",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665257",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "09ef4bf224f2ce83eb21a916833e01cbada58b6761789004728e467f02e4b3c5",
+          "sha": "c384c32ff773eb888e19d889ea7b9318510ab1680f4b43d92ef439d31a0df914",
           "size": 155625
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339169",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665255",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -21231,28 +21229,28 @@
           "size": 54272
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339173",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665259",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339175",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665261",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339177",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665263",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339171",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665257",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "09ef4bf224f2ce83eb21a916833e01cbada58b6761789004728e467f02e4b3c5",
+        "sha": "c384c32ff773eb888e19d889ea7b9318510ab1680f4b43d92ef439d31a0df914",
         "size": 155625
       },
       "pages": 3,
@@ -21267,8 +21265,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "별표",
       "annex_key": "000700E",
       "name": "수상구조사 자격 취소 및 정지 기준(제12조의12제1항 관련)",
@@ -21276,16 +21274,16 @@
       "pointer": "/법령/별표/별표단위/6",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339181",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665267",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "1abe3c86bec6c9fc90de23ab51cd3d8da6b43e6c85768ce28f694b038267fb3d",
+          "sha": "db23e6afb0e3c704ba96337a705a2a5148c08cfcdeb8c3fcbae8109aa2cbb389",
           "size": 53344
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339179",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665265",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -21294,23 +21292,23 @@
           "size": 112128
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339183",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665269",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339185",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665271",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339181",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665267",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "1abe3c86bec6c9fc90de23ab51cd3d8da6b43e6c85768ce28f694b038267fb3d",
+        "sha": "db23e6afb0e3c704ba96337a705a2a5148c08cfcdeb8c3fcbae8109aa2cbb389",
         "size": 53344
       },
       "pages": 2,
@@ -78886,8 +78884,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "서식",
       "annex_key": "000100F",
       "name": "여객선비상수색구조계획서(On-Board SAR Plan)",
@@ -78895,16 +78893,16 @@
       "pointer": "/법령/별표/별표단위/7",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339189",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665275",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "a1247b15f7b408c46d8d64810783d6b527220eef4e7aae50a94783ae543f164e",
-          "size": 67932
+          "sha": "c72c38e83ae22a629a8188848096abe5f582fe86fec79b89b81de6eff0f8bbf0",
+          "size": 67904
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339187",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665273",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -78913,24 +78911,24 @@
           "size": 19968
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339191",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665277",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339193",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665279",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339189",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665275",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "a1247b15f7b408c46d8d64810783d6b527220eef4e7aae50a94783ae543f164e",
-        "size": 67932
+        "sha": "c72c38e83ae22a629a8188848096abe5f582fe86fec79b89b81de6eff0f8bbf0",
+        "size": 67904
       },
       "pages": 2,
       "traits": [
@@ -78944,8 +78942,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "서식",
       "annex_key": "000200F",
       "name": "구난작업 신고서",
@@ -78953,16 +78951,16 @@
       "pointer": "/법령/별표/별표단위/8",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339197",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665283",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "6a17e88ae8f41c050d5286d9b45b38aa9ee24c00fa71d1237c4d439cedd2704e",
+          "sha": "826cfe4c7cf867143e575cb07498dbb7f49a18279132c66a333fc4727432135d",
           "size": 36835
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339195",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665281",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -78971,18 +78969,18 @@
           "size": 12800
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339199",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665285",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339197",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665283",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "6a17e88ae8f41c050d5286d9b45b38aa9ee24c00fa71d1237c4d439cedd2704e",
+        "sha": "826cfe4c7cf867143e575cb07498dbb7f49a18279132c66a333fc4727432135d",
         "size": 36835
       },
       "pages": 1,
@@ -78995,8 +78993,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "서식",
       "annex_key": "000300F",
       "name": "수난구호업무 종사명령서",
@@ -79004,16 +79002,16 @@
       "pointer": "/법령/별표/별표단위/9",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339203",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665289",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "837c741eb936f74fdba3786325696fd9f4dd7efc97e7d14f7316b1330bfd7a82",
+          "sha": "dbcf9397886dbabfe3d2b56bd2903f9088dcf66f3496b37786cbf7c66eb4d907",
           "size": 35794
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339201",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665287",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -79022,18 +79020,18 @@
           "size": 12288
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339205",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665291",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339203",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665289",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "837c741eb936f74fdba3786325696fd9f4dd7efc97e7d14f7316b1330bfd7a82",
+        "sha": "dbcf9397886dbabfe3d2b56bd2903f9088dcf66f3496b37786cbf7c66eb4d907",
         "size": 35794
       },
       "pages": 1,
@@ -79046,8 +79044,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "서식",
       "annex_key": "000400F",
       "name": "시설ㆍ물자 등 사용통지서",
@@ -79055,16 +79053,16 @@
       "pointer": "/법령/별표/별표단위/10",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339209",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665295",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "75a1bd1d87634c5959409bc035258b2e73079fa1a819eafe9e95b5ed6a802f23",
+          "sha": "13434a357c9fac214c1f78d1fc75b8e9ab0568da781f2475927d346a2a911498",
           "size": 35445
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339207",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665293",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -79073,18 +79071,18 @@
           "size": 12288
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339211",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665297",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339209",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665295",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "75a1bd1d87634c5959409bc035258b2e73079fa1a819eafe9e95b5ed6a802f23",
+        "sha": "13434a357c9fac214c1f78d1fc75b8e9ab0568da781f2475927d346a2a911498",
         "size": 35445
       },
       "pages": 1,
@@ -79097,8 +79095,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "서식",
       "annex_key": "000500F",
       "name": "시설ㆍ물자 등 사용증명서",
@@ -79106,16 +79104,16 @@
       "pointer": "/법령/별표/별표단위/11",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339215",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665301",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "3e41cdb14fccaf1142c07232764d178187c31cc01e47c33965deee080dd28cdb",
+          "sha": "3e6abe0a10d5eb0c57106dfa72082832cd10d04bdd30a1606af9f4621a1f0a27",
           "size": 35340
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339213",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665299",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -79124,18 +79122,18 @@
           "size": 12288
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339217",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665303",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339215",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665301",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "3e41cdb14fccaf1142c07232764d178187c31cc01e47c33965deee080dd28cdb",
+        "sha": "3e6abe0a10d5eb0c57106dfa72082832cd10d04bdd30a1606af9f4621a1f0a27",
         "size": 35340
       },
       "pages": 1,
@@ -79148,8 +79146,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "서식",
       "annex_key": "000600F",
       "name": "보상금(치료) 신청서",
@@ -79157,16 +79155,16 @@
       "pointer": "/법령/별표/별표단위/12",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339221",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665307",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "1024ea9a27ca0723622ea8510fe9b8402d531368783ed75d3ee5fe66f9ce009e",
+          "sha": "79abd0229588ef1636007412d7f542a126993caa098ce0127ea808c04135dafb",
           "size": 59145
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339219",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665305",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -79175,23 +79173,23 @@
           "size": 53248
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339223",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665309",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339225",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665311",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339221",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665307",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "1024ea9a27ca0723622ea8510fe9b8402d531368783ed75d3ee5fe66f9ce009e",
+        "sha": "79abd0229588ef1636007412d7f542a126993caa098ce0127ea808c04135dafb",
         "size": 59145
       },
       "pages": 2,
@@ -79206,8 +79204,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "서식",
       "annex_key": "000602F",
       "name": "수난구호참여자 출동수당 신청서",
@@ -79215,16 +79213,16 @@
       "pointer": "/법령/별표/별표단위/13",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339229",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665315",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "5f9e166b65531c9e02a06036775b462d261124c0f6e540798727adc9a73e45e8",
+          "sha": "25e0996656e55b6c139922ff49fceaeb25e0e9195f8ebc1323099ded110ec6d1",
           "size": 54104
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339227",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665313",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -79233,18 +79231,18 @@
           "size": 52224
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339231",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665317",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339229",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665315",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "5f9e166b65531c9e02a06036775b462d261124c0f6e540798727adc9a73e45e8",
+        "sha": "25e0996656e55b6c139922ff49fceaeb25e0e9195f8ebc1323099ded110ec6d1",
         "size": 54104
       },
       "pages": 1,
@@ -79257,8 +79255,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "서식",
       "annex_key": "000700F",
       "name": "항해계획통보(SAILING PLAN REPORT)",
@@ -79266,16 +79264,16 @@
       "pointer": "/법령/별표/별표단위/14",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339235",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665321",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "c0d4d973d156e0cbb41a6e515b913ba58df06bdc5f00658b8ee4dbbcc785b690",
+          "sha": "982303d6adef4962ed6cb99710e7fbd1bcf525a515956bb55a7679946cc52a74",
           "size": 143295
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339233",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665319",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -79284,23 +79282,23 @@
           "size": 44032
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339237",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665323",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339239",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665325",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339235",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665321",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "c0d4d973d156e0cbb41a6e515b913ba58df06bdc5f00658b8ee4dbbcc785b690",
+        "sha": "982303d6adef4962ed6cb99710e7fbd1bcf525a515956bb55a7679946cc52a74",
         "size": 143295
       },
       "pages": 2,
@@ -79315,8 +79313,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "서식",
       "annex_key": "000800F",
       "name": "위치통보(POSITION REPORT)",
@@ -79324,16 +79322,16 @@
       "pointer": "/법령/별표/별표단위/15",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339243",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665329",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "f6d7783602696c3b87064d75fd934d703c4cf1aa46f8bd28ddfcc7a0b256e468",
+          "sha": "3fed95aec5e16c4f373f54379e21b68f24157cb636f67233521bfb8662c93f23",
           "size": 91527
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339241",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665327",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -79342,18 +79340,18 @@
           "size": 12288
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339245",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665331",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339243",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665329",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "f6d7783602696c3b87064d75fd934d703c4cf1aa46f8bd28ddfcc7a0b256e468",
+        "sha": "3fed95aec5e16c4f373f54379e21b68f24157cb636f67233521bfb8662c93f23",
         "size": 91527
       },
       "pages": 1,
@@ -79364,8 +79362,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "서식",
       "annex_key": "000900F",
       "name": "변경통보(DEVIATION REPORT)",
@@ -79373,16 +79371,16 @@
       "pointer": "/법령/별표/별표단위/16",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339249",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665335",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "8adc896b9626f2160dcf55947844fca6208c6f32bd22bfe48203006e3bded620",
+          "sha": "78e65955c663c00a01b33d78f3f454c8e947e5ead50f4e1c269f644f714eded4",
           "size": 112562
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339247",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665333",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -79391,18 +79389,18 @@
           "size": 14336
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339251",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665337",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339249",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665335",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "8adc896b9626f2160dcf55947844fca6208c6f32bd22bfe48203006e3bded620",
+        "sha": "78e65955c663c00a01b33d78f3f454c8e947e5ead50f4e1c269f644f714eded4",
         "size": 112562
       },
       "pages": 1,
@@ -79413,8 +79411,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "서식",
       "annex_key": "001000F",
       "name": "최종통보(FINAL REPORT)",
@@ -79422,16 +79420,16 @@
       "pointer": "/법령/별표/별표단위/17",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339255",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665341",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "30d8362c9db1275fa047f9e0f6075a9422876f3905ad681fba437a93fbdd1cf3",
+          "sha": "65ed277c6f41c2b3c9bed521fbbf54d46d2489ff1880c4e951f94da3fd6f7aed",
           "size": 66079
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339253",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665339",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -79440,18 +79438,18 @@
           "size": 12288
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339257",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665343",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339255",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665341",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "30d8362c9db1275fa047f9e0f6075a9422876f3905ad681fba437a93fbdd1cf3",
+        "sha": "65ed277c6f41c2b3c9bed521fbbf54d46d2489ff1880c4e951f94da3fd6f7aed",
         "size": 66079
       },
       "pages": 1,
@@ -79462,8 +79460,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "서식",
       "annex_key": "001100F",
       "name": "수난구호비용 청구서",
@@ -79471,16 +79469,16 @@
       "pointer": "/법령/별표/별표단위/18",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339261",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665347",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "c20f6aaaa8c9b16a25f42a91cdf362d6264c2c6abdd44a87b24d3ecbbcdac9b2",
-          "size": 45969
+          "sha": "4e673708b995d5d1d7b38350c5906ac2534d8d6b9ed3757c4b9e8892ec7847f3",
+          "size": 45941
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339259",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665345",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -79489,19 +79487,19 @@
           "size": 41472
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339263",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665349",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339261",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665347",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "c20f6aaaa8c9b16a25f42a91cdf362d6264c2c6abdd44a87b24d3ecbbcdac9b2",
-        "size": 45969
+        "sha": "4e673708b995d5d1d7b38350c5906ac2534d8d6b9ed3757c4b9e8892ec7847f3",
+        "size": 45941
       },
       "pages": 1,
       "traits": [],
@@ -79513,8 +79511,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "서식",
       "annex_key": "001200F",
       "name": "수상구조사 자격시험 응시원서",
@@ -79522,16 +79520,16 @@
       "pointer": "/법령/별표/별표단위/19",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339267",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665353",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "bae41b78f740bb4b4d34fc14ab5d18cfad9c22cc089b8539911160ac8d74974a",
+          "sha": "aaaad8b69f06e73b7e0c322bfb58fb632b98d9f1088b3f92fec7f5ef887ea1aa",
           "size": 60260
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339265",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665351",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -79540,18 +79538,18 @@
           "size": 50176
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339269",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665355",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339267",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665353",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "bae41b78f740bb4b4d34fc14ab5d18cfad9c22cc089b8539911160ac8d74974a",
+        "sha": "aaaad8b69f06e73b7e0c322bfb58fb632b98d9f1088b3f92fec7f5ef887ea1aa",
         "size": 60260
       },
       "pages": 1,
@@ -79564,8 +79562,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "서식",
       "annex_key": "001300F",
       "name": "수상구조사 자격시험 응시원서 접수대장",
@@ -79573,16 +79571,16 @@
       "pointer": "/법령/별표/별표단위/20",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339273",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665359",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "d126cb119c0d252aa92b7788fe819e740131499b9f948b3268384b9dacaa9ce7",
+          "sha": "2087875273eda2b906d6c336394f57fb685ef294e8004389a279f26648f6eab0",
           "size": 34557
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339271",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665357",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -79591,18 +79589,18 @@
           "size": 90624
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339275",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665361",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339273",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665359",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "d126cb119c0d252aa92b7788fe819e740131499b9f948b3268384b9dacaa9ce7",
+        "sha": "2087875273eda2b906d6c336394f57fb685ef294e8004389a279f26648f6eab0",
         "size": 34557
       },
       "pages": 1,
@@ -79615,8 +79613,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "서식",
       "annex_key": "001400F",
       "name": "응시표",
@@ -79624,16 +79622,16 @@
       "pointer": "/법령/별표/별표단위/21",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339279",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665365",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "8457622748e0b72a73515e9f8c0a3135970f5876293a311a99f90973fa697885",
+          "sha": "618034a53e454194d2a152842d25f1c68b1e8560ca0b76519d3cccc9cb76c11a",
           "size": 44455
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339277",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665363",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -79642,23 +79640,23 @@
           "size": 59904
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339281",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665367",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339283",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665369",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339279",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665365",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "8457622748e0b72a73515e9f8c0a3135970f5876293a311a99f90973fa697885",
+        "sha": "618034a53e454194d2a152842d25f1c68b1e8560ca0b76519d3cccc9cb76c11a",
         "size": 44455
       },
       "pages": 2,
@@ -79672,8 +79670,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "서식",
       "annex_key": "001500F",
       "name": "시험성적표",
@@ -79681,16 +79679,16 @@
       "pointer": "/법령/별표/별표단위/22",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339287",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665373",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "a7eed6a446b643217417c48cffa9b932e9a524384bb377e86473f39132652a08",
+          "sha": "74d1a5fc317c6f345480acfa4918c3a64834be7f78bab22d82708522822c3c8c",
           "size": 27010
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339285",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665371",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -79699,18 +79697,18 @@
           "size": 33792
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339289",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665375",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339287",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665373",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "a7eed6a446b643217417c48cffa9b932e9a524384bb377e86473f39132652a08",
+        "sha": "74d1a5fc317c6f345480acfa4918c3a64834be7f78bab22d82708522822c3c8c",
         "size": 27010
       },
       "pages": 1,
@@ -79723,8 +79721,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "서식",
       "annex_key": "001600F",
       "name": "수상구조사 자격증",
@@ -79732,16 +79730,16 @@
       "pointer": "/법령/별표/별표단위/23",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339293",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665379",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "c4e2801b3df4a0891d8b4742a47a727ed62ce0218e7fe1ec1180703933822fed",
+          "sha": "78747a05a90dd77c097cb97595daaf04eb201aa7e3b21f45b75205ad56762e44",
           "size": 73657
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339291",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665377",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -79750,23 +79748,23 @@
           "size": 61952
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339295",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665381",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339297",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665383",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339293",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665379",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "c4e2801b3df4a0891d8b4742a47a727ed62ce0218e7fe1ec1180703933822fed",
+        "sha": "78747a05a90dd77c097cb97595daaf04eb201aa7e3b21f45b75205ad56762e44",
         "size": 73657
       },
       "pages": 2,
@@ -79781,8 +79779,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "서식",
       "annex_key": "001700F",
       "name": "수상구조사 자격증 재발급(갱신) 신청서",
@@ -79790,16 +79788,16 @@
       "pointer": "/법령/별표/별표단위/24",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339301",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665387",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "1cf8a4898bfc6da16d9ffeb9c2868e189260acd44bb3061817b43a77f2636541",
+          "sha": "8fb6b38a6b4a8f39375d49cc15c3d94509dd88eb18aef14009beef16390d3cf8",
           "size": 62303
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339299",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665385",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -79808,18 +79806,18 @@
           "size": 48640
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339303",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665389",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339301",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665387",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "1cf8a4898bfc6da16d9ffeb9c2868e189260acd44bb3061817b43a77f2636541",
+        "sha": "8fb6b38a6b4a8f39375d49cc15c3d94509dd88eb18aef14009beef16390d3cf8",
         "size": 62303
       },
       "pages": 1,
@@ -79832,8 +79830,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "서식",
       "annex_key": "001800F",
       "name": "수상구조사 자격대장",
@@ -79841,16 +79839,16 @@
       "pointer": "/법령/별표/별표단위/25",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339307",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665393",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "29e4c39bda7c1aa68bfd0be0fc3d693270351c7a777405fb3e49a48d0d935fcd",
+          "sha": "4be78d475cfe08587290866bd8dea17ed282fc4cf491b29ee12303491e594db5",
           "size": 30852
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339305",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665391",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -79859,18 +79857,18 @@
           "size": 46592
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339309",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665395",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339307",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665393",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "29e4c39bda7c1aa68bfd0be0fc3d693270351c7a777405fb3e49a48d0d935fcd",
+        "sha": "4be78d475cfe08587290866bd8dea17ed282fc4cf491b29ee12303491e594db5",
         "size": 30852
       },
       "pages": 1,
@@ -79883,8 +79881,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "서식",
       "annex_key": "001900F",
       "name": "수상구조사 자격증 재발급(갱신) 대장",
@@ -79892,16 +79890,16 @@
       "pointer": "/법령/별표/별표단위/26",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339313",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665399",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "c2dade6effd7f4c90ee62458ae03e45fec1bd07d05b8fee89aad9a24ba064308",
+          "sha": "5045f60e5a3de0d59615ca5bf4e479253f497ce57c56c94c02f024c56c48e530",
           "size": 30872
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339311",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665397",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -79910,18 +79908,18 @@
           "size": 29696
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339315",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665401",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339313",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665399",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "c2dade6effd7f4c90ee62458ae03e45fec1bd07d05b8fee89aad9a24ba064308",
+        "sha": "5045f60e5a3de0d59615ca5bf4e479253f497ce57c56c94c02f024c56c48e530",
         "size": 30872
       },
       "pages": 1,
@@ -79934,8 +79932,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "서식",
       "annex_key": "002000F",
       "name": "수상구조사 교육기관 지정신청서",
@@ -79943,16 +79941,16 @@
       "pointer": "/법령/별표/별표단위/27",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339319",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665405",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "a2157fc2797f284a75ab279eb9c4bc61c934ada3d02f27499948c4328f58db16",
+          "sha": "1c10bf647261530706823755364c3bd133ece2c01299b12f7db8a39d50639dd9",
           "size": 58477
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339317",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665403",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -79961,23 +79959,23 @@
           "size": 46592
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339321",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665407",
           "kind": "image",
           "status": "NOT_FETCHED"
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339323",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665409",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339319",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665405",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "a2157fc2797f284a75ab279eb9c4bc61c934ada3d02f27499948c4328f58db16",
+        "sha": "1c10bf647261530706823755364c3bd133ece2c01299b12f7db8a39d50639dd9",
         "size": 58477
       },
       "pages": 2,
@@ -79991,8 +79989,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "서식",
       "annex_key": "002100F",
       "name": "수상구조사 교육기관 지정서",
@@ -80000,16 +79998,16 @@
       "pointer": "/법령/별표/별표단위/28",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339327",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665413",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "17cb474692d18e6cd336670b851702cd62c18d80dadb3408eb75dbe106f1e07b",
+          "sha": "d53b8f348e69be6981bf4ec636303a882560731aa624df773e6cae1fc92e2980",
           "size": 37322
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339325",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665411",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -80018,18 +80016,18 @@
           "size": 51712
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339329",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665415",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339327",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665413",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "17cb474692d18e6cd336670b851702cd62c18d80dadb3408eb75dbe106f1e07b",
+        "sha": "d53b8f348e69be6981bf4ec636303a882560731aa624df773e6cae1fc92e2980",
         "size": 37322
       },
       "pages": 1,
@@ -80042,8 +80040,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "서식",
       "annex_key": "002200F",
       "name": "수상구조사 교육기관(지정취소, 업무정지) 통지서",
@@ -80051,16 +80049,16 @@
       "pointer": "/법령/별표/별표단위/29",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339333",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665419",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "7898d93b07048cabc96177fb30cbd69d3e118d7ae518da31753f6959071a3484",
+          "sha": "79a045a6d68aab1246191cb51a28363760e264c5f9c5355d08bc494636862d14",
           "size": 45432
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339331",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665417",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -80069,18 +80067,18 @@
           "size": 35328
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339335",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665421",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339333",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665419",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "7898d93b07048cabc96177fb30cbd69d3e118d7ae518da31753f6959071a3484",
+        "sha": "79a045a6d68aab1246191cb51a28363760e264c5f9c5355d08bc494636862d14",
         "size": 45432
       },
       "pages": 1,
@@ -80093,8 +80091,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "서식",
       "annex_key": "002300F",
       "name": "수상구조사 교육 수료증",
@@ -80102,16 +80100,16 @@
       "pointer": "/법령/별표/별표단위/30",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339339",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665425",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "0bb07625a50559661eeb0bc8dc674f24310b1915f4d1cec129500f1e86b6bd44",
+          "sha": "51ce61d63ec2616c5231101a44e2908d5d9faacd61436bab35a3218de1a7c0b9",
           "size": 35470
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339337",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665423",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -80120,18 +80118,18 @@
           "size": 26624
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339341",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665427",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339339",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665425",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "0bb07625a50559661eeb0bc8dc674f24310b1915f4d1cec129500f1e86b6bd44",
+        "sha": "51ce61d63ec2616c5231101a44e2908d5d9faacd61436bab35a3218de1a7c0b9",
         "size": 35470
       },
       "pages": 1,
@@ -80144,8 +80142,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "서식",
       "annex_key": "002302F",
       "name": "수상구조사 결격사유 통보대장",
@@ -80153,16 +80151,16 @@
       "pointer": "/법령/별표/별표단위/31",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339345",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665431",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "0e1cfc89bdf75ec334501285fef4459a92f7857be1f90fa53b287eb5a6e7e69c",
+          "sha": "b5763bfb43a23b4cdc371a9f5721710e6a4778bc8f6400802ca496572175b5a5",
           "size": 37616
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339343",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665429",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -80171,18 +80169,18 @@
           "size": 14848
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339347",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665433",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339345",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665431",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "0e1cfc89bdf75ec334501285fef4459a92f7857be1f90fa53b287eb5a6e7e69c",
+        "sha": "b5763bfb43a23b4cdc371a9f5721710e6a4778bc8f6400802ca496572175b5a5",
         "size": 37616
       },
       "pages": 1,
@@ -80195,8 +80193,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "서식",
       "annex_key": "002400F",
       "name": "수상구조사 보수교육 수료증",
@@ -80204,16 +80202,16 @@
       "pointer": "/법령/별표/별표단위/32",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339351",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665437",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "e6f769c406c2c9cb0d2a29e5dad1230c0119ccd0c98f497ce6d4d900b07a4aeb",
+          "sha": "4b59430b62447125bc217c7318fbe290e22cecb4e69270f5b81a5b3a6d0274fc",
           "size": 37222
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339349",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665435",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -80222,18 +80220,18 @@
           "size": 30208
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339353",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665439",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339351",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665437",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "e6f769c406c2c9cb0d2a29e5dad1230c0119ccd0c98f497ce6d4d900b07a4aeb",
+        "sha": "4b59430b62447125bc217c7318fbe290e22cecb4e69270f5b81a5b3a6d0274fc",
         "size": 37222
       },
       "pages": 1,
@@ -80246,8 +80244,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "서식",
       "annex_key": "002500F",
       "name": "수상구조사 보수교육(사전이수, 연기)신청서",
@@ -80255,16 +80253,16 @@
       "pointer": "/법령/별표/별표단위/33",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339357",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665443",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "4b00113c7a9a60f0bc96db1ce30f22e5ead64eec83e95ffba930105a1597d2fb",
+          "sha": "926df88b0dde48babbc38873faf2c279c9e04e32f7765bd265717f4099721e41",
           "size": 60215
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339355",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665441",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -80273,18 +80271,18 @@
           "size": 56832
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339359",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665445",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339357",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665443",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "4b00113c7a9a60f0bc96db1ce30f22e5ead64eec83e95ffba930105a1597d2fb",
+        "sha": "926df88b0dde48babbc38873faf2c279c9e04e32f7765bd265717f4099721e41",
         "size": 60215
       },
       "pages": 1,
@@ -80297,8 +80295,8 @@
     },
     {
       "source_key": "law:007528",
-      "source_version": "0075282026111100139",
-      "effective_date": "2026-11-11",
+      "source_version": "0075282026121800840",
+      "effective_date": "2026-12-18",
       "kind": "서식",
       "annex_key": "002600F",
       "name": "수상구조사 자격(취소, 정지) 통지서",
@@ -80306,16 +80304,16 @@
       "pointer": "/법령/별표/별표단위/34",
       "sources": [
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339363",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665449",
           "kind": "pdf",
           "status": "COLLECTED",
           "detail": "",
           "format": "PDF",
-          "sha": "8264eb7914936fd284b93711c1d0d2b1082c6cc6f51cfa07b2d8288d5067bf1a",
+          "sha": "4b5f8915f89c3d2b50f87811053f1b52ff54e928bee2d45ed974290f04adc65e",
           "size": 51643
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339361",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665447",
           "kind": "office",
           "status": "COLLECTED",
           "detail": "",
@@ -80324,18 +80322,18 @@
           "size": 78336
         },
         {
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339365",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665451",
           "kind": "image",
           "status": "NOT_FETCHED"
         }
       ],
       "original": {
-        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171339363",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665449",
         "kind": "pdf",
         "status": "COLLECTED",
         "detail": "",
         "format": "PDF",
-        "sha": "8264eb7914936fd284b93711c1d0d2b1082c6cc6f51cfa07b2d8288d5067bf1a",
+        "sha": "4b5f8915f89c3d2b50f87811053f1b52ff54e928bee2d45ed974290f04adc65e",
         "size": 51643
       },
       "pages": 1,
