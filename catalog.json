@@ -20986,11 +20986,11 @@
         {
           "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665219",
           "kind": "office",
-          "status": "DOWNLOAD_FAILED",
-          "detail": "URLError",
-          "format": null,
-          "sha": null,
-          "size": 0
+          "status": "COLLECTED",
+          "detail": "",
+          "format": "HWP",
+          "sha": "47e3a58615538543fb3e7de523633dfbbbf3e709195325f435b9a2f0f5f82111",
+          "size": 62976
         },
         {
           "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172665223",
@@ -21010,8 +21010,10 @@
       "pages": 1,
       "traits": [],
       "status": "REVIEW",
-      "type": "PDF_ONLY",
-      "reason": "NO_VERIFIED_OFFICE"
+      "type": "MULTIPLE_TABLES",
+      "reason": "TABLE_COUNT_UNPROVEN",
+      "pdf_tables": 1,
+      "office_tables": 2
     },
     {
       "source_key": "law:007528",

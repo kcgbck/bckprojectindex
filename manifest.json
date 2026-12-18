@@ -5,23 +5,22 @@
     "snapshot_id": "c4f85db2b572fb3b8097dfc4a6a8ec11808a6a2b0ce34027cc95cdd5d0236087"
   },
   "base_commit": "a13c72269987309474b556c9b3870568519c5a9f",
-  "batch_sha256": "ababefdb12df525838a0dba5730a678930db7f22d7e7a2f329e382feb89aa6a5",
-  "captured_at": "2026-12-17T19:03:53.186000+00:00",
+  "batch_sha256": "574aac35964093c7405ec734803c928170513442c0f3b8990406e175ddbf9167",
+  "captured_at": "2026-12-18T18:52:36.870000+00:00",
   "collection_commit": "6d5fc139fd6b66242d2a4090f95d1c7c67784fe9",
   "coverage": {
     "annexes": 2777,
     "attachment_kind_counts": {
       "image:COLLECTED": 80,
       "image:REFERENCE_ONLY": 4880,
-      "office:COLLECTED": 2776,
-      "office:REFERENCE_ONLY": 1,
+      "office:COLLECTED": 2777,
       "other:COLLECTED": 16,
       "other:REFERENCE_ONLY": 106,
       "pdf:COLLECTED": 2764
     },
     "attachment_status": {
-      "COLLECTED": 5636,
-      "REFERENCE_ONLY": 4987
+      "COLLECTED": 5637,
+      "REFERENCE_ONLY": 4986
     },
     "laws": 178,
     "table_status": {
@@ -37,20 +36,20 @@
       "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
     },
     "attachments.json": {
-      "bytes": 5658772,
-      "sha256": "056727ba4d31a781d23d73ebdc54850579ff68d7f4a581c2548c37e78babbb2b"
+      "bytes": 5658901,
+      "sha256": "05eef81bddc40057b56e4c40fcba4fbbf43e7bca039e4c8f5f7c2536fe810a01"
     },
     "catalog.json": {
-      "bytes": 4920466,
-      "sha256": "eba1f4b4da1adaa6b57739187066b84791cd22f62fc99ea51c972bd73345d5b7"
+      "bytes": 4920577,
+      "sha256": "2430c3a2edb8e9f6659494c107b7be345503106b6629719d1c998259e495a152"
     },
     "change-events.json": {
-      "bytes": 144561,
-      "sha256": "a0e076672c7e9930f4f353863dc8a58065871923ff1e1078e898269350fd25ec"
+      "bytes": 513,
+      "sha256": "504e7ee00b3724c56b329dcff2b336bf0d6d7c090c3d39722d2b5aee33df68b2"
     },
     "index.html": {
-      "bytes": 814428,
-      "sha256": "570afd378591f74e090b96681f136b7d76f18f6216bfd75b1ea42bf0db221cfe"
+      "bytes": 814433,
+      "sha256": "cbe9271559c432c67e6ee91fa02911926e2bbbbc2417c8e9cf614dc11b19d044"
     },
     "laws_consolidated/01_법률_통합본_01.txt": {
       "bytes": 6512382,
@@ -74,7 +73,7 @@
     },
     "laws_consolidated/03_시행규칙_통합본_02.txt": {
       "bytes": 6599649,
-      "sha256": "388204f0a058efbffe804ce9552f82409266bd6aa730e847a8635b56a9a6cd25"
+      "sha256": "37f6917edf57c65222e505e969209545ec4436d44109f6bbdba5202e897404ab"
     },
     "laws_consolidated/03_시행규칙_통합본_03.txt": {
       "bytes": 6506029,
@@ -98,7 +97,7 @@
     },
     "laws_data.json": {
       "bytes": 57769574,
-      "sha256": "ababefdb12df525838a0dba5730a678930db7f22d7e7a2f329e382feb89aa6a5"
+      "sha256": "574aac35964093c7405ec734803c928170513442c0f3b8990406e175ddbf9167"
     },
     "laws_history/admrul/68861/2100000181898.json": {
       "bytes": 60349,
@@ -470,7 +469,7 @@
     },
     "laws_txt/수상에서의 수색ㆍ구조 등에 관한 법률 시행규칙.txt": {
       "bytes": 438853,
-      "sha256": "c0ec1baa591af794011bb77cd6e991d95f6be87de55d6f299cf129023df8754e"
+      "sha256": "bbf4f8346efb2d9a0e06bc72c13ec135ed22fc9ef16e9efd77d3a3c8528d41fc"
     },
     "laws_txt/수상에서의 수색ㆍ구조 등에 관한 법률 시행령.txt": {
       "bytes": 163252,
@@ -837,16 +836,16 @@
       "sha256": "ce8d0f8ac932bb75c8727eb10e7040751240f20d091dcd66cfc92bff59d91f44"
     },
     "revision-impact.json": {
-      "bytes": 194566,
-      "sha256": "9f5c8cac457c5923421db9384d3be54599f8eb55dff45e3ede28d31d73c21174"
+      "bytes": 828,
+      "sha256": "4de7c20190442505c56f516c0d1c56101eba981a228787c4edfac9895df5962f"
     },
     "styles.css": {
       "bytes": 1467,
       "sha256": "7390862315247150758c3ed2146a9f89bdff9006d4eaf43eefd244740bc52673"
     },
     "summary.json": {
-      "bytes": 2769,
-      "sha256": "15414d37437f0c378ad468455d5cfacd3dc48abc5a7a88b5fbf72571e7533524"
+      "bytes": 2639,
+      "sha256": "872df1ad7b58d142feeb19926205b93a9a0566a458e19412604201d009cc6a48"
     },
     "tables/0e88120d8a3118446a8d/cards.html": {
       "bytes": 4321,
@@ -1978,15 +1977,15 @@
     },
     "version-manifest.json": {
       "bytes": 161887,
-      "sha256": "f096224dc4ba4f934ca81f7302611254f15ce41e20946369c72e7871745dfb79"
+      "sha256": "2aa49746f0e30442abcd6c593651d68aec76219ada0140e590d159ca8f9a1c98"
     },
     "versions.json": {
       "bytes": 58,
       "sha256": "7d1259adfb8307e107f29676e08934d6e5c001900a37e70b264f7adde65c9a2f"
     }
   },
-  "previous_publication_commit": "be88138367cb73a335effa81c4e98762294d0521",
+  "previous_publication_commit": "0adfafb7c03152fad2b2514f3f21fb5395d9dc51",
   "schema_version": 1,
-  "snapshot_id": "69523a17e9691125bcfa7581ff2e8902157d3ff7c1413776ea60fdac5573cdff",
-  "source_manifest_sha256": "6f7fcc3b0b9a73a45401468b07b4ea417190cd4e07b2d735f396b53f4276ff89"
+  "snapshot_id": "599e0184593d158f94e12493c5973f04e1a89684aabb5c831b84e9e4196bc4c7",
+  "source_manifest_sha256": "9446eb0b7ed809336478d94937bbc36fc14f3a47f35919010ab71f97f8234bbf"
 }

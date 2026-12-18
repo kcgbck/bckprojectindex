@@ -1,6 +1,6 @@
 {
   "total": 2777,
-  "batch_sha256": "ababefdb12df525838a0dba5730a678930db7f22d7e7a2f329e382feb89aa6a5",
+  "batch_sha256": "574aac35964093c7405ec734803c928170513442c0f3b8990406e175ddbf9167",
   "status": {
     "PASS": 94,
     "REVIEW": 2654,
@@ -54,7 +54,7 @@
       "FAIL": 10
     },
     "MULTIPLE_TABLES": {
-      "REVIEW": 539
+      "REVIEW": 540
     },
     "NO_GRID": {
       "REVIEW": 220
@@ -64,9 +64,6 @@
     },
     "OFFICE_UNREADABLE": {
       "REVIEW": 9
-    },
-    "PDF_ONLY": {
-      "REVIEW": 1
     },
     "REGULAR": {
       "PASS": 61,
@@ -82,7 +79,7 @@
     "DELETED_APPENDIX": 4,
     "NO_VERIFIED_PDF": 13,
     "NOTE_REFERENCE_UNPROVEN": 3,
-    "TABLE_COUNT_UNPROVEN": 627,
+    "TABLE_COUNT_UNPROVEN": 628,
     "COLUMN_HEADERS_UNPROVEN": 59,
     "NO_TABULAR_GRID": 220,
     "PAGE_GRID_INCOMPLETE": 26,
@@ -92,7 +89,6 @@
     "OUTSIDE_CONTEXT_UNPROVEN": 3,
     "OFFICE_PARSER_FAILURE": 9,
     "GRID_ALIGNMENT_UNPROVEN": 90,
-    "NO_VERIFIED_OFFICE": 1,
     "NUMBER_MISMATCH": 3,
     "CELL_TEXT_MISMATCH": 16
   },
@@ -107,7 +103,7 @@
     "DELETED_APPENDIX": 4,
     "NO_VERIFIED_PDF": 3,
     "NOTE_REFERENCE_UNPROVEN": 1,
-    "TABLE_COUNT_UNPROVEN": 120,
+    "TABLE_COUNT_UNPROVEN": 121,
     "COLUMN_HEADERS_UNPROVEN": 31,
     "NO_TABULAR_GRID": 52,
     "PAGE_GRID_INCOMPLETE": 26,
@@ -117,7 +113,6 @@
     "OUTSIDE_CONTEXT_UNPROVEN": 3,
     "OFFICE_PARSER_FAILURE": 1,
     "GRID_ALIGNMENT_UNPROVEN": 10,
-    "NO_VERIFIED_OFFICE": 1,
     "NUMBER_MISMATCH": 2
   },
   "fallback": {
@@ -125,12 +120,11 @@
     "office": 13
   },
   "files": {
-    "COLLECTED": 5540,
-    "REFERENCE_ONLY": 4633,
-    "PDF_ALTERNATIVE": 52,
-    "DOWNLOAD_FAILED": 1
+    "REFERENCE_ONLY": 4684,
+    "COLLECTED": 5541,
+    "PDF_ALTERNATIVE": 1
   },
-  "received_bytes": 5100320,
-  "unique_cached_bytes": 4917610,
+  "received_bytes": 355845,
+  "unique_cached_bytes": 173135,
   "cache_scope": "CURRENT_INCREMENTAL_DOWNLOADS"
 }
