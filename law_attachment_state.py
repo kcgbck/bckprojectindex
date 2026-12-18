@@ -16,7 +16,7 @@ from law_release_package import COMMIT, digest, encoded, require
 REF = "refs/heads/codex/law-v22-validation-ledger"
 T25_LEDGER_REF = "refs/heads/codex/law-v22-t25-ledger"
 LIVE_RETRY_LEDGER_REF = "refs/heads/codex/law-v22-live-retry-r2-ledger"
-SCHEDULER_CARRY_LEDGER_REF = "refs/heads/codex/law-scheduler-carry-ledger"
+SCHEDULER_CARRY_LEDGER_REF = "refs/heads/codex/law-scheduler-carry-ledger-r2"
 GRANT_SIZE = 8
 FILES = {
     "control": ("version,first_day,pause_until,reason", "version"),

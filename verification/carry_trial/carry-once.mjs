@@ -1,8 +1,8 @@
-const due = Date.parse("2026-12-18T15:10:00+09:00");
+const due = Date.parse("2026-12-19T15:10:00+09:00");
 const prefix = "https://api.github.com/repos/kcgbck/bckprojectindex";
 const workflow = "/actions/workflows/255148911";
 const branch = "codex/law-v22-batch-recovery";
-const audit = "cloud-scheduler-carry-2026-12-18";
+const audit = "cloud-scheduler-carry-2026-12-19";
 const prior = "2e23bd9a86ebdce69d5ba05f5aa4bb7ba7239c1d";
 
 export async function dispatch(env, scheduled, now, send = fetch) {

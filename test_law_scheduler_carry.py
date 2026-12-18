@@ -6,7 +6,7 @@ from pathlib import Path
 import subprocess
 from types import SimpleNamespace
 import unittest
-from unittest.mock import MagicMock, Mock, patch
+from unittest.mock import MagicMock, Mock, call, patch
 from urllib.parse import parse_qs, urlsplit
 
 from verification import law_attachment_carry as carry
@@ -32,20 +32,21 @@ class CarryRunLookupTests(unittest.TestCase):
 
     def test_readback_excludes_midnight_run_with_same_audit(self):
         row = self.run_record()
-        old = row | {"id": 50084881514, "created_at": "2026-12-18T00:10:44+09:00"}
-        retry = row | {"id": 100, "created_at": "2026-12-18T06:10:00Z"}
+        old = row | {"id": 98, "created_at": "2026-12-19T00:10:44+09:00"}
+        retry = row | {"id": 100, "created_at": "2026-12-19T06:10:00Z"}
         with patch.object(readback_carry, "api", return_value=[{"workflow_runs": [old, retry]}]) as api:
             self.assertEqual(readback_carry.run_status(row["head_sha"])["id"], 100)
             query = parse_qs(urlsplit(api.call_args.args[0]).query)
-            self.assertEqual(query["created"], [">=2026-12-18T06:10:00Z"])
+            self.assertEqual(query["created"], [">=2026-12-19T06:10:00Z"])
 
 
 class CarryOwnershipTests(unittest.TestCase):
     def setUp(self):
         self.seed_commit = "a" * 40
         self.prior = {"run": 99, "previous": carry.PREVIOUS, "inherited": self.seed_commit}
-        observed = datetime(2026, 12, 16, 7, tzinfo=carry.KST)
-        self.clock = lambda: datetime(2026, 12, 18, 15, 10, tzinfo=carry.KST)
+        self.observed = datetime(2026, 12, 16, 7, tzinfo=carry.KST)
+        observed = self.observed
+        self.clock = lambda: datetime(2026, 12, 19, 15, 10, tzinfo=carry.KST)
         self.rows = {
             "control": [[1, "2026-12-16", None, None]],
             "requests": [["2026-12-16", slot, str(slot), "reconstructed", observed.isoformat()]
@@ -55,7 +56,7 @@ class CarryOwnershipTests(unittest.TestCase):
         self.seed = {"day": "2026-12-16", "phase": "carry-seeded", "grant": None, "rows": self.rows}
         self.daily = Mock(db=MagicMock())
         self.state = SimpleNamespace(phase="carry-running", commit="b" * 40, receipts=[self.prior.copy()],
-                                     loaded=self.seed | {"day": "2026-12-18",
+                                     loaded=self.seed | {"day": "2026-12-19",
                                                          "rows": self.rows | {"requests": []}}, save=Mock())
         self.status = Mock(return_value={"id": 99, "status": "completed", "conclusion": "failure"})
         for binding, value in (
@@ -95,8 +96,8 @@ class CarryOwnershipTests(unittest.TestCase):
     def test_refuses_requests_open_grant_changed_work_and_same_run(self):
         original = self.state.loaded
         for loaded, run in (
-            (original | {"rows": original["rows"] | {"requests": [["2026-12-18", 1, "1", "monthly", None]]}}, 100),
-            (original | {"grant": {"day": "2026-12-18"}}, 100),
+            (original | {"rows": original["rows"] | {"requests": [["2026-12-19", 1, "1", "monthly", None]]}}, 100),
+            (original | {"grant": {"day": "2026-12-19"}}, 100),
             (original | {"rows": original["rows"] | {"work": []}}, 100),
             (original, 99),
         ):
@@ -116,6 +117,30 @@ class CarryOwnershipTests(unittest.TestCase):
         self.state.save.assert_called_once_with(self.daily)
         self.assertEqual(self.state.receipts, [{"run": 100, "previous": carry.PREVIOUS,
                                                 "inherited": self.state.commit}])
+
+    def test_missing_retry_ref_is_seeded_from_the_previous_day(self):
+        target = "refs/heads/codex/law-scheduler-carry-ledger-r2"
+        self.assertEqual("refs/heads/" + readback_carry.LEDGER, target)
+        seeded = SimpleNamespace(phase="ready")
+        self.state.phase = "carry-seeded"
+        self.state.loaded = self.seed
+        self.state.commit = self.seed_commit
+        self.state.receipts = []
+        carry.remote_commit.return_value = None
+        carry.durable_daily.side_effect = [nullcontext((self.daily, seeded)), nullcontext((self.daily, self.state))]
+        with patch.object(carry, "seed") as seed:
+            self.enter_ledger()
+            seed.assert_called_once_with(self.daily, (None, None, self.observed))
+        carry.remote_commit.assert_called_once_with(Path("."), target)
+        self.assertEqual(seeded.phase, "carry-seeded")
+        self.assertEqual(carry.durable_daily.call_args_list, [
+            call(Path("."), carry.PREVIOUS, initialize=True, target=target, clock=unittest.mock.ANY),
+            call(Path("."), carry.PREVIOUS, target=target, clock=self.clock, transport=None),
+        ])
+        self.assertEqual(carry.durable_daily.call_args_list[0].kwargs["clock"](), self.observed)
+        self.status.assert_not_called()
+        self.state.save.assert_called_once_with(self.daily)
+        self.assertEqual(self.state.receipts, [self.prior | {"run": 100}])
 
 
 class CarryConnectionTests(unittest.TestCase):

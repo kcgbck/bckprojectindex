@@ -25,7 +25,7 @@ ROOT_ASSETS = {".gitattributes", "laws_data.json", "attachments.json", "catalog.
 GIT_ATTRIBUTES = b"* -text\n"
 ASSET_PATH = re.compile(r"(?:laws_txt|laws_consolidated)/[^/]+\.txt|"
                         r"laws_history/(?:law|admrul|ordin)/[0-9]+/[0-9]+(?:/[a-f0-9]{64})?\.json|"
-                        r"laws_upcoming/law/[0-9]+/[0-9]+\.json|"
+                        r"laws_upcoming/law/[0-9]+/[0-9]+(?:-[0-9]{8})?\.json|"
                         r"tables/[0-9a-f]+/(?:table\.(?:html|json)|cards\.html)")
 
 

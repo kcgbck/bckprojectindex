@@ -11,6 +11,22 @@ import law_publication as publication
 from law_release_package import digest, encoded, file_record
 
 
+class AssetPathTests(unittest.TestCase):
+    def test_upcoming_law_path_allows_an_optional_eight_digit_effective_date(self):
+        for path in ("laws_upcoming/law/000047/123.json", "laws_upcoming/law/000047/123-20261223.json"):
+            with self.subTest(path=path):
+                self.assertIsNotNone(publication.ASSET_PATH.fullmatch(path))
+
+    def test_upcoming_law_path_rejects_invalid_dates_and_locations(self):
+        for path in ("laws_upcoming/law/000047/123-2026122.json",
+                     "laws_upcoming/law/000047/123-20261223x.json",
+                     "laws_upcoming/law/000047/../123-20261223.json",
+                     "laws_upcoming/admrul/000047/123-20261223.json",
+                     "other/law/000047/123-20261223.json"):
+            with self.subTest(path=path):
+                self.assertIsNone(publication.ASSET_PATH.fullmatch(path))
+
+
 class PublicationTests(unittest.TestCase):
     def setUp(self):
         temporary = TemporaryDirectory()

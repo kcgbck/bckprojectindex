@@ -20,7 +20,7 @@ if (-not $settings.success -or -not ($settings.result.bindings |
 }
 $schedules = Invoke-RestMethod -Uri "$worker/schedules" -Headers $headers
 if (-not $schedules.success) { throw 'Cannot read isolated Worker schedules' }
-$cron = '10 6 18 12 *'
+$cron = '10 6 19 12 *'
 if ($Mode -eq 'Deploy') {
     if ($Code -notmatch '^[0-9a-f]{40}$' -or @($schedules.result.schedules | Where-Object { $_ }).Count -ne 0) {
         throw 'Unexpected revision or the isolated Worker already has a schedule'
@@ -29,7 +29,7 @@ if ($Mode -eq 'Deploy') {
     $branch = gh api "$repo/branches/codex%2Flaw-v22-batch-recovery" --jq '.commit.sha'
     if ($LASTEXITCODE -ne 0 -or $branch -ne $Code) { throw 'Verification branch changed before scheduling' }
     $now = [DateTimeOffset]::UtcNow
-    if ($now -ge [DateTimeOffset]::Parse('2026-12-18T05:50:00Z')) { throw 'Insufficient Cron propagation time' }
+    if ($now -ge [DateTimeOffset]::Parse('2026-12-19T05:50:00Z')) { throw 'Insufficient Cron propagation time' }
     $config = Join-Path $PSScriptRoot 'wrangler-carry-once.toml'
     npx.cmd --yes --package=wrangler@4.173.1 wrangler deploy --config $config --keep-vars --var "CARRY_CODE_SHA:$Code"
     if ($LASTEXITCODE -ne 0) { throw 'Isolated Worker deployment failed' }
@@ -41,6 +41,6 @@ if ($Mode -eq 'Deploy') {
     worker = 'law-v22-recovery-p04-trial'
     secretBound = $true
     schedules = @($schedules.result.schedules | ForEach-Object cron)
-    exactKst = '2026-12-18T15:10:00+09:00'
+    exactKst = '2026-12-19T15:10:00+09:00'
     code = $Code
 } | ConvertTo-Json -Compress

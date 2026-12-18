@@ -10,4 +10,4 @@ keep_vars = true
 enabled = true
 
 [triggers]
-crons = ["10 6 18 12 *"]
+crons = ["10 6 19 12 *"]

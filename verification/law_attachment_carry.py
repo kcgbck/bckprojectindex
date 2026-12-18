@@ -19,7 +19,7 @@ PREVIOUS = "2e23bd9a86ebdce69d5ba05f5aa4bb7ba7239c1d"
 PREVIOUS_MANIFEST = "25fa484b899f084d2c057b38f195a7462c5a92e4239aac44d4b8d77f8fd84750"
 DATA_REF = "refs/heads/codex/law-scheduler-live-49658198683-data"
 PREVIOUS_DAY = date(2026, 12, 16)
-TRIAL_DAY = date(2026, 12, 18)
+TRIAL_DAY = date(2026, 12, 19)
 AUDIT = "cloud-scheduler-carry-" + TRIAL_DAY.isoformat()
 
 RESULTS = {"COLLECTED": 73, "DOWNLOAD_FAILED": 23, "BUDGET_DEFERRED": 401, "PDF_ALTERNATIVE": 1}
@@ -108,8 +108,8 @@ def takeover(repo, daily, state, expected, run, lookup_run):
             and prior.get("conclusion") == "failure",
             "Previous attachment run was not confirmed as completed with failure")
 
-    # The 12/18 checkpoint prunes charges older than 12/17. Rehydrate the
-    # verified 12/16 rows for the carry proof without charging the current day.
+    # The running checkpoint retains only the current and previous KST days.
+    # Rehydrate the verified 12/16 rows for the carry proof without charging today.
     if not rows["requests"]:
         with daily.db:
             daily.db.executemany("INSERT INTO requests VALUES(?,?,?,?,?)", expected["requests"])

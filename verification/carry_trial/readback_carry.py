@@ -13,14 +13,14 @@ from urllib.parse import quote, urlencode
 
 
 REPO = "kcgbck/bckprojectindex"
-AUDIT = "cloud-scheduler-carry-2026-12-18"
+AUDIT = "cloud-scheduler-carry-2026-12-19"
 BRANCH = "codex/law-v22-batch-recovery"
-LEDGER = "codex/law-scheduler-carry-ledger"
+LEDGER = "codex/law-scheduler-carry-ledger-r2"
 DATA = "codex/law-scheduler-live-49658198683-data"
 PREVIOUS = "2e23bd9a86ebdce69d5ba05f5aa4bb7ba7239c1d"
-UTC_START = "2026-12-18T06:10:00Z"
+UTC_START = "2026-12-19T06:10:00Z"
 PREVIOUS_DAY = "2026-12-16"
-TRIAL_DAY = "2026-12-18"
+TRIAL_DAY = "2026-12-19"
 
 
 def gh(*args):

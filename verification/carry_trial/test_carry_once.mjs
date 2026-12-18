@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { dispatch } from "./carry-once.mjs";
 
-const due = Date.parse("2026-12-18T06:10:00Z");
+const due = Date.parse("2026-12-19T06:10:00Z");
 const env = { CARRY_CODE_SHA: "a".repeat(40), GITHUB_DISPATCH_TOKEN: "fixture" };
 const prior = "2e23bd9a86ebdce69d5ba05f5aa4bb7ba7239c1d";
 
@@ -14,9 +14,9 @@ function fixture({ duplicate = false, badSha = false } = {}) {
       return Response.json({ workflow_run_id: 123 });
     }
     if (url.includes("/runs?")) {
-      assert.equal(new URL(url).searchParams.get("created"), ">=2026-12-18T06:10:00.000Z");
+      assert.equal(new URL(url).searchParams.get("created"), ">=2026-12-19T06:10:00.000Z");
       return Response.json(duplicate ? { total_count: 1, workflow_runs: [{
-        id: 123, display_title: "V2 validation / publish-live-v2 / cloud-scheduler-carry-2026-12-18",
+        id: 123, display_title: "V2 validation / publish-live-v2 / cloud-scheduler-carry-2026-12-19",
       }] } : { total_count: 0, workflow_runs: [] });
     }
     if (url.includes("/branches/")) return Response.json({ commit: {
@@ -40,7 +40,7 @@ test("pinned verification branch dispatches one isolated run", async () => {
   assert.deepEqual(await dispatch(env, due, due, send), { state: "accepted", run: 123 });
   assert.equal(posts.length, 1);
   assert.equal(posts[0].ref, "codex/law-v22-batch-recovery");
-  assert.equal(posts[0].inputs.audit_id, "cloud-scheduler-carry-2026-12-18");
+  assert.equal(posts[0].inputs.audit_id, "cloud-scheduler-carry-2026-12-19");
   assert.equal(posts[0].inputs.scheduler_sha, env.CARRY_CODE_SHA);
   assert.equal(posts[0].inputs.publication_previous, prior);
 });
