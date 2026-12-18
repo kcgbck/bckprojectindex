@@ -86,7 +86,7 @@ def main(repo, output, takeover_ledger=None):
         runner = root / "runner"
         http = FixtureTransport(index)
         gap = datetime.combine(PREVIOUS_DAY + timedelta(days=1), time(0, 10), KST)
-        trial = datetime.combine(TRIAL_DAY, time(15, 10), KST)
+        trial = datetime.combine(TRIAL_DAY, time(7, 10), KST)
         for early in (observed, gap):
             try:
                 with resumed_ledger(runner, previous, 1, clock=lambda: early, transport=http):

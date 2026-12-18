@@ -33,11 +33,11 @@ class CarryRunLookupTests(unittest.TestCase):
     def test_readback_excludes_midnight_run_with_same_audit(self):
         row = self.run_record()
         old = row | {"id": 98, "created_at": "2026-12-19T00:10:44+09:00"}
-        retry = row | {"id": 100, "created_at": "2026-12-19T06:10:00Z"}
+        retry = row | {"id": 100, "created_at": "2026-12-18T22:10:00Z"}
         with patch.object(readback_carry, "api", return_value=[{"workflow_runs": [old, retry]}]) as api:
             self.assertEqual(readback_carry.run_status(row["head_sha"])["id"], 100)
             query = parse_qs(urlsplit(api.call_args.args[0]).query)
-            self.assertEqual(query["created"], [">=2026-12-19T06:10:00Z"])
+            self.assertEqual(query["created"], [">=2026-12-18T22:10:00Z"])
 
 
 class CarryOwnershipTests(unittest.TestCase):
@@ -46,7 +46,7 @@ class CarryOwnershipTests(unittest.TestCase):
         self.prior = {"run": 99, "previous": carry.PREVIOUS, "inherited": self.seed_commit}
         self.observed = datetime(2026, 12, 16, 7, tzinfo=carry.KST)
         observed = self.observed
-        self.clock = lambda: datetime(2026, 12, 19, 15, 10, tzinfo=carry.KST)
+        self.clock = lambda: datetime(2026, 12, 19, 7, 10, tzinfo=carry.KST)
         self.rows = {
             "control": [[1, "2026-12-16", None, None]],
             "requests": [["2026-12-16", slot, str(slot), "reconstructed", observed.isoformat()]

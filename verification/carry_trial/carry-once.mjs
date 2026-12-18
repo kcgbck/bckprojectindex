@@ -1,4 +1,4 @@
-const due = Date.parse("2026-12-19T15:10:00+09:00");
+const due = Date.parse("2026-12-19T07:10:00+09:00");
 const prefix = "https://api.github.com/repos/kcgbck/bckprojectindex";
 const workflow = "/actions/workflows/255148911";
 const branch = "codex/law-v22-batch-recovery";
