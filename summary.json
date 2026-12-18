@@ -1,38 +1,39 @@
 {
   "total": 2777,
-  "batch_sha256": "704517ece56af755ed1d3988bce0e613ffceb1ceaf467c0008af9a032c968186",
+  "batch_sha256": "9219dc45c097c21930d7e341881b5930f1cebe6bc15e0a5a6274d774f49cf322",
   "status": {
-    "PASS": 46,
-    "REVIEW": 2667,
-    "SOURCE_MISSING": 35,
+    "SOURCE_MISSING": 130,
+    "REVIEW": 2607,
+    "PASS": 11,
     "FAIL": 29
   },
   "kind": {
     "별도": {
-      "SOURCE_MISSING": 1,
-      "REVIEW": 2
+      "SOURCE_MISSING": 2,
+      "REVIEW": 1
     },
     "별지": {
       "REVIEW": 53,
       "FAIL": 2
     },
     "별첨": {
-      "REVIEW": 6
+      "REVIEW": 5,
+      "SOURCE_MISSING": 1
     },
     "별표": {
-      "PASS": 43,
-      "REVIEW": 658,
-      "SOURCE_MISSING": 29,
+      "SOURCE_MISSING": 78,
+      "REVIEW": 642,
+      "PASS": 10,
       "FAIL": 11
     },
     "부록": {
       "REVIEW": 3
     },
     "서식": {
-      "REVIEW": 1945,
-      "SOURCE_MISSING": 5,
+      "REVIEW": 1903,
+      "SOURCE_MISSING": 49,
       "FAIL": 16,
-      "PASS": 3
+      "PASS": 1
     }
   },
   "type": {
@@ -40,114 +41,113 @@
       "REVIEW": 4
     },
     "GRAPHIC": {
-      "REVIEW": 1086
+      "REVIEW": 1083
     },
     "IRREGULAR": {
-      "REVIEW": 138
+      "REVIEW": 133
     },
     "MERGED": {
-      "PASS": 5,
       "REVIEW": 62,
+      "PASS": 1,
       "FAIL": 19
     },
     "MULTILEVEL_HEADER": {
       "REVIEW": 58
     },
     "MULTIPAGE": {
-      "REVIEW": 459,
+      "REVIEW": 437,
       "FAIL": 10
     },
     "MULTIPLE_TABLES": {
-      "REVIEW": 537
+      "REVIEW": 524
     },
     "NO_GRID": {
       "REVIEW": 220
     },
     "OFFICE_ONLY": {
-      "REVIEW": 28
+      "REVIEW": 22
     },
     "OFFICE_UNREADABLE": {
       "REVIEW": 9
     },
     "PDF_ONLY": {
-      "REVIEW": 35
+      "REVIEW": 22
     },
     "REGULAR": {
-      "PASS": 32,
-      "REVIEW": 30
+      "PASS": 9,
+      "REVIEW": 33
     },
     "REGULAR_WITH_NOTES": {
-      "PASS": 9,
-      "REVIEW": 1
+      "PASS": 1
     },
     "SOURCE_UNAVAILABLE": {
-      "SOURCE_MISSING": 35
+      "SOURCE_MISSING": 130
     }
   },
   "reasons": {
-    "GRAPHIC_RELATION_UNPROVEN": 1083,
-    "NO_VERIFIED_PDF": 28,
-    "PAGE_CONTINUITY_UNPROVEN": 427,
+    "NO_VERIFIED_OFFICIAL_BYTES": 130,
+    "GRAPHIC_RELATION_UNPROVEN": 1063,
+    "NO_VERIFIED_OFFICE": 22,
     "DELETED_APPENDIX": 4,
+    "NO_VERIFIED_PDF": 22,
     "NOTE_REFERENCE_UNPROVEN": 3,
-    "TABLE_COUNT_UNPROVEN": 625,
+    "TABLE_COUNT_UNPROVEN": 610,
     "COLUMN_HEADERS_UNPROVEN": 58,
+    "PAGE_CONTINUITY_UNPROVEN": 406,
     "NO_TABULAR_GRID": 220,
-    "NO_VERIFIED_OFFICIAL_BYTES": 35,
-    "PAGE_GRID_INCOMPLETE": 24,
-    "NO_VERIFIED_OFFICE": 35,
-    "PDF_GRID_INCOMPLETE": 50,
+    "VERIFIED_IMAGE_ONLY": 20,
+    "PAGE_GRID_INCOMPLETE": 23,
+    "PDF_GRID_INCOMPLETE": 47,
     "CELL_SPAN_MISMATCH": 10,
     "PAGE_COLUMN_COUNT_CHANGED": 5,
+    "INCOMPLETE_ATTACHMENT_EVIDENCE": 4,
     "OUTSIDE_CONTEXT_UNPROVEN": 3,
     "OFFICE_PARSER_FAILURE": 9,
-    "GRID_ALIGNMENT_UNPROVEN": 89,
-    "VERIFIED_IMAGE_ONLY": 3,
+    "GRID_ALIGNMENT_UNPROVEN": 88,
     "NUMBER_MISMATCH": 3,
-    "INCOMPLETE_ATTACHMENT_EVIDENCE": 1,
     "CELL_TEXT_MISMATCH": 16
   },
   "traits": {
-    "MULTIPAGE": 817,
-    "VECTOR_GRAPHIC": 968,
-    "GRAPHIC": 170
+    "MULTIPAGE": 778,
+    "VECTOR_GRAPHIC": 947,
+    "GRAPHIC": 164
   },
   "annex_only_reasons": {
+    "NO_VERIFIED_OFFICIAL_BYTES": 78,
     "GRAPHIC_RELATION_UNPROVEN": 111,
-    "NO_VERIFIED_PDF": 14,
-    "PAGE_CONTINUITY_UNPROVEN": 244,
+    "NO_VERIFIED_OFFICE": 19,
     "DELETED_APPENDIX": 4,
+    "NO_VERIFIED_PDF": 11,
     "NOTE_REFERENCE_UNPROVEN": 1,
-    "TABLE_COUNT_UNPROVEN": 121,
+    "TABLE_COUNT_UNPROVEN": 117,
     "COLUMN_HEADERS_UNPROVEN": 30,
+    "PAGE_CONTINUITY_UNPROVEN": 227,
     "NO_TABULAR_GRID": 52,
-    "NO_VERIFIED_OFFICIAL_BYTES": 29,
-    "PAGE_GRID_INCOMPLETE": 24,
-    "NO_VERIFIED_OFFICE": 30,
+    "VERIFIED_IMAGE_ONLY": 20,
+    "PAGE_GRID_INCOMPLETE": 23,
     "PDF_GRID_INCOMPLETE": 4,
     "CELL_SPAN_MISMATCH": 9,
     "PAGE_COLUMN_COUNT_CHANGED": 5,
+    "INCOMPLETE_ATTACHMENT_EVIDENCE": 4,
     "OUTSIDE_CONTEXT_UNPROVEN": 3,
     "OFFICE_PARSER_FAILURE": 1,
     "GRID_ALIGNMENT_UNPROVEN": 10,
-    "VERIFIED_IMAGE_ONLY": 3,
-    "NUMBER_MISMATCH": 2,
-    "INCOMPLETE_ATTACHMENT_EVIDENCE": 1
+    "NUMBER_MISMATCH": 2
   },
   "fallback": {
-    "pdf": 2665,
-    "office": 28,
-    "official_link_only": 35,
-    "image": 3
+    "official_link_only": 130,
+    "pdf": 2594,
+    "office": 22,
+    "image": 20
   },
   "files": {
-    "PDF_ALTERNATIVE": 737,
-    "REFERENCE_ONLY": 3642,
-    "COLLECTED": 5429,
-    "BUDGET_DEFERRED": 395,
-    "DOWNLOAD_FAILED": 23
+    "COLLECTED": 5261,
+    "REFERENCE_ONLY": 3515,
+    "BUDGET_DEFERRED": 730,
+    "PDF_ALTERNATIVE": 715,
+    "DOWNLOAD_FAILED": 5
   },
-  "received_bytes": 7680551,
-  "unique_cached_bytes": 7680551,
+  "received_bytes": 6522225,
+  "unique_cached_bytes": 6522225,
   "cache_scope": "CURRENT_INCREMENTAL_DOWNLOADS"
 }
