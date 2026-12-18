@@ -8,7 +8,7 @@ import re
 import subprocess
 from tempfile import TemporaryDirectory
 import textwrap
-from time import monotonic
+from time import monotonic, sleep
 from urllib.parse import urlencode
 
 from verification import law_attachment_carry as carry
@@ -179,6 +179,33 @@ def publish_fixture(code):
 DEPLOY_TARGET = re.compile(r"refs/heads/codex/law-scheduler-e2e-[1-9][0-9]*-data")
 
 
+def carry_run_status(run):
+    row = api(f"actions/runs/{run}")
+    require(row.get("path") == ".github/workflows/update.yml" and row.get("head_branch") == BRANCH
+            and row.get("event") == "workflow_dispatch" and row.get("run_attempt") == 1
+            and row.get("display_title") == f"V2 validation / {PHASE} / {carry.AUDIT}",
+            "Unexpected previous attachment trial")
+    return row
+
+
+def wait_for_law_service():
+    # This runs inside the 35-minute attachment window, before ~20 minutes of collection.
+    deadline = monotonic() + 10 * 60
+    # Use the same verified TLS handshake as the P04 connectivity diagnostic.
+    probe = ["openssl", "s_client", "-brief", "-verify_return_error",
+             "-connect", "www.law.go.kr:443", "-servername", "www.law.go.kr"]
+    while (remaining := deadline - monotonic()) > 0:
+        try:
+            result = subprocess.run(probe, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL,
+                                    stderr=subprocess.DEVNULL, timeout=min(15, remaining))
+            if result.returncode == 0 and monotonic() <= deadline:
+                return
+        except subprocess.TimeoutExpired:
+            pass
+        sleep(max(0, min(3 * 60, deadline - monotonic())))
+    raise ValueError("Law service did not recover within 10 minutes before attachment collection")
+
+
 def publish_collected(code):
     audit = os.environ["TRIAL_AUDIT"]
     require(audit == carry.AUDIT and os.environ["TRIAL_CODE"] == code,
@@ -199,7 +226,9 @@ def publish_collected(code):
     require(os.environ["TRIAL_BASE"] == base, "The scheduler selected a different baseline")
     verify_public(previous, base, file_record(previous / "laws_data.json")["sha256"],
                   prior_manifest, published=True)
-    with carry.resumed_ledger(repo, previous, os.environ["GITHUB_RUN_ID"]) as (daily, state, evidence):
+    with carry.resumed_ledger(repo, previous, os.environ["GITHUB_RUN_ID"],
+                             lookup_run=carry_run_status) as (daily, state, evidence):
+        wait_for_law_service()
         collect(batch, future)
         carry.require_unchanged_completed(previous, batch, evidence[3])
         report = prepare_live(batch, previous, candidate, code, predecessor, base, prior_manifest,

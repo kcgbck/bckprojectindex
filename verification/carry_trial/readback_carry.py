@@ -18,7 +18,7 @@ BRANCH = "codex/law-v22-batch-recovery"
 LEDGER = "codex/law-scheduler-carry-ledger"
 DATA = "codex/law-scheduler-live-49658198683-data"
 PREVIOUS = "2e23bd9a86ebdce69d5ba05f5aa4bb7ba7239c1d"
-UTC_START = "2026-12-17T15:10:00Z"
+UTC_START = "2026-12-18T06:10:00Z"
 PREVIOUS_DAY = "2026-12-16"
 TRIAL_DAY = "2026-12-18"
 
@@ -45,25 +45,34 @@ def run_status(code):
     query = urlencode({"branch": BRANCH, "head_sha": code, "event": "workflow_dispatch",
                        "created": ">=" + UTC_START, "per_page": 100})
     pages = api("actions/workflows/255148911/runs?" + query, "--paginate", "--slurp")
+    start = datetime.fromisoformat(UTC_START)
     runs = [run for page in pages for run in page["workflow_runs"]
-            if run["display_title"] == "V2 validation / publish-live-v2 / " + AUDIT]
+            if run["display_title"] == "V2 validation / publish-live-v2 / " + AUDIT
+            and datetime.fromisoformat(run["created_at"]) >= start]
     assert len(runs) <= 1, "More than one isolated live run"
     if not runs:
         return {"state": "not-dispatched"}
     run, = runs
     assert run["head_sha"] == code and run["head_branch"] == BRANCH and run["run_attempt"] == 1
     assert run["path"] == ".github/workflows/update.yml"
-    assert datetime.fromisoformat(run["created_at"]) >= datetime.fromisoformat(UTC_START)
     return {"state": run["status"], "conclusion": run["conclusion"], "id": run["id"], "url": run["html_url"]}
 
 
 def verify_ledger(receipt, historical, state):
     proof = receipt["attachment_carry"]
     assert state["grant"] is None and state["phase"] == "carry-checked"
-    assert len(state["receipts"]) == 1 and state["receipts"][0] == {
-        "run": receipt["run"], "previous": PREVIOUS, "inherited": proof["inherited_ledger"],
-        "carry": {key: value for key, value in proof.items() if key != "ledger_commit"},
-    }
+    history = state["receipts"]
+    assert history and len({entry["run"] for entry in history}) == len(history)
+    for i, entry in enumerate(history):
+        expected = {
+            "run": entry["run"], "previous": PREVIOUS, "inherited": proof["inherited_ledger"],
+        }
+        if i > 0:
+            expected["replaces_failed_run"] = history[i - 1]["run"]
+        if i == len(history) - 1:
+            expected["run"] = receipt["run"]
+            expected["carry"] = {key: value for key, value in proof.items() if key != "ledger_commit"}
+        assert entry == expected
     # The latest checkpoint keeps requests from its day and the previous day.
     # The measured 12/16 charges are preserved in the inherited checkpoint.
     historical_charges = Counter(row[0] for row in historical["requests"])

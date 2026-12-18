@@ -1,12 +1,12 @@
 """Replay the isolated carry route with the published inventory and fixture HTTP."""
 
+import argparse
 from datetime import datetime, time, timedelta
 from email.message import Message
 from hashlib import sha256
 from io import BytesIO
 import json
 from pathlib import Path
-import sys
 import tarfile
 from tempfile import TemporaryDirectory
 from urllib.request import HTTPSHandler
@@ -15,6 +15,7 @@ from zipfile import ZipFile
 
 from collect_law_attachments import official_sequence
 from law_attachment_daily import KST, SLOT_LIMIT, collect_current
+from law_attachment_state import SCHEDULER_CARRY_LEDGER_REF
 from law_publication import git
 from law_publication_state import previous_observations
 from law_release_package import read_json
@@ -58,7 +59,7 @@ class FixtureTransport(HTTPSHandler):
         return result
 
 
-def main(repo, output):
+def main(repo, output, takeover_ledger=None):
     with TemporaryDirectory(prefix="law-attachment-live-route-") as scratch:
         root = Path(scratch)
         previous = root / "previous"
@@ -85,7 +86,7 @@ def main(repo, output):
         runner = root / "runner"
         http = FixtureTransport(index)
         gap = datetime.combine(PREVIOUS_DAY + timedelta(days=1), time(0, 10), KST)
-        trial = datetime.combine(TRIAL_DAY, time(0, 10), KST)
+        trial = datetime.combine(TRIAL_DAY, time(15, 10), KST)
         for early in (observed, gap):
             try:
                 with resumed_ledger(runner, previous, 1, clock=lambda: early, transport=http):
@@ -94,11 +95,29 @@ def main(repo, output):
                 assert "outside its KST date" in str(error)
         assert not http.calls
 
+        previous_receipts = []
+        run_id = 1
+        lookup_run = None
+        if takeover_ledger:
+            source = json.loads(git(repo, "show", f"{takeover_ledger}:ledger.json"))
+            assert source["phase"] == "carry-running" and source["grant"] is None
+            previous_receipts = source["receipts"]
+            previous_run = previous_receipts[-1]["run"]
+            run_id = previous_run + 1
+            git(remote, "update-ref", SCHEDULER_CARRY_LEDGER_REF, takeover_ledger)
+
+            def lookup_run(run):
+                assert run == previous_run
+                return {"id": run, "status": "completed", "conclusion": "failure"}
+
         run = root / "run"
         candidate = run / "candidate"
         candidate.mkdir(parents=True)
         cache = run / "attachments.sqlite3"
-        with resumed_ledger(runner, previous, 1, clock=lambda: trial, transport=http) as (daily, state, evidence):
+        with resumed_ledger(runner, previous, run_id, clock=lambda: trial, transport=http,
+                            lookup_run=lookup_run) as (daily, state, evidence):
+            assert daily.used() == daily.sent == 0
+            assert state.receipts[:-1] == previous_receipts
             periodic, received, deferred = collect_current(
                 daily, cache, index, catalog, rows, snapshot, snapshot, impact, set())
             refresh(previous, candidate, rows, snapshot, snapshot, impact, None, run, fetch=daily.fetch,
@@ -115,20 +134,30 @@ def main(repo, output):
         proof["ledger_commit"] = state.commit
         inherited = json.loads(git(remote, "show", f"{proof['inherited_ledger']}:ledger.json"))["rows"]
         latest = json.loads(git(remote, "show", f"{state.commit}:ledger.json"))
-        verify_ledger({"run": 1, "attachment_carry": proof, "budget": budget}, inherited, latest)
+        verify_ledger({"run": run_id, "attachment_carry": proof, "budget": budget}, inherited, latest)
 
         previous_calls = len(http.calls)
         try:
-            with resumed_ledger(runner, previous, 2, clock=lambda: trial, transport=http):
+            with resumed_ledger(runner, previous, run_id + 1, clock=lambda: trial, transport=http):
                 raise AssertionError("Duplicate run was admitted")
         except ValueError as error:
             assert "already run" in str(error)
         assert len(http.calls) == previous_calls
         proof.update(before_midnight_blocked=True, gap_day_blocked=True, duplicate_run_blocked=True,
                      ledger_readback_verified=True)
+        if takeover_ledger:
+            assert latest["receipts"][:-1] == previous_receipts
+            assert latest["receipts"][-1]["replaces_failed_run"] == previous_run
+            proof.update(takeover_input=takeover_ledger, prior_receipt_retained=True, prior_run=previous_run,
+                         simulated_run=run_id, fixture_http_calls=len(http.calls))
         output.write_text(json.dumps(proof, indent=2) + "\n", encoding="utf-8")
         print(json.dumps(proof, sort_keys=True))
 
 
 if __name__ == "__main__":
-    main(Path(sys.argv[1]).resolve(), Path(sys.argv[2]))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("repo", type=Path)
+    parser.add_argument("output", type=Path)
+    parser.add_argument("--takeover-ledger")
+    args = parser.parse_args()
+    main(args.repo.resolve(), args.output, args.takeover_ledger)
