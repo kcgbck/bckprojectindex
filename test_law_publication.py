@@ -3,6 +3,7 @@ from concurrent.futures import ThreadPoolExecutor
 import json
 from pathlib import Path
 import subprocess
+import sys
 from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
@@ -96,6 +97,26 @@ class PublicationTests(unittest.TestCase):
         pointer = self.read_snapshot(published["commit"], "next")
         self.assertEqual(pointer["previous_commit"], initial["commit"])
         self.assertEqual(pointer["previous_snapshot_id"], initial["snapshot_id"])
+        self.read_snapshot(initial["commit"], "previous")
+
+    def test_publish_cli_rejects_manifest_hash_mismatch_preserving_remote(self):
+        initial = self.send("previous", "empty")
+        before = self.git_remote("show", f"{initial['commit']}:latest.json")
+        with TemporaryDirectory(dir=self.root) as location:
+            payload = Path(location) / "public"
+            payload.mkdir()
+            (payload / "manifest.json").write_bytes(b"{}")
+            result = subprocess.run(
+                [sys.executable, "-X", "utf8", "-B", str(Path(publication.__file__)), "publish",
+                 "--repository", str(self.client), "--package", str(payload),
+                 "--expected-current", initial["commit"], "--expected-base", "a" * 40,
+                 "--expected-batch", "b" * 64, "--expected-manifest", "c" * 64],
+                capture_output=True,
+            )
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("공개 매니페스트 해시 불일치", result.stderr.decode("utf-8", errors="replace"))
+        self.assertEqual(publication.remote_commit(self.client), initial["commit"])
+        self.assertEqual(self.git_remote("show", f"{initial['commit']}:latest.json"), before)
         self.read_snapshot(initial["commit"], "previous")
 
     def test_retry_after_lost_acknowledgment_uses_same_commit(self):

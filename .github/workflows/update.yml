@@ -67,7 +67,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: ${{ github.ref == 'refs/heads/codex/law-v22-batch-recovery' && startsWith(inputs.audit_id, 'cloud-scheduler-') && 'law-scheduler-e2e-child' || inputs.phase == 'schedule-recovery-mock' && 'law-v22-recovery-mock' || 'verify-law-v2-stage2' }}
+  group: ${{ github.ref == 'refs/heads/codex/law-v22-release' && 'law-v22-release-dry-run' || github.ref == 'refs/heads/codex/law-v22-batch-recovery' && startsWith(inputs.audit_id, 'cloud-scheduler-') && 'law-scheduler-e2e-child' || inputs.phase == 'schedule-recovery-mock' && 'law-v22-recovery-mock' || 'verify-law-v2-stage2' }}
   cancel-in-progress: false
 
 jobs:
@@ -436,7 +436,7 @@ jobs:
           printf '%s\n' 'Live V2 validation failed. No production publication was attempted.' >> "$GITHUB_STEP_SUMMARY"
 
   prepare-publication-artifact:
-    if: github.event_name == 'workflow_dispatch' && (github.ref == 'refs/heads/codex/law-v2-publication' || github.ref == 'refs/heads/codex/law-v2-remediation') && (inputs.phase == 'publish-v2' || inputs.phase == 'publish-live-v2')
+    if: github.event_name == 'workflow_dispatch' && ((github.ref == 'refs/heads/codex/law-v2-publication' || github.ref == 'refs/heads/codex/law-v2-remediation') && (inputs.phase == 'publish-v2' || inputs.phase == 'publish-live-v2') || github.ref == 'refs/heads/codex/law-v22-release' && inputs.phase == 'publish-live-v2')
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     outputs:
