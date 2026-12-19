@@ -1,9 +1,9 @@
 {
-  "as_of_kst": "2026-12-19",
-  "captured_at": "2026-12-18T18:52:36.870000+00:00",
+  "as_of_kst": "2026-12-20",
+  "captured_at": "2026-12-19T18:21:41.399000+00:00",
   "normalization_version": "1",
   "schema_version": "2.0",
-  "snapshot_sha256": "574aac35964093c7405ec734803c928170513442c0f3b8990406e175ddbf9167",
+  "snapshot_sha256": "6b2813474372a94874dd0e0ce137f93fa64b2e1b396f4e674d203b70fef91e84",
   "sources": [
     {
       "appendix_count": 9,
