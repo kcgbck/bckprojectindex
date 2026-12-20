@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "latestVersion": "2026-12-19T18:21:41.399Z",
+    "latestVersion": "2026-12-20T18:22:19.221Z",
     "attemptedCount": 178,
     "successCount": 178,
     "failCount": 0,
@@ -128818,6 +128818,7 @@
             "별표시행일자문자열": "20260701:별표1,별표3,별표4,별표5,별표7,별표8,별표9,별표11",
             "공포번호": "36423",
             "전화번호": "051-773-5532, 5531",
+            "법령명_영어": "ENFORCEMENT DECREE OF THE FISHERY RESOURCES MANAGEMENT ACT",
             "언어": "한글",
             "제개정구분": "타법개정",
             "법령ID": "011189",

@@ -1,14 +1,41 @@
 {
   "comparisons": [
     {
-      "after_captured_at": "2026-12-19T18:21:41.399000+00:00",
-      "after_sha256": "6b2813474372a94874dd0e0ce137f93fa64b2e1b396f4e674d203b70fef91e84",
-      "before_captured_at": "2026-12-18T18:52:36.870000+00:00",
-      "before_sha256": "574aac35964093c7405ec734803c928170513442c0f3b8990406e175ddbf9167",
-      "events": [],
+      "after_captured_at": "2026-12-20T18:22:19.221000+00:00",
+      "after_sha256": "c5e1b97d99b5edf519eea24a60ecb02af510356c4de49f479e3be6df9fc9515a",
+      "before_captured_at": "2026-12-19T18:21:41.399000+00:00",
+      "before_sha256": "6b2813474372a94874dd0e0ce137f93fa64b2e1b396f4e674d203b70fef91e84",
+      "events": [
+        {
+          "after": "ENFORCEMENT DECREE OF THE FISHERY RESOURCES MANAGEMENT ACT",
+          "after_version": {
+            "effective_date": "2026-07-01",
+            "normalized_source_sha256": "e1a72fd5d74ec193533ab051cfa899e4fbc11ac0637b3e6e07bbf6cd30b5ae10",
+            "source_key": "law:011189",
+            "version": "0111892026062336423"
+          },
+          "before": null,
+          "before_version": {
+            "effective_date": "2026-07-01",
+            "normalized_source_sha256": "ee816b2cea0cb977661de09921634ffe65c91c406a2f889e7c07b882da2c2214",
+            "source_key": "law:011189",
+            "version": "0111892026062336423"
+          },
+          "change_type": "SOURCE_METADATA_CHANGED",
+          "law_name": "수산자원관리법 시행령",
+          "legacy_id": "law_22",
+          "location": {
+            "field": "법령명_영어"
+          },
+          "official_url": "https://www.law.go.kr/법령/%EC%88%98%EC%82%B0%EC%9E%90%EC%9B%90%EA%B4%80%EB%A6%AC%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
+          "source_key": "law:011189"
+        }
+      ],
       "purpose": "LIVE_PUBLICATION",
       "sources_compared": 178,
-      "totals": {}
+      "totals": {
+        "SOURCE_METADATA_CHANGED": 1
+      }
     }
   ],
   "normalization_version": "1",

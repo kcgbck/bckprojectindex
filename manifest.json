@@ -5,8 +5,8 @@
     "snapshot_id": "c4f85db2b572fb3b8097dfc4a6a8ec11808a6a2b0ce34027cc95cdd5d0236087"
   },
   "base_commit": "a13c72269987309474b556c9b3870568519c5a9f",
-  "batch_sha256": "6b2813474372a94874dd0e0ce137f93fa64b2e1b396f4e674d203b70fef91e84",
-  "captured_at": "2026-12-19T18:21:41.399000+00:00",
+  "batch_sha256": "c5e1b97d99b5edf519eea24a60ecb02af510356c4de49f479e3be6df9fc9515a",
+  "captured_at": "2026-12-20T18:22:19.221000+00:00",
   "collection_commit": "6d5fc139fd6b66242d2a4090f95d1c7c67784fe9",
   "coverage": {
     "annexes": 2777,
@@ -37,15 +37,15 @@
     },
     "attachments.json": {
       "bytes": 5658901,
-      "sha256": "2445b9e9d0779cf3bbd95898dba724bdcacb98345cfe475f29b1474c143b5519"
+      "sha256": "a5a9d928979e2287a26a3a199df6a30d93ceb6479a475ca45edea82b8523b852"
     },
     "catalog.json": {
       "bytes": 4920577,
       "sha256": "2430c3a2edb8e9f6659494c107b7be345503106b6629719d1c998259e495a152"
     },
     "change-events.json": {
-      "bytes": 513,
-      "sha256": "e3e052444ce404d3829a51aff8c6dbb040fb40b60736bb53a51be2e1c677535b"
+      "bytes": 1658,
+      "sha256": "252ff8893cf588a57e7847426b17db0343f14f016c2077988b5b60ebd6a8d8c0"
     },
     "index.html": {
       "bytes": 814433,
@@ -60,8 +60,8 @@
       "sha256": "3e8c532f225c59b4e93c8bfa7bde2123bfb5e4a765ee2cdbc59310e5856b9555"
     },
     "laws_consolidated/02_시행령_통합본_01.txt": {
-      "bytes": 6591365,
-      "sha256": "1d42a293ad925544e92a3ae82b2fde625fe8e42fcd1686892da908f0dadf5965"
+      "bytes": 6591454,
+      "sha256": "eaef2a9ce68a88e96ebba8aaef8a0f2cbd370b150c532acd4d046db1886c2520"
     },
     "laws_consolidated/02_시행령_통합본_02.txt": {
       "bytes": 2813788,
@@ -96,8 +96,8 @@
       "sha256": "fe18a3352780fc6d84704b35ea43b24b8f8f96227464f2b9a429fdc0b74ab788"
     },
     "laws_data.json": {
-      "bytes": 57769574,
-      "sha256": "6b2813474372a94874dd0e0ce137f93fa64b2e1b396f4e674d203b70fef91e84"
+      "bytes": 57769668,
+      "sha256": "c5e1b97d99b5edf519eea24a60ecb02af510356c4de49f479e3be6df9fc9515a"
     },
     "laws_history/admrul/68861/2100000181898.json": {
       "bytes": 60349,
@@ -424,8 +424,8 @@
       "sha256": "5e1c27bb5ea7362ba6bb4fc8ca123d5f5f56c3efd689811c8d8850bb37a3fc5d"
     },
     "laws_txt/수산자원관리법 시행령.txt": {
-      "bytes": 355525,
-      "sha256": "4ee52957edd35dbef31544323e120705adecac9167c91a86bf681269c409ee20"
+      "bytes": 355613,
+      "sha256": "5b1aa7d86e9af478a72023c7089b8621d73a3f5165e5bb847d20db9bced9efa1"
     },
     "laws_txt/수산자원관리법.txt": {
       "bytes": 203918,
@@ -837,7 +837,7 @@
     },
     "revision-impact.json": {
       "bytes": 721,
-      "sha256": "c368dcd65b15272f35555ed8e58186b8255d504a4bfb95ef43a44eae18fa1ac5"
+      "sha256": "1e55e287e1995ba5cff947ec17c586a38bb0334618e70e010ede38de7270b876"
     },
     "styles.css": {
       "bytes": 1467,
@@ -845,7 +845,7 @@
     },
     "summary.json": {
       "bytes": 2608,
-      "sha256": "b166912bf3bdb2b0056fe3c433f10cf53d19282984f967e1b9eb162458c63c6d"
+      "sha256": "6f5e003bee6a571ad90097aa6de4358cc49d48ca9f6f2d0ff94734bb495e790a"
     },
     "tables/0e88120d8a3118446a8d/cards.html": {
       "bytes": 4321,
@@ -1977,15 +1977,15 @@
     },
     "version-manifest.json": {
       "bytes": 161887,
-      "sha256": "25c6172965ab7462d38249b0482024fb3d74058755dd150db3a5d4a6e55c6d3c"
+      "sha256": "34d6feac6bfe2697818e0606e1bbb53b0f53851ac0d98d6e12366926573d2b29"
     },
     "versions.json": {
       "bytes": 58,
       "sha256": "7d1259adfb8307e107f29676e08934d6e5c001900a37e70b264f7adde65c9a2f"
     }
   },
-  "previous_publication_commit": "03b872309d70d40a0c67eb53250e74830ad8016e",
+  "previous_publication_commit": "2ed77051ce03f5d248a7c5912e2eef3f020b1ddd",
   "schema_version": 1,
-  "snapshot_id": "ce9c5b6136cb7c4b90aec92e82c1dcadc45742525d585d53e51a5c04bd7b1c16",
-  "source_manifest_sha256": "bc9158cab23bbc16a60fc53cfabad565631c8d49b08ec1582e8ab60623537faa"
+  "snapshot_id": "c3729a1074c1e0abf6ab71911d9bd4779eeece40d6de4bf4a21fc7b8b75f5302",
+  "source_manifest_sha256": "12792221d573abf76c169e4364c45bad300fddbc5e1a19186188dadf9d6f3094"
 }
