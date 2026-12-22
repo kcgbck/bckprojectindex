@@ -557,17 +557,18 @@ class Sync:
         if self.env.get('LAW_SYNC_LIVE') != 'on':
             print('수집 비활성화')
             return 0
-        try:
-            initial_state, _ = self.gh.read_state()
-        except (OSError, StateError):
-            print('상태 확인 실패')
-            return 1
-        if not initial_state:
-            print('상태 없음. 이관 명령으로 복구')
-            return 1
-        if initial_state.get('phase') != 'ready':
-            print('이관 미완료' if initial_state.get('phase') == 'seeding' else '상태 이상')
-            return 1
+        if self.env.get('LAW_SYNC_PUBLISH') == 'on':
+            try:
+                initial_state, _ = self.gh.read_state()
+            except (OSError, StateError):
+                print('상태 확인 실패')
+                return 1
+            if not initial_state:
+                print('상태 없음. 이관 명령으로 복구')
+                return 1
+            if initial_state.get('phase') != 'ready':
+                print('이관 미완료' if initial_state.get('phase') == 'seeding' else '상태 이상')
+                return 1
         if not self.legacy_clear():
             print('기존 작업 확인 실패')
             return 1

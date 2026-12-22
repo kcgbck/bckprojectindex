@@ -350,6 +350,51 @@ class SyncTest(unittest.TestCase):
         self.assertEqual(self.requests, 1)
         self.assertEqual(self.gh.state['attempts']['1']['result'], 'ERROR')
 
+    def test_live_only_ignores_all_state_conditions(self):
+        from unittest.mock import Mock
+        self.engine.env['LAW_SYNC_PUBLISH'] = 'off'
+        for state in (None, {'phase': 'seeding'}, {'phase': 'invalid'}, OSError('offline')):
+            with self.subTest(state=state):
+                self.gh.read_state = Mock(side_effect=state if isinstance(state, Exception) else None,
+                                          return_value=(state, None))
+                self.engine.inspect = Mock(wraps=self.inspect)
+                before = self.body_calls
+                self.assertEqual(self.engine.run(), 0)
+                self.gh.read_state.assert_not_called()
+                self.engine.inspect.assert_called_once()
+                self.assertEqual(self.body_calls, before + 1)
+                self.assertEqual((self.gh.writes, self.requests), (0, 0))
+
+    def test_live_only_legacy_and_body_failures(self):
+        from unittest.mock import Mock
+        self.engine.env['LAW_SYNC_PUBLISH'] = 'off'
+        self.gh.read_state = Mock(side_effect=AssertionError('state read'))
+        self.engine.legacy_clear = Mock(return_value=False)
+        self.assertEqual(self.engine.run(), 1)
+        self.assertEqual(self.body_calls, 0)
+        self.engine.legacy_clear.return_value = True
+        self.engine.legacy_quick = Mock(return_value=False)
+        self.assertEqual(self.engine.run(), 1)
+        self.engine.legacy_quick.assert_called_once()
+        self.assertEqual(self.body_calls, 0)
+        self.engine.legacy_quick.return_value = True
+        self.engine.body_source = Mock(side_effect=RuntimeError('body failed'))
+        self.assertEqual(self.engine.run(), 1)
+        self.assertEqual((self.gh.writes, self.requests), (0, 0))
+        self.gh.read_state.assert_not_called()
+
+    def test_publish_rejects_bad_state_before_legacy_and_collection(self):
+        from unittest.mock import Mock
+        self.engine.legacy_clear = Mock(side_effect=AssertionError('legacy check'))
+        for state in (None, {'phase': 'seeding'}, {'phase': 'invalid'}, OSError('offline'), sync.StateError('invalid')):
+            with self.subTest(state=state):
+                self.gh.read_state = Mock(side_effect=state if isinstance(state, Exception) else None,
+                                          return_value=(state, None))
+                self.assertEqual(self.engine.run(), 1)
+                self.gh.read_state.assert_called_once()
+                self.engine.legacy_clear.assert_not_called()
+                self.assertEqual((self.body_calls, self.gh.writes, self.requests), (0, 0, 0))
+
     def test_disabled_modes_and_legacy(self):
         self.engine.env['LAW_SYNC_LIVE'] = 'off'
         self.assertEqual(self.engine.run(), 0)
