@@ -3,8 +3,8 @@ run-name: Law V2 cloud scheduler / ${{ github.event_name }} / ${{ github.run_id 
 
 on:
   schedule:
-    - cron: '0 14 * * *'   # 23:00 KST
-    - cron: '35 14 * * *'  # 23:35 KST recovery if the first publication failed or was missed
+    - cron: '10 15 * * *'   # 00:10 KST
+    - cron: '45 15 * * *'  # 00:45 KST recovery if the first publication failed or was missed
   workflow_dispatch:
 
 permissions: {}
@@ -59,10 +59,10 @@ jobs:
                   raise SystemExit(message)
 
           def scheduled_day(created, expression):
-              minutes = {"0 14 * * *": 0, "35 14 * * *": 35}
+              minutes = {"10 15 * * *": 10, "45 15 * * *": 45}
               require(expression in minutes, "Unexpected scheduler cron expression.")
               utc = created.astimezone(timezone.utc)
-              target = utc.replace(hour=14, minute=minutes[expression], second=0, microsecond=0)
+              target = utc.replace(hour=15, minute=minutes[expression], second=0, microsecond=0)
               if target > utc:
                   target -= timedelta(days=1)
               return target.astimezone(timezone(timedelta(hours=9))).date().isoformat()
@@ -100,7 +100,7 @@ jobs:
 
           def matching_run(audit_id):
               query = urlencode({"branch": branch, "event": "workflow_dispatch", "per_page": 100,
-                                 "created": ">=" + day + "T00:00:00Z"})
+                                 "created": ">=" + (datetime.fromisoformat(day) - timedelta(days=1)).date().isoformat() + "T15:00:00Z"})
               pages = api(f"{workflow}/runs?{query}", "--paginate", "--slurp")
               title = f"V2 validation / {phase} / {audit_id}"
               runs = [run for page in pages for run in page["workflow_runs"]]

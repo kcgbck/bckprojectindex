@@ -1,6 +1,7 @@
 """Run the production scheduler heredoc with a fake GitHub API and clock."""
 
 import base64
+from datetime import datetime, timedelta
 from contextlib import nullcontext, redirect_stdout
 from hashlib import sha256
 import io
@@ -39,7 +40,7 @@ class FakeGitHub:
         self.children = {}
         self.created_filters = []
         self.event = "schedule"
-        self.created_at = "2026-12-16T14:00:05+00:00"
+        self.created_at = "2026-12-15T15:10:00+00:00"
         self.metadata_delay = 0
         self.list_delay = 0
         self.pointer_delay = 0
@@ -51,13 +52,13 @@ class FakeGitHub:
 
     def add_child(self, audit, conclusion="success"):
         child_id = 456 + len(self.children)
-        self.children[child_id] = (audit, conclusion)
+        self.children[child_id] = (audit, conclusion, self.created_at)
         return child_id
 
     def child(self, child_id):
-        audit, conclusion = self.children[child_id]
+        audit, conclusion, created_at = self.children[child_id]
         return {"id": child_id, "workflow_id": WORKFLOW_ID, "path": ".github/workflows/update.yml",
-                "display_title": TITLE + audit, "head_branch": BRANCH,
+                "display_title": TITLE + audit, "head_branch": BRANCH, "created_at": created_at,
                 "head_sha": "f" * 40 if self.bad_child_sha else CODE, "event": "workflow_dispatch",
                 "status": "completed" if self.now >= self.finish_at else "in_progress",
                 "conclusion": conclusion if self.now >= self.finish_at else None}
@@ -80,6 +81,8 @@ class FakeGitHub:
             runs = []
             for child_id in self.children:
                 run = self.child(child_id)
+                if datetime.fromisoformat(run["created_at"]) < datetime.fromisoformat(filters["created"][0][2:]):
+                    continue
                 if self.now >= self.list_delay:
                     runs.append(run)
                 elif self.placeholder:
@@ -119,7 +122,7 @@ class FakeGitHub:
 
 
 class SchedulerDispatchTests(unittest.TestCase):
-    def invoke(self, github, cron="0 14 * * *", *, attempt="1", error=None):
+    def invoke(self, github, cron="10 15 * * *", *, attempt="1", error=None):
         env = {"GH_REPO": REPO, "SCHEDULER_RUN_ID": PARENT_ID, "SCHEDULER_EVENT": github.event,
                "SCHEDULER_CRON": cron, "V2_CODE": CODE, "GITHUB_STEP_SUMMARY": "summary.md",
                "GITHUB_RUN_ATTEMPT": attempt}
@@ -185,11 +188,11 @@ class SchedulerDispatchTests(unittest.TestCase):
     def test_recovery_waits_for_existing_placeholder(self):
         github = FakeGitHub()
         github.add_child(AUDIT)
-        github.created_at = "2026-12-16T14:35:05+00:00"
+        github.created_at = "2026-12-15T15:45:05+00:00"
         github.placeholder = True
         github.list_delay = 85
         github.metadata_delay = 120
-        output, summary = self.invoke(github, "35 14 * * *")
+        output, summary = self.invoke(github, "45 15 * * *")
         self.assertEqual(github.posts, [])
         self.assertIn('"disposition": "existing"', output)
         self.assertIn(f"success · {AUDIT}", summary)
@@ -226,18 +229,22 @@ class SchedulerDispatchTests(unittest.TestCase):
 
     def test_dates_for_delayed_runs_and_cron_boundaries(self):
         for cron, created, day in (
-            ("0 14 * * *", "2026-12-17T11:00:00Z", "2026-12-16"),
-            ("35 14 * * *", "2026-12-17T11:35:00Z", "2026-12-16"),
-            ("0 14 * * *", "2026-12-17T14:00:00Z", "2026-12-17"),
-            ("35 14 * * *", "2026-12-17T14:34:59Z", "2026-12-16"),
-            ("35 14 * * *", "2026-12-17T14:35:00Z", "2026-12-17"),
+            ("10 15 * * *", "2026-12-17T15:09:59Z", "2026-12-17"),
+            ("10 15 * * *", "2026-12-17T15:10:00Z", "2026-12-18"),
+            ("10 15 * * *", "2026-12-17T19:10:00Z", "2026-12-18"),
+            ("10 15 * * *", "2026-12-18T12:10:00Z", "2026-12-18"),
+            ("45 15 * * *", "2026-12-17T15:44:59Z", "2026-12-17"),
+            ("45 15 * * *", "2026-12-17T15:45:00Z", "2026-12-18"),
+            ("45 15 * * *", "2026-12-17T19:45:00Z", "2026-12-18"),
+            ("45 15 * * *", "2026-12-18T12:45:00Z", "2026-12-18"),
         ):
             with self.subTest(cron=cron, created=created):
                 github = FakeGitHub()
                 github.created_at = created
                 self.invoke(github, cron)
                 self.assertEqual([post["inputs"]["audit_id"] for post in github.posts], [f"cloud-kst-{day}"])
-                self.assertEqual(set(github.created_filters), {f">={day}T00:00:00Z"})
+                previous = (datetime.fromisoformat(day) - timedelta(days=1)).date().isoformat()
+                self.assertEqual(set(github.created_filters), {f">={previous}T15:00:00Z"})
 
     def test_manual_workflow_keeps_parent_run_audit(self):
         github = FakeGitHub()
@@ -249,8 +256,8 @@ class SchedulerDispatchTests(unittest.TestCase):
     def test_successful_first_run_is_reused_by_recovery(self):
         github = FakeGitHub()
         self.invoke(github)
-        github.created_at = "2026-12-16T14:35:05Z"
-        output, summary = self.invoke(github, "35 14 * * *")
+        github.created_at = "2026-12-15T15:45:05Z"
+        output, summary = self.invoke(github, "45 15 * * *")
         self.assertEqual([post["inputs"]["audit_id"] for post in github.posts], [AUDIT])
         self.assertIn('"child_id": 456', output)
         self.assertIn('"disposition": "existing"', output)
@@ -260,12 +267,12 @@ class SchedulerDispatchTests(unittest.TestCase):
         github = FakeGitHub()
         github.now = github.finish_at
         github.add_child(AUDIT, "failure")
-        github.created_at = "2026-12-16T14:35:05Z"
-        _, summary = self.invoke(github, "35 14 * * *")
+        github.created_at = "2026-12-15T15:45:05Z"
+        _, summary = self.invoke(github, "45 15 * * *")
         retry_audit = AUDIT + "-retry"
         self.assertIn(f"success · {retry_audit}", summary)
-        github.children[457] = (retry_audit, "failure")
-        output, summary = self.invoke(github, "35 14 * * *", attempt="2", error="concluded failure")
+        github.children[457] = (retry_audit, "failure", github.children[457][2])
+        output, summary = self.invoke(github, "45 15 * * *", attempt="2", error="concluded failure")
         self.assertEqual([post["inputs"]["audit_id"] for post in github.posts], [retry_audit])
         self.assertIn('"child_id": 457', output)
         self.assertIn(f"failure · {retry_audit}", summary)
