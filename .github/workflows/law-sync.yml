@@ -1,0 +1,32 @@
+name: 법령 동기화
+
+on:
+  schedule:
+    - cron: '10 15 * * *'
+    - cron: '45 15 * * *'
+    - cron: '10 21 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: law-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.repository == 'kcgbck/bckprojectindex' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: 동기화
+        run: python3 -X utf8 -B law_sync.py run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LAW_API_KEY: ${{ secrets.LAW_API_KEY }}
+          LAW_SYNC_LIVE: ${{ vars.LAW_SYNC_LIVE }}
+          LAW_SYNC_PUBLISH: ${{ vars.LAW_SYNC_PUBLISH }}
+          LAW_SYNC_CLEANUP: ${{ vars.LAW_SYNC_CLEANUP }}
