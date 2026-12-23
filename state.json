@@ -8,7 +8,13 @@
     "blocked": false
   },
   "owner": "aaefbb3c4d6243e982561e62fe81a097",
-  "drafts": {},
+  "drafts": {
+    "body": {
+      "id": 494951842,
+      "tag": "law-body-000002-c13935ec6613",
+      "mark": "99f24bedae5a4f148ac5d04c33ca3500"
+    }
+  },
   "health": {
     "body_day": null
   },
