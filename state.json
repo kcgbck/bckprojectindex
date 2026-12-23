@@ -1,0 +1,10 @@
+{
+  "schema": "law-sync/1",
+  "phase": "seeding",
+  "usage": {
+    "day": "2026-12-24",
+    "used": 96,
+    "token": null,
+    "blocked": false
+  }
+}
