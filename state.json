@@ -8,7 +8,13 @@
     "blocked": false
   },
   "owner": "437a82a033664f0aa4fa0042bc67c18b",
-  "drafts": {},
+  "drafts": {
+    "files": {
+      "id": 494919032,
+      "tag": "law-files-000001-8f5ab36275b5",
+      "mark": "8ee9ecc87277492da7cf83301fd29a03"
+    }
+  },
   "health": {
     "body_day": null
   },
