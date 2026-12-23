@@ -7,5 +7,12 @@
     "token": null,
     "blocked": false
   },
-  "owner": "437a82a033664f0aa4fa0042bc67c18b"
+  "owner": "437a82a033664f0aa4fa0042bc67c18b",
+  "drafts": {
+    "body": {
+      "id": 494918136,
+      "tag": "law-body-000001-b0cb8e6456e8",
+      "mark": "f55f58563d5d4f1f853dce477112a950"
+    }
+  }
 }
