@@ -8,11 +8,1299 @@
     "blocked": false
   },
   "owner": "437a82a033664f0aa4fa0042bc67c18b",
-  "drafts": {
-    "body": {
-      "id": 494918136,
-      "tag": "law-body-000001-b0cb8e6456e8",
-      "mark": "f55f58563d5d4f1f853dce477112a950"
+  "drafts": {},
+  "health": {
+    "body_day": null
+  },
+  "body": {
+    "id": 494918136,
+    "tag": "law-body-000001-b0cb8e6456e8",
+    "seq": 1,
+    "manifest_sha256": "28898f6a6997ce76b2cb76c889f620458814c04deffafc2b9cc9018054a172b9",
+    "digest": "b0cb8e6456e87087610b5d537aa0abdd1912b374fef6f3d7b5653d78f68d113a",
+    "assets": {
+      "laws_data.json": {
+        "size": 57769668,
+        "sha256": "c5e1b97d99b5edf519eea24a60ecb02af510356c4de49f479e3be6df9fc9515a"
+      },
+      "laws_txt.zip": {
+        "size": 6134168,
+        "sha256": "e15f5c71cfb44e2ba9df2bfbf60fc33dd302a5ffbb0a5aa809fbe3b7e207263e"
+      }
+    },
+    "checked_day": null,
+    "stats": {
+      "law:011350": {
+        "version": "0113502024122020597",
+        "date": "2025-06-21",
+        "articles": 63,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:011698": {
+        "version": "0116982023080800618",
+        "date": "2023-08-08",
+        "articles": 38,
+        "annexes": 31,
+        "links": 102
+      },
+      "law:011692": {
+        "version": "0116922025032535396",
+        "date": "2026-03-26",
+        "articles": 28,
+        "annexes": 7,
+        "links": 28
+      },
+      "law:007458": {
+        "version": "0074582025010300713",
+        "date": "2025-01-03",
+        "articles": 32,
+        "annexes": 12,
+        "links": 36
+      },
+      "law:001742": {
+        "version": "0017422022122719134",
+        "date": "2023-06-28",
+        "articles": 104,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:007456": {
+        "version": "0074562026082500813",
+        "date": "2026-08-25",
+        "articles": 125,
+        "annexes": 144,
+        "links": 692
+      },
+      "law:003907": {
+        "version": "0039072024111234988",
+        "date": "2024-11-12",
+        "articles": 23,
+        "annexes": 3,
+        "links": 14
+      },
+      "law:012248": {
+        "version": "0122482026051221638",
+        "date": "2026-11-13",
+        "articles": 64,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:012344": {
+        "version": "0123442026111300835",
+        "date": "2026-11-13",
+        "articles": 43,
+        "annexes": 33,
+        "links": 107
+      },
+      "law:012339": {
+        "version": "0123392023121233913",
+        "date": "2023-12-12",
+        "articles": 29,
+        "annexes": 2,
+        "links": 9
+      },
+      "law:001739": {
+        "version": "0017392025091621053",
+        "date": "2025-12-17",
+        "articles": 40,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:007464": {
+        "version": "0074642026090100817",
+        "date": "2026-09-01",
+        "articles": 33,
+        "annexes": 27,
+        "links": 100
+      },
+      "law:003916": {
+        "version": "0039162025100135811",
+        "date": "2025-10-01",
+        "articles": 38,
+        "annexes": 9,
+        "links": 63
+      },
+      "law:001740": {
+        "version": "0017402026102722126",
+        "date": "2026-10-27",
+        "articles": 202,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:007473": {
+        "version": "0074732026071300807",
+        "date": "2026-07-13",
+        "articles": 123,
+        "annexes": 76,
+        "links": 313
+      },
+      "law:003922": {
+        "version": "0039222026031036173",
+        "date": "2026-03-17",
+        "articles": 97,
+        "annexes": 2,
+        "links": 11
+      },
+      "law:001486": {
+        "version": "0014862026042121570",
+        "date": "2026-10-22",
+        "articles": 116,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:014396": {
+        "version": "0143962026102000832",
+        "date": "2026-10-22",
+        "articles": 101,
+        "annexes": 108,
+        "links": 359
+      },
+      "law:004019": {
+        "version": "0040192026102036781",
+        "date": "2026-10-22",
+        "articles": 84,
+        "annexes": 14,
+        "links": 167
+      },
+      "law:010965": {
+        "version": "0109652026031721467",
+        "date": "2026-09-18",
+        "articles": 82,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:011207": {
+        "version": "0112072025123000775",
+        "date": "2025-12-30",
+        "articles": 61,
+        "annexes": 43,
+        "links": 139
+      },
+      "law:011189": {
+        "version": "0111892026062336423",
+        "date": "2026-07-01",
+        "articles": 63,
+        "annexes": 20,
+        "links": 105
+      },
+      "law:001988": {
+        "version": "0019882024122020599",
+        "date": "2025-06-21",
+        "articles": 64,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:007562": {
+        "version": "0075622026111100139",
+        "date": "2026-11-11",
+        "articles": 44,
+        "annexes": 45,
+        "links": 168
+      },
+      "law:004026": {
+        "version": "0040262025121635916",
+        "date": "2025-12-21",
+        "articles": 39,
+        "annexes": 14,
+        "links": 53
+      },
+      "law:012568": {
+        "version": "0125682025042220944",
+        "date": "2026-04-23",
+        "articles": 32,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:012884": {
+        "version": "0128842026042300795",
+        "date": "2026-04-23",
+        "articles": 15,
+        "annexes": 7,
+        "links": 24
+      },
+      "law:012870": {
+        "version": "0128702026042136274",
+        "date": "2026-04-23",
+        "articles": 14,
+        "annexes": 2,
+        "links": 7
+      },
+      "law:001483": {
+        "version": "0014832025091621058",
+        "date": "2025-12-21",
+        "articles": 72,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:007684": {
+        "version": "0076842025122600774",
+        "date": "2025-12-26",
+        "articles": 99,
+        "annexes": 112,
+        "links": 432
+      },
+      "law:004157": {
+        "version": "0041572025121635915",
+        "date": "2025-12-21",
+        "articles": 23,
+        "annexes": 4,
+        "links": 20
+      },
+      "law:013575": {
+        "version": "0135752025123021282",
+        "date": "2026-07-01",
+        "articles": 59,
+        "annexes": 0,
+        "links": 1
+      },
+      "law:013852": {
+        "version": "0138522026063000802",
+        "date": "2026-07-01",
+        "articles": 35,
+        "annexes": 21,
+        "links": 72
+      },
+      "law:013840": {
+        "version": "0138402024123135168",
+        "date": "2025-01-03",
+        "articles": 24,
+        "annexes": 5,
+        "links": 22
+      },
+      "law:009943": {
+        "version": "0099432026030521447",
+        "date": "2026-07-01",
+        "articles": 83,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:010070": {
+        "version": "0100702025031100726",
+        "date": "2025-03-11",
+        "articles": 35,
+        "annexes": 24,
+        "links": 76
+      },
+      "law:010083": {
+        "version": "0100832026062336424",
+        "date": "2026-07-01",
+        "articles": 60,
+        "annexes": 1,
+        "links": 4
+      },
+      "law:000058": {
+        "version": "0000582023072519572",
+        "date": "2025-07-26",
+        "articles": 33,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:008667": {
+        "version": "0086672024020500651",
+        "date": "2025-07-26",
+        "articles": 10,
+        "annexes": 3,
+        "links": 9
+      },
+      "law:005570": {
+        "version": "0055702024011634152",
+        "date": "2025-07-26",
+        "articles": 13,
+        "annexes": 2,
+        "links": 7
+      },
+      "law:011562": {
+        "version": "0115622025042220948",
+        "date": "2025-10-23",
+        "articles": 27,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:011677": {
+        "version": "0116772026042000793",
+        "date": "2026-04-20",
+        "articles": 5,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:011674": {
+        "version": "0116742025123035947",
+        "date": "2026-01-02",
+        "articles": 11,
+        "annexes": 1,
+        "links": 3
+      },
+      "law:010379": {
+        "version": "0103792026022721416",
+        "date": "2026-08-28",
+        "articles": 160,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:010636": {
+        "version": "0106362026100600829",
+        "date": "2026-10-06",
+        "articles": 119,
+        "annexes": 132,
+        "links": 443
+      },
+      "law:010632": {
+        "version": "0106322026063036478",
+        "date": "2026-08-28",
+        "articles": 114,
+        "annexes": 22,
+        "links": 73
+      },
+      "law:000977": {
+        "version": "0009772026092221979",
+        "date": "2026-09-22",
+        "articles": 62,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:003997": {
+        "version": "0039972026082536625",
+        "date": "2026-08-25",
+        "articles": 58,
+        "annexes": 4,
+        "links": 13
+      },
+      "law:007528": {
+        "version": "0075282026121800840",
+        "date": "2026-12-18",
+        "articles": 32,
+        "annexes": 35,
+        "links": 122
+      },
+      "law:014294": {
+        "version": "0142942022061018957",
+        "date": "2023-06-11",
+        "articles": 32,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:014451": {
+        "version": "0144512025122335939",
+        "date": "2025-12-23",
+        "articles": 19,
+        "annexes": 5,
+        "links": 20
+      },
+      "law:014470": {
+        "version": "0144702023070600612",
+        "date": "2023-07-06",
+        "articles": 27,
+        "annexes": 26,
+        "links": 92
+      },
+      "admrul:73104": {
+        "version": "2100000225134",
+        "date": "2023-06-21",
+        "articles": 12,
+        "annexes": 1,
+        "links": 6
+      },
+      "admrul:39584": {
+        "version": "2100000225688",
+        "date": "2023-07-06",
+        "articles": 169,
+        "annexes": 23,
+        "links": 52
+      },
+      "admrul:86965": {
+        "version": "2100000249996",
+        "date": "2024-12-02",
+        "articles": 4,
+        "annexes": 0,
+        "links": 4
+      },
+      "admrul:25641": {
+        "version": "2100000249826",
+        "date": "2024-11-26",
+        "articles": 8,
+        "annexes": 6,
+        "links": 15
+      },
+      "admrul:88285": {
+        "version": "2100000237242",
+        "date": "2024-03-11",
+        "articles": 15,
+        "annexes": 0,
+        "links": 4
+      },
+      "admrul:2003090": {
+        "version": "2100000262268",
+        "date": "2025-07-23",
+        "articles": 3,
+        "annexes": 0,
+        "links": 4
+      },
+      "admrul:97304": {
+        "version": "2100000279760",
+        "date": "2026-05-22",
+        "articles": 11,
+        "annexes": 4,
+        "links": 10
+      },
+      "admrul:2090548": {
+        "version": "2100000275576",
+        "date": "2026-03-03",
+        "articles": 6,
+        "annexes": 3,
+        "links": 8
+      },
+      "admrul:25504": {
+        "version": "2100000246764",
+        "date": "2024-09-01",
+        "articles": 10,
+        "annexes": 6,
+        "links": 15
+      },
+      "admrul:68861": {
+        "version": "2100000289596",
+        "date": "2026-12-01",
+        "articles": 14,
+        "annexes": 9,
+        "links": 19
+      },
+      "admrul:2062945": {
+        "version": "2100000264514",
+        "date": "2025-09-15",
+        "articles": 15,
+        "annexes": 4,
+        "links": 10
+      },
+      "admrul:37673": {
+        "version": "2100000272918",
+        "date": "2026-01-15",
+        "articles": 28,
+        "annexes": 16,
+        "links": 34
+      },
+      "admrul:60801": {
+        "version": "2100000188479",
+        "date": "2019-07-10",
+        "articles": 7,
+        "annexes": 0,
+        "links": 3
+      },
+      "admrul:37473": {
+        "version": "2100000192325",
+        "date": "2020-08-28",
+        "articles": 17,
+        "annexes": 8,
+        "links": 10
+      },
+      "admrul:48340": {
+        "version": "2100000251878",
+        "date": "2024-12-30",
+        "articles": 37,
+        "annexes": 7,
+        "links": 20
+      },
+      "admrul:83336": {
+        "version": "2100000275534",
+        "date": "2026-03-03",
+        "articles": 26,
+        "annexes": 6,
+        "links": 14
+      },
+      "admrul:50650": {
+        "version": "2100000215085",
+        "date": "2022-10-18",
+        "articles": 18,
+        "annexes": 5,
+        "links": 7
+      },
+      "law:011186": {
+        "version": "0111862026031721467",
+        "date": "2026-09-18",
+        "articles": 68,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:011293": {
+        "version": "0112932026091536686",
+        "date": "2026-09-17",
+        "articles": 82,
+        "annexes": 4,
+        "links": 14
+      },
+      "law:011295": {
+        "version": "0112952026092900827",
+        "date": "2026-09-29",
+        "articles": 45,
+        "annexes": 44,
+        "links": 146
+      },
+      "law:011016": {
+        "version": "0110162023103119819",
+        "date": "2025-05-01",
+        "articles": 60,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:011115": {
+        "version": "0111152026111036804",
+        "date": "2026-11-10",
+        "articles": 50,
+        "annexes": 4,
+        "links": 16
+      },
+      "law:011114": {
+        "version": "0111142025040100728",
+        "date": "2025-05-01",
+        "articles": 41,
+        "annexes": 40,
+        "links": 175
+      },
+      "law:001737": {
+        "version": "0017372026051221640",
+        "date": "2026-11-13",
+        "articles": 113,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:005528": {
+        "version": "0055282026121536941",
+        "date": "2026-12-15",
+        "articles": 96,
+        "annexes": 7,
+        "links": 44
+      },
+      "law:008651": {
+        "version": "0086512026110300834",
+        "date": "2026-11-13",
+        "articles": 45,
+        "annexes": 30,
+        "links": 106
+      },
+      "law:014410": {
+        "version": "0144102026021021335",
+        "date": "2026-06-24",
+        "articles": 76,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:014653": {
+        "version": "0146532026051236324",
+        "date": "2026-05-17",
+        "articles": 49,
+        "annexes": 4,
+        "links": 17
+      },
+      "law:014669": {
+        "version": "0146692026111000652",
+        "date": "2026-11-10",
+        "articles": 31,
+        "annexes": 49,
+        "links": 186
+      },
+      "law:001674": {
+        "version": "0016742026092922014",
+        "date": "2026-10-02",
+        "articles": 10,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:002144": {
+        "version": "0021442026092936728",
+        "date": "2026-10-02",
+        "articles": 10,
+        "annexes": 1,
+        "links": 7
+      },
+      "law:006220": {
+        "version": "0062202021123100298",
+        "date": "2021-12-31",
+        "articles": 6,
+        "annexes": 15,
+        "links": 47
+      },
+      "law:014483": {
+        "version": "0144832023072519573",
+        "date": "2024-07-26",
+        "articles": 118,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:014593": {
+        "version": "0145932025052035531",
+        "date": "2025-05-20",
+        "articles": 32,
+        "annexes": 10,
+        "links": 45
+      },
+      "law:014619": {
+        "version": "0146192025052600734",
+        "date": "2025-05-26",
+        "articles": 71,
+        "annexes": 54,
+        "links": 212
+      },
+      "law:001015": {
+        "version": "0010152023021419225",
+        "date": "2024-02-15",
+        "articles": 52,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:004379": {
+        "version": "0043792026092936721",
+        "date": "2026-09-29",
+        "articles": 40,
+        "annexes": 3,
+        "links": 14
+      },
+      "law:007831": {
+        "version": "0078312026100800646",
+        "date": "2026-10-08",
+        "articles": 29,
+        "annexes": 33,
+        "links": 117
+      },
+      "law:007545": {
+        "version": "0075452026102000832",
+        "date": "2026-10-22",
+        "articles": 12,
+        "annexes": 10,
+        "links": 51
+      },
+      "law:012065": {
+        "version": "0120652026033121519",
+        "date": "2026-07-01",
+        "articles": 48,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:012180": {
+        "version": "0121802025100135811",
+        "date": "2025-10-01",
+        "articles": 28,
+        "annexes": 4,
+        "links": 18
+      },
+      "law:012185": {
+        "version": "0121852023062700610",
+        "date": "2023-06-28",
+        "articles": 21,
+        "annexes": 3,
+        "links": 12
+      },
+      "law:007363": {
+        "version": "0073632025090100450",
+        "date": "2026-03-02",
+        "articles": 690,
+        "annexes": 23,
+        "links": 96
+      },
+      "law:001766": {
+        "version": "0017662026040721534",
+        "date": "2026-12-08",
+        "articles": 184,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:003786": {
+        "version": "0037862026120736905",
+        "date": "2026-12-08",
+        "articles": 125,
+        "annexes": 35,
+        "links": 177
+      },
+      "law:007364": {
+        "version": "0073642026120800490",
+        "date": "2026-12-08",
+        "articles": 252,
+        "annexes": 138,
+        "links": 556
+      },
+      "law:001707": {
+        "version": "0017072026080421857",
+        "date": "2026-10-02",
+        "articles": 188,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:005256": {
+        "version": "0052562026120136878",
+        "date": "2026-12-03",
+        "articles": 185,
+        "annexes": 4,
+        "links": 30
+      },
+      "law:008494": {
+        "version": "0084942026102301172",
+        "date": "2026-10-23",
+        "articles": 192,
+        "annexes": 299,
+        "links": 1025
+      },
+      "law:000985": {
+        "version": "0009852026010621304",
+        "date": "2026-07-07",
+        "articles": 27,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:002199": {
+        "version": "0021992026063036462",
+        "date": "2026-07-01",
+        "articles": 26,
+        "annexes": 8,
+        "links": 25
+      },
+      "law:000047": {
+        "version": "0000472023072519573",
+        "date": "2024-01-26",
+        "articles": 129,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:005551": {
+        "version": "0055512026062336423",
+        "date": "2026-07-01",
+        "articles": 100,
+        "annexes": 2,
+        "links": 9
+      },
+      "law:008663": {
+        "version": "0086632024020500652",
+        "date": "2024-01-26",
+        "articles": 34,
+        "annexes": 18,
+        "links": 55
+      },
+      "law:012049": {
+        "version": "0120492025042220946",
+        "date": "2025-10-23",
+        "articles": 30,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:012134": {
+        "version": "0121342026062336423",
+        "date": "2026-07-01",
+        "articles": 19,
+        "annexes": 1,
+        "links": 4
+      },
+      "law:012137": {
+        "version": "0121372025101700765",
+        "date": "2025-10-23",
+        "articles": 18,
+        "annexes": 16,
+        "links": 49
+      },
+      "admrul:93784": {
+        "version": "2100000263736",
+        "date": "2025-09-04",
+        "articles": 1,
+        "annexes": 0,
+        "links": 3
+      },
+      "admrul:95896": {
+        "version": "2100000273404",
+        "date": "2026-01-26",
+        "articles": 0,
+        "annexes": 0,
+        "links": 1
+      },
+      "admrul:90575": {
+        "version": "2100000248022",
+        "date": "2024-10-08",
+        "articles": 0,
+        "annexes": 0,
+        "links": 2
+      },
+      "admrul:93246": {
+        "version": "2100000260854",
+        "date": "2025-06-26",
+        "articles": 1,
+        "annexes": 1,
+        "links": 7
+      },
+      "admrul:58452": {
+        "version": "2100000282952",
+        "date": "2026-07-23",
+        "articles": 1,
+        "annexes": 1,
+        "links": 4
+      },
+      "admrul:64933": {
+        "version": "2100000261840",
+        "date": "2025-07-23",
+        "articles": 1,
+        "annexes": 0,
+        "links": 3
+      },
+      "admrul:76631": {
+        "version": "2100000262082",
+        "date": "2025-07-23",
+        "articles": 1,
+        "annexes": 1,
+        "links": 6
+      },
+      "admrul:78364": {
+        "version": "2100000244118",
+        "date": "2024-07-05",
+        "articles": 1,
+        "annexes": 1,
+        "links": 7
+      },
+      "admrul:63495": {
+        "version": "2100000248176",
+        "date": "2024-10-16",
+        "articles": 1,
+        "annexes": 1,
+        "links": 5
+      },
+      "admrul:52764": {
+        "version": "2100000237508",
+        "date": "2024-02-29",
+        "articles": 0,
+        "annexes": 0,
+        "links": 5
+      },
+      "admrul:81977": {
+        "version": "2100000260990",
+        "date": "2025-07-01",
+        "articles": 1,
+        "annexes": 1,
+        "links": 5
+      },
+      "admrul:87086": {
+        "version": "2100000289380",
+        "date": "2026-12-11",
+        "articles": 1,
+        "annexes": 1,
+        "links": 4
+      },
+      "admrul:72385": {
+        "version": "2100000262888",
+        "date": "2025-08-01",
+        "articles": 1,
+        "annexes": 1,
+        "links": 6
+      },
+      "admrul:2106008": {
+        "version": "2100000234070",
+        "date": "2024-01-01",
+        "articles": 1,
+        "annexes": 1,
+        "links": 7
+      },
+      "admrul:72445": {
+        "version": "2100000246304",
+        "date": "2024-07-23",
+        "articles": 0,
+        "annexes": 0,
+        "links": 3
+      },
+      "admrul:84556": {
+        "version": "2100000288280",
+        "date": "2026-11-13",
+        "articles": 1,
+        "annexes": 1,
+        "links": 4
+      },
+      "admrul:88292": {
+        "version": "2100000237324",
+        "date": "2024-03-12",
+        "articles": 1,
+        "annexes": 1,
+        "links": 6
+      },
+      "ordin:2245363": {
+        "version": "1959885",
+        "date": "2024-07-26",
+        "articles": 3,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:010298": {
+        "version": "0102982024020620231",
+        "date": "2025-08-07",
+        "articles": 75,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:010419": {
+        "version": "0104192026012736055",
+        "date": "2026-02-01",
+        "articles": 40,
+        "annexes": 2,
+        "links": 7
+      },
+      "law:010423": {
+        "version": "0104232025122600774",
+        "date": "2025-12-26",
+        "articles": 51,
+        "annexes": 40,
+        "links": 132
+      },
+      "law:000068": {
+        "version": "0000682022061018957",
+        "date": "2023-06-11",
+        "articles": 45,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:003904": {
+        "version": "0039042019100830106",
+        "date": "2019-10-08",
+        "articles": 16,
+        "annexes": 1,
+        "links": 8
+      },
+      "law:007449": {
+        "version": "0074492025060200736",
+        "date": "2025-06-02",
+        "articles": 35,
+        "annexes": 28,
+        "links": 95
+      },
+      "law:014782": {
+        "version": "0147822024120335039",
+        "date": "2024-12-03",
+        "articles": 3,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:001643": {
+        "version": "0016432025010720646",
+        "date": "2025-01-07",
+        "articles": 39,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:011558": {
+        "version": "0115582024022020313",
+        "date": "2024-02-20",
+        "articles": 14,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:011681": {
+        "version": "0116812025123035948",
+        "date": "2026-01-02",
+        "articles": 11,
+        "annexes": 2,
+        "links": 6
+      },
+      "law:009173": {
+        "version": "0091732022102400354",
+        "date": "2022-10-24",
+        "articles": 7,
+        "annexes": 2,
+        "links": 18
+      },
+      "law:014703": {
+        "version": "0147032024073034766",
+        "date": "2024-07-31",
+        "articles": 6,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:001147": {
+        "version": "0011472020021817006",
+        "date": "2020-05-19",
+        "articles": 10,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:013617": {
+        "version": "0136172024122020598",
+        "date": "2025-06-21",
+        "articles": 28,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:013767": {
+        "version": "0137672026111736842",
+        "date": "2026-11-17",
+        "articles": 16,
+        "annexes": 2,
+        "links": 7
+      },
+      "law:013772": {
+        "version": "0137722025060900740",
+        "date": "2025-06-21",
+        "articles": 11,
+        "annexes": 4,
+        "links": 19
+      },
+      "law:010946": {
+        "version": "0109462022061018957",
+        "date": "2023-06-11",
+        "articles": 12,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:011047": {
+        "version": "0110472023060733517",
+        "date": "2023-06-11",
+        "articles": 12,
+        "annexes": 4,
+        "links": 16
+      },
+      "law:009640": {
+        "version": "0096402026012121313",
+        "date": "2026-07-22",
+        "articles": 156,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:009708": {
+        "version": "0097082026111036826",
+        "date": "2026-11-12",
+        "articles": 200,
+        "annexes": 11,
+        "links": 52
+      },
+      "law:009717": {
+        "version": "0097172025070100567",
+        "date": "2025-07-08",
+        "articles": 43,
+        "annexes": 43,
+        "links": 136
+      },
+      "law:013566": {
+        "version": "0135662026032421490",
+        "date": "2026-10-02",
+        "articles": 22,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:014014": {
+        "version": "0140142021020331432",
+        "date": "2021-02-03",
+        "articles": 5,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:013674": {
+        "version": "0136742021101932063",
+        "date": "2021-10-21",
+        "articles": 5,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:013977": {
+        "version": "0139772026100200828",
+        "date": "2026-10-02",
+        "articles": 126,
+        "annexes": 162,
+        "links": 550
+      },
+      "law:013673": {
+        "version": "0136732020020430388",
+        "date": "2020-02-21",
+        "articles": 9,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:014064": {
+        "version": "0140642025013120727",
+        "date": "2026-02-01",
+        "articles": 24,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:014265": {
+        "version": "0142652026050636311",
+        "date": "2026-05-06",
+        "articles": 15,
+        "annexes": 6,
+        "links": 20
+      },
+      "law:014269": {
+        "version": "0142692022041300540",
+        "date": "2022-04-14",
+        "articles": 9,
+        "annexes": 6,
+        "links": 19
+      },
+      "law:012916": {
+        "version": "0129162026082836631",
+        "date": "2026-08-28",
+        "articles": 40,
+        "annexes": 9,
+        "links": 27
+      },
+      "law:012948": {
+        "version": "0129482026111100139",
+        "date": "2026-11-11",
+        "articles": 46,
+        "annexes": 18,
+        "links": 78
+      },
+      "law:014123": {
+        "version": "0141232024121035062",
+        "date": "2024-12-10",
+        "articles": 28,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:008669": {
+        "version": "0086692024102100696",
+        "date": "2024-10-21",
+        "articles": 19,
+        "annexes": 7,
+        "links": 49
+      },
+      "law:011449": {
+        "version": "0114492026031036174",
+        "date": "2026-03-10",
+        "articles": 106,
+        "annexes": 9,
+        "links": 28
+      },
+      "law:013803": {
+        "version": "0138032026033000791",
+        "date": "2026-03-30",
+        "articles": 83,
+        "annexes": 42,
+        "links": 154
+      },
+      "law:006241": {
+        "version": "0062412026111100139",
+        "date": "2026-11-11",
+        "articles": 2,
+        "annexes": 1,
+        "links": 5
+      },
+      "law:014941": {
+        "version": "0149412026070900806",
+        "date": "2026-07-09",
+        "articles": 9,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:014570": {
+        "version": "0145702024010219911",
+        "date": "2025-01-03",
+        "articles": 17,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:014783": {
+        "version": "0147832024120335045",
+        "date": "2025-01-03",
+        "articles": 4,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:014805": {
+        "version": "0148052026111100139",
+        "date": "2026-11-11",
+        "articles": 21,
+        "annexes": 11,
+        "links": 34
+      },
+      "law:001692": {
+        "version": "0016922026092922007",
+        "date": "2026-10-02",
+        "articles": 402,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:001671": {
+        "version": "0016712026092922009",
+        "date": "2026-10-02",
+        "articles": 617,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:001638": {
+        "version": "0016382026060221728",
+        "date": "2026-12-03",
+        "articles": 214,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:003395": {
+        "version": "0033952026120136881",
+        "date": "2026-12-03",
+        "articles": 124,
+        "annexes": 13,
+        "links": 66
+      },
+      "law:007079": {
+        "version": "0070792026120300658",
+        "date": "2026-12-03",
+        "articles": 201,
+        "annexes": 266,
+        "links": 1033
+      },
+      "law:014070": {
+        "version": "0140702026092921998",
+        "date": "2026-10-02",
+        "articles": 25,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:014109": {
+        "version": "0141092021070631866",
+        "date": "2021-10-21",
+        "articles": 4,
+        "annexes": 1,
+        "links": 4
+      },
+      "law:001135": {
+        "version": "0011352026092922005",
+        "date": "2026-10-02",
+        "articles": 10,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:001642": {
+        "version": "0016422025010720656",
+        "date": "2026-01-08",
+        "articles": 89,
+        "annexes": 0,
+        "links": 0
+      },
+      "law:005245": {
+        "version": "0052452026032436221",
+        "date": "2026-03-24",
+        "articles": 103,
+        "annexes": 19,
+        "links": 78
+      },
+      "law:008478": {
+        "version": "0084782026010800602",
+        "date": "2026-01-08",
+        "articles": 98,
+        "annexes": 104,
+        "links": 418
+      }
     }
+  },
+  "hold": {},
+  "history": {
+    "body": [
+      {
+        "id": 494918136,
+        "tag": "law-body-000001-b0cb8e6456e8",
+        "seq": 1,
+        "manifest_sha256": "28898f6a6997ce76b2cb76c889f620458814c04deffafc2b9cc9018054a172b9",
+        "assets": {
+          "laws_data.json": {
+            "size": 57769668,
+            "sha256": "c5e1b97d99b5edf519eea24a60ecb02af510356c4de49f479e3be6df9fc9515a"
+          },
+          "laws_txt.zip": {
+            "size": 6134168,
+            "sha256": "e15f5c71cfb44e2ba9df2bfbf60fc33dd302a5ffbb0a5aa809fbe3b7e207263e"
+          },
+          "manifest.json": {
+            "size": 32189,
+            "sha256": "28898f6a6997ce76b2cb76c889f620458814c04deffafc2b9cc9018054a172b9"
+          }
+        }
+      }
+    ]
   }
 }
