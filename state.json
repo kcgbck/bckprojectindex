@@ -2,9 +2,9 @@
   "schema": "law-sync/1",
   "phase": "ready",
   "usage": {
-    "day": "2026-12-24",
-    "used": 960,
-    "token": "4387870a0ffc45b384503188e94d5770",
+    "day": "2026-12-25",
+    "used": 300,
+    "token": "49bd24723876418eae97594b63107021",
     "blocked": false
   },
   "owner": "49bd24723876418eae97594b63107021",
