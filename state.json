@@ -10,7 +10,8 @@
   "owner": "49bd24723876418eae97594b63107021",
   "drafts": {},
   "health": {
-    "body_day": "2026-12-25"
+    "body_day": "2026-12-25",
+    "idle_days": 0
   },
   "body": {
     "id": 496658200,
@@ -1391,5 +1392,6 @@
     }
   },
   "attempts": {},
-  "rechecked": {}
+  "rechecked": {},
+  "cycle": {}
 }
