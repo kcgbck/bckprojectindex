@@ -11,7 +11,8 @@
   "drafts": {},
   "health": {
     "body_day": "2026-12-25",
-    "idle_days": 0
+    "idle_days": 1,
+    "idle_last_day": "2026-12-25"
   },
   "body": {
     "id": 496658200,
