@@ -10,7 +10,7 @@
   "owner": "0268afbef4e94541ba01783efd04120e",
   "drafts": {},
   "health": {
-    "body_day": "2026-12-25",
+    "body_day": "2026-12-26",
     "idle_days": 1,
     "idle_last_day": "2026-12-25"
   },
@@ -30,7 +30,7 @@
         "sha256": "b55e7e92a828d4663439ab59ce101023677b454453950e7dcd59a025b49b299a"
       }
     },
-    "checked_day": "2026-12-25",
+    "checked_day": "2026-12-26",
     "stats": {
       "law:011350": {
         "version": "0113502024122020597",
