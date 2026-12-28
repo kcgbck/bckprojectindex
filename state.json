@@ -8,13 +8,7 @@
     "blocked": false
   },
   "owner": "73ae8e724b92441e90b6815b86288dfa",
-  "drafts": {
-    "files": {
-      "id": 501546463,
-      "tag": "law-files-000007-bcdb944e1481",
-      "mark": "190701a6cbd8494188a9a654b8dfabfb"
-    }
-  },
+  "drafts": {},
   "health": {
     "body_day": "2026-12-29",
     "idle_days": 0,
@@ -1372,6 +1366,22 @@
     ],
     "files": [
       {
+        "id": 501546463,
+        "tag": "law-files-000007-bcdb944e1481",
+        "seq": 7,
+        "manifest_sha256": "17faf81b8613ec4d15927fa97658771020d0c83525eaf3de6a23b76008674840",
+        "assets": {
+          "law-files.zip": {
+            "size": 324797471,
+            "sha256": "d1b4c84b629ec6d8e8551231950975e132500b9fc62bb102fc617df7f8893957"
+          },
+          "manifest.json": {
+            "size": 4164776,
+            "sha256": "17faf81b8613ec4d15927fa97658771020d0c83525eaf3de6a23b76008674840"
+          }
+        }
+      },
+      {
         "id": 497775641,
         "tag": "law-files-000006-c2727357e49a",
         "seq": 6,
@@ -1470,25 +1480,19 @@
     ]
   },
   "files": {
-    "id": 497775641,
-    "tag": "law-files-000006-c2727357e49a",
-    "seq": 6,
-    "manifest_sha256": "aacf4ec321fd1dd6ac04fe99ae4217c594c533df5ec6b2a5431e5c77ee9927cf",
-    "digest": "c2727357e49a586228e41dee5828049c4f3f46e55f86b166c9ba29df486c8de9",
+    "id": 501546463,
+    "tag": "law-files-000007-bcdb944e1481",
+    "seq": 7,
+    "manifest_sha256": "17faf81b8613ec4d15927fa97658771020d0c83525eaf3de6a23b76008674840",
+    "digest": "bcdb944e148163d38749f665952c6c1700c9043caf66da89d5b49c37612a89c0",
     "assets": {
       "law-files.zip": {
-        "size": 324797443,
-        "sha256": "ae1fd634328889307bd8c1c06232c76bc814f62520ec2178bcf23314ffd9e098"
+        "size": 324797471,
+        "sha256": "d1b4c84b629ec6d8e8551231950975e132500b9fc62bb102fc617df7f8893957"
       }
     }
   },
-  "attempts": {
-    "137658181": {
-      "day": "2026-12-29",
-      "result": "ERROR",
-      "source_version": "0055702024011634152"
-    }
-  },
+  "attempts": {},
   "rechecked": {
     "46731774": {
       "version": "0039042019100830106",
