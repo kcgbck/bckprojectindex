@@ -8,35 +8,29 @@
     "blocked": false
   },
   "owner": "73ae8e724b92441e90b6815b86288dfa",
-  "drafts": {
-    "body": {
-      "id": 501539450,
-      "tag": "law-body-000004-1ef5af82194d",
-      "mark": "002e99afc2cb47b6bf01060882b4ff6d"
-    }
-  },
+  "drafts": {},
   "health": {
-    "body_day": "2026-12-28",
+    "body_day": "2026-12-29",
     "idle_days": 0,
     "idle_last_day": "2026-12-25"
   },
   "body": {
-    "id": 496658200,
-    "tag": "law-body-000003-c0438fe62cb4",
-    "seq": 3,
-    "manifest_sha256": "1cb7f03561ca3c92840ddcaafe23c7b328f1589e2b5750b7691bd4c9394fd3b4",
-    "digest": "c0438fe62cb4b3a5a3f12fc0f5dcfb6d2bc01d3c46cde81e6c631876b7123920",
+    "id": 501539450,
+    "tag": "law-body-000004-1ef5af82194d",
+    "seq": 4,
+    "manifest_sha256": "ed91f131c9ee55e0dddabf71ebe33eab2f9e8577a68e92a47a2de8d598f83b5b",
+    "digest": "1ef5af82194d7e151974a46e53dee7a38f88d34f8a27c94188e99cb303f5cfd7",
     "assets": {
       "laws_data.json": {
-        "size": 57770316,
-        "sha256": "5b5a4958a34da070ec20dda1f841d8be987190636cefae944ef60a1796a31654"
+        "size": 57770454,
+        "sha256": "6b95639981bb435ec692aa300469c8d71689692dd697a83b6524c781d603cacc"
       },
       "laws_txt.zip": {
-        "size": 6133941,
-        "sha256": "b55e7e92a828d4663439ab59ce101023677b454453950e7dcd59a025b49b299a"
+        "size": 6134060,
+        "sha256": "cf07a00525530172566eea516ed1f60eb8248f15fdd26e1e9039cfcefdfd7b6b"
       }
     },
-    "checked_day": "2026-12-28",
+    "checked_day": "2026-12-29",
     "stats": {
       "law:011350": {
         "version": "0113502024122020597",
@@ -207,11 +201,11 @@
         "links": 168
       },
       "law:004026": {
-        "version": "0040262025121635916",
-        "date": "2025-12-21",
+        "version": "0040262026122936972",
+        "date": "2026-12-29",
         "articles": 39,
         "annexes": 14,
-        "links": 53
+        "links": 52
       },
       "law:012568": {
         "version": "0125682025042220944",
@@ -1289,6 +1283,26 @@
   "hold": {},
   "history": {
     "body": [
+      {
+        "id": 501539450,
+        "tag": "law-body-000004-1ef5af82194d",
+        "seq": 4,
+        "manifest_sha256": "ed91f131c9ee55e0dddabf71ebe33eab2f9e8577a68e92a47a2de8d598f83b5b",
+        "assets": {
+          "laws_data.json": {
+            "size": 57770454,
+            "sha256": "6b95639981bb435ec692aa300469c8d71689692dd697a83b6524c781d603cacc"
+          },
+          "laws_txt.zip": {
+            "size": 6134060,
+            "sha256": "cf07a00525530172566eea516ed1f60eb8248f15fdd26e1e9039cfcefdfd7b6b"
+          },
+          "manifest.json": {
+            "size": 32189,
+            "sha256": "ed91f131c9ee55e0dddabf71ebe33eab2f9e8577a68e92a47a2de8d598f83b5b"
+          }
+        }
+      },
       {
         "id": 496658200,
         "tag": "law-body-000003-c0438fe62cb4",
