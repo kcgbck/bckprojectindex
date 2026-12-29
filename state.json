@@ -8,32 +8,26 @@
     "blocked": false
   },
   "owner": "cd40c66138ee4aec9c4fd1a00524fe23",
-  "drafts": {
-    "body": {
-      "id": 501868823,
-      "tag": "law-body-000005-baacd549d4b4",
-      "mark": "667fd2cd8aff48979f071a4b95e8b8ce"
-    }
-  },
+  "drafts": {},
   "health": {
     "body_day": "2026-12-29",
     "idle_days": 0,
     "idle_last_day": "2026-12-25"
   },
   "body": {
-    "id": 501539450,
-    "tag": "law-body-000004-1ef5af82194d",
-    "seq": 4,
-    "manifest_sha256": "ed91f131c9ee55e0dddabf71ebe33eab2f9e8577a68e92a47a2de8d598f83b5b",
-    "digest": "1ef5af82194d7e151974a46e53dee7a38f88d34f8a27c94188e99cb303f5cfd7",
+    "id": 501868823,
+    "tag": "law-body-000005-baacd549d4b4",
+    "seq": 5,
+    "manifest_sha256": "9c19b3030d55587cbe0b13702042f7d4e76fdcba9f1be40bd7e505c74b06eaf7",
+    "digest": "baacd549d4b4078f6f837ba95e56389f9050f10a03be6efcea68006ac215955a",
     "assets": {
       "laws_data.json": {
-        "size": 57770454,
-        "sha256": "6b95639981bb435ec692aa300469c8d71689692dd697a83b6524c781d603cacc"
+        "size": 57773324,
+        "sha256": "8581af1762baba26a07563d76c39e5c88cd55a4161f64974232b629aca67c688"
       },
       "laws_txt.zip": {
-        "size": 6134060,
-        "sha256": "cf07a00525530172566eea516ed1f60eb8248f15fdd26e1e9039cfcefdfd7b6b"
+        "size": 6134662,
+        "sha256": "e75f530baab507e6237b7421dddd443a684d90f682ee563d6f5dcc56600bc0d5"
       }
     },
     "checked_day": "2026-12-29",
@@ -200,8 +194,8 @@
         "links": 0
       },
       "law:007562": {
-        "version": "0075622026111100139",
-        "date": "2026-11-11",
+        "version": "0075622026122900842",
+        "date": "2026-12-29",
         "articles": 44,
         "annexes": 45,
         "links": 168
@@ -1289,6 +1283,26 @@
   "hold": {},
   "history": {
     "body": [
+      {
+        "id": 501868823,
+        "tag": "law-body-000005-baacd549d4b4",
+        "seq": 5,
+        "manifest_sha256": "9c19b3030d55587cbe0b13702042f7d4e76fdcba9f1be40bd7e505c74b06eaf7",
+        "assets": {
+          "laws_data.json": {
+            "size": 57773324,
+            "sha256": "8581af1762baba26a07563d76c39e5c88cd55a4161f64974232b629aca67c688"
+          },
+          "laws_txt.zip": {
+            "size": 6134662,
+            "sha256": "e75f530baab507e6237b7421dddd443a684d90f682ee563d6f5dcc56600bc0d5"
+          },
+          "manifest.json": {
+            "size": 32189,
+            "sha256": "9c19b3030d55587cbe0b13702042f7d4e76fdcba9f1be40bd7e505c74b06eaf7"
+          }
+        }
+      },
       {
         "id": 501539450,
         "tag": "law-body-000004-1ef5af82194d",
