@@ -8,35 +8,29 @@
     "blocked": false
   },
   "owner": "553fc7cdf9914ab9abcdfaee06a722a5",
-  "drafts": {
-    "body": {
-      "id": 504576604,
-      "tag": "law-body-000006-4b55b59b01b1",
-      "mark": "7eabc4e061494605a8225a3fcc4b02e9"
-    }
-  },
+  "drafts": {},
   "health": {
-    "body_day": "2026-12-30",
+    "body_day": "2026-12-31",
     "idle_days": 0,
     "idle_last_day": "2026-12-25"
   },
   "body": {
-    "id": 501868823,
-    "tag": "law-body-000005-baacd549d4b4",
-    "seq": 5,
-    "manifest_sha256": "9c19b3030d55587cbe0b13702042f7d4e76fdcba9f1be40bd7e505c74b06eaf7",
-    "digest": "baacd549d4b4078f6f837ba95e56389f9050f10a03be6efcea68006ac215955a",
+    "id": 504576604,
+    "tag": "law-body-000006-4b55b59b01b1",
+    "seq": 6,
+    "manifest_sha256": "e74954dafdee81b33e21e1e5b00a7b47baf3a1b0baad59506a45c87dea30fd7c",
+    "digest": "4b55b59b01b174673c5abe07756efa7530b76be1763b638401d39a5b4bc827a0",
     "assets": {
       "laws_data.json": {
-        "size": 57773324,
-        "sha256": "8581af1762baba26a07563d76c39e5c88cd55a4161f64974232b629aca67c688"
+        "size": 57782247,
+        "sha256": "1e424f1d8cff2321ceb5e358ffabcbf3f482bfe25ecaec7722fdabab6d6809c7"
       },
       "laws_txt.zip": {
-        "size": 6134662,
-        "sha256": "e75f530baab507e6237b7421dddd443a684d90f682ee563d6f5dcc56600bc0d5"
+        "size": 6138485,
+        "sha256": "44b44c3dd9ec61bb693c4be107d05f1a311bcb18998935d17ddb620b7596fab0"
       }
     },
-    "checked_day": "2026-12-30",
+    "checked_day": "2026-12-31",
     "stats": {
       "law:011350": {
         "version": "0113502024122020597",
@@ -697,8 +691,8 @@
         "links": 12
       },
       "law:007363": {
-        "version": "0073632025090100450",
-        "date": "2026-03-02",
+        "version": "0073632026123100498",
+        "date": "2026-12-31",
         "articles": 690,
         "annexes": 23,
         "links": 96
@@ -718,11 +712,11 @@
         "links": 177
       },
       "law:007364": {
-        "version": "0073642026120800490",
-        "date": "2026-12-08",
+        "version": "0073642026123100497",
+        "date": "2026-12-31",
         "articles": 252,
         "annexes": 138,
-        "links": 556
+        "links": 558
       },
       "law:001707": {
         "version": "0017072026080421857",
@@ -1131,15 +1125,15 @@
         "links": 19
       },
       "law:012916": {
-        "version": "0129162026082836631",
-        "date": "2026-08-28",
+        "version": "0129162026123137042",
+        "date": "2026-12-31",
         "articles": 40,
         "annexes": 9,
-        "links": 27
+        "links": 28
       },
       "law:012948": {
-        "version": "0129482026111100139",
-        "date": "2026-11-11",
+        "version": "0129482026123100847",
+        "date": "2026-12-31",
         "articles": 46,
         "annexes": 18,
         "links": 78
@@ -1289,6 +1283,26 @@
   "hold": {},
   "history": {
     "body": [
+      {
+        "id": 504576604,
+        "tag": "law-body-000006-4b55b59b01b1",
+        "seq": 6,
+        "manifest_sha256": "e74954dafdee81b33e21e1e5b00a7b47baf3a1b0baad59506a45c87dea30fd7c",
+        "assets": {
+          "laws_data.json": {
+            "size": 57782247,
+            "sha256": "1e424f1d8cff2321ceb5e358ffabcbf3f482bfe25ecaec7722fdabab6d6809c7"
+          },
+          "laws_txt.zip": {
+            "size": 6138485,
+            "sha256": "44b44c3dd9ec61bb693c4be107d05f1a311bcb18998935d17ddb620b7596fab0"
+          },
+          "manifest.json": {
+            "size": 32189,
+            "sha256": "e74954dafdee81b33e21e1e5b00a7b47baf3a1b0baad59506a45c87dea30fd7c"
+          }
+        }
+      },
       {
         "id": 501868823,
         "tag": "law-body-000005-baacd549d4b4",
