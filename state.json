@@ -1,0 +1,15 @@
+{
+  "schema": "law-prec-state/1",
+  "usage": {
+    "day": "2026-12-31",
+    "used": 190
+  },
+  "block": null,
+  "lock": null,
+  "unconfirmed": {},
+  "draft": null,
+  "published": {
+    "id": 497405025,
+    "tag": "law-prec-000002-717204c2f2fa"
+  }
+}
