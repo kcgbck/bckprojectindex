@@ -3028,5 +3028,11 @@
     "started": "2026-12-26",
     "done": false,
     "last_day": "2026-12-30"
+  },
+  "prec_ledger": "transition",
+  "prec_transition": {
+    "blob": "b90afc32a206b2d7c2d6b8141b66731768185236",
+    "head": "87e961492a49ef49d8c3b8c07d6be37a489d05f8",
+    "ticket": "e14708ac722abe17650d020cdd771d76a5268a7146d0e20365f904f0943fb3fc"
   }
 }
