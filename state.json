@@ -8,7 +8,14 @@
     "blocked": false
   },
   "owner": "79da6f1800a543cfb8789ced876b630f",
-  "drafts": {},
+  "drafts": {
+    "files": {
+      "id": 507006554,
+      "tag": "law-files-000011-d834a2f5da29",
+      "mark": "3980e0df4dd34c29b84ba8ecc0b80a4e",
+      "token": "79da6f1800a543cfb8789ced876b630f"
+    }
+  },
   "health": {
     "body_day": "2027-01-02",
     "idle_days": 0,
