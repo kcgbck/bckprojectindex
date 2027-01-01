@@ -5591,5 +5591,18 @@
     "done": false,
     "last_day": "2026-12-30"
   },
-  "prec_ledger": "ready"
+  "prec_ledger": "ready",
+  "publishing": {
+    "kind": "body",
+    "id": 506990661,
+    "tag": "law-body-000008-886005fa4328",
+    "token": "79da6f1800a543cfb8789ced876b630f",
+    "until": "2027-01-01T22:59:50.079666+00:00",
+    "assets": {
+      "laws_data.json": 986315255,
+      "laws_txt.zip": 986315654,
+      "manifest.json": 986315809
+    },
+    "manifest": "6ba85e1ac74b292b9d8a93413af632ce3fd3f7a20a95fffe810fb3766ee208bd"
+  }
 }
