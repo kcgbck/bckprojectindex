@@ -2,7 +2,8 @@
   "schema": "law-prec-state/1",
   "usage": {
     "day": "2027-01-01",
-    "used": 250
+    "used": 250,
+    "completed": false
   },
   "block": null,
   "lock": {
@@ -191,15 +192,10 @@
       "reason": "미게시 정정"
     }
   },
-  "draft": {
-    "mark": "e296bc837e904f48ba881e41e6e030e6",
-    "tag": "law-prec-000003-5717eacbbcc5",
-    "id": 506016587,
-    "phase": "publishing",
-    "manifest_sha256": "8aa9c517364cb85c5f44f7b28e283c01db90b39640ca5104c9291e3ac7ffde71"
-  },
+  "draft": null,
   "published": {
-    "id": 497405025,
-    "tag": "law-prec-000002-717204c2f2fa"
-  }
+    "id": 506016587,
+    "tag": "law-prec-000003-5717eacbbcc5"
+  },
+  "retained_history": "23f4fa65134ac36a18a5a1789b1dab82624653e44dc66cf95b7748ac57829941"
 }
