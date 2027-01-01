@@ -191,7 +191,12 @@
       "reason": "미게시 정정"
     }
   },
-  "draft": null,
+  "draft": {
+    "mark": "e296bc837e904f48ba881e41e6e030e6",
+    "tag": "law-prec-000003-5717eacbbcc5",
+    "id": null,
+    "phase": "uploading"
+  },
   "published": {
     "id": 497405025,
     "tag": "law-prec-000002-717204c2f2fa"
