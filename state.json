@@ -2,12 +2,12 @@
   "schema": "law-prec-state/1",
   "usage": {
     "day": "2027-01-01",
-    "used": 50
+    "used": 100
   },
   "block": null,
   "lock": {
     "token": "55bb84926ce54351894e7cc64ba0e758",
-    "until": "2027-01-01T01:56:30.729647+00:00"
+    "until": "2027-01-01T01:58:09.385546+00:00"
   },
   "unconfirmed": {},
   "draft": null,
@@ -17,6 +17,6 @@
   },
   "unsettled": {
     "token": "55bb84926ce54351894e7cc64ba0e758",
-    "started": "2027-01-01T01:26:30.729642+00:00"
+    "started": "2027-01-01T01:28:09.385539+00:00"
   }
 }
