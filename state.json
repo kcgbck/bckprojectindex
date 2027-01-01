@@ -2,17 +2,21 @@
   "schema": "law-prec-state/1",
   "usage": {
     "day": "2027-01-01",
-    "used": 0
+    "used": 50
   },
   "block": null,
   "lock": {
     "token": "55bb84926ce54351894e7cc64ba0e758",
-    "until": "2027-01-01T01:56:21.987112+00:00"
+    "until": "2027-01-01T01:56:30.729647+00:00"
   },
   "unconfirmed": {},
   "draft": null,
   "published": {
     "id": 497405025,
     "tag": "law-prec-000002-717204c2f2fa"
+  },
+  "unsettled": {
+    "token": "55bb84926ce54351894e7cc64ba0e758",
+    "started": "2027-01-01T01:26:30.729642+00:00"
   }
 }
