@@ -2,9 +2,9 @@
   "schema": "law-sync/1",
   "phase": "ready",
   "usage": {
-    "day": "2026-12-31",
-    "used": 96,
-    "token": "553fc7cdf9914ab9abcdfaee06a722a5",
+    "day": "2027-01-02",
+    "used": 300,
+    "token": "79da6f1800a543cfb8789ced876b630f",
     "blocked": false
   },
   "owner": "79da6f1800a543cfb8789ced876b630f",
@@ -5604,5 +5604,9 @@
     "done": false,
     "last_day": "2026-12-30"
   },
-  "prec_ledger": "ready"
+  "prec_ledger": "ready",
+  "unsettled": {
+    "token": "79da6f1800a543cfb8789ced876b630f",
+    "started": "2027-01-01T22:50:12.290402+00:00"
+  }
 }
