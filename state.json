@@ -2,13 +2,11 @@
   "schema": "law-prec-state/1",
   "usage": {
     "day": "2027-01-02",
-    "used": 150
+    "used": 105,
+    "completed": true
   },
   "block": null,
-  "lock": {
-    "token": "1755d389d33541e1876c555dd88657fb",
-    "until": "2027-01-01T23:44:39.164302+00:00"
-  },
+  "lock": null,
   "unconfirmed": {},
   "draft": null,
   "published": {
@@ -16,5 +14,6 @@
     "tag": "law-prec-000003-5717eacbbcc5"
   },
   "retained_history": "23f4fa65134ac36a18a5a1789b1dab82624653e44dc66cf95b7748ac57829941",
-  "recheck_after": "621895"
+  "recheck_after": "69034",
+  "excluded_after": "73311"
 }
