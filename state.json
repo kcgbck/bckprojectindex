@@ -3810,7 +3810,12 @@
       }
     }
   },
-  "hold": {},
+  "hold": {
+    "files": {
+      "sha256": "24f3b71ba0b3b9428a0fc1c9d1d5dcb0d58f369d59e1aff01f018981574c1136",
+      "day": "2027-01-01"
+    }
+  },
   "history": {
     "body": [
       {
