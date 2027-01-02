@@ -3,8 +3,8 @@
   "phase": "ready",
   "usage": {
     "day": "2027-01-02",
-    "used": 1300,
-    "token": "c1b03287f7354db4ad7eb3e66d98f0c3",
+    "used": 1400,
+    "token": "4c465c01cd5c47d081cc89d6d4020b0d",
     "blocked": false
   },
   "owner": "4c465c01cd5c47d081cc89d6d4020b0d",
@@ -5852,5 +5852,9 @@
     "done": false,
     "last_day": "2026-12-30"
   },
-  "prec_ledger": "ready"
+  "prec_ledger": "ready",
+  "unsettled": {
+    "token": "4c465c01cd5c47d081cc89d6d4020b0d",
+    "started": "2027-01-02T03:00:16.502487+00:00"
+  }
 }
