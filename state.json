@@ -5805,5 +5805,17 @@
     "done": false,
     "last_day": "2026-12-30"
   },
-  "prec_ledger": "ready"
+  "prec_ledger": "ready",
+  "publishing": {
+    "kind": "files",
+    "id": 507118159,
+    "tag": "law-files-000012-37018c420e48",
+    "token": "48fa7f5184ee4bb48b94efbeb8f3af59",
+    "until": "2027-01-02T01:50:00.800224+00:00",
+    "assets": {
+      "law-files.zip": 986979373,
+      "manifest.json": 986981127
+    },
+    "manifest": "3112503297c7cbb61ace042f61099aa3e8093bb6df236f4dd8e4c5c21c2390c6"
+  }
 }
