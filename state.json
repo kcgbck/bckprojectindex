@@ -6,7 +6,10 @@
     "completed": true
   },
   "block": null,
-  "lock": null,
+  "lock": {
+    "token": "87de9849eb76401aaa33ecb3ea32ba25",
+    "until": "2027-01-02T02:20:36.028543+00:00"
+  },
   "unconfirmed": {},
   "draft": null,
   "published": {
