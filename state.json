@@ -8,14 +8,7 @@
     "blocked": false
   },
   "owner": "48fa7f5184ee4bb48b94efbeb8f3af59",
-  "drafts": {
-    "files": {
-      "id": 507118159,
-      "tag": "law-files-000012-37018c420e48",
-      "mark": "837918443fe346eb93b30997c8fd544c",
-      "token": "48fa7f5184ee4bb48b94efbeb8f3af59"
-    }
-  },
+  "drafts": {},
   "health": {
     "body_day": "2027-01-02",
     "idle_days": 0,
@@ -3983,6 +3976,22 @@
     ],
     "files": [
       {
+        "id": 507118159,
+        "tag": "law-files-000012-37018c420e48",
+        "seq": 12,
+        "manifest_sha256": "3112503297c7cbb61ace042f61099aa3e8093bb6df236f4dd8e4c5c21c2390c6",
+        "assets": {
+          "law-files.zip": {
+            "size": 304404676,
+            "sha256": "84c5b124af1b4fb67217a0b2c9a381af38c999cd7be73ce3232b79fd103ce3f4"
+          },
+          "manifest.json": {
+            "size": 4022686,
+            "sha256": "3112503297c7cbb61ace042f61099aa3e8093bb6df236f4dd8e4c5c21c2390c6"
+          }
+        }
+      },
+      {
         "id": 507006554,
         "tag": "law-files-000011-d834a2f5da29",
         "seq": 11,
@@ -4161,15 +4170,15 @@
     ]
   },
   "files": {
-    "id": 507006554,
-    "tag": "law-files-000011-d834a2f5da29",
-    "seq": 11,
-    "manifest_sha256": "3ff9c9372f07526f43d7dedd7924dacecfe61ce149e0cb097c56dc71c7fa1169",
-    "digest": "d834a2f5da29d7c55b5ee5445ffdadad265bd591d65218cb7026b52790572965",
+    "id": 507118159,
+    "tag": "law-files-000012-37018c420e48",
+    "seq": 12,
+    "manifest_sha256": "3112503297c7cbb61ace042f61099aa3e8093bb6df236f4dd8e4c5c21c2390c6",
+    "digest": "37018c420e4835e15f03598231716208ea84256b243993fa66f983da36e285ba",
     "assets": {
       "law-files.zip": {
-        "size": 294277578,
-        "sha256": "3999a8c1a5480113302d633b32b6ac708a71d2600b59185777ec47f559b18cb3"
+        "size": 304404676,
+        "sha256": "84c5b124af1b4fb67217a0b2c9a381af38c999cd7be73ce3232b79fd103ce3f4"
       }
     }
   },
@@ -5805,17 +5814,5 @@
     "done": false,
     "last_day": "2026-12-30"
   },
-  "prec_ledger": "ready",
-  "publishing": {
-    "kind": "files",
-    "id": 507118159,
-    "tag": "law-files-000012-37018c420e48",
-    "token": "48fa7f5184ee4bb48b94efbeb8f3af59",
-    "until": "2027-01-02T01:50:00.800224+00:00",
-    "assets": {
-      "law-files.zip": 986979373,
-      "manifest.json": 986981127
-    },
-    "manifest": "3112503297c7cbb61ace042f61099aa3e8093bb6df236f4dd8e4c5c21c2390c6"
-  }
+  "prec_ledger": "ready"
 }
