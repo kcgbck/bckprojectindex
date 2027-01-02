@@ -5798,9 +5798,5 @@
     "done": false,
     "last_day": "2026-12-30"
   },
-  "prec_ledger": "ready",
-  "unsettled": {
-    "token": "48fa7f5184ee4bb48b94efbeb8f3af59",
-    "started": "2027-01-02T01:20:54.116734+00:00"
-  }
+  "prec_ledger": "ready"
 }
